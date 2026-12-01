@@ -1,4 +1,4 @@
-import { useMemo, useState, type ReactNode } from "react";
+import { memo, useMemo, useState, type ReactNode } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import {
   LANGUAGES,
@@ -50,7 +50,9 @@ function searchTexts(entry: LibrarySet): string[] {
  * Year 8, Year 9, GCSE, A Level), then module, then the sets themselves.
  * While searching, every branch with a match is shown open.
  */
-export function LibraryBrowser({ query }: { query: string }) {
+// Memoised so that typing in the search box (which re-renders the home
+// page) only redraws the menu once the deferred search text changes.
+export const LibraryBrowser = memo(function LibraryBrowser({ query }: { query: string }) {
   const [open, setOpen] = useState<Set<string>>(loadOpen);
   const searching = query.trim() !== "";
 
@@ -157,7 +159,7 @@ export function LibraryBrowser({ query }: { query: string }) {
       })}
     </div>
   );
-}
+});
 
 const INDENT = ["pl-4", "pl-10", "pl-14"] as const;
 const LABEL = ["text-lg font-bold", "font-semibold", "font-medium"] as const;

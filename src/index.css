@@ -43,6 +43,17 @@ body,
   height: 100%;
 }
 
+/* Invaders: a prompt falls from the top of the arena to the bottom. The
+   arena is a size container, so 100cqh is its height at any screen size. */
+@keyframes invader-fall {
+  from {
+    transform: translate(-50%, 0);
+  }
+  to {
+    transform: translate(-50%, 100cqh);
+  }
+}
+
 body {
   font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
 }

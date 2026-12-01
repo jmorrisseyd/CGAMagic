@@ -1,3 +1,4 @@
+import { FitText } from "../components/FitText";
 import { useMemo } from "react";
 import { SideView } from "../components/SideView";
 import { buildChoices } from "../lib/quiz";
@@ -295,7 +296,9 @@ export function PelmanismCardsSheet({ pairs }: SheetProps) {
           key={c.key}
           className="border-2 border-dashed border-slate-500 print-rule rounded h-24 flex items-center justify-center p-2 text-center print-keep"
         >
-          <Stim side={c.side} />
+          <FitText>
+            <Stim side={c.side} />
+          </FitText>
         </div>
       ))}
     </div>

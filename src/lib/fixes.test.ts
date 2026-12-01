@@ -4,7 +4,7 @@ import { splitBulkLine } from "./bulk";
 import { compileMatch } from "./compile";
 import { chunk, locatePhrase, remapAfterEdit, samePhrase, tokenise, words } from "./mixgap";
 import { buildChoices, interchangeable, sameSide } from "./quiz";
-import { normaliseForGrid } from "./wordsearch";
+import { buildWordsearch, normaliseForGrid } from "./wordsearch";
 
 const pair = (id: string, left: string, right: string): Pair => ({
   id,
@@ -146,5 +146,15 @@ describe("compileMatch", () => {
       ],
     } as unknown as MatchSet;
     expect(compileMatch(set).map((p) => p.id)).toEqual(["1", "5"]);
+  });
+});
+
+describe("wordsearch with a very large set", () => {
+  it("still fills the grid, and accounts for every word", () => {
+    const words = Array.from({ length: 300 }, (_, i) => `palabra${String.fromCharCode(97 + (i % 26))}${i}`);
+    const result = buildWordsearch(words);
+    expect(result.placements.length).toBeGreaterThanOrEqual(15);
+    expect(result.placements.length + result.skipped.length).toBe(300);
+    expect(new Set([...result.placements.map((p) => p.word), ...result.skipped]).size).toBe(300);
   });
 });

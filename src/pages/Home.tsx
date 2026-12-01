@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+import { useDeferredValue, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { LibraryBrowser } from "../components/LibraryBrowser";
 import { matchesQuery, summarise } from "../lib/summary";
@@ -90,10 +90,14 @@ export function Home() {
   const [message, setMessage] = useState<string | null>(null);
   /** Filters the library and My sets together. */
   const [query, setQuery] = useState("");
+  // The box shows each keystroke straight away; the results, which redraw
+  // the whole menu, follow a moment later and never hold up typing on a
+  // slow classroom PC.
+  const results = useDeferredValue(query);
   const fileInput = useRef<HTMLInputElement>(null);
 
   const mySets = sets.filter((set) =>
-    matchesQuery(query, [set.title, set.kind === "match" ? `${set.leftLabel} ${set.rightLabel}` : ""]),
+    matchesQuery(results, [set.title, set.kind === "match" ? `${set.leftLabel} ${set.rightLabel}` : ""]),
   );
 
   function refresh() {
@@ -198,7 +202,7 @@ export function Home() {
 
         <section className="flex flex-col gap-3">
           <h2 className="text-xl font-bold text-cga-900">Vocabulary library</h2>
-          <LibraryBrowser query={query} />
+          <LibraryBrowser query={results} />
         </section>
 
         <section className="flex flex-col gap-4">
@@ -319,7 +323,7 @@ export function Home() {
             </p>
           )}
           {sets.length > 0 && mySets.length === 0 && (
-            <p className="text-slate-500 text-sm">None of your sets match "{query.trim()}".</p>
+            <p className="text-slate-500 text-sm">None of your sets match "{results.trim()}".</p>
           )}
           {mySets.map((set) => (
             <div

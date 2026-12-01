@@ -45,6 +45,14 @@ export function normaliseForGrid(s: string): string {
     .replace(/[^A-Z]/g, "");
 }
 
+/**
+ * The most words tried for one grid. A 20×20 grid holds about 25-30 words,
+ * so with a 300-word set almost all the time went on failing to place
+ * words that never could fit. Trying a random 60 fills the grid just as
+ * well (measured: the same number of words placed) in a fraction of the time.
+ */
+const MAX_CANDIDATES = 60;
+
 function randInt(n: number): number {
   return Math.floor(Math.random() * n);
 }
@@ -100,10 +108,13 @@ export function buildWordsearch(
   const placements: Placement[] = [];
   const skipped: string[] = [];
 
-  // Longest first, and only then randomised within the same length.
-  const ordered = shuffled(cleaned).sort(
-    (a, b) => b.normalised.length - a.normalised.length,
-  );
+  // A random selection when there are too many to fit, then longest first,
+  // randomised within the same length.
+  const pool = shuffled(cleaned);
+  const tooMany = pool.slice(MAX_CANDIDATES);
+  const ordered = pool
+    .slice(0, MAX_CANDIDATES)
+    .sort((a, b) => b.normalised.length - a.normalised.length);
 
   for (const { word, normalised } of ordered) {
     if (normalised.length > size) {
@@ -133,6 +144,7 @@ export function buildWordsearch(
     }
     if (!placed) skipped.push(word);
   }
+  skipped.push(...tooMany.map((w) => w.word));
 
   const ALPHABET = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
   const filled = grid.map((row) =>

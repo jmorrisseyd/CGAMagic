@@ -1,3 +1,4 @@
+import { FitText } from "../components/FitText";
 import { useMemo, useState } from "react";
 import { SideView } from "../components/SideView";
 import type { PlayableSet } from "../lib/compile";
@@ -160,10 +161,12 @@ export function ThreeInARow({ set }: { set: PlayableSet }) {
                           : "bg-white hover:bg-slate-50 border-2 border-slate-300"
                     }`}
                   >
-                    <SideView
-                      side={cellOwner ? p.right : p.left}
-                      imageClassName="max-h-20"
-                    />
+                    <FitText>
+                      <SideView
+                        side={cellOwner ? p.right : p.left}
+                        imageClassName="max-h-20"
+                      />
+                    </FitText>
                   </button>
                 );
               })}

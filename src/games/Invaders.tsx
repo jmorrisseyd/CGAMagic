@@ -7,14 +7,18 @@ import type { Pair } from "../types";
 import { GameShell } from "./GameShell";
 
 const START_LIVES = 3;
-const TICK_MS = 50;
 
-const SPEEDS = { easy: 0.28, medium: 0.5, hard: 0.85 } as const;
-type Difficulty = keyof typeof SPEEDS;
+/** How long a prompt takes to fall the height of the arena, in ms. */
+const FALL_MS = { easy: 17_857, medium: 10_000, hard: 5_882 } as const;
+type Difficulty = keyof typeof FALL_MS;
 
 /**
  * Answers drift down the screen; click the right one before it lands.
- * Position is percent-of-height so it scales to whatever the whiteboard is.
+ *
+ * The fall is a CSS animation (see `invader-fall` in index.css) that the
+ * browser runs smoothly by itself, rather than the game re-rendering 20
+ * times a second to move it, which stuttered on slow classroom PCs. It
+ * pauses while a hit or miss is shown, and reaching the ground ends it.
  */
 export function Invaders({ set }: { set: PlayableSet }) {
   const [difficulty, setDifficulty] = useState<Difficulty>("medium");
@@ -23,7 +27,8 @@ export function Invaders({ set }: { set: PlayableSet }) {
   const [choices, setChoices] = useState<Choice[]>(() =>
     buildChoices(set.pairs, items[0], 4),
   );
-  const [depth, setDepth] = useState(0);
+  /** Bumped for each new prompt so its fall animation starts from the top. */
+  const [drop, setDrop] = useState(0);
   const [lives, setLives] = useState(START_LIVES);
   const [score, setScore] = useState(0);
   const [running, setRunning] = useState(false);
@@ -34,23 +39,16 @@ export function Invaders({ set }: { set: PlayableSet }) {
 
   const current = items[index];
 
-  // Drive the descent. Only ever touches `depth` — triggering a life loss
-  // from inside the updater double-fires under StrictMode.
+  // Each new prompt can be scored once.
   useEffect(() => {
-    if (!running || over || flash) return;
     resolvedRef.current = false;
-    const id = window.setInterval(() => {
-      setDepth((d) => Math.min(100, d + SPEEDS[difficulty]));
-    }, TICK_MS);
-    return () => window.clearInterval(id);
-  }, [running, over, flash, difficulty, index]);
+  }, [drop]);
 
-  // Separate effect turns "it reached the ground" into a lost life.
-  useEffect(() => {
+  /** The prompt reached the ground without being shot. */
+  function landed() {
     if (!running || over || flash) return;
-    if (depth >= 100) loseLife();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [depth, running, over, flash]);
+    loseLife();
+  }
 
   function advanceQuestion() {
     setIndex((i) => {
@@ -58,7 +56,7 @@ export function Invaders({ set }: { set: PlayableSet }) {
       setChoices(buildChoices(set.pairs, items[next], 4));
       return next;
     });
-    setDepth(0);
+    setDrop((d) => d + 1);
   }
 
   function loseLife() {
@@ -99,7 +97,7 @@ export function Invaders({ set }: { set: PlayableSet }) {
     setItems(fresh);
     setIndex(0);
     setChoices(buildChoices(set.pairs, fresh[0], 4));
-    setDepth(0);
+    setDrop((d) => d + 1);
     setLives(START_LIVES);
     setScore(0);
     setOver(false);
@@ -122,7 +120,7 @@ export function Invaders({ set }: { set: PlayableSet }) {
         <div className="flex flex-col items-center gap-4">
           <p className="text-slate-500">Choose a speed:</p>
           <div className="flex gap-3">
-            {(Object.keys(SPEEDS) as Difficulty[]).map((level) => (
+            {(Object.keys(FALL_MS) as Difficulty[]).map((level) => (
               <button
                 key={level}
                 onClick={() => start(level)}
@@ -147,7 +145,8 @@ export function Invaders({ set }: { set: PlayableSet }) {
       ) : (
         <div className="flex flex-col items-center gap-4 w-full max-w-3xl">
           <div
-            className={`relative w-full h-72 rounded-xl overflow-hidden border-4 ${
+            // A size container, so the fall can be measured in its height (cqh).
+            className={`relative w-full h-72 rounded-xl overflow-hidden border-4 [container-type:size] ${
               flash === "hit"
                 ? "border-leaf-400 bg-leaf-50"
                 : flash === "miss"
@@ -156,10 +155,15 @@ export function Invaders({ set }: { set: PlayableSet }) {
             }`}
           >
             <div
+              key={drop}
               // Wraps rather than running off the sides of the arena when a
               // long prompt meets the enlarged screen size.
-              className="absolute left-1/2 -translate-x-1/2 w-max max-w-[calc(100%-1rem)] text-center px-6 py-3 rounded-lg bg-white shadow-lg text-xl font-bold"
-              style={{ top: `${depth}%` }}
+              className="absolute top-0 left-1/2 w-max max-w-[calc(100%-1rem)] text-center px-6 py-3 rounded-lg bg-white shadow-lg text-xl font-bold"
+              style={{
+                animation: `invader-fall ${FALL_MS[difficulty]}ms linear forwards`,
+                animationPlayState: flash ? "paused" : "running",
+              }}
+              onAnimationEnd={landed}
             >
               <SideView side={current.left} imageClassName="max-h-20" />
             </div>

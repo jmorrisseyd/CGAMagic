@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { Fragment, useEffect, useRef, useState, type ReactNode } from "react";
 import { getMediaUrl } from "../storage/media";
 import type { Side } from "../types";
 
@@ -45,7 +45,7 @@ export function SideView({
   if (hidden) return <span className={className}>?</span>;
 
   if (side.kind === "text") {
-    return <span className={className}>{side.text}</span>;
+    return <span className={className}>{breakAfterSlashes(side.text)}</span>;
   }
 
   if (side.kind === "image") {
@@ -119,4 +119,24 @@ function AudioButton({
       />
     </span>
   );
+}
+
+/**
+ * Lets a line break after each "/" in lists such as
+ * "chocolate/strawberry/vanilla". Browsers won't break there on their own,
+ * so in a small box the whole list had to shrink to fit on one line.
+ */
+function breakAfterSlashes(text: string): ReactNode {
+  if (!text.includes("/")) return text;
+  const parts = text.split("/");
+  return parts.map((part, i) => (
+    <Fragment key={i}>
+      {part}
+      {i < parts.length - 1 && (
+        <>
+          /<wbr />
+        </>
+      )}
+    </Fragment>
+  ));
 }

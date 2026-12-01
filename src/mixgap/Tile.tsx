@@ -1,3 +1,4 @@
+import { FitText } from "../components/FitText";
 import { useMemo, useState } from "react";
 import { GameShell } from "../games/GameShell";
 import {
@@ -101,7 +102,11 @@ export function Tile({ set, size }: { set: MixGapSet; size: number }) {
                         : "bg-white shadow border border-slate-200"
                 }`}
               >
-                {!isBlank && chunks[value]}
+                {!isBlank && (
+                  <FitText className="items-start justify-start text-left">
+                    {chunks[value]}
+                  </FitText>
+                )}
               </button>
             );
           })}

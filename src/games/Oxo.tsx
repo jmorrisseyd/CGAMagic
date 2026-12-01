@@ -1,3 +1,4 @@
+import { FitText } from "../components/FitText";
 import { useMemo, useState } from "react";
 import { SideView } from "../components/SideView";
 import type { PlayableSet } from "../lib/compile";
@@ -226,7 +227,9 @@ export function Oxo({ set }: { set: PlayableSet }) {
                     }`}
                   >
                     {cellOwner ?? (
-                      <SideView side={pair.left} imageClassName="max-h-20" />
+                      <FitText>
+                        <SideView side={pair.left} imageClassName="max-h-20" />
+                      </FitText>
                     )}
                   </button>
                 );

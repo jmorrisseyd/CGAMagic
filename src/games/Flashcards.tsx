@@ -1,3 +1,4 @@
+import { FitText } from "../components/FitText";
 import { useState } from "react";
 import { SideView } from "../components/SideView";
 import type { PlayableSet } from "../lib/compile";
@@ -80,7 +81,9 @@ export function Flashcards({ set }: { set: PlayableSet }) {
               onClick={() => setRevealed((r) => !r)}
               className="w-96 h-56 bg-white rounded-xl shadow-lg flex items-center justify-center text-center p-6 text-2xl font-medium cursor-pointer select-none border-4 border-slate-300"
             >
-              <SideView side={revealed ? current.right : current.left} />
+              <FitText>
+                <SideView side={revealed ? current.right : current.left} />
+              </FitText>
             </div>
             <div className="text-sm text-slate-500">
               {revealed ? set.rightLabel : set.leftLabel} — click card to{" "}

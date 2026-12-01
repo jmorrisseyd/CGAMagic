@@ -1,3 +1,4 @@
+import { FitText } from "../components/FitText";
 import { useRef, useState } from "react";
 import { SideView } from "../components/SideView";
 import type { PlayableSet } from "../lib/compile";
@@ -159,7 +160,9 @@ export function Pelmanism({ set }: { set: PlayableSet }) {
                     }`}
                   >
                     {isFlipped ? (
-                      <SideView side={c.side} imageClassName="max-h-16" />
+                      <FitText>
+                        <SideView side={c.side} imageClassName="max-h-16" />
+                      </FitText>
                     ) : (
                       "?"
                     )}
