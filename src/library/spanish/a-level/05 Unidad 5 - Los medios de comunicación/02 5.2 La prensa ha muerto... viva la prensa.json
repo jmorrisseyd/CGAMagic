@@ -1,0 +1,963 @@
+{
+  "set": {
+    "id": "d39900a7-aebd-4ee4-bdce-f866e9ef5812",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish A Level Unidad 5 - Los medios de comunicación: 5.2 La prensa ha muerto... ¿viva la prensa?",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "53d4c234-92a2-49b4-9499-27a340df7d88",
+        "left": {
+          "kind": "text",
+          "text": "a través de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "by means of, via"
+        }
+      },
+      {
+        "id": "6295fe8f-742e-4d25-a38c-dc5cfe3be8b0",
+        "left": {
+          "kind": "text",
+          "text": "accesible"
+        },
+        "right": {
+          "kind": "text",
+          "text": "accessible"
+        }
+      },
+      {
+        "id": "7c284f8a-02f8-49e3-a659-a182433bde2f",
+        "left": {
+          "kind": "text",
+          "text": "la agencia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "agency"
+        }
+      },
+      {
+        "id": "a72b9276-63dc-40a6-9027-03e700c1adb1",
+        "left": {
+          "kind": "text",
+          "text": "ampliar (amplío)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to extend, widen"
+        }
+      },
+      {
+        "id": "8aa3e979-5842-44f9-ad80-f67ee2adc0f1",
+        "left": {
+          "kind": "text",
+          "text": "analfabeto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "illiterate"
+        }
+      },
+      {
+        "id": "c1b19644-1c7b-4c72-b715-5a6c842925f8",
+        "left": {
+          "kind": "text",
+          "text": "anunciar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to advertise"
+        }
+      },
+      {
+        "id": "78a614f5-460c-435f-b16f-eea30a51784f",
+        "left": {
+          "kind": "text",
+          "text": "la aplicación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "application, “app”"
+        }
+      },
+      {
+        "id": "27e5af36-ad9c-4462-b1e9-9c160565216b",
+        "left": {
+          "kind": "text",
+          "text": "el boletín informativo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "news bulletin"
+        }
+      },
+      {
+        "id": "1d35d841-5e98-4246-a635-f02d75769b7a",
+        "left": {
+          "kind": "text",
+          "text": "el buscador"
+        },
+        "right": {
+          "kind": "text",
+          "text": "search engine"
+        }
+      },
+      {
+        "id": "cc7836e7-5bbb-470a-88a7-10173430b8db",
+        "left": {
+          "kind": "text",
+          "text": "la calidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "quality"
+        }
+      },
+      {
+        "id": "c496b0e7-0564-4079-9316-38ad548c6d58",
+        "left": {
+          "kind": "text",
+          "text": "la censura"
+        },
+        "right": {
+          "kind": "text",
+          "text": "censorship"
+        }
+      },
+      {
+        "id": "ad62e604-d748-445d-b655-9660003345a0",
+        "left": {
+          "kind": "text",
+          "text": "censurar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to censor"
+        }
+      },
+      {
+        "id": "ca438358-f05b-4155-b40b-e34dc85f6e0b",
+        "left": {
+          "kind": "text",
+          "text": "conectarse a la red"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to connect to the web"
+        }
+      },
+      {
+        "id": "787ffb4e-7469-4903-ba23-3faa72f8548b",
+        "left": {
+          "kind": "text",
+          "text": "el diario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "newspaper"
+        }
+      },
+      {
+        "id": "57e53354-f845-4099-92e7-c925c71a7098",
+        "left": {
+          "kind": "text",
+          "text": "la difusión"
+        },
+        "right": {
+          "kind": "text",
+          "text": "dissemination"
+        }
+      },
+      {
+        "id": "a4932d6d-814f-4560-978f-f4996423e686",
+        "left": {
+          "kind": "text",
+          "text": "disponible"
+        },
+        "right": {
+          "kind": "text",
+          "text": "available"
+        }
+      },
+      {
+        "id": "677ac2b9-3b9b-47b7-aa47-a614ea224fd2",
+        "left": {
+          "kind": "text",
+          "text": "el dispositivo (móvil)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "(mobile) device"
+        }
+      },
+      {
+        "id": "4c0e16c7-2ca0-454c-aee0-d897c4bbc2c2",
+        "left": {
+          "kind": "text",
+          "text": "el/la editor/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "editor"
+        }
+      },
+      {
+        "id": "4c27fc5b-3507-4d92-a887-f81a1c958009",
+        "left": {
+          "kind": "text",
+          "text": "la editorial"
+        },
+        "right": {
+          "kind": "text",
+          "text": "publishing-house"
+        }
+      },
+      {
+        "id": "705ea94e-2220-4e25-b61b-895fc80f9fd2",
+        "left": {
+          "kind": "text",
+          "text": "el ejemplar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "copy"
+        }
+      },
+      {
+        "id": "53e83e14-8026-465e-9458-7fed615f362f",
+        "left": {
+          "kind": "text",
+          "text": "enriquecer (enriquezco)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to enrich, improve"
+        }
+      },
+      {
+        "id": "a2094196-1482-4349-b7c5-abca21f29ee1",
+        "left": {
+          "kind": "text",
+          "text": "el entretenimiento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "entertainment"
+        }
+      },
+      {
+        "id": "ada26702-b3bd-4306-a5c1-6dd9e9c8f984",
+        "left": {
+          "kind": "text",
+          "text": "estar (estoy) al día"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to keep up with the news"
+        }
+      },
+      {
+        "id": "ab838e33-9f93-4081-b948-8b24a529017b",
+        "left": {
+          "kind": "text",
+          "text": "el estreno"
+        },
+        "right": {
+          "kind": "text",
+          "text": "premiere"
+        }
+      },
+      {
+        "id": "485f11c7-0c10-4173-8ccc-3fc1cc2688af",
+        "left": {
+          "kind": "text",
+          "text": "fiable"
+        },
+        "right": {
+          "kind": "text",
+          "text": "reliable"
+        }
+      },
+      {
+        "id": "cadfb008-d333-4e94-a417-639630418cb9",
+        "left": {
+          "kind": "text",
+          "text": "financiero"
+        },
+        "right": {
+          "kind": "text",
+          "text": "financial"
+        }
+      },
+      {
+        "id": "a59fda93-3bdd-4637-8c65-f1554283d45c",
+        "left": {
+          "kind": "text",
+          "text": "el/la fotoperiodista"
+        },
+        "right": {
+          "kind": "text",
+          "text": "photojournalist"
+        }
+      },
+      {
+        "id": "6ca215a5-a145-47e7-a4d0-0c28a6e8e95c",
+        "left": {
+          "kind": "text",
+          "text": "la fuente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "source"
+        }
+      },
+      {
+        "id": "2135b8e2-063d-433b-a77e-5f63317942af",
+        "left": {
+          "kind": "text",
+          "text": "las horas de oficina"
+        },
+        "right": {
+          "kind": "text",
+          "text": "office hours"
+        }
+      },
+      {
+        "id": "60c5b905-7254-43ed-ac35-ae389ac69bdc",
+        "left": {
+          "kind": "text",
+          "text": "la impresión"
+        },
+        "right": {
+          "kind": "text",
+          "text": "printing"
+        }
+      },
+      {
+        "id": "43488fa4-5c72-4f0c-bee9-7dfe3a35f987",
+        "left": {
+          "kind": "text",
+          "text": "imprimir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to print"
+        }
+      },
+      {
+        "id": "734a896d-35b6-44b3-b568-184e22b87f9c",
+        "left": {
+          "kind": "text",
+          "text": "el informe"
+        },
+        "right": {
+          "kind": "text",
+          "text": "report"
+        }
+      },
+      {
+        "id": "bfa55447-abb7-4dba-a4c0-e69603ea4e4b",
+        "left": {
+          "kind": "text",
+          "text": "los ingresos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "income"
+        }
+      },
+      {
+        "id": "d6835958-8a9f-45ce-8b51-77d455483a08",
+        "left": {
+          "kind": "text",
+          "text": "el/la internauta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "surfer"
+        }
+      },
+      {
+        "id": "77040fc3-6435-48b7-b8d8-2bbfccba5f87",
+        "left": {
+          "kind": "text",
+          "text": "la irrupción"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sudden appearance"
+        }
+      },
+      {
+        "id": "8d0b8826-a6dd-4667-8826-2434018fbfe6",
+        "left": {
+          "kind": "text",
+          "text": "jubilado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "retired"
+        }
+      },
+      {
+        "id": "0d231467-6faf-4c56-a25c-91c5eb4dff86",
+        "left": {
+          "kind": "text",
+          "text": "la laptop"
+        },
+        "right": {
+          "kind": "text",
+          "text": "laptop"
+        }
+      },
+      {
+        "id": "23278976-b641-47f0-9339-155d1b0143eb",
+        "left": {
+          "kind": "text",
+          "text": "el/la lector/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "reader"
+        }
+      },
+      {
+        "id": "392a081c-ff28-4b1b-81cd-3dfeed002fc3",
+        "left": {
+          "kind": "text",
+          "text": "el lenguaje periodístico"
+        },
+        "right": {
+          "kind": "text",
+          "text": "journalese"
+        }
+      },
+      {
+        "id": "51b1d498-84c5-420e-80ce-4647a77b13b4",
+        "left": {
+          "kind": "text",
+          "text": "la libertad de expresión"
+        },
+        "right": {
+          "kind": "text",
+          "text": "freedom of expression"
+        }
+      },
+      {
+        "id": "27ec1e65-d6a6-41cb-8e2f-0ef2e746d348",
+        "left": {
+          "kind": "text",
+          "text": "la llegada"
+        },
+        "right": {
+          "kind": "text",
+          "text": "arrival"
+        }
+      },
+      {
+        "id": "5cfdf57c-d4f4-4980-a517-d03057df5ce2",
+        "left": {
+          "kind": "text",
+          "text": "el montón de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "pile of, lots of"
+        }
+      },
+      {
+        "id": "4ec40893-8f2c-46f2-a4b3-9c48c624f62d",
+        "left": {
+          "kind": "text",
+          "text": "navegar por la Web"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to browse"
+        }
+      },
+      {
+        "id": "f4598804-62a5-427b-9116-eef4dca0cdd6",
+        "left": {
+          "kind": "text",
+          "text": "la noticia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "news item"
+        }
+      },
+      {
+        "id": "4619f4ae-67c9-4f7a-9ee5-b18cc567a11b",
+        "left": {
+          "kind": "text",
+          "text": "las noticias"
+        },
+        "right": {
+          "kind": "text",
+          "text": "news"
+        }
+      },
+      {
+        "id": "35b73aa6-6561-42cb-bdac-e5473b77f8b3",
+        "left": {
+          "kind": "text",
+          "text": "la oferta informativa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "news offer"
+        }
+      },
+      {
+        "id": "38ffc09a-68ec-4fdb-b0d5-66eb642042bf",
+        "left": {
+          "kind": "text",
+          "text": "la página"
+        },
+        "right": {
+          "kind": "text",
+          "text": "page"
+        }
+      },
+      {
+        "id": "0cfdd9ef-b2da-4929-be26-de71119e48bc",
+        "left": {
+          "kind": "text",
+          "text": "par"
+        },
+        "right": {
+          "kind": "text",
+          "text": "even (number)"
+        }
+      },
+      {
+        "id": "85571d99-3f14-4f8a-81cf-f243b0d9569f",
+        "left": {
+          "kind": "text",
+          "text": "el periódico digital"
+        },
+        "right": {
+          "kind": "text",
+          "text": "digital, on-line newspaper"
+        }
+      },
+      {
+        "id": "9c1c2dbf-8bb5-4741-b2a2-053b6836d95e",
+        "left": {
+          "kind": "text",
+          "text": "el periódico impreso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "printed newspaper"
+        }
+      },
+      {
+        "id": "a3f86c88-c7a8-4c6c-9964-66f1b055fee6",
+        "left": {
+          "kind": "text",
+          "text": "el periodismo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "journalism"
+        }
+      },
+      {
+        "id": "5b97da7b-fc98-461b-ba71-56db55ba2584",
+        "left": {
+          "kind": "text",
+          "text": "el/la periodista"
+        },
+        "right": {
+          "kind": "text",
+          "text": "journalist"
+        }
+      },
+      {
+        "id": "9c3f4a42-1302-4921-b569-4ef4eef4e169",
+        "left": {
+          "kind": "text",
+          "text": "la política"
+        },
+        "right": {
+          "kind": "text",
+          "text": "politics"
+        }
+      },
+      {
+        "id": "105099f4-8cda-4fe9-9a8b-0ec0ac4bfcad",
+        "left": {
+          "kind": "text",
+          "text": "el/la político/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "politician"
+        }
+      },
+      {
+        "id": "222b9459-224a-473b-b0fd-327c522c5495",
+        "left": {
+          "kind": "text",
+          "text": "la portada"
+        },
+        "right": {
+          "kind": "text",
+          "text": "front page"
+        }
+      },
+      {
+        "id": "4d4f09d7-3d93-4b5f-8c9f-64206d09d913",
+        "left": {
+          "kind": "text",
+          "text": "el portátil"
+        },
+        "right": {
+          "kind": "text",
+          "text": "laptop"
+        }
+      },
+      {
+        "id": "1ca43a28-626a-49b2-81cc-84f7b20082c2",
+        "left": {
+          "kind": "text",
+          "text": "la prensa amarilla / sensacionalista"
+        },
+        "right": {
+          "kind": "text",
+          "text": "gutter press"
+        }
+      },
+      {
+        "id": "b1a88ea8-e875-4a7e-b686-e73c32d9068a",
+        "left": {
+          "kind": "text",
+          "text": "la prensa rosa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "celebrity and gossip magazines"
+        }
+      },
+      {
+        "id": "0144e985-ee71-41e6-bd83-d91c8e0f51b0",
+        "left": {
+          "kind": "text",
+          "text": "la prensa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the press"
+        }
+      },
+      {
+        "id": "5fd8f355-5deb-4868-9641-872d14bff395",
+        "left": {
+          "kind": "text",
+          "text": "el producto de pago"
+        },
+        "right": {
+          "kind": "text",
+          "text": "product to be paid for"
+        }
+      },
+      {
+        "id": "d3cb128d-a7d2-4d40-8310-f83ece68a4f7",
+        "left": {
+          "kind": "text",
+          "text": "promocional"
+        },
+        "right": {
+          "kind": "text",
+          "text": "promotional"
+        }
+      },
+      {
+        "id": "09ae6d8a-33c5-434c-818c-978f787d5460",
+        "left": {
+          "kind": "text",
+          "text": "el proveedor de servicios"
+        },
+        "right": {
+          "kind": "text",
+          "text": "service provider"
+        }
+      },
+      {
+        "id": "b940194f-cb31-41d0-95c3-72a5fd2d2694",
+        "left": {
+          "kind": "text",
+          "text": "publicar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to publish, print"
+        }
+      },
+      {
+        "id": "5d88f7f7-4e40-4105-aa25-ab2a67c0d277",
+        "left": {
+          "kind": "text",
+          "text": "la publicidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "publicity; advertising; advert"
+        }
+      },
+      {
+        "id": "1c5ffbad-9104-44d1-b36e-2e7da5b26daf",
+        "left": {
+          "kind": "text",
+          "text": "el quiosco"
+        },
+        "right": {
+          "kind": "text",
+          "text": "kiosk"
+        }
+      },
+      {
+        "id": "b879b909-8e5b-4a2b-b079-dbddf3667735",
+        "left": {
+          "kind": "text",
+          "text": "la red social"
+        },
+        "right": {
+          "kind": "text",
+          "text": "social network"
+        }
+      },
+      {
+        "id": "a609a5a3-315b-4de1-85e6-a3d750bd7d1a",
+        "left": {
+          "kind": "text",
+          "text": "la redacción"
+        },
+        "right": {
+          "kind": "text",
+          "text": "drafting; editorial staff"
+        }
+      },
+      {
+        "id": "900ca9a5-0f72-4267-accd-73555da317cb",
+        "left": {
+          "kind": "text",
+          "text": "redactar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to edit, draft"
+        }
+      },
+      {
+        "id": "5df48152-25c9-483e-b7b8-dcef354cf215",
+        "left": {
+          "kind": "text",
+          "text": "el/la redactor/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "editor"
+        }
+      },
+      {
+        "id": "4f666f67-209a-47d8-b6bd-1ed6a8407218",
+        "left": {
+          "kind": "text",
+          "text": "regalar algo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to give something as a present"
+        }
+      },
+      {
+        "id": "7eae5f9f-05c0-41ab-8cda-2f23c64874a4",
+        "left": {
+          "kind": "text",
+          "text": "relacionado con"
+        },
+        "right": {
+          "kind": "text",
+          "text": "linked with"
+        }
+      },
+      {
+        "id": "8df85009-6215-433f-8943-f6fbc65c0bed",
+        "left": {
+          "kind": "text",
+          "text": "el/la reportero/a de noticias"
+        },
+        "right": {
+          "kind": "text",
+          "text": "news reporter"
+        }
+      },
+      {
+        "id": "994269ee-ccea-4d7b-94b0-8336c5392fb7",
+        "left": {
+          "kind": "text",
+          "text": "la retransmisión en directo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "live transmission, broadcast"
+        }
+      },
+      {
+        "id": "b8ee15c9-9908-43f8-8154-b3412aee981a",
+        "left": {
+          "kind": "text",
+          "text": "la revista de corazón"
+        },
+        "right": {
+          "kind": "text",
+          "text": "celebrity and gossip magazine"
+        }
+      },
+      {
+        "id": "728b5b3b-f949-431f-a32d-96f59f3b8a43",
+        "left": {
+          "kind": "text",
+          "text": "la rueda de prensa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "press conference"
+        }
+      },
+      {
+        "id": "7e31cf4b-9689-4032-bf92-715628038b19",
+        "left": {
+          "kind": "text",
+          "text": "el satélite"
+        },
+        "right": {
+          "kind": "text",
+          "text": "satellite"
+        }
+      },
+      {
+        "id": "509c0e03-a596-424c-8be9-ad26213c529a",
+        "left": {
+          "kind": "text",
+          "text": "semanal"
+        },
+        "right": {
+          "kind": "text",
+          "text": "weekly"
+        }
+      },
+      {
+        "id": "d8ff0afd-4335-460b-a329-537ee39da6c7",
+        "left": {
+          "kind": "text",
+          "text": "el servidor"
+        },
+        "right": {
+          "kind": "text",
+          "text": "server"
+        }
+      },
+      {
+        "id": "fd4fb450-c55d-404b-9844-5066af403491",
+        "left": {
+          "kind": "text",
+          "text": "el sitio web"
+        },
+        "right": {
+          "kind": "text",
+          "text": "website"
+        }
+      },
+      {
+        "id": "479392d4-463d-4bc2-9123-928c23beb17d",
+        "left": {
+          "kind": "text",
+          "text": "subtitulado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "subtitled"
+        }
+      },
+      {
+        "id": "2d501111-f825-4f6e-9d4d-54516329af39",
+        "left": {
+          "kind": "text",
+          "text": "la tableta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "tablet"
+        }
+      },
+      {
+        "id": "a9bb5f68-f213-4e25-af86-430634bd88f0",
+        "left": {
+          "kind": "text",
+          "text": "el teclado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "keyboard"
+        }
+      },
+      {
+        "id": "15d3239c-9986-4dab-95bd-e0a83b81f902",
+        "left": {
+          "kind": "text",
+          "text": "el telediario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "TV news"
+        }
+      },
+      {
+        "id": "4ec14c4c-7151-478a-8847-12eb4591c203",
+        "left": {
+          "kind": "text",
+          "text": "el valor"
+        },
+        "right": {
+          "kind": "text",
+          "text": "value"
+        }
+      },
+      {
+        "id": "514388d7-355e-444e-816f-2cf09e2a0ed1",
+        "left": {
+          "kind": "text",
+          "text": "la vía de escape"
+        },
+        "right": {
+          "kind": "text",
+          "text": "escape route"
+        }
+      },
+      {
+        "id": "86f878aa-dabd-448c-8e02-24f180a339c8",
+        "left": {
+          "kind": "text",
+          "text": "el videojuego"
+        },
+        "right": {
+          "kind": "text",
+          "text": "video-game"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

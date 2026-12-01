@@ -1,0 +1,886 @@
+{
+  "set": {
+    "id": "267321b7-6acf-4dc7-a93f-c75055a74954",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish A Level Unidad 1 - Los cambios en la estructura familiar: 1.1 Diversidad en los modelos de familia",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "36a7a255-7144-45a3-a227-b148dcf6e343",
+        "left": {
+          "kind": "text",
+          "text": "abortar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to have an abortion"
+        }
+      },
+      {
+        "id": "f96877be-26fb-4ff4-a9af-5e9681e1a4af",
+        "left": {
+          "kind": "text",
+          "text": "el aborto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "abortion"
+        }
+      },
+      {
+        "id": "d412df79-e5b6-4499-903b-4f8d483bcbfa",
+        "left": {
+          "kind": "text",
+          "text": "los abuelos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "grandparents"
+        }
+      },
+      {
+        "id": "f889b3d6-e922-424a-ba1b-a77b3261fb43",
+        "left": {
+          "kind": "text",
+          "text": "la adopción"
+        },
+        "right": {
+          "kind": "text",
+          "text": "adoption"
+        }
+      },
+      {
+        "id": "1b2d8578-7fe0-4410-af53-6360fcc04ef9",
+        "left": {
+          "kind": "text",
+          "text": "alquilar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to rent"
+        }
+      },
+      {
+        "id": "f4c13e04-9aa3-4a4a-9fc5-310dcf3e1598",
+        "left": {
+          "kind": "text",
+          "text": "apretar (aprieto)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to squeeze"
+        }
+      },
+      {
+        "id": "ae1ca1e6-48b4-440c-a6cf-a3c712d6399b",
+        "left": {
+          "kind": "text",
+          "text": "arreglárselas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to cope, to get by"
+        }
+      },
+      {
+        "id": "560e16b1-31bd-48bc-ad94-d7b0bbcc025c",
+        "left": {
+          "kind": "text",
+          "text": "arrejuntarse (fam)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to shack up together (fam)"
+        }
+      },
+      {
+        "id": "f6aaa8af-460c-4ab2-8dd7-e4533152064d",
+        "left": {
+          "kind": "text",
+          "text": "la buhardilla"
+        },
+        "right": {
+          "kind": "text",
+          "text": "loft"
+        }
+      },
+      {
+        "id": "666c441e-707d-49cc-ba2e-99bd90a15ce9",
+        "left": {
+          "kind": "text",
+          "text": "caer (caigo) bien"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to like, to find pleasant"
+        }
+      },
+      {
+        "id": "ef9d2725-813b-4d0f-a36c-b7e16d5a4232",
+        "left": {
+          "kind": "text",
+          "text": "el cambio social"
+        },
+        "right": {
+          "kind": "text",
+          "text": "social change"
+        }
+      },
+      {
+        "id": "49a6c150-6c78-4c30-993b-5e8a96be036d",
+        "left": {
+          "kind": "text",
+          "text": "casado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "married"
+        }
+      },
+      {
+        "id": "772c6798-dd21-4d1b-86f8-0beaf4a05609",
+        "left": {
+          "kind": "text",
+          "text": "casarse por lo civil"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to marry via a civil ceremony"
+        }
+      },
+      {
+        "id": "583de764-2b95-4cf2-b62a-6ccb4571f32a",
+        "left": {
+          "kind": "text",
+          "text": "casarse por la iglesia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to marry via a religious ceremony"
+        }
+      },
+      {
+        "id": "d386c877-6a07-4bb6-bfb6-d43340bbfa89",
+        "left": {
+          "kind": "text",
+          "text": "el compañero de piso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "flatmate"
+        }
+      },
+      {
+        "id": "4289c20e-367a-4de3-8bad-e6646ccc1ebd",
+        "left": {
+          "kind": "text",
+          "text": "compartir una cuenta bancaria"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to have a shared bank account"
+        }
+      },
+      {
+        "id": "285903a6-5c88-4984-a499-a60ce1a1bfcc",
+        "left": {
+          "kind": "text",
+          "text": "convivir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to live together"
+        }
+      },
+      {
+        "id": "7a26390f-7cf3-466b-b3fe-033a5004bdcf",
+        "left": {
+          "kind": "text",
+          "text": "el/la cónyuge"
+        },
+        "right": {
+          "kind": "text",
+          "text": "spouse"
+        }
+      },
+      {
+        "id": "89341ab2-4119-4e83-9101-1e327cbaa28e",
+        "left": {
+          "kind": "text",
+          "text": "dar caprichos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to indulge someone’s whims, give treats"
+        }
+      },
+      {
+        "id": "342e1984-4d44-427f-ae72-2c769fb88974",
+        "left": {
+          "kind": "text",
+          "text": "dejar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to allow"
+        }
+      },
+      {
+        "id": "e8e42c84-ddc6-4a38-99a7-6b2551eafdb1",
+        "left": {
+          "kind": "text",
+          "text": "divorciarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to get divorced"
+        }
+      },
+      {
+        "id": "acb0a413-1ff0-4833-a234-66d3af51fb13",
+        "left": {
+          "kind": "text",
+          "text": "echar una mano"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to lend a hand"
+        }
+      },
+      {
+        "id": "d24efbc2-6d89-49a5-826c-96f589df55f8",
+        "left": {
+          "kind": "text",
+          "text": "ejercer (ejerzo) la guarda"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to have custody"
+        }
+      },
+      {
+        "id": "fcb5b236-a79c-4ba3-8754-f7f838106746",
+        "left": {
+          "kind": "text",
+          "text": "embarazada"
+        },
+        "right": {
+          "kind": "text",
+          "text": "pregnant"
+        }
+      },
+      {
+        "id": "db1b3ad4-d3bc-4dd3-b36f-42d8b451b9ec",
+        "left": {
+          "kind": "text",
+          "text": "el embarazo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "pregnancy"
+        }
+      },
+      {
+        "id": "f4c2d67e-8d30-4eb8-bdbc-d7a1247202eb",
+        "left": {
+          "kind": "text",
+          "text": "la empleada doméstica"
+        },
+        "right": {
+          "kind": "text",
+          "text": "domestic help, maid"
+        }
+      },
+      {
+        "id": "e3c9ad35-30d4-4c20-aa02-90c52fd4f359",
+        "left": {
+          "kind": "text",
+          "text": "enfadarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be peeved"
+        }
+      },
+      {
+        "id": "951234d1-a0a9-4c79-86d0-f565dfe473ff",
+        "left": {
+          "kind": "text",
+          "text": "el envejecimiento poblacional"
+        },
+        "right": {
+          "kind": "text",
+          "text": "ageing of the population"
+        }
+      },
+      {
+        "id": "62b7ce63-7931-469a-a21b-07092aa2ef6a",
+        "left": {
+          "kind": "text",
+          "text": "estar (estoy) casado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be married"
+        }
+      },
+      {
+        "id": "28d4b5a5-3a8d-4d09-9f51-048f767b6665",
+        "left": {
+          "kind": "text",
+          "text": "estar (estoy) en los planes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be part of the plans"
+        }
+      },
+      {
+        "id": "cc1b24ac-6de0-4f12-8174-c3e7ca0eea23",
+        "left": {
+          "kind": "text",
+          "text": "estar (estoy) separado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be separated"
+        }
+      },
+      {
+        "id": "db2611a3-0a5f-4a18-9c7d-da35988ce57f",
+        "left": {
+          "kind": "text",
+          "text": "extramatrimonial"
+        },
+        "right": {
+          "kind": "text",
+          "text": "extramarital"
+        }
+      },
+      {
+        "id": "0fe61f4e-b17f-4a7b-8dbb-dfcb46dc41f6",
+        "left": {
+          "kind": "text",
+          "text": "la familia monoparental"
+        },
+        "right": {
+          "kind": "text",
+          "text": "single-parent family"
+        }
+      },
+      {
+        "id": "3ac66d7e-64ef-4e17-968a-08e28db6573d",
+        "left": {
+          "kind": "text",
+          "text": "fuera de casa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "away from home"
+        }
+      },
+      {
+        "id": "77071d04-8f62-4658-887a-2b61fdb3b022",
+        "left": {
+          "kind": "text",
+          "text": "la guardería"
+        },
+        "right": {
+          "kind": "text",
+          "text": "nursery"
+        }
+      },
+      {
+        "id": "554414c7-9537-4e9d-a768-fefea9f9dc10",
+        "left": {
+          "kind": "text",
+          "text": "habituarse a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to get used to"
+        }
+      },
+      {
+        "id": "e2ddbdae-c81f-4e92-9515-3cdc730ff01f",
+        "left": {
+          "kind": "text",
+          "text": "hacer (hago) los deberes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to do homework"
+        }
+      },
+      {
+        "id": "74497041-e7d9-479b-a9d5-f7b6221e6991",
+        "left": {
+          "kind": "text",
+          "text": "hacer (hago) (menos) caso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to pay (less) attention"
+        }
+      },
+      {
+        "id": "483351c1-7121-477d-ab8b-c5538cb693b2",
+        "left": {
+          "kind": "text",
+          "text": "los hermanos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "siblings"
+        }
+      },
+      {
+        "id": "f3aa2c76-ff50-48bf-83cc-28b2ce68c5a0",
+        "left": {
+          "kind": "text",
+          "text": "la hija"
+        },
+        "right": {
+          "kind": "text",
+          "text": "daughter"
+        }
+      },
+      {
+        "id": "27d174e9-2003-4dcb-93c9-c128c5d83d5b",
+        "left": {
+          "kind": "text",
+          "text": "el hijo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "son"
+        }
+      },
+      {
+        "id": "bcc86fad-6cc9-4e9e-8d5a-279924349481",
+        "left": {
+          "kind": "text",
+          "text": "homosexual"
+        },
+        "right": {
+          "kind": "text",
+          "text": "homosexual/gay"
+        }
+      },
+      {
+        "id": "3d8595ac-9371-4f86-93a9-cce80b4b85c1",
+        "left": {
+          "kind": "text",
+          "text": "el horario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "timetable"
+        }
+      },
+      {
+        "id": "5bcbb0c2-3e3b-4597-b442-620868cdbbd2",
+        "left": {
+          "kind": "text",
+          "text": "los ingresos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "income"
+        }
+      },
+      {
+        "id": "38e45eef-b445-4706-a35c-e37cfeb3e6e9",
+        "left": {
+          "kind": "text",
+          "text": "la lesbiana"
+        },
+        "right": {
+          "kind": "text",
+          "text": "lesbian"
+        }
+      },
+      {
+        "id": "59b33e55-5872-4912-b379-f312468f8e98",
+        "left": {
+          "kind": "text",
+          "text": "llevar a alguien (en coche, en bici)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to take someone by car, bicycle"
+        }
+      },
+      {
+        "id": "fa1ddd9a-1e16-4f9c-89dc-13a46fb8effc",
+        "left": {
+          "kind": "text",
+          "text": "llevarse bien/mal"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to get on well /badly"
+        }
+      },
+      {
+        "id": "9a381f11-f68a-4ede-a628-ddba8fc248f6",
+        "left": {
+          "kind": "text",
+          "text": "el marido"
+        },
+        "right": {
+          "kind": "text",
+          "text": "husband"
+        }
+      },
+      {
+        "id": "2f9f7cc7-1afe-417b-8565-5201bdb04809",
+        "left": {
+          "kind": "text",
+          "text": "el matrimonio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "marriage"
+        }
+      },
+      {
+        "id": "891a7584-3b0a-438a-bdab-12180af87e2a",
+        "left": {
+          "kind": "text",
+          "text": "la mujer"
+        },
+        "right": {
+          "kind": "text",
+          "text": "wife, woman"
+        }
+      },
+      {
+        "id": "e275dc0a-d4ff-46db-a456-7dcc203134c8",
+        "left": {
+          "kind": "text",
+          "text": "el nacimiento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "birth"
+        }
+      },
+      {
+        "id": "b6c0c243-da61-4b31-a2d3-9bf4889bb394",
+        "left": {
+          "kind": "text",
+          "text": "notar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to realise, to feel"
+        }
+      },
+      {
+        "id": "15675c89-b4bc-4f97-aa46-74b6655393e5",
+        "left": {
+          "kind": "text",
+          "text": "el/la novio/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "boy/girlfriend"
+        }
+      },
+      {
+        "id": "3deb5589-e76f-4e67-8a1e-5e037eba2a29",
+        "left": {
+          "kind": "text",
+          "text": "ocupar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to take up"
+        }
+      },
+      {
+        "id": "159e3c1e-2716-4332-889f-7d61ee14f366",
+        "left": {
+          "kind": "text",
+          "text": "la pareja"
+        },
+        "right": {
+          "kind": "text",
+          "text": "couple"
+        }
+      },
+      {
+        "id": "44870676-9f70-4759-ac2c-11cc6263f7b7",
+        "left": {
+          "kind": "text",
+          "text": "la pareja de hecho"
+        },
+        "right": {
+          "kind": "text",
+          "text": "‘common law’ marriage"
+        }
+      },
+      {
+        "id": "d039691f-5ec8-47bb-b56e-f00482eda57f",
+        "left": {
+          "kind": "text",
+          "text": "el permiso de paternidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "paternity leave"
+        }
+      },
+      {
+        "id": "c8bc821a-8507-40ea-890a-fd2406112d57",
+        "left": {
+          "kind": "text",
+          "text": "el piso compartido"
+        },
+        "right": {
+          "kind": "text",
+          "text": "shared flat"
+        }
+      },
+      {
+        "id": "363d41b0-c7e4-4a91-958e-6f164985a5cf",
+        "left": {
+          "kind": "text",
+          "text": "el pluriempleo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to have more than one job"
+        }
+      },
+      {
+        "id": "41d7f5e6-9d2f-4aae-809a-bfdd6feba1c6",
+        "left": {
+          "kind": "text",
+          "text": "el progenitor"
+        },
+        "right": {
+          "kind": "text",
+          "text": "parent"
+        }
+      },
+      {
+        "id": "f7f7e093-9955-4e84-a6fe-e746c2a2ca30",
+        "left": {
+          "kind": "text",
+          "text": "quedar (con)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to arrange to meet"
+        }
+      },
+      {
+        "id": "3e19028d-2af6-457b-9d8d-596e0a226fc7",
+        "left": {
+          "kind": "text",
+          "text": "quedarse (con)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to stay (with)"
+        }
+      },
+      {
+        "id": "4ed8ed47-0e31-4888-95cd-eb71d82ba872",
+        "left": {
+          "kind": "text",
+          "text": "recaer (recaigo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to rest with, lie with"
+        }
+      },
+      {
+        "id": "07032e70-d44b-4888-b39f-cc498fe5d2a5",
+        "left": {
+          "kind": "text",
+          "text": "recoger (recojo) a alguien"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to pick up someone"
+        }
+      },
+      {
+        "id": "40b8cae2-f679-4b4a-91b8-499d03ef3872",
+        "left": {
+          "kind": "text",
+          "text": "regañar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to tell off"
+        }
+      },
+      {
+        "id": "1249b655-9aa1-4eba-b204-7620a5354577",
+        "left": {
+          "kind": "text",
+          "text": "romper"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to split up"
+        }
+      },
+      {
+        "id": "c525d5e0-9f7c-4727-93fc-d71bc3827fa3",
+        "left": {
+          "kind": "text",
+          "text": "separarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to get separated"
+        }
+      },
+      {
+        "id": "4f8e291f-e7c0-40c0-bc73-64777d383a1d",
+        "left": {
+          "kind": "text",
+          "text": "el sobrino"
+        },
+        "right": {
+          "kind": "text",
+          "text": "nephew"
+        }
+      },
+      {
+        "id": "fa775b58-890c-4235-970a-f03f34c73499",
+        "left": {
+          "kind": "text",
+          "text": "la sobrina"
+        },
+        "right": {
+          "kind": "text",
+          "text": "niece"
+        }
+      },
+      {
+        "id": "487bae19-6888-4f6f-b028-640aa6000663",
+        "left": {
+          "kind": "text",
+          "text": "la soltera"
+        },
+        "right": {
+          "kind": "text",
+          "text": "single woman"
+        }
+      },
+      {
+        "id": "cb43394b-64f5-4123-a96a-217a6a65cb9b",
+        "left": {
+          "kind": "text",
+          "text": "la tareas de la casa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "household chores"
+        }
+      },
+      {
+        "id": "362fe369-5e8c-47b6-a190-125bb1753d09",
+        "left": {
+          "kind": "text",
+          "text": "tener (tengo) hijos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to have children"
+        }
+      },
+      {
+        "id": "79e120bd-ac13-4b2d-b32b-f92953d6a431",
+        "left": {
+          "kind": "text",
+          "text": "tener (tengo) que acostumbrarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to have to get used to"
+        }
+      },
+      {
+        "id": "2635ca14-9251-448a-ad5e-d09bbdef1b59",
+        "left": {
+          "kind": "text",
+          "text": "terminar una carrera"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to obtain a university degree"
+        }
+      },
+      {
+        "id": "12e17069-c51e-4401-a4ec-d6069c218d11",
+        "left": {
+          "kind": "text",
+          "text": "la tía"
+        },
+        "right": {
+          "kind": "text",
+          "text": "aunt"
+        }
+      },
+      {
+        "id": "deef0a34-4ab7-46d9-a3c9-1f47b1c4e853",
+        "left": {
+          "kind": "text",
+          "text": "el tío"
+        },
+        "right": {
+          "kind": "text",
+          "text": "uncle"
+        }
+      },
+      {
+        "id": "2f6a3583-a2b4-470d-979c-739049656030",
+        "left": {
+          "kind": "text",
+          "text": "tocar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be someone’s turn"
+        }
+      },
+      {
+        "id": "205344a1-ae91-4d0c-9504-2f5d0529fbc2",
+        "left": {
+          "kind": "text",
+          "text": "el treintañero"
+        },
+        "right": {
+          "kind": "text",
+          "text": "person in their thirties"
+        }
+      },
+      {
+        "id": "eb6589f0-2cf1-45ae-9411-f66e90220366",
+        "left": {
+          "kind": "text",
+          "text": "vivir (con)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to live (with)"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

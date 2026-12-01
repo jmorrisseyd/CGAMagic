@@ -1,0 +1,270 @@
+{
+  "set": {
+    "id": "43a2fa08-fe95-4623-8285-d7a41c97e19b",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish GCSE Module 3: Necesito ayuda, ¿qué puedo hacer?",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "ad0acd33-ffaa-4e6a-9cbc-5becf6322e1e",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué puedo hacer?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What can I do?"
+        }
+      },
+      {
+        "id": "1a9d739d-26b6-48eb-9cc3-3329ee88d9b5",
+        "left": {
+          "kind": "text",
+          "text": "Mi problema es que ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My problem is that ..."
+        }
+      },
+      {
+        "id": "31f39b3e-b519-44d8-b01a-2c518079bf1d",
+        "left": {
+          "kind": "text",
+          "text": "me siento / estoy ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I feel / I am ..."
+        }
+      },
+      {
+        "id": "1688496f-4859-4b32-8523-91e491b04291",
+        "left": {
+          "kind": "text",
+          "text": "diferente / triste"
+        },
+        "right": {
+          "kind": "text",
+          "text": "different / sad"
+        }
+      },
+      {
+        "id": "a5d4ed99-531f-4eba-b633-ea813f6a26d2",
+        "left": {
+          "kind": "text",
+          "text": "solo/a / muy mal"
+        },
+        "right": {
+          "kind": "text",
+          "text": "alone/ very bad"
+        }
+      },
+      {
+        "id": "326b4f6d-33d9-4dbc-a3a1-f3d1bf6f2831",
+        "left": {
+          "kind": "text",
+          "text": "no me relaciono con nadie"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I don't interact with anyone"
+        }
+      },
+      {
+        "id": "ae3d4fcf-b4b0-4049-be88-b35aa7cfcb22",
+        "left": {
+          "kind": "text",
+          "text": "ignora todos mis mensajes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "he/she ignores all my messages"
+        }
+      },
+      {
+        "id": "32cdeeb8-0351-45eb-a03b-f5c195409473",
+        "left": {
+          "kind": "text",
+          "text": "es muy negativo/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "he/she is very negative"
+        }
+      },
+      {
+        "id": "ad0f29eb-552d-43b4-aafc-cce45554e3bc",
+        "left": {
+          "kind": "text",
+          "text": "me peleo mucho con él/ella"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I fight with him/her a lot"
+        }
+      },
+      {
+        "id": "f4945d6c-f563-4680-848a-68234aa9a06b",
+        "left": {
+          "kind": "text",
+          "text": "se ríen de mí"
+        },
+        "right": {
+          "kind": "text",
+          "text": "they laugh at me"
+        }
+      },
+      {
+        "id": "59ad273b-165c-4617-9c35-4d875b3dedb8",
+        "left": {
+          "kind": "text",
+          "text": "siempre me critica"
+        },
+        "right": {
+          "kind": "text",
+          "text": "he/she is always criticising me"
+        }
+      },
+      {
+        "id": "dde0b4ba-28f8-4096-8494-1083a710149e",
+        "left": {
+          "kind": "text",
+          "text": "Deberías ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "You should ..."
+        }
+      },
+      {
+        "id": "c225a6fb-5674-43ec-bc78-618ca968f7a1",
+        "left": {
+          "kind": "text",
+          "text": "Podrías ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "You could ..."
+        }
+      },
+      {
+        "id": "6bf5d347-72c0-4630-9758-8f9e03fa2197",
+        "left": {
+          "kind": "text",
+          "text": "Es importante/necesario ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It is important/necessary to ..."
+        }
+      },
+      {
+        "id": "f4755d80-6146-4526-8253-a0ebe784fb7a",
+        "left": {
+          "kind": "text",
+          "text": "limitar el tiempo en línea"
+        },
+        "right": {
+          "kind": "text",
+          "text": "limit your time online"
+        }
+      },
+      {
+        "id": "418bdca3-ce01-4926-8eaf-a653ebefa74b",
+        "left": {
+          "kind": "text",
+          "text": "organizar actividades"
+        },
+        "right": {
+          "kind": "text",
+          "text": "organise activities"
+        }
+      },
+      {
+        "id": "43ba8623-5ae7-43d7-aeeb-2c946f7168d6",
+        "left": {
+          "kind": "text",
+          "text": "apoyar a tu familia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "support your family"
+        }
+      },
+      {
+        "id": "9411835b-21d0-4bc7-a435-06e702e9b0e6",
+        "left": {
+          "kind": "text",
+          "text": "buscar ayuda profesional"
+        },
+        "right": {
+          "kind": "text",
+          "text": "seek professional help"
+        }
+      },
+      {
+        "id": "864065f1-d857-436a-b579-1f959cdbd173",
+        "left": {
+          "kind": "text",
+          "text": "explicarles cómo te sientes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "explain to them how you feel"
+        }
+      },
+      {
+        "id": "b698278e-6ff6-45c6-bb4b-0862a180fa27",
+        "left": {
+          "kind": "text",
+          "text": "expresar tus sentimientos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "express your feelings"
+        }
+      },
+      {
+        "id": "41e069af-fdf8-4ad3-a27c-d6878d70cab8",
+        "left": {
+          "kind": "text",
+          "text": "hablar con él/ella/ellos/ellas cara a cara"
+        },
+        "right": {
+          "kind": "text",
+          "text": "speak to him/her/them face to face"
+        }
+      },
+      {
+        "id": "4bad76b7-1819-42c5-9eb9-aab7cb319042",
+        "left": {
+          "kind": "text",
+          "text": "crear nuevas rutinas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "create new routines"
+        }
+      },
+      {
+        "id": "e47e0c5d-4518-472f-9f51-7f237d76ee13",
+        "left": {
+          "kind": "text",
+          "text": "Tienes que ser fuerte."
+        },
+        "right": {
+          "kind": "text",
+          "text": "You have to be strong."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

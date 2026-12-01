@@ -1,0 +1,677 @@
+{
+  "set": {
+    "id": "fb591172-4168-4f67-92b3-1e2c582bd2c9",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish A Level Unidad 10 - La Guerra Civil y el ascenso de Franco: 10.2 La Guerra Civil: España dividida",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "bac8d79c-b0b0-47d7-83ad-6c9c3c5faefb",
+        "left": {
+          "kind": "text",
+          "text": "acertar (acierto)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be right"
+        }
+      },
+      {
+        "id": "64cd557e-0f60-4b19-af10-5c82d76520df",
+        "left": {
+          "kind": "text",
+          "text": "el acontecimiento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "event"
+        }
+      },
+      {
+        "id": "9f620af7-1b4c-4d3b-8fbc-ae329cdfd398",
+        "left": {
+          "kind": "text",
+          "text": "acudir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to turn up, to appear"
+        }
+      },
+      {
+        "id": "d599c4b0-8169-4acd-a964-c94525577a4d",
+        "left": {
+          "kind": "text",
+          "text": "a duras penas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "only just"
+        }
+      },
+      {
+        "id": "bfa40c66-bcf7-42ae-8333-4873aea2e091",
+        "left": {
+          "kind": "text",
+          "text": "agotado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "exhausted"
+        }
+      },
+      {
+        "id": "10a805dd-f875-4715-a1a3-4bb667691f82",
+        "left": {
+          "kind": "text",
+          "text": "aislado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "isolated"
+        }
+      },
+      {
+        "id": "47801dc0-08dc-4c59-ac51-bfd36bfde393",
+        "left": {
+          "kind": "text",
+          "text": "apoyar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to support"
+        }
+      },
+      {
+        "id": "2e24ae51-65f6-451c-9382-964fb57d3cae",
+        "left": {
+          "kind": "text",
+          "text": "apremiar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to press"
+        }
+      },
+      {
+        "id": "78899d19-7c8e-4f92-9e92-96ad16ff5425",
+        "left": {
+          "kind": "text",
+          "text": "atroz"
+        },
+        "right": {
+          "kind": "text",
+          "text": "awful"
+        }
+      },
+      {
+        "id": "e09e6308-03e2-46d7-ba99-3f3d7e438599",
+        "left": {
+          "kind": "text",
+          "text": "la baja"
+        },
+        "right": {
+          "kind": "text",
+          "text": "casualty"
+        }
+      },
+      {
+        "id": "d461b14d-65d5-4716-a687-7bdeb9ffe419",
+        "left": {
+          "kind": "text",
+          "text": "el blanco"
+        },
+        "right": {
+          "kind": "text",
+          "text": "target"
+        }
+      },
+      {
+        "id": "75b2bef4-745d-4396-9f70-b6d028dd03f4",
+        "left": {
+          "kind": "text",
+          "text": "el bombardeo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "bombing"
+        }
+      },
+      {
+        "id": "28a39171-6a3a-4fa7-9264-ca9ca296add4",
+        "left": {
+          "kind": "text",
+          "text": "la carrera"
+        },
+        "right": {
+          "kind": "text",
+          "text": "career"
+        }
+      },
+      {
+        "id": "e3329277-9d36-4293-af7a-30aa57aaf252",
+        "left": {
+          "kind": "text",
+          "text": "el caudillo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "leader"
+        }
+      },
+      {
+        "id": "845874d9-c80d-451d-99d3-80da90fdf2bd",
+        "left": {
+          "kind": "text",
+          "text": "cobrar ritmo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to gain momentum"
+        }
+      },
+      {
+        "id": "c93d7ace-f7aa-4843-a646-b313e6965670",
+        "left": {
+          "kind": "text",
+          "text": "confeccionar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to design"
+        }
+      },
+      {
+        "id": "bf1c854c-649d-4f19-941e-e81e40940e70",
+        "left": {
+          "kind": "text",
+          "text": "conseguir (consigo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to achieve"
+        }
+      },
+      {
+        "id": "2f60a778-6f8a-4167-8360-daa1db55c2ad",
+        "left": {
+          "kind": "text",
+          "text": "creciente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "increasing"
+        }
+      },
+      {
+        "id": "80bb524a-8db4-403c-a74a-eb69a442e3fa",
+        "left": {
+          "kind": "text",
+          "text": "cuidarse de hacer algo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to take care to do something"
+        }
+      },
+      {
+        "id": "8bc437ec-d8b2-40e9-aac7-39f5856bc8af",
+        "left": {
+          "kind": "text",
+          "text": "derrocar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to overthrow"
+        }
+      },
+      {
+        "id": "792fc495-87bd-4bbc-a8eb-9375477aa2ff",
+        "left": {
+          "kind": "text",
+          "text": "desapercibido"
+        },
+        "right": {
+          "kind": "text",
+          "text": "unnoticed"
+        }
+      },
+      {
+        "id": "00570677-6210-4ee6-a38b-c3fd8b506d7f",
+        "left": {
+          "kind": "text",
+          "text": "desempeñar un papel"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to play a part"
+        }
+      },
+      {
+        "id": "e8eba802-6b8d-4953-bcc9-8ac86dec6a58",
+        "left": {
+          "kind": "text",
+          "text": "el desenlace"
+        },
+        "right": {
+          "kind": "text",
+          "text": "denouement"
+        }
+      },
+      {
+        "id": "e223243a-2c55-4f51-a0e8-db29583acd2c",
+        "left": {
+          "kind": "text",
+          "text": "despertar (despierto)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to awaken"
+        }
+      },
+      {
+        "id": "14470689-2f2d-4cdc-b4a2-9a867ea5216a",
+        "left": {
+          "kind": "text",
+          "text": "desterrar (destierro)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to exile"
+        }
+      },
+      {
+        "id": "e63310dc-0248-4416-81de-3b01e570d852",
+        "left": {
+          "kind": "text",
+          "text": "el empeño"
+        },
+        "right": {
+          "kind": "text",
+          "text": "effort"
+        }
+      },
+      {
+        "id": "07195e1e-bef1-4546-8196-e3e3cbc40012",
+        "left": {
+          "kind": "text",
+          "text": "encender (enciendo) las alarmas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to set off an alarm"
+        }
+      },
+      {
+        "id": "42232145-bd83-401b-b4a2-3bdd1c3e3d04",
+        "left": {
+          "kind": "text",
+          "text": "escandalizar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to horrify"
+        }
+      },
+      {
+        "id": "aeb53aad-34f1-4a30-a2b0-4ccf0f09b2b0",
+        "left": {
+          "kind": "text",
+          "text": "fiel"
+        },
+        "right": {
+          "kind": "text",
+          "text": "loyal"
+        }
+      },
+      {
+        "id": "9db5a85e-c25a-4bad-ad0e-8fd9b01e3e06",
+        "left": {
+          "kind": "text",
+          "text": "fracasar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to fail"
+        }
+      },
+      {
+        "id": "8a760a20-b502-4b0a-ba87-f0a6fa1516c1",
+        "left": {
+          "kind": "text",
+          "text": "el frente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "front (war)"
+        }
+      },
+      {
+        "id": "d0829e94-a342-454b-9c0a-a58f0e6c425c",
+        "left": {
+          "kind": "text",
+          "text": "el golpista"
+        },
+        "right": {
+          "kind": "text",
+          "text": "plotter"
+        }
+      },
+      {
+        "id": "16786cf9-f5a6-4431-8ba7-0803658135d4",
+        "left": {
+          "kind": "text",
+          "text": "hacerse (me hago) con el poder"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to take power"
+        }
+      },
+      {
+        "id": "3510b1d3-49c2-48f3-9e2e-0ed6b30c2804",
+        "left": {
+          "kind": "text",
+          "text": "el hecho"
+        },
+        "right": {
+          "kind": "text",
+          "text": "fact"
+        }
+      },
+      {
+        "id": "3443885c-f7a5-40af-90cd-33292834d720",
+        "left": {
+          "kind": "text",
+          "text": "ignorar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be unaware of"
+        }
+      },
+      {
+        "id": "c385badf-b484-4f31-b3e4-2f97201f3d7f",
+        "left": {
+          "kind": "text",
+          "text": "imprescindible"
+        },
+        "right": {
+          "kind": "text",
+          "text": "vital"
+        }
+      },
+      {
+        "id": "dd872137-7395-4a51-94f1-4eb84e9fdea1",
+        "left": {
+          "kind": "text",
+          "text": "el incendio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "fire"
+        }
+      },
+      {
+        "id": "94cd48ed-3be2-4706-8eb2-cf549d79d9e1",
+        "left": {
+          "kind": "text",
+          "text": "incomprensiblemente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "inexplicably"
+        }
+      },
+      {
+        "id": "250aeed3-1d37-4ab2-8a6f-fa1a2c2a1def",
+        "left": {
+          "kind": "text",
+          "text": "el/la instigador/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "instigator"
+        }
+      },
+      {
+        "id": "ea585c6b-32fc-4cb0-845b-f9d6a1d5abf0",
+        "left": {
+          "kind": "text",
+          "text": "irrevocable"
+        },
+        "right": {
+          "kind": "text",
+          "text": "firm, unchangeable"
+        }
+      },
+      {
+        "id": "aa6ce479-7565-422c-93a6-7137749703e6",
+        "left": {
+          "kind": "text",
+          "text": "a lo largo de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "throughout"
+        }
+      },
+      {
+        "id": "2ed0244e-b8e4-441e-9999-259fd21fda0a",
+        "left": {
+          "kind": "text",
+          "text": "mantener (mantengo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to maintain"
+        }
+      },
+      {
+        "id": "702c2577-3ddb-4176-a504-ec92de44a0c1",
+        "left": {
+          "kind": "text",
+          "text": "el miembro fundador"
+        },
+        "right": {
+          "kind": "text",
+          "text": "founder member"
+        }
+      },
+      {
+        "id": "d6c859fc-7ff9-4064-8f40-221807259982",
+        "left": {
+          "kind": "text",
+          "text": "militar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to fight for"
+        }
+      },
+      {
+        "id": "7696dc86-b99e-45fe-9d1d-a640baf3ab9b",
+        "left": {
+          "kind": "text",
+          "text": "la monja"
+        },
+        "right": {
+          "kind": "text",
+          "text": "nun"
+        }
+      },
+      {
+        "id": "af3a7c02-bc7f-412a-8665-de572c4bd4ae",
+        "left": {
+          "kind": "text",
+          "text": "la parroquia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "parish"
+        }
+      },
+      {
+        "id": "427e3f9d-2eae-4756-9bc2-dd38fdb3f909",
+        "left": {
+          "kind": "text",
+          "text": "por casualidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "by chance"
+        }
+      },
+      {
+        "id": "27bf9b26-291c-4b1e-a78b-1a592e7375ae",
+        "left": {
+          "kind": "text",
+          "text": "la pretensión"
+        },
+        "right": {
+          "kind": "text",
+          "text": "intention"
+        }
+      },
+      {
+        "id": "a102c050-e244-49b1-8896-d4c614cccf53",
+        "left": {
+          "kind": "text",
+          "text": "quedar en tablas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be a draw"
+        }
+      },
+      {
+        "id": "06ad5f54-cffe-4974-b081-e90c6b4b1559",
+        "left": {
+          "kind": "text",
+          "text": "quemar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to burn"
+        }
+      },
+      {
+        "id": "072afb7a-5eb1-41a2-acd6-a06847a204b5",
+        "left": {
+          "kind": "text",
+          "text": "la rendición"
+        },
+        "right": {
+          "kind": "text",
+          "text": "surrender"
+        }
+      },
+      {
+        "id": "867baba7-f30a-4535-a21b-b7ebde0c2b48",
+        "left": {
+          "kind": "text",
+          "text": "la represalia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "reprisal"
+        }
+      },
+      {
+        "id": "c3ea9224-b1ab-471b-895b-21cb0a6564f9",
+        "left": {
+          "kind": "text",
+          "text": "respaldar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to support"
+        }
+      },
+      {
+        "id": "eb785efb-cda0-46fd-8080-6ab90eaa1114",
+        "left": {
+          "kind": "text",
+          "text": "sospechar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to suspect"
+        }
+      },
+      {
+        "id": "51bb5db4-8531-49b5-826a-370084ff0a4e",
+        "left": {
+          "kind": "text",
+          "text": "la sublevación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "uprising"
+        }
+      },
+      {
+        "id": "5bc24287-8cc3-4964-96ca-0fe863656b76",
+        "left": {
+          "kind": "text",
+          "text": "subvalorar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to underestimate"
+        }
+      },
+      {
+        "id": "7697b05f-9a49-4570-ab84-5be8b1931310",
+        "left": {
+          "kind": "text",
+          "text": "sumirse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to join"
+        }
+      },
+      {
+        "id": "45949556-4b69-4b5d-8fc0-cb299e16b7ed",
+        "left": {
+          "kind": "text",
+          "text": "tardar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to take time"
+        }
+      },
+      {
+        "id": "bcc9a4c2-e737-4e5d-bca0-3a71545835eb",
+        "left": {
+          "kind": "text",
+          "text": "en términos generales"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in general terms"
+        }
+      },
+      {
+        "id": "eb110322-d4a8-4ed0-afb0-eb0209ec65ea",
+        "left": {
+          "kind": "text",
+          "text": "la vuelta atrás"
+        },
+        "right": {
+          "kind": "text",
+          "text": "way back, turning back"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

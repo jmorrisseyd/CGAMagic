@@ -1,0 +1,336 @@
+{
+  "set": {
+    "id": "316389b6-ae53-4049-a6dd-d127e404be91",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish GCSE Module 5: La vida escolar en España",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "68071c52-568e-4b0d-91fd-7f0d1606012c",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo es tu instituto?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What's your high school like?"
+        }
+      },
+      {
+        "id": "edf02733-5bc8-4a6a-ba84-160b5ad9ece3",
+        "left": {
+          "kind": "text",
+          "text": "el curso/día escolar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "school year/day"
+        }
+      },
+      {
+        "id": "6e8cf971-1a6f-43c0-8b98-d0003b31d5c7",
+        "left": {
+          "kind": "text",
+          "text": "el instituto / la escuela primaria"
+        },
+        "right": {
+          "kind": "text",
+          "text": "secondary school / primary school"
+        }
+      },
+      {
+        "id": "7280c62f-d209-45ff-bf89-e295f35401bc",
+        "left": {
+          "kind": "text",
+          "text": "la escuela pública/privada"
+        },
+        "right": {
+          "kind": "text",
+          "text": "state/private school"
+        }
+      },
+      {
+        "id": "88ec83da-833d-4c31-a4f0-9745ad2df670",
+        "left": {
+          "kind": "text",
+          "text": "los alumnos/estudios"
+        },
+        "right": {
+          "kind": "text",
+          "text": "students/studies"
+        }
+      },
+      {
+        "id": "433ecca3-8294-4d00-8dad-bf3297d5bbfc",
+        "left": {
+          "kind": "text",
+          "text": "la formación profesional / el bachillerato"
+        },
+        "right": {
+          "kind": "text",
+          "text": "vocational training / baccalaureate (equivalent to A Levels)"
+        }
+      },
+      {
+        "id": "f1218502-0225-442e-a2d9-483140180bad",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué ropa llevas en el insti?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What clothes do you wear at school?"
+        }
+      },
+      {
+        "id": "ca0f200a-6f70-47fc-b36f-a304e0088404",
+        "left": {
+          "kind": "text",
+          "text": "Llevo ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I wear ..."
+        }
+      },
+      {
+        "id": "7271825a-67dd-4f7f-86e6-b05e968b1a7b",
+        "left": {
+          "kind": "text",
+          "text": "ropa deportiva / un jersey"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sports clothes / a jumper"
+        }
+      },
+      {
+        "id": "304097ba-b9f1-4d15-893b-72f4365533f9",
+        "left": {
+          "kind": "text",
+          "text": "un pantalón/uniforme"
+        },
+        "right": {
+          "kind": "text",
+          "text": "trousers / a uniform"
+        }
+      },
+      {
+        "id": "925bd259-bd26-48a9-847f-0b02bb6a5730",
+        "left": {
+          "kind": "text",
+          "text": "una camisa/camiseta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a shirt/T-shirt"
+        }
+      },
+      {
+        "id": "31d6c183-51e8-4b2f-bad6-524eea1a31a5",
+        "left": {
+          "kind": "text",
+          "text": "un vestido / una falda"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a dress/shirt"
+        }
+      },
+      {
+        "id": "489b0039-b23a-481d-bd5d-a6a18adb56ff",
+        "left": {
+          "kind": "text",
+          "text": "una chaqueta/corbata"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a jacket/tie"
+        }
+      },
+      {
+        "id": "2cd211a5-a4d0-4359-8d48-15aeaa20e8ea",
+        "left": {
+          "kind": "text",
+          "text": "unos zapatos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "some shoes"
+        }
+      },
+      {
+        "id": "c87ec88c-9a9c-455e-888c-178a56f4dd94",
+        "left": {
+          "kind": "text",
+          "text": "unas zapatillas de deporte"
+        },
+        "right": {
+          "kind": "text",
+          "text": "some trainers"
+        }
+      },
+      {
+        "id": "09dc8747-76ae-4c0a-821a-b1433160dec6",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo son las instalaciones?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What are the facilities like?"
+        }
+      },
+      {
+        "id": "f810bfcc-9935-4791-8b11-14f6a0027a36",
+        "left": {
+          "kind": "text",
+          "text": "el edificio / la biblioteca"
+        },
+        "right": {
+          "kind": "text",
+          "text": "building / library"
+        }
+      },
+      {
+        "id": "462f5998-2efa-4ab3-8082-06701dc8f96a",
+        "left": {
+          "kind": "text",
+          "text": "los campos deportivos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sports grounds"
+        }
+      },
+      {
+        "id": "4fd371ad-36de-4718-bd4d-50f78b3aa66e",
+        "left": {
+          "kind": "text",
+          "text": "el gimnasio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "gym"
+        }
+      },
+      {
+        "id": "3d790ca6-4861-4f9a-b874-de4f3a553686",
+        "left": {
+          "kind": "text",
+          "text": "los laboratorios / las aulas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "laboratories / classrooms"
+        }
+      },
+      {
+        "id": "3199763c-8bec-4d74-9ce6-47e9c9d93118",
+        "left": {
+          "kind": "text",
+          "text": "caro/a(s) / barato/a(s)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "expensive / cheap"
+        }
+      },
+      {
+        "id": "29c468e6-c5ab-4d1c-aea2-fc370aa70460",
+        "left": {
+          "kind": "text",
+          "text": "cómodo/a(s) / incómodo/a(s)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "comfortable / uncomfortable"
+        }
+      },
+      {
+        "id": "cb755f3a-a758-46ab-bf53-b4e0a67891a9",
+        "left": {
+          "kind": "text",
+          "text": "bonito/a(s) / feo/a(s)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "beautiful, nice / ugly"
+        }
+      },
+      {
+        "id": "dd085c83-5a37-4b82-b764-2325b5b4f4d8",
+        "left": {
+          "kind": "text",
+          "text": "divertido/a(s) / excelente(s)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "funny, amusing / excellent"
+        }
+      },
+      {
+        "id": "68d815bc-4d0e-4073-a66e-3adfce4b8a9a",
+        "left": {
+          "kind": "text",
+          "text": "viejo/a(s) / decepcionante(s)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "old / disappointing"
+        }
+      },
+      {
+        "id": "4e8f1f8c-98a9-4d1b-a25e-39b1f4140030",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo es el director / la directora?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is the headteacher like?"
+        }
+      },
+      {
+        "id": "e0d746e8-98b5-4cec-b973-62621e4bf024",
+        "left": {
+          "kind": "text",
+          "text": "En mi opinión, el director / la directora ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "In my opinion, the headteacher ..."
+        }
+      },
+      {
+        "id": "942c8b8d-d217-4c81-99a6-5b94edf553eb",
+        "left": {
+          "kind": "text",
+          "text": "es alegre / buenísimo/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "is happy/cheerful / very good"
+        }
+      },
+      {
+        "id": "a1f2f643-ebce-41d1-9c83-f9707eb80781",
+        "left": {
+          "kind": "text",
+          "text": "tiene buen sentido del humor"
+        },
+        "right": {
+          "kind": "text",
+          "text": "has a good sense of humour"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

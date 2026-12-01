@@ -1,0 +1,171 @@
+{
+  "set": {
+    "id": "b35a5be9-f6f4-438c-b817-e0bd75de69a9",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 9 Module 5: ¿Qué visitarás mañana? (What will you visit tomorrow?)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "7a8922e5-1af7-4bad-8fb7-d1445239c2f7",
+        "left": {
+          "kind": "text",
+          "text": "Cogeré el teleférico."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will take the cable car."
+        }
+      },
+      {
+        "id": "9ffdc641-3239-4cd0-a163-ab7234df8e02",
+        "left": {
+          "kind": "text",
+          "text": "Comeré pescado."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will eat fish."
+        }
+      },
+      {
+        "id": "366b4d1a-b701-439c-92e2-acb077a48ae9",
+        "left": {
+          "kind": "text",
+          "text": "Compraré recuerdos."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will buy souvenirs."
+        }
+      },
+      {
+        "id": "77d91d71-fb81-4782-8b9a-aeda7ecf3ded",
+        "left": {
+          "kind": "text",
+          "text": "Daré una vuelta (por el Rastro)."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will go for a walk (around the Rastro)."
+        }
+      },
+      {
+        "id": "59dd7036-5646-45a6-bf74-85277428d1d0",
+        "left": {
+          "kind": "text",
+          "text": "Haré muchas cosas."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will do lots of things."
+        }
+      },
+      {
+        "id": "8bb8586e-9546-4be3-a54c-823dd850259f",
+        "left": {
+          "kind": "text",
+          "text": "Iré al parque de atracciones."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will go to the theme park."
+        }
+      },
+      {
+        "id": "0b541e6e-c744-4a13-8480-b355adda392d",
+        "left": {
+          "kind": "text",
+          "text": "Iré a un restaurante."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will go to a restaurant."
+        }
+      },
+      {
+        "id": "64c6221b-a502-4708-8c9c-4fc6aa05a5d5",
+        "left": {
+          "kind": "text",
+          "text": "Sacaré fotos."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will take photos."
+        }
+      },
+      {
+        "id": "b2134fff-0162-402b-b7d3-46865c232560",
+        "left": {
+          "kind": "text",
+          "text": "Tomaré el sol."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will sunbathe."
+        }
+      },
+      {
+        "id": "62386837-54dc-47cb-b059-c4d581f2e953",
+        "left": {
+          "kind": "text",
+          "text": "Visitaré el Museo (del Jamón / Prado)."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will visit the (Ham / Prado) Museum."
+        }
+      },
+      {
+        "id": "02b815a9-e698-4fd8-82c6-1754ab71ac5b",
+        "left": {
+          "kind": "text",
+          "text": "Si..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "If..."
+        }
+      },
+      {
+        "id": "a5d599d5-5f31-4cf7-876e-74895a083f18",
+        "left": {
+          "kind": "text",
+          "text": "hace buen / mal tiempo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "it's good / bad weather"
+        }
+      },
+      {
+        "id": "93f77927-6564-48ae-9431-06d06114e3f7",
+        "left": {
+          "kind": "text",
+          "text": "hace frío / sol / viento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "it's cold / sunny / windy"
+        }
+      },
+      {
+        "id": "5a749afe-ae41-47c6-a2f8-4945d0795569",
+        "left": {
+          "kind": "text",
+          "text": "llueve"
+        },
+        "right": {
+          "kind": "text",
+          "text": "it's raining"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

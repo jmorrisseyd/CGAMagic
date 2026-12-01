@@ -1,0 +1,193 @@
+{
+  "set": {
+    "id": "74ab2ee8-1eb4-4a60-98dd-268a0b2bc9ea",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish GCSE Module 6: En Colombia todo es posible",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "5e320e86-a1c5-421f-abab-83a54c7f588c",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué hay en tu país/región?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is there in your country/region?"
+        }
+      },
+      {
+        "id": "cd173124-0186-4803-8d35-256999f92fa5",
+        "left": {
+          "kind": "text",
+          "text": "En (el norte de) mi país/región ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "In (the north of) my country/region ..."
+        }
+      },
+      {
+        "id": "f902eb6e-071e-46d0-a22c-0adb6355fc57",
+        "left": {
+          "kind": "text",
+          "text": "(no) hay ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "there are / there aren't ..."
+        }
+      },
+      {
+        "id": "be0eee55-a3fd-4223-ab03-0175981b420b",
+        "left": {
+          "kind": "text",
+          "text": "(no) tenemos ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "we (don't) have ..."
+        }
+      },
+      {
+        "id": "9791481d-e8ad-4d11-b615-e4cf86fba6a0",
+        "left": {
+          "kind": "text",
+          "text": "mucho campo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "lots of countryside"
+        }
+      },
+      {
+        "id": "df5cfe21-efef-4429-a465-95f0f49d8d23",
+        "left": {
+          "kind": "text",
+          "text": "muchos lagos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "lots of lakes"
+        }
+      },
+      {
+        "id": "61b74996-dcbe-4b2e-a2fe-22656f623a24",
+        "left": {
+          "kind": "text",
+          "text": "unos bosques / unas playas."
+        },
+        "right": {
+          "kind": "text",
+          "text": "some forests / beaches"
+        }
+      },
+      {
+        "id": "918fd07e-4417-4214-a238-6e476e0bba43",
+        "left": {
+          "kind": "text",
+          "text": "un paisaje / río espectacular"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a spectacular landscape/river"
+        }
+      },
+      {
+        "id": "20f02e06-2cdd-4310-9463-2eed1fadafa3",
+        "left": {
+          "kind": "text",
+          "text": "comunidades indígenas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "indigenous communities"
+        }
+      },
+      {
+        "id": "3f1781fe-30ec-4835-a319-e6c9130620e3",
+        "left": {
+          "kind": "text",
+          "text": "mucha diversidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "lots of diversity"
+        }
+      },
+      {
+        "id": "18a8a8dc-4453-4512-8049-23f0c564b1f6",
+        "left": {
+          "kind": "text",
+          "text": "selva tropical / volcanes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "rainforest/ volcanoes"
+        }
+      },
+      {
+        "id": "0e1b2135-1f82-401d-bbda-403a4ee7878c",
+        "left": {
+          "kind": "text",
+          "text": "Se encuentra(n) en ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It is / They are found in ..."
+        }
+      },
+      {
+        "id": "79348554-9f9a-45bd-bbdb-7208cf0a9b02",
+        "left": {
+          "kind": "text",
+          "text": "Está(n) en ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It is / They are in ..."
+        }
+      },
+      {
+        "id": "986fe08b-c2e5-48a8-a395-7d8b0342be04",
+        "left": {
+          "kind": "text",
+          "text": "el norte/sur"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the north/south"
+        }
+      },
+      {
+        "id": "5273c550-cbc8-4d3c-b562-0277fd72b49c",
+        "left": {
+          "kind": "text",
+          "text": "el este/oeste"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the east/west"
+        }
+      },
+      {
+        "id": "b0415b4f-45a5-4965-86ca-767c1b21dcca",
+        "left": {
+          "kind": "text",
+          "text": "el centro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the centre"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

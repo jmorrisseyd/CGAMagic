@@ -1,0 +1,171 @@
+{
+  "set": {
+    "id": "6016156a-858c-48ac-aad1-12351f441a86",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 7 Module 4: Mi dormitorio (My bedroom)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "be3b179f-4e54-4a42-9787-2793145e1f36",
+        "left": {
+          "kind": "text",
+          "text": "En mi dormitorio hay ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "In my bedroom there's ..."
+        }
+      },
+      {
+        "id": "8dd30c20-8538-40b8-84ad-610287ce5a6d",
+        "left": {
+          "kind": "text",
+          "text": "un armario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a wardrobe"
+        }
+      },
+      {
+        "id": "0a85e587-6cf7-4a83-b985-0ba8e8ed10df",
+        "left": {
+          "kind": "text",
+          "text": "un equipo de música"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a hi-fi"
+        }
+      },
+      {
+        "id": "276cff0b-0042-4acb-88a3-7b237266721a",
+        "left": {
+          "kind": "text",
+          "text": "un ordenador"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a computer"
+        }
+      },
+      {
+        "id": "bfa2fbf5-fc98-41e5-ad1e-59e9ba012ca3",
+        "left": {
+          "kind": "text",
+          "text": "una alfombra"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a rug"
+        }
+      },
+      {
+        "id": "f34e9961-63a6-40aa-8615-b29526ff376d",
+        "left": {
+          "kind": "text",
+          "text": "una cama"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a bed"
+        }
+      },
+      {
+        "id": "bc8a5e4c-480d-4c22-9a20-030678d9b822",
+        "left": {
+          "kind": "text",
+          "text": "una estantería"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a shelf/shelves"
+        }
+      },
+      {
+        "id": "b1ddffcb-0b4c-4f80-8807-2abd84f650b5",
+        "left": {
+          "kind": "text",
+          "text": "una lámpara"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a lamp"
+        }
+      },
+      {
+        "id": "7ee01bdc-789b-48e9-b485-f6f173c64b91",
+        "left": {
+          "kind": "text",
+          "text": "una mesa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a table"
+        }
+      },
+      {
+        "id": "656f39df-0a95-4c27-9f1c-addb98070032",
+        "left": {
+          "kind": "text",
+          "text": "una puerta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a door"
+        }
+      },
+      {
+        "id": "14e48d49-0124-46eb-88e5-fff5b918864a",
+        "left": {
+          "kind": "text",
+          "text": "una silla"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a chair"
+        }
+      },
+      {
+        "id": "fb4aabed-8d88-4480-964a-defb299cb12e",
+        "left": {
+          "kind": "text",
+          "text": "una televisión"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a television"
+        }
+      },
+      {
+        "id": "fd390047-9719-4937-8ff9-80667148f749",
+        "left": {
+          "kind": "text",
+          "text": "una ventana"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a window"
+        }
+      },
+      {
+        "id": "2d7a805f-b9ff-4285-b17c-12f3d172c87c",
+        "left": {
+          "kind": "text",
+          "text": "pósters"
+        },
+        "right": {
+          "kind": "text",
+          "text": "posters"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

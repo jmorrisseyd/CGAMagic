@@ -1,0 +1,160 @@
+{
+  "set": {
+    "id": "453a3b9b-90e1-4134-a941-f52911cca50f",
+    "kind": "match",
+    "template": "text-match",
+    "title": "French Year 7 Module 5: La routine du matin (Morning routine)",
+    "leftLabel": "French",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "0b39a3f0-b467-4561-9eb7-523e2eed9364",
+        "left": {
+          "kind": "text",
+          "text": "À quelle heure est-ce que tu te lèves?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What time do you get up?"
+        }
+      },
+      {
+        "id": "91f1696f-ac1a-4055-ab8d-7bc30e254d91",
+        "left": {
+          "kind": "text",
+          "text": "Je me brosse les dents."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I brush my teeth/I'm brushing my teeth."
+        }
+      },
+      {
+        "id": "22b58fe4-7b4d-4743-a0bc-0bc8796fdfbf",
+        "left": {
+          "kind": "text",
+          "text": "Je me douche."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I have a shower/I'm having a shower."
+        }
+      },
+      {
+        "id": "b122463f-2a02-4da3-8150-c413c2bf1d0c",
+        "left": {
+          "kind": "text",
+          "text": "Je m'habille."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I get dressed/I'm getting dressed."
+        }
+      },
+      {
+        "id": "7d258046-9923-4615-9fc8-a72060a0faaf",
+        "left": {
+          "kind": "text",
+          "text": "Je me lave."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I have a wash/I'm having a wash."
+        }
+      },
+      {
+        "id": "9847e651-c679-4c68-be46-fb5c868aed11",
+        "left": {
+          "kind": "text",
+          "text": "Je me lève."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I get up/I'm getting up."
+        }
+      },
+      {
+        "id": "78d4f214-3c69-433f-ba25-f3de28b14d2b",
+        "left": {
+          "kind": "text",
+          "text": "Je me réveille."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I wake up/I'm waking up."
+        }
+      },
+      {
+        "id": "814cfa3d-a48a-42e5-ab3e-6142873c0a8b",
+        "left": {
+          "kind": "text",
+          "text": "Je prends le petit déjeuner."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I have breakfast/I'm having breakfast."
+        }
+      },
+      {
+        "id": "4b8c3f85-352e-4159-9bd6-7d2a33c373ae",
+        "left": {
+          "kind": "text",
+          "text": "Je vais au collège."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I go to school/I'm going to school."
+        }
+      },
+      {
+        "id": "fdb431af-bde3-4b04-93c2-da5ebeecce75",
+        "left": {
+          "kind": "text",
+          "text": "et"
+        },
+        "right": {
+          "kind": "text",
+          "text": "and"
+        }
+      },
+      {
+        "id": "22723222-4185-4be1-8ad1-79600b20e634",
+        "left": {
+          "kind": "text",
+          "text": "puis"
+        },
+        "right": {
+          "kind": "text",
+          "text": "then"
+        }
+      },
+      {
+        "id": "a039cbea-d5a6-49ec-9c45-056a4a7f4062",
+        "left": {
+          "kind": "text",
+          "text": "normalement"
+        },
+        "right": {
+          "kind": "text",
+          "text": "normally"
+        }
+      },
+      {
+        "id": "2c38aac0-253d-4c18-9153-c4714085fc6a",
+        "left": {
+          "kind": "text",
+          "text": "et après"
+        },
+        "right": {
+          "kind": "text",
+          "text": "and afterwards"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

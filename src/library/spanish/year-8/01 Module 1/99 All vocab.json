@@ -1,0 +1,1029 @@
+{
+  "set": {
+    "id": "7adb1520-497a-4f36-946c-ce9d81de238f",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 8 Module 1: All vocab",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "6e055640-db27-48b9-876c-a4943efbfd48",
+        "left": {
+          "kind": "text",
+          "text": "¿Adónde fuiste de vacaciones?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Where did you go on holiday?"
+        }
+      },
+      {
+        "id": "aee2b322-681d-462e-b45f-ae525c368025",
+        "left": {
+          "kind": "text",
+          "text": "el año pasado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "last year"
+        }
+      },
+      {
+        "id": "5e2ee0d6-b26a-48a8-aa0c-710a4188ec39",
+        "left": {
+          "kind": "text",
+          "text": "el verano pasado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "last summer"
+        }
+      },
+      {
+        "id": "14441944-d4c6-45f8-81f8-52387af60afd",
+        "left": {
+          "kind": "text",
+          "text": "Fui a..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I went to..."
+        }
+      },
+      {
+        "id": "ce594813-4ed7-4051-87df-90a2150e8465",
+        "left": {
+          "kind": "text",
+          "text": "Escocia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Scotland"
+        }
+      },
+      {
+        "id": "c90e1ce1-7154-40ce-b44e-67f07234f9eb",
+        "left": {
+          "kind": "text",
+          "text": "España"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Spain"
+        }
+      },
+      {
+        "id": "70740b8b-463c-4211-b07b-2027f4c3c444",
+        "left": {
+          "kind": "text",
+          "text": "Francia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "France"
+        }
+      },
+      {
+        "id": "3e41ee46-8ab5-425c-8a2a-01977183a1ab",
+        "left": {
+          "kind": "text",
+          "text": "Gales"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Wales"
+        }
+      },
+      {
+        "id": "123f13fd-8fad-4926-9038-aca9bc929efd",
+        "left": {
+          "kind": "text",
+          "text": "Grecia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Greece"
+        }
+      },
+      {
+        "id": "056e0507-e40f-4c95-a90e-1517da46f762",
+        "left": {
+          "kind": "text",
+          "text": "Inglaterra"
+        },
+        "right": {
+          "kind": "text",
+          "text": "England"
+        }
+      },
+      {
+        "id": "ab6117b0-183e-46ee-8f41-ba945a854fbb",
+        "left": {
+          "kind": "text",
+          "text": "Irlanda"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Ireland"
+        }
+      },
+      {
+        "id": "c58e1a42-a59a-4b72-93e6-1850e01d9283",
+        "left": {
+          "kind": "text",
+          "text": "Italia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Italy"
+        }
+      },
+      {
+        "id": "6b34c6ae-7a72-4c8d-aff5-2504b0ff7fcc",
+        "left": {
+          "kind": "text",
+          "text": "¿Con quién fuiste?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Who did you go with?"
+        }
+      },
+      {
+        "id": "faf06758-f618-4e6b-b0c7-9417575843c0",
+        "left": {
+          "kind": "text",
+          "text": "Fui con..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I went with..."
+        }
+      },
+      {
+        "id": "b466ddf8-d26a-4c36-9ccb-4f18caa12663",
+        "left": {
+          "kind": "text",
+          "text": "mis amigos/as"
+        },
+        "right": {
+          "kind": "text",
+          "text": "my friends"
+        }
+      },
+      {
+        "id": "d0f9356c-32f1-46e7-8c71-de62c7b1a0fe",
+        "left": {
+          "kind": "text",
+          "text": "mi clase"
+        },
+        "right": {
+          "kind": "text",
+          "text": "my class"
+        }
+      },
+      {
+        "id": "bb016316-c6bb-4209-a77e-8900e5798a01",
+        "left": {
+          "kind": "text",
+          "text": "mi familia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "my family"
+        }
+      },
+      {
+        "id": "a37d9288-26cf-4f61-85ed-ff75288ca34a",
+        "left": {
+          "kind": "text",
+          "text": "mis padres"
+        },
+        "right": {
+          "kind": "text",
+          "text": "my parents"
+        }
+      },
+      {
+        "id": "8f36bf7a-00af-44c8-960d-e637aca1cbed",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo fuiste?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How did you get there?"
+        }
+      },
+      {
+        "id": "14301a34-7288-4ca3-93ef-3099b843c830",
+        "left": {
+          "kind": "text",
+          "text": "Fui/Fuimos en..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I/We went by..."
+        }
+      },
+      {
+        "id": "7dd06683-b66d-4b06-b190-ef7914e84ed3",
+        "left": {
+          "kind": "text",
+          "text": "autocar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "coach"
+        }
+      },
+      {
+        "id": "28ce73c5-36e8-46a3-b12e-d2a0f6e91d6c",
+        "left": {
+          "kind": "text",
+          "text": "avión"
+        },
+        "right": {
+          "kind": "text",
+          "text": "plane"
+        }
+      },
+      {
+        "id": "9f56c2f9-088f-43eb-a87b-19b103976f8f",
+        "left": {
+          "kind": "text",
+          "text": "barco"
+        },
+        "right": {
+          "kind": "text",
+          "text": "boat/ferry"
+        }
+      },
+      {
+        "id": "f32b692d-01af-4876-950d-edb1ea4025ad",
+        "left": {
+          "kind": "text",
+          "text": "coche"
+        },
+        "right": {
+          "kind": "text",
+          "text": "car"
+        }
+      },
+      {
+        "id": "2dd77a47-a7a1-4bdd-ab0e-d358ae5eaac3",
+        "left": {
+          "kind": "text",
+          "text": "tren"
+        },
+        "right": {
+          "kind": "text",
+          "text": "train"
+        }
+      },
+      {
+        "id": "3cfe5851-a4aa-4443-aa15-9c30b1f72ae7",
+        "left": {
+          "kind": "text",
+          "text": "No fui de vacaciones."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I didn't go on holiday."
+        }
+      },
+      {
+        "id": "16c7f24e-3cff-4bbc-ab41-a7b08aa22c4a",
+        "left": {
+          "kind": "text",
+          "text": "¡Qué bien!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How great!"
+        }
+      },
+      {
+        "id": "5f9b606a-6d12-402c-811f-636c19eabfdf",
+        "left": {
+          "kind": "text",
+          "text": "¡Qué bonito!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How nice!"
+        }
+      },
+      {
+        "id": "408ee17b-440f-4817-b3ee-8003f6a50132",
+        "left": {
+          "kind": "text",
+          "text": "¡Qué divertido!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What fun!/How funny!"
+        }
+      },
+      {
+        "id": "09cb0bcc-a598-4480-9bfa-4b09871b2c82",
+        "left": {
+          "kind": "text",
+          "text": "¡Qué guay!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How cool!"
+        }
+      },
+      {
+        "id": "fbf1c72b-bec7-4555-bd40-07c65d2a45ee",
+        "left": {
+          "kind": "text",
+          "text": "¡Qué rico!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How delicious!/How tasty!"
+        }
+      },
+      {
+        "id": "6676504a-fd4d-4a45-89be-524094398c0c",
+        "left": {
+          "kind": "text",
+          "text": "¡Qué suerte!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What luck!/How lucky!"
+        }
+      },
+      {
+        "id": "f6cf1f16-d9a0-4617-ba05-f87e33c6bfd9",
+        "left": {
+          "kind": "text",
+          "text": "¡Qué aburrido!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How boring!"
+        }
+      },
+      {
+        "id": "04eb204f-13ec-4ac7-a085-b160afd39345",
+        "left": {
+          "kind": "text",
+          "text": "¡Qué horror!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How dreadful!"
+        }
+      },
+      {
+        "id": "b2d0478e-cbf6-479e-b917-05114c6d6cd0",
+        "left": {
+          "kind": "text",
+          "text": "¡Qué lástima!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What a shame!"
+        }
+      },
+      {
+        "id": "f80b1d7e-b52f-4fce-90f9-e17aa64528af",
+        "left": {
+          "kind": "text",
+          "text": "¡Que mal!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How bad!"
+        }
+      },
+      {
+        "id": "d83433c1-ae74-4b6c-a635-258c3fbb7650",
+        "left": {
+          "kind": "text",
+          "text": "¡Qué rollo!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How annoying!"
+        }
+      },
+      {
+        "id": "8a8a99cb-7c65-4fd8-8832-3e6e8c194950",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué hiciste en tus vacaciones"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What did you do on your summer de verano? holiday?"
+        }
+      },
+      {
+        "id": "9020ea7f-c3f6-4727-a4e1-bf159583c9a1",
+        "left": {
+          "kind": "text",
+          "text": "Bailé."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I danced."
+        }
+      },
+      {
+        "id": "90b77ab4-0050-43c3-a68c-81dd3ce34bd6",
+        "left": {
+          "kind": "text",
+          "text": "Compré una camiseta."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I bought a T-shirt."
+        }
+      },
+      {
+        "id": "3041e3f6-eb22-4e56-878f-e32ba684c90a",
+        "left": {
+          "kind": "text",
+          "text": "Descansé en la playa."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I relaxed on the beach."
+        }
+      },
+      {
+        "id": "e3956ed3-feb6-48f8-8d86-4107d97138d4",
+        "left": {
+          "kind": "text",
+          "text": "Mandé SMS."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I sent texts."
+        }
+      },
+      {
+        "id": "a6a30c1a-b789-46e7-9acf-6a741ef4dd8f",
+        "left": {
+          "kind": "text",
+          "text": "Monté en bicicleta."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I rode my bike."
+        }
+      },
+      {
+        "id": "5e69595e-e0ae-46af-8f50-1a5472818978",
+        "left": {
+          "kind": "text",
+          "text": "Nadé en el mar."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I swam in the sea."
+        }
+      },
+      {
+        "id": "7ce813e8-b292-4571-8132-d142f80eb0b5",
+        "left": {
+          "kind": "text",
+          "text": "Saqué fotos."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I took photos."
+        }
+      },
+      {
+        "id": "94145f1d-1dc5-452f-9efc-ec7cd39f1100",
+        "left": {
+          "kind": "text",
+          "text": "Tomé el sol."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I sunbathed."
+        }
+      },
+      {
+        "id": "28dec3b7-8faa-43dd-be25-37a799de6563",
+        "left": {
+          "kind": "text",
+          "text": "Visité monumentos."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I visited monuments."
+        }
+      },
+      {
+        "id": "4403bbe6-0cb6-41c0-bc34-51e2d73a68a2",
+        "left": {
+          "kind": "text",
+          "text": "No nadé en el mar."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I didn't swim in the sea."
+        }
+      },
+      {
+        "id": "bc690b9d-e63b-4cd5-ac4e-d8f340fe5846",
+        "left": {
+          "kind": "text",
+          "text": "El último día de tus vacaciones,"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What did you do on the last day of your ¿qué hiciste? holiday?"
+        }
+      },
+      {
+        "id": "d705b06d-620c-4d50-9811-19da47707e16",
+        "left": {
+          "kind": "text",
+          "text": "Bebí una limonada."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I drank a lemonade."
+        }
+      },
+      {
+        "id": "48a2ce6b-8364-451b-bc74-08231b378f47",
+        "left": {
+          "kind": "text",
+          "text": "Comí paella."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I ate paella."
+        }
+      },
+      {
+        "id": "aba949e1-c43c-41e4-9fa6-3c43ff6c6dfe",
+        "left": {
+          "kind": "text",
+          "text": "Conocí a un chico/a guapo/a."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I met a good-looking/attractive boy/girl."
+        }
+      },
+      {
+        "id": "23773691-f417-48ec-84ec-0a7a815a313e",
+        "left": {
+          "kind": "text",
+          "text": "Escribí SMS."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I wrote texts."
+        }
+      },
+      {
+        "id": "9f5968ba-e632-455e-ba14-f0dfeb90f62b",
+        "left": {
+          "kind": "text",
+          "text": "Salí con mi hermano/a."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I went out with my brother/sister."
+        }
+      },
+      {
+        "id": "3c1c196e-d84f-401f-93b1-6323ee0f1b92",
+        "left": {
+          "kind": "text",
+          "text": "Vi un castillo interesante."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I saw an interesting castle."
+        }
+      },
+      {
+        "id": "2b022b79-485a-4721-bbc0-5863d5b1bd16",
+        "left": {
+          "kind": "text",
+          "text": "luego"
+        },
+        "right": {
+          "kind": "text",
+          "text": "then"
+        }
+      },
+      {
+        "id": "34e64f90-455f-4348-aea7-b713aacf4ec9",
+        "left": {
+          "kind": "text",
+          "text": "más tarde"
+        },
+        "right": {
+          "kind": "text",
+          "text": "later"
+        }
+      },
+      {
+        "id": "d9d2c7a7-cb1c-425a-8458-b0db66f13990",
+        "left": {
+          "kind": "text",
+          "text": "después"
+        },
+        "right": {
+          "kind": "text",
+          "text": "afterwards"
+        }
+      },
+      {
+        "id": "f95d1641-a78c-4197-b3a0-7fa05bb1f681",
+        "left": {
+          "kind": "text",
+          "text": "el primer día"
+        },
+        "right": {
+          "kind": "text",
+          "text": "(on) the first day"
+        }
+      },
+      {
+        "id": "94784856-ae52-483c-8002-ff6063b51f8e",
+        "left": {
+          "kind": "text",
+          "text": "el último día"
+        },
+        "right": {
+          "kind": "text",
+          "text": "(on) the last day"
+        }
+      },
+      {
+        "id": "abb1c170-cac9-45a2-b89e-7fb092ebfbd5",
+        "left": {
+          "kind": "text",
+          "text": "otro día"
+        },
+        "right": {
+          "kind": "text",
+          "text": "another day"
+        }
+      },
+      {
+        "id": "af0e41a7-bae8-464a-9197-c248921ffd6a",
+        "left": {
+          "kind": "text",
+          "text": "por la mañana"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the morning"
+        }
+      },
+      {
+        "id": "ff30c653-73b5-4dbf-9a63-4ed48bc34139",
+        "left": {
+          "kind": "text",
+          "text": "por la tarde"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the afternoon"
+        }
+      },
+      {
+        "id": "73051835-2e28-4a1d-8ad5-ff6f40c4d0e1",
+        "left": {
+          "kind": "text",
+          "text": "Fue divertido."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It was fun/funny."
+        }
+      },
+      {
+        "id": "d76cb3cf-946b-49f1-a232-d1b493b24708",
+        "left": {
+          "kind": "text",
+          "text": "Fue estupendo."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It was brilliant."
+        }
+      },
+      {
+        "id": "fe737984-bdb0-4728-9e31-c273e1307d72",
+        "left": {
+          "kind": "text",
+          "text": "Fue fenomenal."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It was fantastic."
+        }
+      },
+      {
+        "id": "84b35088-2191-4528-8785-0810ba20b587",
+        "left": {
+          "kind": "text",
+          "text": "Fue flipante."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It was awesome."
+        }
+      },
+      {
+        "id": "c6058585-57e3-42dc-927a-3378cfa74026",
+        "left": {
+          "kind": "text",
+          "text": "Fue genial."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It was great."
+        }
+      },
+      {
+        "id": "b20625d0-06bc-404c-a0e6-6f89aa3202cc",
+        "left": {
+          "kind": "text",
+          "text": "Fue guay."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It was cool."
+        }
+      },
+      {
+        "id": "2debb1f6-8442-4931-b7e0-646f1ad2c95f",
+        "left": {
+          "kind": "text",
+          "text": "Fue regular."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It was OK."
+        }
+      },
+      {
+        "id": "9a25ff73-2bcb-47ad-8ffc-79d70429d720",
+        "left": {
+          "kind": "text",
+          "text": "Fue un desastre."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It was a disaster."
+        }
+      },
+      {
+        "id": "9c5889f9-ece4-4d1e-8f98-e48ce241d9f0",
+        "left": {
+          "kind": "text",
+          "text": "Fue horrible."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It was horrible."
+        }
+      },
+      {
+        "id": "2386ec6b-59cb-4550-8e30-4c4eab6c2930",
+        "left": {
+          "kind": "text",
+          "text": "Fue horroroso."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It was terrible."
+        }
+      },
+      {
+        "id": "d61f7ece-28b9-4d33-b861-8b2df85b8503",
+        "left": {
+          "kind": "text",
+          "text": "Fue raro."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It was weird."
+        }
+      },
+      {
+        "id": "84e3fc3e-d65c-43be-b403-33c2939c55c1",
+        "left": {
+          "kind": "text",
+          "text": "Me gustó."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I liked (it)."
+        }
+      },
+      {
+        "id": "866eece2-e256-48fb-bbad-865c64e5ac24",
+        "left": {
+          "kind": "text",
+          "text": "Me encantó."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I loved (it)."
+        }
+      },
+      {
+        "id": "6d506c59-2815-45ce-8111-f0c3cea9964d",
+        "left": {
+          "kind": "text",
+          "text": "¿Por qué?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Why?"
+        }
+      },
+      {
+        "id": "fc9529e5-c8aa-4e2d-8970-f4a685904884",
+        "left": {
+          "kind": "text",
+          "text": "porque"
+        },
+        "right": {
+          "kind": "text",
+          "text": "because"
+        }
+      },
+      {
+        "id": "36b5eccb-4f94-4338-b243-59135f2c796f",
+        "left": {
+          "kind": "text",
+          "text": "Hizo buen tiempo."
+        },
+        "right": {
+          "kind": "text",
+          "text": "The weather was good."
+        }
+      },
+      {
+        "id": "f1883ec1-1ceb-4f41-aa72-428adc0e652c",
+        "left": {
+          "kind": "text",
+          "text": "Comí algo malo y vomité."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I ate something bad and vomited."
+        }
+      },
+      {
+        "id": "77349c0a-5351-4f30-9215-29ecd0368057",
+        "left": {
+          "kind": "text",
+          "text": "Llovió."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It rained."
+        }
+      },
+      {
+        "id": "696a98b8-fe47-4014-b9b8-1373d900213f",
+        "left": {
+          "kind": "text",
+          "text": "Perdí mi pasaporte/mi móvil"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I lost my passport/my mobile."
+        }
+      },
+      {
+        "id": "ce487cd8-3c7d-4fee-8207-30ca2bf8bd6e",
+        "left": {
+          "kind": "text",
+          "text": "a/al/a la"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to (the)"
+        }
+      },
+      {
+        "id": "65a6de9f-2720-4412-94ec-a9e478273efc",
+        "left": {
+          "kind": "text",
+          "text": "en"
+        },
+        "right": {
+          "kind": "text",
+          "text": "by"
+        }
+      },
+      {
+        "id": "bb53fe51-487b-4ace-b552-7287ec6474f0",
+        "left": {
+          "kind": "text",
+          "text": "con"
+        },
+        "right": {
+          "kind": "text",
+          "text": "with"
+        }
+      },
+      {
+        "id": "b429d8a5-c21a-4310-ab0a-7b5cb442227e",
+        "left": {
+          "kind": "text",
+          "text": "mi/mis"
+        },
+        "right": {
+          "kind": "text",
+          "text": "my"
+        }
+      },
+      {
+        "id": "9a231d2c-b08b-4728-b6a4-6d3d9855145b",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo...?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How...?"
+        }
+      },
+      {
+        "id": "371049c0-b80d-49e3-bb08-357a1829de5a",
+        "left": {
+          "kind": "text",
+          "text": "¿Dónde...?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Where...?"
+        }
+      },
+      {
+        "id": "696e7942-dc3b-4679-9287-f7ec44b3d1dc",
+        "left": {
+          "kind": "text",
+          "text": "¿Adónde...?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Where... to?"
+        }
+      },
+      {
+        "id": "d9acdee6-5486-4531-9a36-3a276a679f42",
+        "left": {
+          "kind": "text",
+          "text": "¡Qué...!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How...!"
+        }
+      },
+      {
+        "id": "f836fb96-5137-4251-b581-bb6b696512df",
+        "left": {
+          "kind": "text",
+          "text": "además"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in addition, furthermore"
+        }
+      },
+      {
+        "id": "d7aa2241-4455-4c5d-9c82-7edcb2b898b4",
+        "left": {
+          "kind": "text",
+          "text": "pero"
+        },
+        "right": {
+          "kind": "text",
+          "text": "but"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

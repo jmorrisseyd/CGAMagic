@@ -1,0 +1,215 @@
+{
+  "set": {
+    "id": "a6e7f7cf-9d8c-48c4-a6c8-9d8b85fe3366",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Italian Year 9: Free Time, Family & Routine",
+    "leftLabel": "Italian",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "a877e78d-c6b7-4002-aa22-4a363d414b0b",
+        "left": {
+          "kind": "text",
+          "text": "vado a scuola"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I go to school"
+        }
+      },
+      {
+        "id": "dbf542ec-7a59-4d9f-9fce-4beb6ba15187",
+        "left": {
+          "kind": "text",
+          "text": "gioco a calcio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I play football"
+        }
+      },
+      {
+        "id": "79f54971-ed65-4575-9e2b-b291ae6eed18",
+        "left": {
+          "kind": "text",
+          "text": "guardo la TV"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I watch TV"
+        }
+      },
+      {
+        "id": "a863ecc8-0332-41e7-976c-479a3e64b06d",
+        "left": {
+          "kind": "text",
+          "text": "mi alzo alle sette"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I get up at seven o'clock"
+        }
+      },
+      {
+        "id": "f7bb0919-d2a0-4015-b63f-15fb53d523ff",
+        "left": {
+          "kind": "text",
+          "text": "mio fratello"
+        },
+        "right": {
+          "kind": "text",
+          "text": "my brother"
+        }
+      },
+      {
+        "id": "17c37757-a087-4807-9b10-521dd38beb75",
+        "left": {
+          "kind": "text",
+          "text": "mia sorella"
+        },
+        "right": {
+          "kind": "text",
+          "text": "my sister"
+        }
+      },
+      {
+        "id": "e8ade8b5-7c28-406c-a67a-3526845d72d6",
+        "left": {
+          "kind": "text",
+          "text": "mia madre"
+        },
+        "right": {
+          "kind": "text",
+          "text": "my mother"
+        }
+      },
+      {
+        "id": "ebcd044d-6dd9-4ddc-a460-9f9c285dfc89",
+        "left": {
+          "kind": "text",
+          "text": "mio padre"
+        },
+        "right": {
+          "kind": "text",
+          "text": "my father"
+        }
+      },
+      {
+        "id": "f41184bf-a4c8-4a84-b94b-686a589e430b",
+        "left": {
+          "kind": "text",
+          "text": "mi piace"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I like"
+        }
+      },
+      {
+        "id": "2f458b2c-4f81-4bd1-ba4c-db718c28392d",
+        "left": {
+          "kind": "text",
+          "text": "non mi piace"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I don't like"
+        }
+      },
+      {
+        "id": "30227c1c-73c5-4a74-be3c-be3bd36740cf",
+        "left": {
+          "kind": "text",
+          "text": "il sabato"
+        },
+        "right": {
+          "kind": "text",
+          "text": "on Saturdays"
+        }
+      },
+      {
+        "id": "b897228c-bc24-4b10-972c-301162cedb8e",
+        "left": {
+          "kind": "text",
+          "text": "la mattina"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the morning"
+        }
+      },
+      {
+        "id": "f026bc13-35e9-48e0-88da-204e04562198",
+        "left": {
+          "kind": "text",
+          "text": "la sera"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the evening"
+        }
+      },
+      {
+        "id": "05bd2c9b-4f1a-4564-87db-536c6e972fd5",
+        "left": {
+          "kind": "text",
+          "text": "faccio i compiti"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I do my homework"
+        }
+      },
+      {
+        "id": "7d56bc57-0cea-4ac5-8fab-d82548a3acdc",
+        "left": {
+          "kind": "text",
+          "text": "ascolto la musica"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I listen to music"
+        }
+      },
+      {
+        "id": "fa366416-3313-4679-a37f-b38ac6a91555",
+        "left": {
+          "kind": "text",
+          "text": "esco con i miei amici"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I go out with my friends"
+        }
+      },
+      {
+        "id": "757a82a4-a951-4ec1-8e88-e3278186de47",
+        "left": {
+          "kind": "text",
+          "text": "di solito"
+        },
+        "right": {
+          "kind": "text",
+          "text": "usually"
+        }
+      },
+      {
+        "id": "ea28b602-1daa-4eaf-8e17-809d708cd7fe",
+        "left": {
+          "kind": "text",
+          "text": "spesso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "often"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

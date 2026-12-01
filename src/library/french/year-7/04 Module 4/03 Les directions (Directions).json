@@ -1,0 +1,171 @@
+{
+  "set": {
+    "id": "40290a5e-36de-43c1-8d45-b0a2edf439ac",
+    "kind": "match",
+    "template": "text-match",
+    "title": "French Year 7 Module 4: Les directions (Directions)",
+    "leftLabel": "French",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "a8d73d39-fbbc-4626-99c9-a6e34cb6631a",
+        "left": {
+          "kind": "text",
+          "text": "Tu vas ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "You go ... (informal)"
+        }
+      },
+      {
+        "id": "d99fd5f3-0d43-4078-8aef-366b12bf3860",
+        "left": {
+          "kind": "text",
+          "text": "Vous allez ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "You go ... (polite)"
+        }
+      },
+      {
+        "id": "7005ca4e-1956-457c-8edd-850a1d550520",
+        "left": {
+          "kind": "text",
+          "text": "Tu tournes ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "You turn ... (informal)"
+        }
+      },
+      {
+        "id": "09ef6b96-eeb2-4ade-bc95-3bf53c2561d0",
+        "left": {
+          "kind": "text",
+          "text": "Vous tournez ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "You turn ... (polite)"
+        }
+      },
+      {
+        "id": "50f1dfca-b6a8-4a12-8e7b-5eb75b5e534f",
+        "left": {
+          "kind": "text",
+          "text": "à droite"
+        },
+        "right": {
+          "kind": "text",
+          "text": "right (on the right)"
+        }
+      },
+      {
+        "id": "7a263e80-fa1f-4e86-a1e6-6d059e5812cb",
+        "left": {
+          "kind": "text",
+          "text": "à gauche"
+        },
+        "right": {
+          "kind": "text",
+          "text": "left (on the left)"
+        }
+      },
+      {
+        "id": "dce45ab8-4aa8-4de1-b8b0-d26cfa3950c5",
+        "left": {
+          "kind": "text",
+          "text": "tout droit"
+        },
+        "right": {
+          "kind": "text",
+          "text": "straight on"
+        }
+      },
+      {
+        "id": "e8bba741-a200-488e-90ec-41405c9cc73e",
+        "left": {
+          "kind": "text",
+          "text": "puis"
+        },
+        "right": {
+          "kind": "text",
+          "text": "then"
+        }
+      },
+      {
+        "id": "fc5cef59-2c29-48f4-a9ac-f6877aadcb9e",
+        "left": {
+          "kind": "text",
+          "text": "Je vais"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I go (I am going)"
+        }
+      },
+      {
+        "id": "243ebaaf-c872-44c8-90fb-03e14480d176",
+        "left": {
+          "kind": "text",
+          "text": "Tu vas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "You go (You are going)"
+        }
+      },
+      {
+        "id": "a792d405-50af-4eca-9381-99b8d1a14dca",
+        "left": {
+          "kind": "text",
+          "text": "Il va"
+        },
+        "right": {
+          "kind": "text",
+          "text": "He goes (He is going)"
+        }
+      },
+      {
+        "id": "e6e17c90-0b07-4e01-8bf9-d27e167ae95f",
+        "left": {
+          "kind": "text",
+          "text": "Elle va"
+        },
+        "right": {
+          "kind": "text",
+          "text": "She goes (She is going)"
+        }
+      },
+      {
+        "id": "6b016a57-ca1d-41e6-913e-039dbc286352",
+        "left": {
+          "kind": "text",
+          "text": "On va"
+        },
+        "right": {
+          "kind": "text",
+          "text": "We go (We are going)"
+        }
+      },
+      {
+        "id": "6ae09773-b157-42db-8065-cdd79766ae99",
+        "left": {
+          "kind": "text",
+          "text": "Vous allez"
+        },
+        "right": {
+          "kind": "text",
+          "text": "You go (You are going)"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

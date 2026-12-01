@@ -1,0 +1,545 @@
+{
+  "set": {
+    "id": "d16bcb1e-c98e-464b-a548-64c8beffa51f",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish GCSE Module 8: Un trabajo para todos",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "6bde9cb1-5c74-45d6-bf3a-c60e49b72c93",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué tipo de trabajo querías hacer en el pasado?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What type of job did you want to do in the past?"
+        }
+      },
+      {
+        "id": "efdd42d7-5ea6-4ccc-b177-939acd83c091",
+        "left": {
+          "kind": "text",
+          "text": "Cuando era más joven, me gustaba la idea de ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "When I was younger, I liked the idea of ..."
+        }
+      },
+      {
+        "id": "841b58f3-1880-451f-a04f-c79493ef1285",
+        "left": {
+          "kind": "text",
+          "text": "También quería ... porque ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I also wanted to ... because ..."
+        }
+      },
+      {
+        "id": "3929d7c9-af57-4b31-8c1a-46642e716235",
+        "left": {
+          "kind": "text",
+          "text": "¿Todavía te interesa el mismo trabajo?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Are you still interested in the same job?"
+        }
+      },
+      {
+        "id": "d8ef0a04-463c-4a1f-9ce2-12da62b252e0",
+        "left": {
+          "kind": "text",
+          "text": "Sí, todavía quiero ... porque ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Yes, I still want ... because ..."
+        }
+      },
+      {
+        "id": "b79d8088-ddb2-4066-b923-d86406f2b71e",
+        "left": {
+          "kind": "text",
+          "text": "No, he decidido que ya no quiero ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "No, I have decided that I no longer want ..."
+        }
+      },
+      {
+        "id": "437ab8a4-d8b2-4dff-9df5-a98aaec0fa21",
+        "left": {
+          "kind": "text",
+          "text": "Ahora me apetece ..., ya que ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Now I'm keen ..., since ..."
+        }
+      },
+      {
+        "id": "b34b836a-4f50-4ac9-b41c-a9b9e7f32074",
+        "left": {
+          "kind": "text",
+          "text": "Antes ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Before ..."
+        }
+      },
+      {
+        "id": "546cf7ed-af8e-4a44-9820-207202ee6fae",
+        "left": {
+          "kind": "text",
+          "text": "De niño/a ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "As a child ..."
+        }
+      },
+      {
+        "id": "275b14d0-202e-4c70-bc44-6a2294e6ea0d",
+        "left": {
+          "kind": "text",
+          "text": "Cuando era más joven ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "When I was younger ..."
+        }
+      },
+      {
+        "id": "31865927-e4ba-42aa-95d9-77bc5073af2c",
+        "left": {
+          "kind": "text",
+          "text": "era mi sueño ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "it was my dream ..."
+        }
+      },
+      {
+        "id": "1a3c96f6-6b05-4d15-be54-d0ee637d89e9",
+        "left": {
+          "kind": "text",
+          "text": "quería ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I wanted ..."
+        }
+      },
+      {
+        "id": "0ba87bc1-cb10-4c9c-9e9b-f05c2d3e634e",
+        "left": {
+          "kind": "text",
+          "text": "me gustaba la idea de ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I liked the idea of ..."
+        }
+      },
+      {
+        "id": "649104c5-8db9-42ad-95c0-94297731efd8",
+        "left": {
+          "kind": "text",
+          "text": "me apetecía ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I was keen ..."
+        }
+      },
+      {
+        "id": "572ccd36-6cae-45ed-a210-2c55aea5e51c",
+        "left": {
+          "kind": "text",
+          "text": "Ahora ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Now ..."
+        }
+      },
+      {
+        "id": "70d729bc-0aa6-4763-8e1e-0f449257ebbe",
+        "left": {
+          "kind": "text",
+          "text": "He decidido que ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I have decided that ..."
+        }
+      },
+      {
+        "id": "ccb397ff-165b-4311-8ef7-0ec28eef6882",
+        "left": {
+          "kind": "text",
+          "text": "(todavía / ya no) quiero ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I (still / no longer) want ..."
+        }
+      },
+      {
+        "id": "f5303773-f6d4-4768-a534-61b92bf95cc1",
+        "left": {
+          "kind": "text",
+          "text": "me gusta la idea de ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I like the idea of ..."
+        }
+      },
+      {
+        "id": "c4db1ff6-19cd-4a45-829d-0f0b75d2ac46",
+        "left": {
+          "kind": "text",
+          "text": "me apetece ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am keen ..."
+        }
+      },
+      {
+        "id": "8432c768-7a1d-4a6d-9a3c-a9d7afb44fb5",
+        "left": {
+          "kind": "text",
+          "text": "es mi sueño ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "it is my dream ..."
+        }
+      },
+      {
+        "id": "88296957-02a0-4456-afe0-ca8515d69ce2",
+        "left": {
+          "kind": "text",
+          "text": "ser ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be (a/an)..."
+        }
+      },
+      {
+        "id": "d713254f-32da-4e95-a228-cd23b2a41891",
+        "left": {
+          "kind": "text",
+          "text": "actor/actriz"
+        },
+        "right": {
+          "kind": "text",
+          "text": "actor/actress"
+        }
+      },
+      {
+        "id": "d6b9f61c-e2a6-44c8-9211-1e6aa6f938a7",
+        "left": {
+          "kind": "text",
+          "text": "artista / periodista"
+        },
+        "right": {
+          "kind": "text",
+          "text": "artist / journalist"
+        }
+      },
+      {
+        "id": "75205b99-a4b9-4a3f-bea9-71ae6e4de2cd",
+        "left": {
+          "kind": "text",
+          "text": "policía / profesor(a)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "police officer / teacher"
+        }
+      },
+      {
+        "id": "5ca0ca55-72d2-492c-a4a4-167cf23973fe",
+        "left": {
+          "kind": "text",
+          "text": "modelo / científico/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "model / scientist"
+        }
+      },
+      {
+        "id": "05ef8734-4325-4dda-b133-0353b36f9396",
+        "left": {
+          "kind": "text",
+          "text": "director(a) de cine/teatro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "film/theatre director"
+        }
+      },
+      {
+        "id": "6ad30d4e-221d-4485-ae8a-b0524e3f2171",
+        "left": {
+          "kind": "text",
+          "text": "camarero/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "waiter/waitress"
+        }
+      },
+      {
+        "id": "dc6a9289-ad4e-4ec8-ae44-de5813bd0030",
+        "left": {
+          "kind": "text",
+          "text": "enfermero/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "nurse"
+        }
+      },
+      {
+        "id": "07763d6d-9031-425d-a08a-cf627b255950",
+        "left": {
+          "kind": "text",
+          "text": "ingeniero/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "engineer"
+        }
+      },
+      {
+        "id": "5fb3be02-86c2-4179-ad03-b2071df79ad9",
+        "left": {
+          "kind": "text",
+          "text": "guía turístico"
+        },
+        "right": {
+          "kind": "text",
+          "text": "tour guide"
+        }
+      },
+      {
+        "id": "c148ef7d-311d-483f-9f55-54f8b2888c89",
+        "left": {
+          "kind": "text",
+          "text": "peluquero/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "hairdresser"
+        }
+      },
+      {
+        "id": "674d9505-c3ad-4a1f-a92a-84ce610fae76",
+        "left": {
+          "kind": "text",
+          "text": "trabajar ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "to work ..."
+        }
+      },
+      {
+        "id": "d35c8a10-2db4-4c4b-854b-33949314702c",
+        "left": {
+          "kind": "text",
+          "text": "al aire libre / desde casa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "outdoors / from home"
+        }
+      },
+      {
+        "id": "980ef461-869d-4867-ab2f-598c0a349aed",
+        "left": {
+          "kind": "text",
+          "text": "solo/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "alone"
+        }
+      },
+      {
+        "id": "3331b01c-a0af-46a1-949f-728bf5c71c46",
+        "left": {
+          "kind": "text",
+          "text": "en el extranjero"
+        },
+        "right": {
+          "kind": "text",
+          "text": "abroad"
+        }
+      },
+      {
+        "id": "d3b07b5b-1e0f-413b-83ac-728bffcf6d87",
+        "left": {
+          "kind": "text",
+          "text": "en la enseñanza"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in teaching"
+        }
+      },
+      {
+        "id": "8ff1207c-7f66-4801-ae27-dbeb0b79bb39",
+        "left": {
+          "kind": "text",
+          "text": "en un hogar de ancianos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "at a care home"
+        }
+      },
+      {
+        "id": "50f18cf5-4ef0-45de-b7d3-8132afbe1579",
+        "left": {
+          "kind": "text",
+          "text": "en una empresa/oficina"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in a business/office"
+        }
+      },
+      {
+        "id": "3213e2df-354a-4e28-b9c6-92e96ad206ca",
+        "left": {
+          "kind": "text",
+          "text": "con los animales/niños"
+        },
+        "right": {
+          "kind": "text",
+          "text": "with animals/children"
+        }
+      },
+      {
+        "id": "882fb7fb-7964-4abf-b996-2b02b9a48c10",
+        "left": {
+          "kind": "text",
+          "text": "con los ordenadores"
+        },
+        "right": {
+          "kind": "text",
+          "text": "with computers"
+        }
+      },
+      {
+        "id": "1996772a-09d7-4f3f-9c19-149d9e58721a",
+        "left": {
+          "kind": "text",
+          "text": "con gente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "with people"
+        }
+      },
+      {
+        "id": "2c0c42a0-095a-46e5-a11e-2a3eb736f329",
+        "left": {
+          "kind": "text",
+          "text": "hacer un trabajo ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "to do a(n) ... job"
+        }
+      },
+      {
+        "id": "01560c68-c4e7-465c-81b1-87f865b1f567",
+        "left": {
+          "kind": "text",
+          "text": "seguro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "safe/secure"
+        }
+      },
+      {
+        "id": "893c75b2-e478-42d9-b2fa-50b2492e7bec",
+        "left": {
+          "kind": "text",
+          "text": "artístico"
+        },
+        "right": {
+          "kind": "text",
+          "text": "artistic"
+        }
+      },
+      {
+        "id": "4d658426-4a94-4cdf-a136-50f3317ef482",
+        "left": {
+          "kind": "text",
+          "text": "con responsabilidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "with responsibility"
+        }
+      },
+      {
+        "id": "6c7fe21c-c60e-4999-986f-037c86925da0",
+        "left": {
+          "kind": "text",
+          "text": "con un buen salario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "with a good salary"
+        }
+      },
+      {
+        "id": "d856e41e-9a50-452e-8ec7-81f4828ec994",
+        "left": {
+          "kind": "text",
+          "text": "con variedad/flexibilidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "with variety/flexibility"
+        }
+      },
+      {
+        "id": "0deb81ee-0e63-4b3e-9629-cce0670492f6",
+        "left": {
+          "kind": "text",
+          "text": "solicitar (un trabajo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to apply for, request"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

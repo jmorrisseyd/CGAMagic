@@ -6,6 +6,8 @@
  * far larger quota, so sets keep only a mediaId and the bytes live here.
  */
 
+import { libraryMediaUrl } from "../library";
+
 const DB_NAME = "cgamagic";
 const DB_VERSION = 1;
 const STORE = "media";
@@ -69,6 +71,9 @@ export function listMediaIds(): Promise<string[]> {
 const urlCache = new Map<string, string>();
 
 export async function getMediaUrl(id: string): Promise<string | undefined> {
+  // Library sets carry their pictures and sounds inline, not in IndexedDB.
+  const fromLibrary = libraryMediaUrl(id);
+  if (fromLibrary) return fromLibrary;
   const cached = urlCache.get(id);
   if (cached) return cached;
   const blob = await getMedia(id);

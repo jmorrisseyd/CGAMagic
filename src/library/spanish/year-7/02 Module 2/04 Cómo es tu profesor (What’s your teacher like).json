@@ -1,0 +1,149 @@
+{
+  "set": {
+    "id": "04a898ee-12f1-4315-bbfb-ac4c76fc3b87",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 7 Module 2: ¿Cómo es tu profesor? (What’s your teacher like?)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "a83a1d05-892a-49d4-ac30-e12ac40a5222",
+        "left": {
+          "kind": "text",
+          "text": "El profesor de ... es ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "The ... teacher (male) is ..."
+        }
+      },
+      {
+        "id": "c395bdd5-f9e8-4ee8-8edc-bca8a20c53f0",
+        "left": {
+          "kind": "text",
+          "text": "aburrido"
+        },
+        "right": {
+          "kind": "text",
+          "text": "boring"
+        }
+      },
+      {
+        "id": "c694a0b9-1a75-41f7-a95c-0a2c25ef73a2",
+        "left": {
+          "kind": "text",
+          "text": "antipático"
+        },
+        "right": {
+          "kind": "text",
+          "text": "unpleasant"
+        }
+      },
+      {
+        "id": "b7c520b5-cd09-448c-bb3f-5aa4e27f735d",
+        "left": {
+          "kind": "text",
+          "text": "divertido"
+        },
+        "right": {
+          "kind": "text",
+          "text": "amusing"
+        }
+      },
+      {
+        "id": "34a7a102-d6d9-4853-b43c-86acb76554e7",
+        "left": {
+          "kind": "text",
+          "text": "severo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "strict"
+        }
+      },
+      {
+        "id": "12c52bd7-e875-4424-9862-94b03ef5de05",
+        "left": {
+          "kind": "text",
+          "text": "simpático"
+        },
+        "right": {
+          "kind": "text",
+          "text": "nice, kind"
+        }
+      },
+      {
+        "id": "35cb8584-b8ed-4b54-b406-55909ba88d88",
+        "left": {
+          "kind": "text",
+          "text": "La profesora de ... es ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "The ... teacher (female) is ..."
+        }
+      },
+      {
+        "id": "b84a2029-80f3-47b8-a1b2-2628b5a213ae",
+        "left": {
+          "kind": "text",
+          "text": "aburrida"
+        },
+        "right": {
+          "kind": "text",
+          "text": "boring"
+        }
+      },
+      {
+        "id": "3afce2c5-2ea9-48e8-9d17-80edd0734466",
+        "left": {
+          "kind": "text",
+          "text": "antipática"
+        },
+        "right": {
+          "kind": "text",
+          "text": "unpleasant"
+        }
+      },
+      {
+        "id": "47cbd9df-5980-4c22-b73f-4bee5d07a012",
+        "left": {
+          "kind": "text",
+          "text": "divertida"
+        },
+        "right": {
+          "kind": "text",
+          "text": "amusing"
+        }
+      },
+      {
+        "id": "0efaef82-ba72-408d-86c8-b4dc5a0c56f4",
+        "left": {
+          "kind": "text",
+          "text": "severa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "strict"
+        }
+      },
+      {
+        "id": "6bd22da4-6f1d-40fb-a636-fb719b2de6a0",
+        "left": {
+          "kind": "text",
+          "text": "simpática"
+        },
+        "right": {
+          "kind": "text",
+          "text": "nice, kind"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

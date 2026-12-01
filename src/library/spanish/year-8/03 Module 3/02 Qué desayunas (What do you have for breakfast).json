@@ -1,0 +1,248 @@
+{
+  "set": {
+    "id": "56666e92-40f0-47ef-819c-3e06cf817872",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 8 Module 3: ¿Qué desayunas? (What do you have for breakfast?)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "3f1417d2-d7ae-4f9b-ad39-fcac1e0f0dff",
+        "left": {
+          "kind": "text",
+          "text": "Desayuno..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "For breakfast I have..."
+        }
+      },
+      {
+        "id": "8ab2f3a9-0783-439a-b2fb-d38f11c27d9d",
+        "left": {
+          "kind": "text",
+          "text": "cereales"
+        },
+        "right": {
+          "kind": "text",
+          "text": "cereal"
+        }
+      },
+      {
+        "id": "ac5b697f-e277-4f2f-91e3-4607f200a36e",
+        "left": {
+          "kind": "text",
+          "text": "churros"
+        },
+        "right": {
+          "kind": "text",
+          "text": "churros (sweet fritters)"
+        }
+      },
+      {
+        "id": "dbc46df2-c8f6-4d7b-8edf-3134156d9efa",
+        "left": {
+          "kind": "text",
+          "text": "tostadas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "toast"
+        }
+      },
+      {
+        "id": "bfa36a5f-d4c3-4baf-9e2b-a8c2c661fdd5",
+        "left": {
+          "kind": "text",
+          "text": "yogur"
+        },
+        "right": {
+          "kind": "text",
+          "text": "yoghurt"
+        }
+      },
+      {
+        "id": "1a9edd72-1517-4bf6-9e32-2e1bf608a03e",
+        "left": {
+          "kind": "text",
+          "text": "café"
+        },
+        "right": {
+          "kind": "text",
+          "text": "coffee"
+        }
+      },
+      {
+        "id": "6c0e4d92-5f63-44d5-b3f2-b5ab0107d241",
+        "left": {
+          "kind": "text",
+          "text": "Cola Cao™"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Cola Cao (chocolate drink)"
+        }
+      },
+      {
+        "id": "b2f6cb26-e3bf-439e-9d34-6281b3bad1a8",
+        "left": {
+          "kind": "text",
+          "text": "té"
+        },
+        "right": {
+          "kind": "text",
+          "text": "tea"
+        }
+      },
+      {
+        "id": "b26a4e8d-6558-43f2-956c-de95b75e5d8a",
+        "left": {
+          "kind": "text",
+          "text": "zumo de naranja"
+        },
+        "right": {
+          "kind": "text",
+          "text": "orange juice"
+        }
+      },
+      {
+        "id": "2d44744d-4c26-4d6b-aacf-a4edfdef1f1f",
+        "left": {
+          "kind": "text",
+          "text": "No desayuno nada."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I don't have anything for breakfast."
+        }
+      },
+      {
+        "id": "a0797de6-9d59-4a3f-abec-7f785153622c",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué comes?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What do you have for lunch?"
+        }
+      },
+      {
+        "id": "0a5fb9b7-5e76-4aa3-b5a2-62365ba6a287",
+        "left": {
+          "kind": "text",
+          "text": "Como..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I eat.../For lunch I have..."
+        }
+      },
+      {
+        "id": "ddefc471-059b-4345-9483-d46af20341c7",
+        "left": {
+          "kind": "text",
+          "text": "un bocadillo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a sandwich"
+        }
+      },
+      {
+        "id": "e0c0b1ca-9b55-4df3-9670-8ffccee12944",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué cenas?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What do you have for dinner?"
+        }
+      },
+      {
+        "id": "8da80fb8-c429-4af0-ba2e-7411720d407c",
+        "left": {
+          "kind": "text",
+          "text": "Ceno..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "For dinner I have..."
+        }
+      },
+      {
+        "id": "37c6a51d-dc62-4cf2-992b-06d2d1e4323d",
+        "left": {
+          "kind": "text",
+          "text": "patatas fritas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "chips"
+        }
+      },
+      {
+        "id": "edecd9e2-784e-4edd-b9fc-12120fdd7f60",
+        "left": {
+          "kind": "text",
+          "text": "pollo con ensalada"
+        },
+        "right": {
+          "kind": "text",
+          "text": "chicken with salad"
+        }
+      },
+      {
+        "id": "757f8478-b315-4d68-9d6e-b7f44709e9a7",
+        "left": {
+          "kind": "text",
+          "text": "¿A qué hora desayunas/comes/"
+        },
+        "right": {
+          "kind": "text",
+          "text": "At what time do you have breakfast/lunch/ cenas? dinner?"
+        }
+      },
+      {
+        "id": "37380415-ec0f-484c-9a39-7578e714b1b7",
+        "left": {
+          "kind": "text",
+          "text": "Desayuno a las siete."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I have breakfast at 7:00."
+        }
+      },
+      {
+        "id": "a3d86055-5334-41a0-81dc-ba968d7a502c",
+        "left": {
+          "kind": "text",
+          "text": "Como a las dos."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I have lunch at 2:00."
+        }
+      },
+      {
+        "id": "a242d14d-e5aa-40c5-8e49-8060aaaac6f6",
+        "left": {
+          "kind": "text",
+          "text": "Ceno a las nueve."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I have dinner at 9:00."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

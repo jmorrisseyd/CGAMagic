@@ -1,0 +1,204 @@
+{
+  "set": {
+    "id": "39c6c341-d740-4711-85dd-8bb87c69d27c",
+    "kind": "match",
+    "template": "text-match",
+    "title": "French Year 7 Module 1: En classe (In the classroom)",
+    "leftLabel": "French",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "ad1ff9be-7e6b-4c45-9995-d8d06e656c89",
+        "left": {
+          "kind": "text",
+          "text": "Il y a ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "There is/are ..."
+        }
+      },
+      {
+        "id": "d45704a1-d273-46c3-885d-b0aa9e68c1cf",
+        "left": {
+          "kind": "text",
+          "text": "la chaise"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the chair"
+        }
+      },
+      {
+        "id": "44dc60f4-d0f0-4b4f-b3e4-2c53ba7705c7",
+        "left": {
+          "kind": "text",
+          "text": "les crayons"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the pencils"
+        }
+      },
+      {
+        "id": "da598d41-ca8d-4006-992b-92ba96cd1cf2",
+        "left": {
+          "kind": "text",
+          "text": "la fenêtre"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the window"
+        }
+      },
+      {
+        "id": "9854680b-b266-4cbe-b41a-2d0ec7ef4637",
+        "left": {
+          "kind": "text",
+          "text": "les livres"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the books"
+        }
+      },
+      {
+        "id": "012d7dcd-d5d6-40ea-9857-92e6a58e9750",
+        "left": {
+          "kind": "text",
+          "text": "le magnétophone"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the tape-recorder"
+        }
+      },
+      {
+        "id": "947ca669-606c-46ab-99d3-ebb6567051f3",
+        "left": {
+          "kind": "text",
+          "text": "la porte"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the door"
+        }
+      },
+      {
+        "id": "97b6228d-0cc7-4cf2-9b7c-b0dc58390beb",
+        "left": {
+          "kind": "text",
+          "text": "le professeur"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the teacher"
+        }
+      },
+      {
+        "id": "3ca81113-f21e-4bed-9aed-608cd98cd97e",
+        "left": {
+          "kind": "text",
+          "text": "les règles"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the rulers"
+        }
+      },
+      {
+        "id": "1780babe-eb3d-46bd-a2f8-1a6c2a9f1027",
+        "left": {
+          "kind": "text",
+          "text": "le rétroprojecteur"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the overhead projector"
+        }
+      },
+      {
+        "id": "754295b7-9348-4925-83d9-a0fd4d5a98b6",
+        "left": {
+          "kind": "text",
+          "text": "la table"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the table"
+        }
+      },
+      {
+        "id": "fd81e51f-db56-409f-a04d-8d5af942479e",
+        "left": {
+          "kind": "text",
+          "text": "le tableau blanc"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the whiteboard"
+        }
+      },
+      {
+        "id": "b537e94b-77fd-44f9-8e06-37339c9589c4",
+        "left": {
+          "kind": "text",
+          "text": "des cahiers"
+        },
+        "right": {
+          "kind": "text",
+          "text": "some exercise books"
+        }
+      },
+      {
+        "id": "1b1627bf-4dd1-4e79-b916-4931fbe1f2f7",
+        "left": {
+          "kind": "text",
+          "text": "des crayons"
+        },
+        "right": {
+          "kind": "text",
+          "text": "some pencils"
+        }
+      },
+      {
+        "id": "62ec0c2a-8293-43c0-8c3c-be16268f617c",
+        "left": {
+          "kind": "text",
+          "text": "huit crayons"
+        },
+        "right": {
+          "kind": "text",
+          "text": "eight pencils"
+        }
+      },
+      {
+        "id": "5fc4b986-e6b2-4353-81f5-cf970eeca62f",
+        "left": {
+          "kind": "text",
+          "text": "quatre fenêtres"
+        },
+        "right": {
+          "kind": "text",
+          "text": "four windows"
+        }
+      },
+      {
+        "id": "f613ecb8-9847-4ef6-84b4-51d9ee44886c",
+        "left": {
+          "kind": "text",
+          "text": "C'est le crayon de Luc."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's Luc's pencil."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

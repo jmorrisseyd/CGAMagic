@@ -1,0 +1,138 @@
+{
+  "set": {
+    "id": "7552043f-209c-4d8a-82a9-9cf3a7ea787d",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 7 Module 4: Las preposiciones (Prepositions)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "79854c5a-cf3c-4b9a-802b-319dd8a0b515",
+        "left": {
+          "kind": "text",
+          "text": "encima de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "on"
+        }
+      },
+      {
+        "id": "e50f19b0-7a43-4f5d-b984-92eaf1a78308",
+        "left": {
+          "kind": "text",
+          "text": "a la derecha de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to the right of"
+        }
+      },
+      {
+        "id": "e7db8afa-81d3-4334-9563-f5ab545d9e71",
+        "left": {
+          "kind": "text",
+          "text": "a la izquierda de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to the left of"
+        }
+      },
+      {
+        "id": "b549c62a-20b7-4193-b8f6-823d061e3202",
+        "left": {
+          "kind": "text",
+          "text": "debajo de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "under"
+        }
+      },
+      {
+        "id": "82ba7cf1-a487-4238-96e7-80a1bdf48796",
+        "left": {
+          "kind": "text",
+          "text": "delante de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in front of"
+        }
+      },
+      {
+        "id": "cd82a252-5eb8-4332-88e9-6756838f425d",
+        "left": {
+          "kind": "text",
+          "text": "al lado de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "beside"
+        }
+      },
+      {
+        "id": "59d03ed4-b908-43cf-87fe-294b66544298",
+        "left": {
+          "kind": "text",
+          "text": "detrás de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "behind"
+        }
+      },
+      {
+        "id": "62f9cadd-013d-40da-9dff-feda561d68e8",
+        "left": {
+          "kind": "text",
+          "text": "entre"
+        },
+        "right": {
+          "kind": "text",
+          "text": "between"
+        }
+      },
+      {
+        "id": "e074f7b2-f483-4590-883e-9480e4e3ae7f",
+        "left": {
+          "kind": "text",
+          "text": "a la derecha del armario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to the right of the wardrobe"
+        }
+      },
+      {
+        "id": "cc86789b-478f-43fb-b3fe-86d1da7b9fa6",
+        "left": {
+          "kind": "text",
+          "text": "al lado de la cama"
+        },
+        "right": {
+          "kind": "text",
+          "text": "beside the bed"
+        }
+      },
+      {
+        "id": "598e2dde-51e6-4ea0-8521-634b64aee75d",
+        "left": {
+          "kind": "text",
+          "text": "en las paredes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "on the walls"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

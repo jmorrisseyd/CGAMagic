@@ -1,0 +1,424 @@
+{
+  "set": {
+    "id": "268167bb-1432-4c72-8d06-d890b482b3d5",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish GCSE Module 6: Medellín ahora y antes",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "1b715a7a-c34c-4068-9356-0a5693c1b419",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo es?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is it like?"
+        }
+      },
+      {
+        "id": "86d148ef-fc35-4782-a082-60a8cf64bfa2",
+        "left": {
+          "kind": "text",
+          "text": "este lugar / esta calle"
+        },
+        "right": {
+          "kind": "text",
+          "text": "this place/street"
+        }
+      },
+      {
+        "id": "c1959c5e-ddaf-4af4-ab60-c1c87cad49ff",
+        "left": {
+          "kind": "text",
+          "text": "estos árboles / estas tiendas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "these trees/shops"
+        }
+      },
+      {
+        "id": "9401f094-b81a-4156-96e7-9d57d096dbbb",
+        "left": {
+          "kind": "text",
+          "text": "ese espacio (público)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "that (public) space"
+        }
+      },
+      {
+        "id": "2e33df91-d928-4f34-85f9-76ec458f6ea9",
+        "left": {
+          "kind": "text",
+          "text": "esa carretera"
+        },
+        "right": {
+          "kind": "text",
+          "text": "that road"
+        }
+      },
+      {
+        "id": "e1a51ea5-802e-464d-bfe2-e03b25de9007",
+        "left": {
+          "kind": "text",
+          "text": "esos parques / esas zonas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "those parks/areas"
+        }
+      },
+      {
+        "id": "cea26d78-d486-4f35-8cbf-c73dabe07109",
+        "left": {
+          "kind": "text",
+          "text": "aquel barrio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "that neighbourhood (over there)"
+        }
+      },
+      {
+        "id": "c84b4005-6900-4319-b70a-e885ccbf6417",
+        "left": {
+          "kind": "text",
+          "text": "aquella bibioteca"
+        },
+        "right": {
+          "kind": "text",
+          "text": "that library (over there)"
+        }
+      },
+      {
+        "id": "5780c9f7-3297-4901-a796-62d8333f407d",
+        "left": {
+          "kind": "text",
+          "text": "aquellos castillos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "those castles (over there)"
+        }
+      },
+      {
+        "id": "c7c16c5f-7ca5-419b-9cc3-1ebeaf00e495",
+        "left": {
+          "kind": "text",
+          "text": "aquellas vistas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "those views (over there)"
+        }
+      },
+      {
+        "id": "43f1b262-c58e-411c-8875-bce6de4590dc",
+        "left": {
+          "kind": "text",
+          "text": "En aquellos tiempos ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "In those days ..."
+        }
+      },
+      {
+        "id": "ac83568e-aac4-40a7-b6cb-0ac7453b4290",
+        "left": {
+          "kind": "text",
+          "text": "Ahora, ¿cómo es?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is it like now?"
+        }
+      },
+      {
+        "id": "ce9b1486-7533-4591-bad8-9b4fefe5429b",
+        "left": {
+          "kind": "text",
+          "text": "Ahora ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Now ..."
+        }
+      },
+      {
+        "id": "072ac7cc-7245-426b-923e-2ca0560485ff",
+        "left": {
+          "kind": "text",
+          "text": "está limpio/a / sucio/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "it is clean / dirty"
+        }
+      },
+      {
+        "id": "709fdbfc-8af5-41ba-b47e-46d0fecca260",
+        "left": {
+          "kind": "text",
+          "text": "hay / tiene ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "there is/are / it has ..."
+        }
+      },
+      {
+        "id": "4548040e-b3e6-408d-9fdd-4782b54c18b5",
+        "left": {
+          "kind": "text",
+          "text": "más árboles / menos violencia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "more trees / less violence"
+        }
+      },
+      {
+        "id": "15a19686-4d79-4ec1-8b11-6fec3e9cd794",
+        "left": {
+          "kind": "text",
+          "text": "tanto/a cultura/arte"
+        },
+        "right": {
+          "kind": "text",
+          "text": "so much culture/art"
+        }
+      },
+      {
+        "id": "74cf86ce-1afd-44b5-8e10-f8b8b0b290ad",
+        "left": {
+          "kind": "text",
+          "text": "tantos problemas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "so many problems"
+        }
+      },
+      {
+        "id": "50089513-7f39-4efe-9fb1-2e0562e134d7",
+        "left": {
+          "kind": "text",
+          "text": "es ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "it is ..."
+        }
+      },
+      {
+        "id": "5f667720-45e0-4b0e-9757-ce4744723359",
+        "left": {
+          "kind": "text",
+          "text": "más sostenible / seguro/a."
+        },
+        "right": {
+          "kind": "text",
+          "text": "more sustainable / safer"
+        }
+      },
+      {
+        "id": "c2d9c21e-977a-42a7-8e6b-61e7c8ef8f01",
+        "left": {
+          "kind": "text",
+          "text": "completamente diferente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "completely different"
+        }
+      },
+      {
+        "id": "27405ad6-0fd5-4b75-b578-d270a14edf37",
+        "left": {
+          "kind": "text",
+          "text": "tan cara/o"
+        },
+        "right": {
+          "kind": "text",
+          "text": "so expensive"
+        }
+      },
+      {
+        "id": "f9189bc1-459b-4a54-b829-76d3e4bf3ce7",
+        "left": {
+          "kind": "text",
+          "text": "Antes, ¿cómo era?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What was it like before?"
+        }
+      },
+      {
+        "id": "86f1ecee-ca85-463f-bda4-43810b116cb9",
+        "left": {
+          "kind": "text",
+          "text": "Antes había ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Before there was/were ..."
+        }
+      },
+      {
+        "id": "6612657b-4a54-4629-bf43-fa7cf7a0678f",
+        "left": {
+          "kind": "text",
+          "text": "muchos delitos."
+        },
+        "right": {
+          "kind": "text",
+          "text": "lots of criminal offences"
+        }
+      },
+      {
+        "id": "06c4848b-d65a-4207-896b-601d54660553",
+        "left": {
+          "kind": "text",
+          "text": "menos edificios modernos."
+        },
+        "right": {
+          "kind": "text",
+          "text": "fewer modern buildings"
+        }
+      },
+      {
+        "id": "59cd67c6-e764-4c5f-aa95-86c8e8b59e71",
+        "left": {
+          "kind": "text",
+          "text": "mucha/tanta basura."
+        },
+        "right": {
+          "kind": "text",
+          "text": "lots of/so much rubbish"
+        }
+      },
+      {
+        "id": "3ffd3d6a-1519-4828-900b-ce68025d31d4",
+        "left": {
+          "kind": "text",
+          "text": "Antes era ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "it was ..."
+        }
+      },
+      {
+        "id": "38dda401-d0ce-4317-a076-8b68a7e08868",
+        "left": {
+          "kind": "text",
+          "text": "más pequeño/a / tranquilo/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "smaller / quieter"
+        }
+      },
+      {
+        "id": "23441d43-f5be-4e7d-b893-c9c3d794b21e",
+        "left": {
+          "kind": "text",
+          "text": "menos moderno/a."
+        },
+        "right": {
+          "kind": "text",
+          "text": "less modern"
+        }
+      },
+      {
+        "id": "ba2bc8ab-8c82-4aee-a744-072bcea534f1",
+        "left": {
+          "kind": "text",
+          "text": "más industrial / peligroso/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "more industrial/dangerous"
+        }
+      },
+      {
+        "id": "4af97a12-256a-4e12-a972-56cd2936a3b1",
+        "left": {
+          "kind": "text",
+          "text": "Ha cambiado mucho porque..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It has changed a lot because ..."
+        }
+      },
+      {
+        "id": "ac7d16b9-991c-4e1a-b191-187e224899e1",
+        "left": {
+          "kind": "text",
+          "text": "han abierto/creado ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "they have opened/created ..."
+        }
+      },
+      {
+        "id": "511fc3fe-c78a-48b3-b367-13c5ba10f5a8",
+        "left": {
+          "kind": "text",
+          "text": "han limpiado/mejorado ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "they have cleaned/improved ..."
+        }
+      },
+      {
+        "id": "449d9ec7-8cef-407a-a74f-a490e209527e",
+        "left": {
+          "kind": "text",
+          "text": "han construido ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "they have built ..."
+        }
+      },
+      {
+        "id": "69ddeff3-96c1-48ef-ac09-2b37a0c1d606",
+        "left": {
+          "kind": "text",
+          "text": "han plantado ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "they have planted ..."
+        }
+      },
+      {
+        "id": "6db7e4ec-e9bf-410f-aa5b-d5fb7f5cde74",
+        "left": {
+          "kind": "text",
+          "text": "han renovado ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "they have renovated ..."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

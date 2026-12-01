@@ -1,0 +1,204 @@
+{
+  "set": {
+    "id": "d5451ad8-81d1-4d37-bfbb-ce2f93f5f13e",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 8 Module 4: ¿Qué vas a llevar? (What are you going to wear?)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "77c7cba3-10ba-418b-9d8f-fe1b942dfbf6",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué llevas normalmente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What do you normally wear at weekends? los fines de semana?"
+        }
+      },
+      {
+        "id": "e24c876b-0bee-48fa-bff8-ea4cbab9dba3",
+        "left": {
+          "kind": "text",
+          "text": "Normalmente los fines de semana"
+        },
+        "right": {
+          "kind": "text",
+          "text": "At weekends I normally wear... llevo..."
+        }
+      },
+      {
+        "id": "22061d2f-3f2b-454b-9e04-dc66b8aa7638",
+        "left": {
+          "kind": "text",
+          "text": "una camisa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a shirt"
+        }
+      },
+      {
+        "id": "b79c7e69-9db6-4ac4-8210-62339ef7af0c",
+        "left": {
+          "kind": "text",
+          "text": "una camiseta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a T-shirt"
+        }
+      },
+      {
+        "id": "22a97386-75cd-4665-a040-23df57639317",
+        "left": {
+          "kind": "text",
+          "text": "un jersey"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a jumper"
+        }
+      },
+      {
+        "id": "ddf7ed21-f769-4369-b199-011ef21f4c79",
+        "left": {
+          "kind": "text",
+          "text": "una sudadera"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a sweatshirt"
+        }
+      },
+      {
+        "id": "3950d13c-0a37-4d7f-9151-8f0b0a6f6b58",
+        "left": {
+          "kind": "text",
+          "text": "una falda"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a skirt"
+        }
+      },
+      {
+        "id": "b3e5a522-b650-4b37-b170-0eb3ce74d90a",
+        "left": {
+          "kind": "text",
+          "text": "un vestido"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a dress"
+        }
+      },
+      {
+        "id": "0f69296d-3a52-490b-bc30-066bdfd2b3ed",
+        "left": {
+          "kind": "text",
+          "text": "una gorra"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a cap"
+        }
+      },
+      {
+        "id": "0cdc10c8-9e4f-4ef1-82e3-5539995f5c54",
+        "left": {
+          "kind": "text",
+          "text": "unos pantalones"
+        },
+        "right": {
+          "kind": "text",
+          "text": "some trousers"
+        }
+      },
+      {
+        "id": "0eb3562f-3dc8-4f2c-89cf-b054967e6d3f",
+        "left": {
+          "kind": "text",
+          "text": "unos vaqueros"
+        },
+        "right": {
+          "kind": "text",
+          "text": "some jeans"
+        }
+      },
+      {
+        "id": "3f7db000-f3a8-4550-bd7d-00e23bf8cad1",
+        "left": {
+          "kind": "text",
+          "text": "unas botas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "some boots"
+        }
+      },
+      {
+        "id": "ad83f46c-6a36-41d1-8b52-8a3a78e68ca5",
+        "left": {
+          "kind": "text",
+          "text": "unos zapatos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "some shoes"
+        }
+      },
+      {
+        "id": "85698303-3c37-4def-bd6a-1ccb57d99428",
+        "left": {
+          "kind": "text",
+          "text": "unas zapatillas de deporte"
+        },
+        "right": {
+          "kind": "text",
+          "text": "some trainers"
+        }
+      },
+      {
+        "id": "28ce84da-5efa-4a97-aa15-e88584ea57aa",
+        "left": {
+          "kind": "text",
+          "text": "¿Vas a salir esta noche?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Are you going to go out tonight?"
+        }
+      },
+      {
+        "id": "c8d6400c-cc25-4fcf-8bc2-ec659329b658",
+        "left": {
+          "kind": "text",
+          "text": "Voy a ir al/a la..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I'm going to the..."
+        }
+      },
+      {
+        "id": "720d7fc2-2815-443b-a9a7-3f27f0514250",
+        "left": {
+          "kind": "text",
+          "text": "Voy a llevar..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I'm going to wear..."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

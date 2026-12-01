@@ -1,0 +1,226 @@
+{
+  "set": {
+    "id": "32404844-3abe-4f5c-8ec2-9e92fb3f68e7",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish GCSE Module 7: El planeta en peligro",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "3c28f33e-86c0-41eb-a29a-82181b01c78a",
+        "left": {
+          "kind": "text",
+          "text": "¿Cuál es el problema más grave para el planeta?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is the most serious problem for the planet?"
+        }
+      },
+      {
+        "id": "c9d643e0-6d85-4710-b382-71319c6f883b",
+        "left": {
+          "kind": "text",
+          "text": "Pues, para mí, el problema más grave es ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Well, for me, the most serious problem is ..."
+        }
+      },
+      {
+        "id": "379d8521-18fb-43f4-a8e7-a2b9180093b0",
+        "left": {
+          "kind": "text",
+          "text": "el hambre / la polución"
+        },
+        "right": {
+          "kind": "text",
+          "text": "hunger / pollution"
+        }
+      },
+      {
+        "id": "5d039585-e2d2-4e46-8e6c-081524711567",
+        "left": {
+          "kind": "text",
+          "text": "el cambio climático"
+        },
+        "right": {
+          "kind": "text",
+          "text": "climate change"
+        }
+      },
+      {
+        "id": "85013bd1-e375-4c14-b270-45634cd358c1",
+        "left": {
+          "kind": "text",
+          "text": "la falta de agua/comida"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the lack of water/food"
+        }
+      },
+      {
+        "id": "184075d5-9715-4fdd-83c5-63e5c5dcdee6",
+        "left": {
+          "kind": "text",
+          "text": "porque creo/pienso que ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Because I think (that) ..."
+        }
+      },
+      {
+        "id": "ffdee7c5-9896-44bb-828d-892f1316e523",
+        "left": {
+          "kind": "text",
+          "text": "porque me parece que ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Because it seems to me that ..."
+        }
+      },
+      {
+        "id": "dc0dbf64-ab5b-4a64-b37a-9ff078eaecd6",
+        "left": {
+          "kind": "text",
+          "text": "afecta a nuestro planeta / nuestra salud"
+        },
+        "right": {
+          "kind": "text",
+          "text": "it affects our planet / our health"
+        }
+      },
+      {
+        "id": "3fc7ecdb-cecb-4606-bb6d-46abedbc3463",
+        "left": {
+          "kind": "text",
+          "text": "hay personas que no tienen acceso a comida"
+        },
+        "right": {
+          "kind": "text",
+          "text": "there are people who don't have access to food"
+        }
+      },
+      {
+        "id": "4aaa24c1-9264-4862-bfcf-ad81ddfdc98b",
+        "left": {
+          "kind": "text",
+          "text": "no se puede vivir sin agua limpia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "you/one can't live without clean water"
+        }
+      },
+      {
+        "id": "1b88c195-42d5-4501-8353-8b4223573472",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué estabas haciendo cuando vino la tormenta?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What were you doing when the storm came?"
+        }
+      },
+      {
+        "id": "70479487-fa66-49b5-b789-65a2cdadf1fa",
+        "left": {
+          "kind": "text",
+          "text": "Estaba ayudando a mi madre en el jardín."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I was helping my mother in the garden."
+        }
+      },
+      {
+        "id": "fa949b3a-182a-4fdb-b73c-43aee3e52779",
+        "left": {
+          "kind": "text",
+          "text": "Estaba viendo una película."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I was watching a film."
+        }
+      },
+      {
+        "id": "613a5906-b09b-4f0c-9011-39f9e6121d53",
+        "left": {
+          "kind": "text",
+          "text": "Mi amiga y yo estábamos paseando a su perro."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My friend and I were walking her dog."
+        }
+      },
+      {
+        "id": "4f8702d7-c89c-446b-9b41-20c54f63152b",
+        "left": {
+          "kind": "text",
+          "text": "Mis amigos y yo estábamos jugando un partido de fútbol."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My friends and I were playing a football match."
+        }
+      },
+      {
+        "id": "d971d680-5e94-4afe-aaa8-788ac040d72b",
+        "left": {
+          "kind": "text",
+          "text": "Estaban escuchando un pódcast."
+        },
+        "right": {
+          "kind": "text",
+          "text": "They were listening to a podcast."
+        }
+      },
+      {
+        "id": "51c7a9ef-12f2-4c12-b5dd-73663f50d2aa",
+        "left": {
+          "kind": "text",
+          "text": "el medioambiente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the environment"
+        }
+      },
+      {
+        "id": "f845310d-0933-45ff-b5bb-9ef0ea8ee42e",
+        "left": {
+          "kind": "text",
+          "text": "llover / nevar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to rain / to snow"
+        }
+      },
+      {
+        "id": "79dfb2e3-15aa-4349-aa37-e7ad39ae4772",
+        "left": {
+          "kind": "text",
+          "text": "mientras"
+        },
+        "right": {
+          "kind": "text",
+          "text": "while"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

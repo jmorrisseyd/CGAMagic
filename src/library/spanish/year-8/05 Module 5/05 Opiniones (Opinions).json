@@ -1,0 +1,61 @@
+{
+  "set": {
+    "id": "ce3d987c-5bc3-4365-af20-8246216b1af3",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 8 Module 5: Opiniones (Opinions)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "d8dc08aa-8157-43b6-a4ca-b93e211434b1",
+        "left": {
+          "kind": "text",
+          "text": "Me gusta..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I like..."
+        }
+      },
+      {
+        "id": "8d50a5f4-6afd-4e54-b29f-140a9dab4f2e",
+        "left": {
+          "kind": "text",
+          "text": "Me encanta..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I love..."
+        }
+      },
+      {
+        "id": "cb7582dd-760d-4140-86ee-4db6dff60b84",
+        "left": {
+          "kind": "text",
+          "text": "Me gustaría mucho..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I would really like..."
+        }
+      },
+      {
+        "id": "dae2ba7d-c92e-4a28-89c1-9f84902d65f6",
+        "left": {
+          "kind": "text",
+          "text": "Me encantaría..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I would love..."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

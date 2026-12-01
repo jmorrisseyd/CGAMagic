@@ -1,0 +1,1051 @@
+{
+  "set": {
+    "id": "f39895eb-4eef-4849-a672-8dab3950fbf9",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish A Level Unidad 5 - Los medios de comunicación: 5.1 Televisión, telebasura, telenovelas y teleadictos",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "3ebd6c28-97e3-4253-b7d2-c8129c90f5b2",
+        "left": {
+          "kind": "text",
+          "text": "aislado de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "cut off from"
+        }
+      },
+      {
+        "id": "416774f1-7193-4aaf-ae13-14ffbe516395",
+        "left": {
+          "kind": "text",
+          "text": "el anuncio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "advertisement"
+        }
+      },
+      {
+        "id": "d4e9f569-6f25-4fa7-9346-9be03afdb07c",
+        "left": {
+          "kind": "text",
+          "text": "apagar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to switch off"
+        }
+      },
+      {
+        "id": "8c257d72-2f52-4a70-b373-eaf5eb511db5",
+        "left": {
+          "kind": "text",
+          "text": "el aparato"
+        },
+        "right": {
+          "kind": "text",
+          "text": "machine; piece of equipment"
+        }
+      },
+      {
+        "id": "149f9199-533d-44b3-9b5a-fd186d9070c6",
+        "left": {
+          "kind": "text",
+          "text": "aplaudir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to applaud, clap"
+        }
+      },
+      {
+        "id": "0651636f-4b6f-45ed-8758-9767258b5d03",
+        "left": {
+          "kind": "text",
+          "text": "apropiado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "suitable"
+        }
+      },
+      {
+        "id": "ba41099d-d980-48fb-af37-d855b93f45af",
+        "left": {
+          "kind": "text",
+          "text": "la bazofia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "pigswill, rubbish"
+        }
+      },
+      {
+        "id": "63a05763-b501-4147-a79d-27338ca44d3e",
+        "left": {
+          "kind": "text",
+          "text": "el boletín informativo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "news bulletin"
+        }
+      },
+      {
+        "id": "e2f97cde-4279-4182-9fab-05234a003c9c",
+        "left": {
+          "kind": "text",
+          "text": "la brecha generacional"
+        },
+        "right": {
+          "kind": "text",
+          "text": "generation gap"
+        }
+      },
+      {
+        "id": "a5838013-2c32-4b00-99d4-95443e22077c",
+        "left": {
+          "kind": "text",
+          "text": "la caja tonta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "“the box”"
+        }
+      },
+      {
+        "id": "442ad58f-5a2f-4a51-99e4-e8f017ff4508",
+        "left": {
+          "kind": "text",
+          "text": "la cámara"
+        },
+        "right": {
+          "kind": "text",
+          "text": "camera"
+        }
+      },
+      {
+        "id": "52b5f6a6-f957-4a65-adbd-fe52fe89ce90",
+        "left": {
+          "kind": "text",
+          "text": "el canal"
+        },
+        "right": {
+          "kind": "text",
+          "text": "channel"
+        }
+      },
+      {
+        "id": "28b80e03-6b38-45a8-97d5-d5ffc7f7b832",
+        "left": {
+          "kind": "text",
+          "text": "la celebridad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "celebrity"
+        }
+      },
+      {
+        "id": "96deb8ca-3595-41a8-843e-50e078205b78",
+        "left": {
+          "kind": "text",
+          "text": "el comentario social"
+        },
+        "right": {
+          "kind": "text",
+          "text": "social comment"
+        }
+      },
+      {
+        "id": "93e29efb-2ddc-4fa5-ab0b-94cf5ce97894",
+        "left": {
+          "kind": "text",
+          "text": "el concursante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "competitor"
+        }
+      },
+      {
+        "id": "ed7a10ab-fe82-4c3d-80c3-33ebc067758a",
+        "left": {
+          "kind": "text",
+          "text": "el concurso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "quiz"
+        }
+      },
+      {
+        "id": "3a3e8da8-48bd-46b9-8806-64af10bb2d16",
+        "left": {
+          "kind": "text",
+          "text": "el contenido"
+        },
+        "right": {
+          "kind": "text",
+          "text": "contents"
+        }
+      },
+      {
+        "id": "42de8188-1fb2-41ed-ad67-8d20110d28da",
+        "left": {
+          "kind": "text",
+          "text": "controlar los medios de comunicación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to control the media"
+        }
+      },
+      {
+        "id": "0c6e7777-92da-4751-864a-c6273d16152e",
+        "left": {
+          "kind": "text",
+          "text": "el/la corresponsal"
+        },
+        "right": {
+          "kind": "text",
+          "text": "correspondent"
+        }
+      },
+      {
+        "id": "526cf724-d0a7-4118-9918-da5bd7a3fba7",
+        "left": {
+          "kind": "text",
+          "text": "cotillear"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to gossip"
+        }
+      },
+      {
+        "id": "fef74289-f1b5-446f-a9a8-b830f82dbac5",
+        "left": {
+          "kind": "text",
+          "text": "el cotilleo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "gossip"
+        }
+      },
+      {
+        "id": "046ca3a8-c0a4-45ff-8fcc-29d6b1d02fdf",
+        "left": {
+          "kind": "text",
+          "text": "la crítica"
+        },
+        "right": {
+          "kind": "text",
+          "text": "review, criticism"
+        }
+      },
+      {
+        "id": "ffb02c21-1124-4188-a648-b99a9a34c165",
+        "left": {
+          "kind": "text",
+          "text": "el culebrón"
+        },
+        "right": {
+          "kind": "text",
+          "text": "soap opera"
+        }
+      },
+      {
+        "id": "b1f923ed-fac0-4a2f-a3d6-d395b2333bd5",
+        "left": {
+          "kind": "text",
+          "text": "de saldo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "cheap"
+        }
+      },
+      {
+        "id": "ab4d55ac-d9b4-4ed4-a799-a56e4e9eecec",
+        "left": {
+          "kind": "text",
+          "text": "demostrar (demuestro)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to show"
+        }
+      },
+      {
+        "id": "d416acae-3df4-4799-84ea-cf6c9f1e7e73",
+        "left": {
+          "kind": "text",
+          "text": "el desastre"
+        },
+        "right": {
+          "kind": "text",
+          "text": "disaster"
+        }
+      },
+      {
+        "id": "c9b0e33a-fe05-4fcc-8a24-90248314dd27",
+        "left": {
+          "kind": "text",
+          "text": "desempeñar un papel"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to play a part"
+        }
+      },
+      {
+        "id": "51b92239-faa5-4b06-b677-16f4eaa7a8d5",
+        "left": {
+          "kind": "text",
+          "text": "desolador"
+        },
+        "right": {
+          "kind": "text",
+          "text": "bleak, devastating"
+        }
+      },
+      {
+        "id": "7fa8f76c-6413-401f-9266-7edeea230f8d",
+        "left": {
+          "kind": "text",
+          "text": "difundir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to broadcast, disseminate"
+        }
+      },
+      {
+        "id": "747b58b0-90d1-45a3-b502-1fbd38375678",
+        "left": {
+          "kind": "text",
+          "text": "la dosis"
+        },
+        "right": {
+          "kind": "text",
+          "text": "dose, measure"
+        }
+      },
+      {
+        "id": "418f6cc7-675e-4909-b629-aea964be7144",
+        "left": {
+          "kind": "text",
+          "text": "durante el rodaje"
+        },
+        "right": {
+          "kind": "text",
+          "text": "during (the) shooting"
+        }
+      },
+      {
+        "id": "bcf2ad99-f189-43cc-a53f-9fe3077b28c7",
+        "left": {
+          "kind": "text",
+          "text": "embrutecerse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to become moronic"
+        }
+      },
+      {
+        "id": "8e0d9f8f-7107-4468-b1a4-6492ea68728e",
+        "left": {
+          "kind": "text",
+          "text": "emitir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to broadcast"
+        }
+      },
+      {
+        "id": "0944cbdc-d458-48d1-93a8-0d249df2be69",
+        "left": {
+          "kind": "text",
+          "text": "encender (enciendo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to switch on"
+        }
+      },
+      {
+        "id": "aff1b727-79bd-47ba-a65b-9e72f542cf0e",
+        "left": {
+          "kind": "text",
+          "text": "la encuesta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "survey"
+        }
+      },
+      {
+        "id": "f4b6a067-b6b5-44db-b580-c5204c0dbe6e",
+        "left": {
+          "kind": "text",
+          "text": "enloquecer (enloquezco)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to infuriate, drive crazy"
+        }
+      },
+      {
+        "id": "d9896348-99bb-4cce-ad1a-1bf32cc4d004",
+        "left": {
+          "kind": "text",
+          "text": "entrar en escena"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to go on stage"
+        }
+      },
+      {
+        "id": "e9894edb-54f2-4efa-8020-d81352903439",
+        "left": {
+          "kind": "text",
+          "text": "entretener (ie) (entretengo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to entertain"
+        }
+      },
+      {
+        "id": "a923531c-a7be-4ade-a176-57e1f37a051b",
+        "left": {
+          "kind": "text",
+          "text": "la entrevista"
+        },
+        "right": {
+          "kind": "text",
+          "text": "interview"
+        }
+      },
+      {
+        "id": "d608c87f-2bc5-4fbd-9156-b32e3dbd2d9e",
+        "left": {
+          "kind": "text",
+          "text": "entrevistar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to interview"
+        }
+      },
+      {
+        "id": "0df5fda1-7c4e-48c6-b726-b701bce6dcd5",
+        "left": {
+          "kind": "text",
+          "text": "erradicar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to erase, get rid of"
+        }
+      },
+      {
+        "id": "518c3b5b-016f-4d2b-be93-104bdac58561",
+        "left": {
+          "kind": "text",
+          "text": "el escenario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "stage"
+        }
+      },
+      {
+        "id": "9c030a4b-1eea-4d33-8933-714bf6fa9392",
+        "left": {
+          "kind": "text",
+          "text": "el espectáculo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "show"
+        }
+      },
+      {
+        "id": "73cf1670-0d2b-4776-9ee3-b3d0cfe72a5c",
+        "left": {
+          "kind": "text",
+          "text": "el/la espectador/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "spectator, viewer"
+        }
+      },
+      {
+        "id": "468eaf8e-aa11-4482-a845-3d250527462a",
+        "left": {
+          "kind": "text",
+          "text": "el esperpento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "nonsense"
+        }
+      },
+      {
+        "id": "d6afaf25-03f8-4ea3-91eb-5584f4e7b675",
+        "left": {
+          "kind": "text",
+          "text": "el estado de ánimo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "state of mind"
+        }
+      },
+      {
+        "id": "82f14a32-c6d9-4114-a4a1-a8cf489f1da5",
+        "left": {
+          "kind": "text",
+          "text": "estar (estoy) a la moda"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be trendy"
+        }
+      },
+      {
+        "id": "9dad23d4-74c9-4369-83b0-451a7470d4bf",
+        "left": {
+          "kind": "text",
+          "text": "la estrella"
+        },
+        "right": {
+          "kind": "text",
+          "text": "star"
+        }
+      },
+      {
+        "id": "e05de83c-1316-4061-81ef-f3068924e285",
+        "left": {
+          "kind": "text",
+          "text": "el estreno"
+        },
+        "right": {
+          "kind": "text",
+          "text": "first appearance; premiere"
+        }
+      },
+      {
+        "id": "5468c9c0-1cdf-40c3-af54-ed35d446211d",
+        "left": {
+          "kind": "text",
+          "text": "el éxito rotundo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "roaring success"
+        }
+      },
+      {
+        "id": "12e3186e-db4d-4e96-bc22-5bfcdbec17f4",
+        "left": {
+          "kind": "text",
+          "text": "el género"
+        },
+        "right": {
+          "kind": "text",
+          "text": "genre (of music, literature etc)"
+        }
+      },
+      {
+        "id": "8e73bf89-684a-47ab-9bc0-03a9e95f3680",
+        "left": {
+          "kind": "text",
+          "text": "el guión"
+        },
+        "right": {
+          "kind": "text",
+          "text": "script"
+        }
+      },
+      {
+        "id": "87e4e63c-31ca-4110-a656-0321f329a1b6",
+        "left": {
+          "kind": "text",
+          "text": "hacer zapping"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to change channels, to zap"
+        }
+      },
+      {
+        "id": "aff437d4-fff2-4477-8550-7c4fadecd2db",
+        "left": {
+          "kind": "text",
+          "text": "identificarse con"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to identify, be identified with"
+        }
+      },
+      {
+        "id": "615ba74b-85b0-401e-bca8-90a0e5a177ee",
+        "left": {
+          "kind": "text",
+          "text": "el ídolo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "idol"
+        }
+      },
+      {
+        "id": "ec13b800-fcb9-45d3-a242-ce78ebe53f37",
+        "left": {
+          "kind": "text",
+          "text": "la imagen"
+        },
+        "right": {
+          "kind": "text",
+          "text": "image"
+        }
+      },
+      {
+        "id": "25c767fd-fe2f-42eb-b2e8-b1f73b1e45cf",
+        "left": {
+          "kind": "text",
+          "text": "(no) te importa un bledo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "you couldn’t give a damn"
+        }
+      },
+      {
+        "id": "3f2d47b0-a745-4ce4-a8f0-522609b7bf61",
+        "left": {
+          "kind": "text",
+          "text": "índice de audiencia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "ratings"
+        }
+      },
+      {
+        "id": "96abc2d8-9713-47fd-92b8-47d87193bd8a",
+        "left": {
+          "kind": "text",
+          "text": "influir (influyo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to influence"
+        }
+      },
+      {
+        "id": "ef9bced9-3370-4db5-95e7-3b661e3ddfcb",
+        "left": {
+          "kind": "text",
+          "text": "la interpretación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "performance"
+        }
+      },
+      {
+        "id": "9726ef4f-cac1-44ea-9c73-0389661ed5a9",
+        "left": {
+          "kind": "text",
+          "text": "interpretar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to interpret; to perform"
+        }
+      },
+      {
+        "id": "e594a62e-505c-430f-8758-e2eff4e9f778",
+        "left": {
+          "kind": "text",
+          "text": "el intérprete"
+        },
+        "right": {
+          "kind": "text",
+          "text": "performer"
+        }
+      },
+      {
+        "id": "e5ed7e7e-9b0b-4951-93f6-c51d753b3a97",
+        "left": {
+          "kind": "text",
+          "text": "la intimidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "privacy"
+        }
+      },
+      {
+        "id": "e78ed289-9c67-41df-8e49-46c06e4489bb",
+        "left": {
+          "kind": "text",
+          "text": "el mando a distancia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "remote control"
+        }
+      },
+      {
+        "id": "8b3df245-a766-45e4-b256-02266616405b",
+        "left": {
+          "kind": "text",
+          "text": "mediático"
+        },
+        "right": {
+          "kind": "text",
+          "text": "(of the) media"
+        }
+      },
+      {
+        "id": "20a93ed6-0e11-4e9b-8998-79d6b4f05581",
+        "left": {
+          "kind": "text",
+          "text": "la pantalla"
+        },
+        "right": {
+          "kind": "text",
+          "text": "screen"
+        }
+      },
+      {
+        "id": "29813871-82e2-462b-9966-0c36e368f5e7",
+        "left": {
+          "kind": "text",
+          "text": "el papel principal"
+        },
+        "right": {
+          "kind": "text",
+          "text": "leading role"
+        }
+      },
+      {
+        "id": "004f13b3-04cf-4919-a999-3d1cad8885d5",
+        "left": {
+          "kind": "text",
+          "text": "pasar de moda"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to go out of fashion"
+        }
+      },
+      {
+        "id": "75b9bf0d-fff3-4b70-9ce7-63a859367898",
+        "left": {
+          "kind": "text",
+          "text": "la película de amor"
+        },
+        "right": {
+          "kind": "text",
+          "text": "romantic film"
+        }
+      },
+      {
+        "id": "15905b75-34e5-4199-8ada-a9bdcf539a96",
+        "left": {
+          "kind": "text",
+          "text": "la película de dibujos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "cartoon"
+        }
+      },
+      {
+        "id": "80785b60-ecd6-4c7c-97c5-99ff04bccaba",
+        "left": {
+          "kind": "text",
+          "text": "el plató"
+        },
+        "right": {
+          "kind": "text",
+          "text": "set (cinema,TV)"
+        }
+      },
+      {
+        "id": "3cc6e255-e7f1-4707-b3a1-55e59e33533b",
+        "left": {
+          "kind": "text",
+          "text": "polémico"
+        },
+        "right": {
+          "kind": "text",
+          "text": "controversial"
+        }
+      },
+      {
+        "id": "854d2f00-974e-46a2-9d8a-fb017caa84bf",
+        "left": {
+          "kind": "text",
+          "text": "poner (pongo) (un programa)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to put on/show (a programme)"
+        }
+      },
+      {
+        "id": "19a2e96f-dcbd-45e9-94fd-c005f4b89c1b",
+        "left": {
+          "kind": "text",
+          "text": "poner (pongo) verde a alguien"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to run somebody down, “slag” somebody off"
+        }
+      },
+      {
+        "id": "af535983-1cdf-4df0-8544-8716ce4d1df2",
+        "left": {
+          "kind": "text",
+          "text": "el programa concurso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "quiz show"
+        }
+      },
+      {
+        "id": "7ca8cee6-bd7b-42c3-8d4d-bdca01385bc6",
+        "left": {
+          "kind": "text",
+          "text": "el programa de citas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "dating show"
+        }
+      },
+      {
+        "id": "153ed03e-91c0-4b12-9cb0-930394f54741",
+        "left": {
+          "kind": "text",
+          "text": "el programa de corazón"
+        },
+        "right": {
+          "kind": "text",
+          "text": "gossip programme"
+        }
+      },
+      {
+        "id": "8cf89554-3750-45f4-bd7c-40e180530305",
+        "left": {
+          "kind": "text",
+          "text": "la puesta en escena"
+        },
+        "right": {
+          "kind": "text",
+          "text": "performance"
+        }
+      },
+      {
+        "id": "85dcba78-1f07-4125-b5f3-39f6a76266fd",
+        "left": {
+          "kind": "text",
+          "text": "el reconocimiento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "recognition, acceptance"
+        }
+      },
+      {
+        "id": "ff7eac24-684c-45a8-a824-217f2115b229",
+        "left": {
+          "kind": "text",
+          "text": "relajante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "relaxing"
+        }
+      },
+      {
+        "id": "1f917688-b201-4cb2-b71d-f326ce370240",
+        "left": {
+          "kind": "text",
+          "text": "el remordimiento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "regret"
+        }
+      },
+      {
+        "id": "00acd264-bfc8-4a1e-b49a-32582a13227c",
+        "left": {
+          "kind": "text",
+          "text": "la reseña"
+        },
+        "right": {
+          "kind": "text",
+          "text": "review"
+        }
+      },
+      {
+        "id": "f30a7fbe-5a26-4320-8ee9-376a71c7295c",
+        "left": {
+          "kind": "text",
+          "text": "sacar provecho de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to benefit from, profit by"
+        }
+      },
+      {
+        "id": "697649de-20d0-423b-8435-240111dcda3e",
+        "left": {
+          "kind": "text",
+          "text": "la sensibilidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sensitivity"
+        }
+      },
+      {
+        "id": "2059a7e5-3ae9-4970-bdf8-7b22fa7934ca",
+        "left": {
+          "kind": "text",
+          "text": "ser (soy) aficionado a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be keen on"
+        }
+      },
+      {
+        "id": "74392b96-c430-43c9-bcfd-fc1d8bbfc3ab",
+        "left": {
+          "kind": "text",
+          "text": "sumergirse (me sumerjo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to immerse, bury oneself"
+        }
+      },
+      {
+        "id": "068a6920-00c5-4409-a220-c345778d7e86",
+        "left": {
+          "kind": "text",
+          "text": "la telebasura"
+        },
+        "right": {
+          "kind": "text",
+          "text": "trashy TV"
+        }
+      },
+      {
+        "id": "95650cf9-02ce-4285-a739-da788897fdea",
+        "left": {
+          "kind": "text",
+          "text": "la telenovela"
+        },
+        "right": {
+          "kind": "text",
+          "text": "TV soap"
+        }
+      },
+      {
+        "id": "802b3fe4-6e83-47e8-883c-b5180e81d8b9",
+        "left": {
+          "kind": "text",
+          "text": "el/la telespectador/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "(TV) viewer"
+        }
+      },
+      {
+        "id": "706715ad-cba7-4349-9fdc-c283f28609af",
+        "left": {
+          "kind": "text",
+          "text": "las tonterías"
+        },
+        "right": {
+          "kind": "text",
+          "text": "nonsense"
+        }
+      },
+      {
+        "id": "aa01c44d-b116-4b04-af5d-96cbe6bfe885",
+        "left": {
+          "kind": "text",
+          "text": "transmitir en diferido"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to record and show later"
+        }
+      },
+      {
+        "id": "eb748468-b7db-4068-b759-f8a0508e3e5b",
+        "left": {
+          "kind": "text",
+          "text": "transmitir en directo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to broadcast live"
+        }
+      },
+      {
+        "id": "9aed5cf7-2814-4c10-96ef-5659f491bb1f",
+        "left": {
+          "kind": "text",
+          "text": "tratar un tema"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to tackle a theme"
+        }
+      },
+      {
+        "id": "f80eb782-0a18-4ae5-8a34-f676967d1931",
+        "left": {
+          "kind": "text",
+          "text": "la venganza"
+        },
+        "right": {
+          "kind": "text",
+          "text": "revenge"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

@@ -1,0 +1,138 @@
+{
+  "set": {
+    "id": "ea0a6d62-f090-4a45-82e4-52705a5f7552",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 9 Module 1: ¿Cómo organizas tu semana? (How do you organise your week?)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "101f93c9-d7ea-4085-aeb6-4702500e95d1",
+        "left": {
+          "kind": "text",
+          "text": "Bailo Zumba®."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I dance Zumba."
+        }
+      },
+      {
+        "id": "1ed288b4-c0f9-4c5e-925a-fce44c9e6e70",
+        "left": {
+          "kind": "text",
+          "text": "Cocino para mi familia."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I cook for my family."
+        }
+      },
+      {
+        "id": "86dd928f-74ab-444c-9ed0-02ecb8628604",
+        "left": {
+          "kind": "text",
+          "text": "Escribo canciones."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I write songs."
+        }
+      },
+      {
+        "id": "4a474d8b-630c-4332-98ce-965f973237ae",
+        "left": {
+          "kind": "text",
+          "text": "Juego en mi consola."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I play on my games console."
+        }
+      },
+      {
+        "id": "e78e8b38-44ae-4ded-95e8-535814e7fcbe",
+        "left": {
+          "kind": "text",
+          "text": "Leo revistas / libros."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I read magazines / books."
+        }
+      },
+      {
+        "id": "018559b0-9a8e-41fb-bc91-cbc4a6ea70db",
+        "left": {
+          "kind": "text",
+          "text": "Monto en bici."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I ride a bike."
+        }
+      },
+      {
+        "id": "39b9d8fc-bf08-4e69-80d2-f4980e3cd6af",
+        "left": {
+          "kind": "text",
+          "text": "Navego por Internet."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I surf the internet."
+        }
+      },
+      {
+        "id": "9dbe25c9-886b-4cfc-ad1a-5fba93459b09",
+        "left": {
+          "kind": "text",
+          "text": "Preparo la cena."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I prepare dinner."
+        }
+      },
+      {
+        "id": "3b9ea65f-2e8f-4c2b-94e8-4f7fd824b79d",
+        "left": {
+          "kind": "text",
+          "text": "Saco fotos."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I take photos."
+        }
+      },
+      {
+        "id": "3225877b-56c3-4551-b5f0-24fcab85edfa",
+        "left": {
+          "kind": "text",
+          "text": "Toco el teclado."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I play the keyboard."
+        }
+      },
+      {
+        "id": "bf365333-eff2-4141-a60e-f4b68c749249",
+        "left": {
+          "kind": "text",
+          "text": "Veo un partido de fútbol."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I watch a football game."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

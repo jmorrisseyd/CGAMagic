@@ -1,0 +1,204 @@
+{
+  "set": {
+    "id": "36df0352-4ef8-4e04-badd-315b8f31d64e",
+    "kind": "match",
+    "template": "text-match",
+    "title": "French Year 7 Module 6: Au centre de loisirs (At the leisure centre)",
+    "leftLabel": "French",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "0ba140bf-6c2f-448f-9338-73359f4c3299",
+        "left": {
+          "kind": "text",
+          "text": "On peut ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We can ..."
+        }
+      },
+      {
+        "id": "19cd9725-2d5a-4622-8dd8-2f458f3e16bb",
+        "left": {
+          "kind": "text",
+          "text": "... faire de la danse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go dancing"
+        }
+      },
+      {
+        "id": "8cac3f32-482a-4498-ba48-892acf9a25fd",
+        "left": {
+          "kind": "text",
+          "text": "... faire de la gymnastique"
+        },
+        "right": {
+          "kind": "text",
+          "text": "do gymnastics"
+        }
+      },
+      {
+        "id": "3af1677f-9551-4981-b2c1-39ae039cab25",
+        "left": {
+          "kind": "text",
+          "text": "... faire de la natation"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go swimming"
+        }
+      },
+      {
+        "id": "d56dbac4-eb45-4e1b-966b-33da4a688635",
+        "left": {
+          "kind": "text",
+          "text": "... faire du bowling"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go bowling"
+        }
+      },
+      {
+        "id": "d4df877f-4587-4c09-8240-63ba2c123cc4",
+        "left": {
+          "kind": "text",
+          "text": "... faire du patin à glace"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go ice-skating"
+        }
+      },
+      {
+        "id": "994778b9-fcea-4970-9ec2-8f6295ce49ab",
+        "left": {
+          "kind": "text",
+          "text": "... faire du skate"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go skateboarding"
+        }
+      },
+      {
+        "id": "229cb2d8-23bf-4116-8c69-76f142848ad0",
+        "left": {
+          "kind": "text",
+          "text": "... jouer au baby-foot et au flipper"
+        },
+        "right": {
+          "kind": "text",
+          "text": "play table football and pinball"
+        }
+      },
+      {
+        "id": "1a34c93a-affb-4b78-8234-024e167a568f",
+        "left": {
+          "kind": "text",
+          "text": "... acheter des articles de sport"
+        },
+        "right": {
+          "kind": "text",
+          "text": "buy sports things"
+        }
+      },
+      {
+        "id": "43cb6f79-691a-4798-9f6a-2a9cd149527e",
+        "left": {
+          "kind": "text",
+          "text": "... acheter plein de choses"
+        },
+        "right": {
+          "kind": "text",
+          "text": "buy loads of things"
+        }
+      },
+      {
+        "id": "410cf1de-3b41-44e1-81a7-30c66da028b9",
+        "left": {
+          "kind": "text",
+          "text": "un bowling"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a bowling alley"
+        }
+      },
+      {
+        "id": "1a95528e-f014-40f9-ab96-295dfb2c6ffc",
+        "left": {
+          "kind": "text",
+          "text": "une cafétéria"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a cafeteria"
+        }
+      },
+      {
+        "id": "3eb3d218-0cfa-4437-97da-015ae5cc47bd",
+        "left": {
+          "kind": "text",
+          "text": "un toboggan géant"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a giant slide"
+        }
+      },
+      {
+        "id": "cbb6f670-7c13-4c26-8d47-47602ecb04ac",
+        "left": {
+          "kind": "text",
+          "text": "une patinoire"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a skating rink"
+        }
+      },
+      {
+        "id": "827d208c-2682-4322-9e97-f518dca94e5d",
+        "left": {
+          "kind": "text",
+          "text": "une piscine"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a swimming pool"
+        }
+      },
+      {
+        "id": "1fb4855b-c226-4783-ac51-bb8966c85ed5",
+        "left": {
+          "kind": "text",
+          "text": "une grande salle (multisports)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a sports hall"
+        }
+      },
+      {
+        "id": "420471a9-f61e-44ef-b056-1aa6396a466d",
+        "left": {
+          "kind": "text",
+          "text": "des courts de tennis"
+        },
+        "right": {
+          "kind": "text",
+          "text": "tennis courts"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

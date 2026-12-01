@@ -1,0 +1,171 @@
+{
+  "set": {
+    "id": "dc1a2e81-8789-4712-9510-836c5ba266a2",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 7 Module 1: En mi mochila (In my schoolbag)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "4932d8d5-9bd9-4050-9523-02e962c54428",
+        "left": {
+          "kind": "text",
+          "text": "un bolígrafo/boli"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a pen"
+        }
+      },
+      {
+        "id": "60df2599-a0f4-4633-b2ad-d941f0ab2a10",
+        "left": {
+          "kind": "text",
+          "text": "un cuaderno"
+        },
+        "right": {
+          "kind": "text",
+          "text": "an exercise book"
+        }
+      },
+      {
+        "id": "7d06bac7-2bc1-41d7-86cf-59b308a99169",
+        "left": {
+          "kind": "text",
+          "text": "un libro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a textbook"
+        }
+      },
+      {
+        "id": "1c35304c-03a5-4c1f-a62e-0791713d8540",
+        "left": {
+          "kind": "text",
+          "text": "un monedero"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a purse"
+        }
+      },
+      {
+        "id": "3bee4f47-05d2-4f54-8269-0b7c7f073dbd",
+        "left": {
+          "kind": "text",
+          "text": "un diccionario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a dictionary"
+        }
+      },
+      {
+        "id": "00560d22-9930-4953-bc9b-1dd72495dfa5",
+        "left": {
+          "kind": "text",
+          "text": "un lápiz"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a pencil"
+        }
+      },
+      {
+        "id": "de1822ca-8b1c-46b3-8f70-dcc608e61411",
+        "left": {
+          "kind": "text",
+          "text": "un estuche"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a pencil case"
+        }
+      },
+      {
+        "id": "501b4a4d-e4e8-4629-ad6a-8be5c55b009b",
+        "left": {
+          "kind": "text",
+          "text": "un móvil"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a mobile phone"
+        }
+      },
+      {
+        "id": "476258b6-5435-4dbb-b007-6f4cd8288f2c",
+        "left": {
+          "kind": "text",
+          "text": "un sacapuntas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a pencil sharpener"
+        }
+      },
+      {
+        "id": "f8285bab-87e2-4616-accf-bdff30b60598",
+        "left": {
+          "kind": "text",
+          "text": "una agenda"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a diary"
+        }
+      },
+      {
+        "id": "278aa863-f370-49fb-9182-27e60bbe0d99",
+        "left": {
+          "kind": "text",
+          "text": "una calculadora"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a calculator"
+        }
+      },
+      {
+        "id": "9723c99f-56a2-47d6-a676-a2081b3c750b",
+        "left": {
+          "kind": "text",
+          "text": "una goma"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a rubber"
+        }
+      },
+      {
+        "id": "3dc1624b-a51a-414d-8bfd-a0c7775a744e",
+        "left": {
+          "kind": "text",
+          "text": "una mochila"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a schoolbag"
+        }
+      },
+      {
+        "id": "0913e69c-b082-4bbb-8a94-dad429548f0f",
+        "left": {
+          "kind": "text",
+          "text": "una regla"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a ruler"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

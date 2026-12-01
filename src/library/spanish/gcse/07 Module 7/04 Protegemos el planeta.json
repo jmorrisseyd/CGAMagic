@@ -1,0 +1,424 @@
+{
+  "set": {
+    "id": "b052500e-bdd9-4e96-9926-d68bfecab22d",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish GCSE Module 7: Protegemos el planeta",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "49c9fc14-dae2-4957-acb2-b1d41c2ec2d5",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué haces para cuidar el medioambiente en casa?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What do you do to look after the environment at home?"
+        }
+      },
+      {
+        "id": "33ea644a-14b7-4d21-94a1-ba0eb79204ad",
+        "left": {
+          "kind": "text",
+          "text": "Para ayudar al medioambiente, en casa ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "To help the environment, at home ..."
+        }
+      },
+      {
+        "id": "f04b5903-a4e1-45cf-995b-66a8fc9fa949",
+        "left": {
+          "kind": "text",
+          "text": "no uso bolsas/botellas de plástico"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I don't use plastic bags/ bottles"
+        }
+      },
+      {
+        "id": "7ef7011c-145b-40dd-888e-7c9452626547",
+        "left": {
+          "kind": "text",
+          "text": "trato de/intento limitar el uso de ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I try to limit the use of ..."
+        }
+      },
+      {
+        "id": "eccac534-a148-447d-8f13-7ccf824048d9",
+        "left": {
+          "kind": "text",
+          "text": "viajo en ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I travel by ..."
+        }
+      },
+      {
+        "id": "a36d8676-dc4d-4c90-8732-2bf14d6bf135",
+        "left": {
+          "kind": "text",
+          "text": "reciclo / separo la basura"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I recycle / separate the rubbish"
+        }
+      },
+      {
+        "id": "cdb106ea-28a2-4d67-a473-5a3158f40b37",
+        "left": {
+          "kind": "text",
+          "text": "utilizo botellas de vidrio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I use glass bottles"
+        }
+      },
+      {
+        "id": "6c474468-baeb-4050-8d3d-955303878b0a",
+        "left": {
+          "kind": "text",
+          "text": "¿Y en tu colegio? ¿Qué cosas hacéis para ayudar?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What about at your school? What do you do to help?"
+        }
+      },
+      {
+        "id": "95e2fdf6-b621-4563-9edb-54d9218d5809",
+        "left": {
+          "kind": "text",
+          "text": "Para ayudar al medioambiente en el colegio ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "To help the environment, at school ..."
+        }
+      },
+      {
+        "id": "ab9587f0-0a3a-47b1-9978-5c8efd673743",
+        "left": {
+          "kind": "text",
+          "text": "se sigue la regla de 'las tres erres'"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the 'three Rs' rule is followed"
+        }
+      },
+      {
+        "id": "0fc95fe9-c955-4d62-9f8a-ebaebfe42079",
+        "left": {
+          "kind": "text",
+          "text": "se apagan las luces"
+        },
+        "right": {
+          "kind": "text",
+          "text": "lights are switched off"
+        }
+      },
+      {
+        "id": "8aa89f85-301c-4a6d-a27f-938275ea6195",
+        "left": {
+          "kind": "text",
+          "text": "se recicla el papel/vidrio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "paper/glass is recycled"
+        }
+      },
+      {
+        "id": "81e22a7f-9354-4c22-b207-c69c1ba4f2f6",
+        "left": {
+          "kind": "text",
+          "text": "se ahorra energía/agua"
+        },
+        "right": {
+          "kind": "text",
+          "text": "energy/water is saved"
+        }
+      },
+      {
+        "id": "98d1fea4-0535-4cf9-b0df-7b1a7a840e56",
+        "left": {
+          "kind": "text",
+          "text": "se organizan/hacen campañas de reciclaje ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "recycling campaigns are organised/done ..."
+        }
+      },
+      {
+        "id": "0c7cf37c-99ac-4941-821b-840305fbb465",
+        "left": {
+          "kind": "text",
+          "text": "cada mes / todos los meses"
+        },
+        "right": {
+          "kind": "text",
+          "text": "each month / every month"
+        }
+      },
+      {
+        "id": "976f2b01-203e-4d69-b442-431e961a2478",
+        "left": {
+          "kind": "text",
+          "text": "se mantienen limpias las zonas verdes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "green spaces are kept clean"
+        }
+      },
+      {
+        "id": "927af8cc-e240-4a92-a2ba-49beaa4283bf",
+        "left": {
+          "kind": "text",
+          "text": "la comida se recicla, no se tira"
+        },
+        "right": {
+          "kind": "text",
+          "text": "food is recycled, it isn't thrown away"
+        }
+      },
+      {
+        "id": "27e8c6f4-5926-4b0d-9d8f-d4024d95bf00",
+        "left": {
+          "kind": "text",
+          "text": "se usa para crear compost para el jardín"
+        },
+        "right": {
+          "kind": "text",
+          "text": "it is used to create compost for the garden"
+        }
+      },
+      {
+        "id": "7235b2cf-4690-40a9-831b-13395cf135ce",
+        "left": {
+          "kind": "text",
+          "text": "se apagan los ordenadores, las pantallas y las luces"
+        },
+        "right": {
+          "kind": "text",
+          "text": "computers, screens and lights are switched off"
+        }
+      },
+      {
+        "id": "6fd98791-1bbd-4151-8f65-8b20e9a1bdcc",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué hiciste en el pasado para ayudar?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What did you do in the past to help?"
+        }
+      },
+      {
+        "id": "8e2d0297-c4c4-4046-9f01-0de6110756fa",
+        "left": {
+          "kind": "text",
+          "text": "El mes/año/verano pasado ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Last month/year/summer ..."
+        }
+      },
+      {
+        "id": "d15ce982-2080-4e28-a11e-3300c0034ddb",
+        "left": {
+          "kind": "text",
+          "text": "El fin de semana pasado ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Last weekend ..."
+        }
+      },
+      {
+        "id": "8891e0e7-f0ac-4306-a9bf-ed9fa27b6f36",
+        "left": {
+          "kind": "text",
+          "text": "aprendí a ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I learned to ..."
+        }
+      },
+      {
+        "id": "df54b4b7-300b-45fa-a899-e2959ca530a7",
+        "left": {
+          "kind": "text",
+          "text": "ayudé a ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I helped to ..."
+        }
+      },
+      {
+        "id": "41ef47bb-dc85-4229-99bc-71d7e243ff01",
+        "left": {
+          "kind": "text",
+          "text": "hice ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I did/made ..."
+        }
+      },
+      {
+        "id": "8c893918-6fd1-4f9f-b991-e25dbbf13eec",
+        "left": {
+          "kind": "text",
+          "text": "organicé ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I organised ..."
+        }
+      },
+      {
+        "id": "7e692fbe-202f-4225-b853-f576a24741a3",
+        "left": {
+          "kind": "text",
+          "text": "participé en ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I participated in ..."
+        }
+      },
+      {
+        "id": "7e4d7187-7818-4074-8f27-f7625f544f54",
+        "left": {
+          "kind": "text",
+          "text": "viajé en ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I travelled by ..."
+        }
+      },
+      {
+        "id": "ed035618-b9c5-4a39-9d7c-e27948ea1011",
+        "left": {
+          "kind": "text",
+          "text": "ahorré ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I saved ..."
+        }
+      },
+      {
+        "id": "d7216fbf-3805-4e4f-8f6c-ce921dcc72fb",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué más te gustaría hacer para ayudar?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What else would you like to do to help?"
+        }
+      },
+      {
+        "id": "0df62a42-5708-4b53-88a1-57a03467778e",
+        "left": {
+          "kind": "text",
+          "text": "El verano/año próximo ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Next summer/year ..."
+        }
+      },
+      {
+        "id": "09cecca7-815e-4a87-8151-d8d1d32cb5c4",
+        "left": {
+          "kind": "text",
+          "text": "me gustaría ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I would like ..."
+        }
+      },
+      {
+        "id": "9d29ad71-855c-4bf3-87e6-a7408ecd00aa",
+        "left": {
+          "kind": "text",
+          "text": "ayudar a los animales en peligro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to help animals at risk"
+        }
+      },
+      {
+        "id": "30a6ee88-65d4-4d35-810d-d67fcb8998f7",
+        "left": {
+          "kind": "text",
+          "text": "reciclar la ropa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to recycle clothes"
+        }
+      },
+      {
+        "id": "03450198-e9b1-486d-86ec-7b0ea8f37078",
+        "left": {
+          "kind": "text",
+          "text": "organizar un mercado para comprar/vender ropa y objetos de segunda mano"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to organise a market to buy/sell secondhand clothes and objects"
+        }
+      },
+      {
+        "id": "8f43c08f-b51b-4589-83e0-b3ef4eaf2ea5",
+        "left": {
+          "kind": "text",
+          "text": "aprender a arreglar aparatos electrónicos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to learn to fix electronic devices"
+        }
+      },
+      {
+        "id": "78c21c00-db31-4ee6-a114-73e99b5f30db",
+        "left": {
+          "kind": "text",
+          "text": "organizar campañas de reciclaje"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to organise recycling campaigns"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

@@ -1,0 +1,237 @@
+{
+  "set": {
+    "id": "cdbda11e-341c-497d-8d11-1d5fa0498144",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 9 Module 2: ¿En qué te gustaría trabajar? (What job would you like to do?)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "3a00b871-53af-4a64-8a34-17cbcf85aca7",
+        "left": {
+          "kind": "text",
+          "text": "Me gustaría ser..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I would like to be..."
+        }
+      },
+      {
+        "id": "600834e3-8a7b-49ee-aa93-9ed5f03dc093",
+        "left": {
+          "kind": "text",
+          "text": "Quiero ser..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I want to be..."
+        }
+      },
+      {
+        "id": "6e6ad40a-1084-411a-b73b-2ac838182d19",
+        "left": {
+          "kind": "text",
+          "text": "abogado/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a lawyer"
+        }
+      },
+      {
+        "id": "44cd1624-01e1-4750-8d9c-8968e79fb5ad",
+        "left": {
+          "kind": "text",
+          "text": "cantante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a singer"
+        }
+      },
+      {
+        "id": "f3087748-5064-40f5-a2e2-bacb17fb5d5f",
+        "left": {
+          "kind": "text",
+          "text": "diseñador(a)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a designer"
+        }
+      },
+      {
+        "id": "d0c5d033-d21d-49e6-a12a-fd793fa87fcd",
+        "left": {
+          "kind": "text",
+          "text": "enfermero/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a nurse"
+        }
+      },
+      {
+        "id": "880cea99-e76c-409b-a274-18720247ceba",
+        "left": {
+          "kind": "text",
+          "text": "mecánico/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a mechanic"
+        }
+      },
+      {
+        "id": "952ddfca-ac47-4204-9732-3d273ef0087b",
+        "left": {
+          "kind": "text",
+          "text": "periodista"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a journalist"
+        }
+      },
+      {
+        "id": "4cae7a08-d462-4754-b17c-0f9f35502fbb",
+        "left": {
+          "kind": "text",
+          "text": "policía"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a police officer"
+        }
+      },
+      {
+        "id": "e3710145-40b9-4f0f-ac39-00c446cfbbac",
+        "left": {
+          "kind": "text",
+          "text": "taxista"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a taxi driver"
+        }
+      },
+      {
+        "id": "5e4325e4-f7f3-4159-8c16-205a044793a7",
+        "left": {
+          "kind": "text",
+          "text": "Me gustaría..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I would like..."
+        }
+      },
+      {
+        "id": "114fc268-00c8-4f93-a486-f1c44b00ac1b",
+        "left": {
+          "kind": "text",
+          "text": "No me gustaría (nada)..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I wouldn't like... (at all)"
+        }
+      },
+      {
+        "id": "da815cd6-44ef-45d1-b25c-85fc606d330e",
+        "left": {
+          "kind": "text",
+          "text": "trabajar al aire libre"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to work in the open air"
+        }
+      },
+      {
+        "id": "b621ae60-1f54-4cc6-8340-04957ddf5b7f",
+        "left": {
+          "kind": "text",
+          "text": "trabajar con animales"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to work with animals"
+        }
+      },
+      {
+        "id": "52453778-a87d-484e-b3a4-58fe12d1c770",
+        "left": {
+          "kind": "text",
+          "text": "trabajar con niños"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to work with children"
+        }
+      },
+      {
+        "id": "d21a70c2-bb91-4207-adb0-885389431aba",
+        "left": {
+          "kind": "text",
+          "text": "trabajar en equipo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to work in a team"
+        }
+      },
+      {
+        "id": "b995d216-084a-4d57-8c03-351504182623",
+        "left": {
+          "kind": "text",
+          "text": "trabajar en una oficina"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to work in an office"
+        }
+      },
+      {
+        "id": "1b91d7a9-4779-4f99-8ed1-b2b9998e6602",
+        "left": {
+          "kind": "text",
+          "text": "trabajar solo/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to work alone"
+        }
+      },
+      {
+        "id": "3c59b718-d4c0-47c3-a2ec-7cdb1c71db3d",
+        "left": {
+          "kind": "text",
+          "text": "hacer un trabajo creativo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to do a creative job"
+        }
+      },
+      {
+        "id": "f8380016-377a-4b18-8a48-b69150930258",
+        "left": {
+          "kind": "text",
+          "text": "hacer un trabajo manual"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to do a manual job"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

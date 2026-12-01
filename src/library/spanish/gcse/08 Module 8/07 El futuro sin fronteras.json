@@ -1,0 +1,314 @@
+{
+  "set": {
+    "id": "d8a26f94-f016-4144-a230-19fbba197425",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish GCSE Module 8: El futuro sin fronteras",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "42ff7700-0ffb-4958-815d-b7c5d7a01343",
+        "left": {
+          "kind": "text",
+          "text": "¿Cuál es tu opinión de la inteligencia artificial?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is your opinion of artificial intelligence?"
+        }
+      },
+      {
+        "id": "c3067e72-b051-4353-ac09-1a0dfd2086c3",
+        "left": {
+          "kind": "text",
+          "text": "Estoy a favor de ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am for / in favour of ..."
+        }
+      },
+      {
+        "id": "13a5a383-1419-47b0-8e91-d2a3beb465ee",
+        "left": {
+          "kind": "text",
+          "text": "Estoy de acuerdo con ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I agree with ..."
+        }
+      },
+      {
+        "id": "c69666dd-84ee-479b-8c27-7205a4ca4f94",
+        "left": {
+          "kind": "text",
+          "text": "Estoy en contra de ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am against ..."
+        }
+      },
+      {
+        "id": "8cc19a0e-80e4-43ca-9b60-7d9f867ced75",
+        "left": {
+          "kind": "text",
+          "text": "la inteligencia artificial"
+        },
+        "right": {
+          "kind": "text",
+          "text": "artificial intelligence"
+        }
+      },
+      {
+        "id": "8c7d2b1d-2ddf-4543-8ca3-4607e76f68b0",
+        "left": {
+          "kind": "text",
+          "text": "porque / ya que es ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "because / as it is..."
+        }
+      },
+      {
+        "id": "c4bdff37-42e1-418b-9393-2b1e760b90a5",
+        "left": {
+          "kind": "text",
+          "text": "cara / necesaria"
+        },
+        "right": {
+          "kind": "text",
+          "text": "expensive / necessary"
+        }
+      },
+      {
+        "id": "c45e8f58-e92a-4e48-901b-6e1f35e3c385",
+        "left": {
+          "kind": "text",
+          "text": "peligrosa / útil"
+        },
+        "right": {
+          "kind": "text",
+          "text": "dangerous / useful"
+        }
+      },
+      {
+        "id": "76e8fbaa-a32a-48c5-b595-13ebc22b4f5d",
+        "left": {
+          "kind": "text",
+          "text": "segura"
+        },
+        "right": {
+          "kind": "text",
+          "text": "secure/safe"
+        }
+      },
+      {
+        "id": "69bb7beb-e998-4645-b68e-59c76a02d593",
+        "left": {
+          "kind": "text",
+          "text": "porque vale la pena"
+        },
+        "right": {
+          "kind": "text",
+          "text": "because it is worth it"
+        }
+      },
+      {
+        "id": "9892484b-41cc-4cb5-a0f7-250b4b65cefd",
+        "left": {
+          "kind": "text",
+          "text": "Creo que / En mi opinión, la IA podría ayudar a ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I think / In my opinion, AI could help ..."
+        }
+      },
+      {
+        "id": "b0f83035-8a99-43fe-90ed-342ab74591a8",
+        "left": {
+          "kind": "text",
+          "text": "reducir las horas de trabajo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to reduce working hours"
+        }
+      },
+      {
+        "id": "bf6577d7-e38c-43b3-84d9-f8a11bc421a0",
+        "left": {
+          "kind": "text",
+          "text": "resolver problemas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to resolve problems"
+        }
+      },
+      {
+        "id": "0c7671a1-4709-46a3-bf32-4e1358ffed1e",
+        "left": {
+          "kind": "text",
+          "text": "salvar vidas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to save lives"
+        }
+      },
+      {
+        "id": "e1607056-bc0d-42b9-b8e6-d394b2be8b42",
+        "left": {
+          "kind": "text",
+          "text": "evitar la discriminación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to avoid discrimination"
+        }
+      },
+      {
+        "id": "f5571a9f-b392-438e-8082-f7811415b181",
+        "left": {
+          "kind": "text",
+          "text": "Podemos usarla para que ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We can use it so that ..."
+        }
+      },
+      {
+        "id": "c4624b56-f852-4c59-91c0-92fbb3681651",
+        "left": {
+          "kind": "text",
+          "text": "el mundo sea más seguro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the world is safer"
+        }
+      },
+      {
+        "id": "9638f387-ef63-4e4e-bf92-e9c300c262f8",
+        "left": {
+          "kind": "text",
+          "text": "todo el mundo haga menos horas de trabajo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the whole world does fewer working hours"
+        }
+      },
+      {
+        "id": "acd5bd6d-584c-459b-b133-493d52b1b94a",
+        "left": {
+          "kind": "text",
+          "text": "Podemos usarla para resolver problemas como (el hambre)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "We can use it to resolve problems like (hunger)"
+        }
+      },
+      {
+        "id": "da105bd0-87b8-413c-9908-9d42579e1459",
+        "left": {
+          "kind": "text",
+          "text": "Creo que la IA amenaza con ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I think AI threatens ..."
+        }
+      },
+      {
+        "id": "e96379d4-c39b-4d17-a6e2-f8ec70c420f6",
+        "left": {
+          "kind": "text",
+          "text": "robar la creatividad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to steal creativity"
+        }
+      },
+      {
+        "id": "9739af25-49b5-46c7-988a-0405dbe73cff",
+        "left": {
+          "kind": "text",
+          "text": "sustituir a muchos trabajos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to replace many jobs"
+        }
+      },
+      {
+        "id": "7351e64b-804d-4b20-b916-83693402b8cb",
+        "left": {
+          "kind": "text",
+          "text": "tomar el control del mundo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to take over the world"
+        }
+      },
+      {
+        "id": "9214972f-727a-4513-84e2-ed7d083770cc",
+        "left": {
+          "kind": "text",
+          "text": "Además (no) deberíamos ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Besides, we should (not) ..."
+        }
+      },
+      {
+        "id": "508934c1-1778-4872-9576-74deabc7485a",
+        "left": {
+          "kind": "text",
+          "text": "asegurarnos de la seguridad de la IA"
+        },
+        "right": {
+          "kind": "text",
+          "text": "ensure the safety of AI"
+        }
+      },
+      {
+        "id": "9fca9333-3da4-4864-9c12-75f92de7b42f",
+        "left": {
+          "kind": "text",
+          "text": "confiarnos en la IA"
+        },
+        "right": {
+          "kind": "text",
+          "text": "trust AI"
+        }
+      },
+      {
+        "id": "9780bcc6-acb5-47a9-a08a-3ed7a0c1a5f2",
+        "left": {
+          "kind": "text",
+          "text": "tener cuidado para evitar los riesgos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "be careful to avoid risks"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

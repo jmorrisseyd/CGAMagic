@@ -1,0 +1,193 @@
+{
+  "set": {
+    "id": "30cb8fd0-1906-4fc9-9b03-c7fbbfef625e",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish GCSE Module 3: ¡No hay dos familias iguales!",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "098d67e2-2d6d-4004-8de0-b1a40467d432",
+        "left": {
+          "kind": "text",
+          "text": "¿Quién es mi familia?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Who is my family?"
+        }
+      },
+      {
+        "id": "c62019f7-55b0-4c82-8a43-d9bc46198027",
+        "left": {
+          "kind": "text",
+          "text": "mi(s) / tu(s)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "my / your"
+        }
+      },
+      {
+        "id": "f73457dd-082c-4cd4-945b-7f78068ea3cd",
+        "left": {
+          "kind": "text",
+          "text": "su(s)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "his/her/their"
+        }
+      },
+      {
+        "id": "c82b9e20-2301-4dc8-ae11-77c4110a5f59",
+        "left": {
+          "kind": "text",
+          "text": "nuestro/a(s) / vuestro/a(s)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "our / your"
+        }
+      },
+      {
+        "id": "d76d935a-bffb-41d5-b809-2a7c5202f658",
+        "left": {
+          "kind": "text",
+          "text": "el padre / el padrastro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "father / step-father"
+        }
+      },
+      {
+        "id": "5ebf8f41-c937-406c-af4e-b90517b5b1a7",
+        "left": {
+          "kind": "text",
+          "text": "la madre / la madrastra"
+        },
+        "right": {
+          "kind": "text",
+          "text": "mother / step-mother"
+        }
+      },
+      {
+        "id": "03466cf4-763c-40dd-9f28-aea88c34a5c3",
+        "left": {
+          "kind": "text",
+          "text": "el hermano / el hermanastro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "brother / step-brother"
+        }
+      },
+      {
+        "id": "14d47309-c826-4099-8674-0a8def842a2d",
+        "left": {
+          "kind": "text",
+          "text": "la hermana / la hermanastra"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sister / step-sister"
+        }
+      },
+      {
+        "id": "ce35b4c1-638b-4914-9248-12f39afb9f8a",
+        "left": {
+          "kind": "text",
+          "text": "el primo / la prima"
+        },
+        "right": {
+          "kind": "text",
+          "text": "(male) cousin / (female) cousin"
+        }
+      },
+      {
+        "id": "b1587ec7-5d8a-4a86-8c9e-cada54281960",
+        "left": {
+          "kind": "text",
+          "text": "los padres / los hermanos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "parents / siblings"
+        }
+      },
+      {
+        "id": "9cd3e000-1614-461c-a730-b0b92b8209dd",
+        "left": {
+          "kind": "text",
+          "text": "el hijo (único) / la hija (única)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "(only) son / (only) daughter"
+        }
+      },
+      {
+        "id": "cc57321e-c716-4235-96bd-3d903199bc09",
+        "left": {
+          "kind": "text",
+          "text": "el abuelo / la abuela"
+        },
+        "right": {
+          "kind": "text",
+          "text": "grandfather / grandmother"
+        }
+      },
+      {
+        "id": "f48ed48a-732d-4dc8-ae43-beb26da0a92d",
+        "left": {
+          "kind": "text",
+          "text": "los abuelos / los gemelos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "grandparents / twins"
+        }
+      },
+      {
+        "id": "97ebd890-fee0-481c-aa80-42fdb027b8d8",
+        "left": {
+          "kind": "text",
+          "text": "el tío / la tía"
+        },
+        "right": {
+          "kind": "text",
+          "text": "uncle / aunt"
+        }
+      },
+      {
+        "id": "70110967-6379-479c-a853-8a4bd638d5d0",
+        "left": {
+          "kind": "text",
+          "text": "el bebé"
+        },
+        "right": {
+          "kind": "text",
+          "text": "baby"
+        }
+      },
+      {
+        "id": "8488aedc-13ae-4b55-bd1d-174019c2e6c6",
+        "left": {
+          "kind": "text",
+          "text": "los miembros de la familia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "members of the family"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

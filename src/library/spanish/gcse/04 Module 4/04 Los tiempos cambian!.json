@@ -1,0 +1,479 @@
+{
+  "set": {
+    "id": "68f36206-9856-4b2e-937d-d4f1c456cdbe",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish GCSE Module 4: ¡Los tiempos cambian!",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "aaebe596-ceab-4c8a-bb43-1de5834f15bc",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo eras antes?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What were you like before?"
+        }
+      },
+      {
+        "id": "e1e79270-1332-46b2-b425-db6dbe62769d",
+        "left": {
+          "kind": "text",
+          "text": "Cuando era pequeño/a ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "When I was little"
+        }
+      },
+      {
+        "id": "536d5ae3-c82e-4305-902e-2f83b5abea33",
+        "left": {
+          "kind": "text",
+          "text": "Cuando era más joven ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "When I was younger ..."
+        }
+      },
+      {
+        "id": "d61099e9-315e-4426-88bc-81a3913ca56b",
+        "left": {
+          "kind": "text",
+          "text": "Antes / Cuando tenía ... años, ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Before / When I was ... years old, ..."
+        }
+      },
+      {
+        "id": "2fc15bee-5c4e-4200-a931-c32df7a0beb2",
+        "left": {
+          "kind": "text",
+          "text": "dormía bien/mal"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I slept well/badly"
+        }
+      },
+      {
+        "id": "df21e109-7790-4d20-8fe8-5362dcba7278",
+        "left": {
+          "kind": "text",
+          "text": "me levantaba / me acostaba ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I got up / I went to bed ..."
+        }
+      },
+      {
+        "id": "58ad8e12-fdaf-417f-8d86-221d5f913e0e",
+        "left": {
+          "kind": "text",
+          "text": "temprano/pronto / tarde"
+        },
+        "right": {
+          "kind": "text",
+          "text": "early / late"
+        }
+      },
+      {
+        "id": "f1cd7c12-0fe9-4532-975f-508b1986dccf",
+        "left": {
+          "kind": "text",
+          "text": "(no) era muy activo/a."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I was (not) very active."
+        }
+      },
+      {
+        "id": "e73f5cd6-cfa5-4790-96aa-899550e3c3b3",
+        "left": {
+          "kind": "text",
+          "text": "(no) tenía ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I had / I didn't have ..."
+        }
+      },
+      {
+        "id": "d9519fde-12d7-40d0-bdbe-1f5edd1e1e61",
+        "left": {
+          "kind": "text",
+          "text": "(mucha) energía"
+        },
+        "right": {
+          "kind": "text",
+          "text": "(lots of) energy"
+        }
+      },
+      {
+        "id": "9bb39973-963d-49fb-9035-98d70703c965",
+        "left": {
+          "kind": "text",
+          "text": "una vida sana"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a healthy life"
+        }
+      },
+      {
+        "id": "50cfcc01-f2f0-4201-baf3-f2ce822b1240",
+        "left": {
+          "kind": "text",
+          "text": "(nunca) iba al gimnasio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I (never) went to the gym"
+        }
+      },
+      {
+        "id": "32c0a4fa-effe-4584-8918-ccfd55164a02",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué te gustaba comer y beber?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What did you like to eat and drink?"
+        }
+      },
+      {
+        "id": "a028dd55-48b6-4d76-a96d-a7d801ae4c08",
+        "left": {
+          "kind": "text",
+          "text": "Solía comer / beber ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I usually ate / drank ..."
+        }
+      },
+      {
+        "id": "e5d3b464-e8f5-4dad-b89e-a94882814440",
+        "left": {
+          "kind": "text",
+          "text": "(No) Comía ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I ate / I didn't eat ..."
+        }
+      },
+      {
+        "id": "4cc5c9c1-4c41-4e3a-ac89-ff59af631cdd",
+        "left": {
+          "kind": "text",
+          "text": "Bebía demasiado café."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I drank too much coffee."
+        }
+      },
+      {
+        "id": "521ec679-40fb-4a14-8047-99b8a3fed05c",
+        "left": {
+          "kind": "text",
+          "text": "Me encantaban los postres."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I loved desserts."
+        }
+      },
+      {
+        "id": "d9f657e2-1f67-44bd-b9a9-7c3ed17d7d8d",
+        "left": {
+          "kind": "text",
+          "text": "Me gustaba comer dulces."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I liked eating sweets."
+        }
+      },
+      {
+        "id": "b095e530-ba8c-4f49-965c-00d5fd38a103",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué hacías en tu tiempo libre cuando eras pequeño/a?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What did you do in your free time when you were little?"
+        }
+      },
+      {
+        "id": "812014f7-d726-433a-b407-d1725babfd03",
+        "left": {
+          "kind": "text",
+          "text": "(No) Hacía (mucho/suficiente) ejercicio/deporte."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I did / didn't do (lots of/enough) exercise/sports."
+        }
+      },
+      {
+        "id": "64c84bdb-c6f5-4143-912e-68565596683c",
+        "left": {
+          "kind": "text",
+          "text": "(No) Iba a la piscina (tres veces a la semana)."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I went / didn't go to the pool (three times a week)."
+        }
+      },
+      {
+        "id": "e63a5c82-29a0-438b-967d-2ad7bd5b9723",
+        "left": {
+          "kind": "text",
+          "text": "(No) Montaba en bici (cada día)."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I rode / didn't ride my bike (every day)."
+        }
+      },
+      {
+        "id": "f7ff5d58-7563-4222-bf46-251427a21951",
+        "left": {
+          "kind": "text",
+          "text": "(No) Jugaba ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I played / didn't play ..."
+        }
+      },
+      {
+        "id": "e83a841e-607f-4642-8e0e-b2dc1c1127ac",
+        "left": {
+          "kind": "text",
+          "text": "(Siempre) Estaba cansado/a y enfermo/a."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I was (always) tired and sick."
+        }
+      },
+      {
+        "id": "fab1f20a-4c97-43a6-bb32-c4b4322e7824",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo es tu rutina ahora?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is your routine like now?"
+        }
+      },
+      {
+        "id": "6fcfec51-cdda-4634-b2d1-d8c7b4770077",
+        "left": {
+          "kind": "text",
+          "text": "Cuido más mi dieta."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I look after my diet more."
+        }
+      },
+      {
+        "id": "fb6d03c4-9bf3-4b3d-878f-e3bc10051a4a",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo eres ahora?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What are you like now?"
+        }
+      },
+      {
+        "id": "c1830c82-9966-426a-bede-5e2a5461a1f8",
+        "left": {
+          "kind": "text",
+          "text": "Me siento mucho mejor."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I feel a lot better."
+        }
+      },
+      {
+        "id": "6616bbe4-e235-428d-bb7e-8a0ee26212e2",
+        "left": {
+          "kind": "text",
+          "text": "Soy bastante activo/a."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am quite active."
+        }
+      },
+      {
+        "id": "676fac5e-1511-4b42-a5b6-86cc0e0533b4",
+        "left": {
+          "kind": "text",
+          "text": "No / Ya no ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I don't / no longer ..."
+        }
+      },
+      {
+        "id": "0304a9a4-ac2e-4fa1-a6b3-1a11f7d4187b",
+        "left": {
+          "kind": "text",
+          "text": "hago (mucho) ejercicio/deporte"
+        },
+        "right": {
+          "kind": "text",
+          "text": "do (lots of) exercise/sports"
+        }
+      },
+      {
+        "id": "9ac04a68-6b0f-46e8-95f1-6254f22a928d",
+        "left": {
+          "kind": "text",
+          "text": "hago nada para mantenerme en forma"
+        },
+        "right": {
+          "kind": "text",
+          "text": "do anything to stay in shape"
+        }
+      },
+      {
+        "id": "f8e21cf0-e1db-4e8f-89b4-5c2969a29364",
+        "left": {
+          "kind": "text",
+          "text": "me levanto temprano como antes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "get up early like before"
+        }
+      },
+      {
+        "id": "be89de06-3981-4318-808c-67ddfe19bbe6",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué te gusta comer y beber?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What do you like to eat and drink?"
+        }
+      },
+      {
+        "id": "607f361b-c530-4f27-a0c2-ba6fe8166ae7",
+        "left": {
+          "kind": "text",
+          "text": "(No) Como comida rápida/malsana."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I (don't) eat fast/unhealthy food."
+        }
+      },
+      {
+        "id": "bfb07671-d5a9-4707-9b59-47fc0593c37e",
+        "left": {
+          "kind": "text",
+          "text": "(Ya no) Bebo/Como ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I (no longer) eat/drink ..."
+        }
+      },
+      {
+        "id": "ac8ff6bf-54e6-4ec6-a5bc-303eb8388ebf",
+        "left": {
+          "kind": "text",
+          "text": "Prefiero las bebidas con azúcar."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I prefer sugary drinks."
+        }
+      },
+      {
+        "id": "b9f26955-18b5-4fce-8db0-8c4f301374c2",
+        "left": {
+          "kind": "text",
+          "text": "Me gusta comer comida sana."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I like to eat healthy food."
+        }
+      },
+      {
+        "id": "43551d59-7906-451e-8fa3-df714a34b356",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué haces en tu tiempo libre?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What do you do in your free time?"
+        }
+      },
+      {
+        "id": "b5167297-738d-4d06-8ad7-e115a7cc7224",
+        "left": {
+          "kind": "text",
+          "text": "(No) Hago ejercicio/deporte."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I (don't) do exercise/sports."
+        }
+      },
+      {
+        "id": "3f5c740f-f77a-41da-b5df-f24ee5de6da9",
+        "left": {
+          "kind": "text",
+          "text": "(No) Voy al gimnasio/cine."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I (don't) go to the gym/cinema."
+        }
+      },
+      {
+        "id": "1717fb31-8577-44bc-a4e8-6cea4114a447",
+        "left": {
+          "kind": "text",
+          "text": "(No) Juego a los videojuegos."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I (don't) play videogames."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

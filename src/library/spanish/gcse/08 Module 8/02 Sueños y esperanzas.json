@@ -1,0 +1,292 @@
+{
+  "set": {
+    "id": "fab59732-2241-4253-a888-a6b00f5aba45",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish GCSE Module 8: Sueños y esperanzas",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "4761fc20-d7b2-4fd3-902f-2fd164e7b4e0",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué planes tienes para el año próximo?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What plans have you got for next year?"
+        }
+      },
+      {
+        "id": "1e1881b3-13cd-4ba3-91f3-aa688ff39815",
+        "left": {
+          "kind": "text",
+          "text": "El año próximo ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Next year ..."
+        }
+      },
+      {
+        "id": "39c13183-c1e9-48d2-9048-d85edf6a5f81",
+        "left": {
+          "kind": "text",
+          "text": "quiero seguir estudiando en mi insti porque ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I want to continue studying at my (high) school because ..."
+        }
+      },
+      {
+        "id": "e778e1b4-25d6-4cc2-8047-f16bdf1b4b4f",
+        "left": {
+          "kind": "text",
+          "text": "Seguiré/Continuaré ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will keep/continue ..."
+        }
+      },
+      {
+        "id": "7c60e60a-7973-4c95-92cc-a867b3e6cb54",
+        "left": {
+          "kind": "text",
+          "text": "estudiando/trabajando en ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "studying/working in ..."
+        }
+      },
+      {
+        "id": "2bafe327-cfa4-4316-abe2-6040770db994",
+        "left": {
+          "kind": "text",
+          "text": "Voy a ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am going to ..."
+        }
+      },
+      {
+        "id": "863925ee-ece6-4593-9620-25d3440e9a1f",
+        "left": {
+          "kind": "text",
+          "text": "Me gustaría ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I would like to ..."
+        }
+      },
+      {
+        "id": "0904c3ac-8512-4508-a515-39c2c2a0d239",
+        "left": {
+          "kind": "text",
+          "text": "Espero ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I hope to ..."
+        }
+      },
+      {
+        "id": "aecfc634-f484-4170-a4aa-8f38d0b7639a",
+        "left": {
+          "kind": "text",
+          "text": "Tengo ganas de ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am keen to ..."
+        }
+      },
+      {
+        "id": "183e985d-8740-4236-ab37-0bd7ad05497d",
+        "left": {
+          "kind": "text",
+          "text": "Tengo la intención de ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I intend to ..."
+        }
+      },
+      {
+        "id": "b35ff139-aab4-47e3-ba47-aaa106520cfb",
+        "left": {
+          "kind": "text",
+          "text": "casarme / tener hijos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "get married / have children"
+        }
+      },
+      {
+        "id": "03d60f96-26cc-4d56-abc9-6cc3eea47ca6",
+        "left": {
+          "kind": "text",
+          "text": "ir a la universidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go to university"
+        }
+      },
+      {
+        "id": "b8cbbb47-e4ec-4256-8819-49d75e68a03d",
+        "left": {
+          "kind": "text",
+          "text": "hacer una carrera universitaria"
+        },
+        "right": {
+          "kind": "text",
+          "text": "do a university degree"
+        }
+      },
+      {
+        "id": "aca04e42-219c-42e6-8040-a012f9d1aa6f",
+        "left": {
+          "kind": "text",
+          "text": "conseguir un buen trabajo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "obtain/get a good job"
+        }
+      },
+      {
+        "id": "1f62dd79-a541-4ee9-aae9-2811a95f300f",
+        "left": {
+          "kind": "text",
+          "text": "buscar un puesto con un buen salario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "find a position with a good salary"
+        }
+      },
+      {
+        "id": "7075dd5f-34fa-491b-a9e3-0a0221f48a1f",
+        "left": {
+          "kind": "text",
+          "text": "ser empresario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be an entrepreneur"
+        }
+      },
+      {
+        "id": "9a3fd100-c771-488a-b396-a89c03e15e92",
+        "left": {
+          "kind": "text",
+          "text": "montar mi propio negocio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to set up my own business"
+        }
+      },
+      {
+        "id": "c9cf7d25-6365-4962-ae24-d6253ef7bd27",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué vas a hacer después?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What are you going to do afterwards?"
+        }
+      },
+      {
+        "id": "3eca8b8d-02c4-4bc5-9d72-316f1302c649",
+        "left": {
+          "kind": "text",
+          "text": "Después, tengo la intención de ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Afterwards, I intend to ..."
+        }
+      },
+      {
+        "id": "48b44f21-1afd-4731-a979-1f0c43f583a7",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué otros planes tienes?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What other plans do you have?"
+        }
+      },
+      {
+        "id": "d4850ce0-69db-4575-80ae-e7ad1b34513b",
+        "left": {
+          "kind": "text",
+          "text": "Cuando tenga ... años, me gustaría ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "When I am ... years old, I would like to ..."
+        }
+      },
+      {
+        "id": "169530e9-1e3c-4fab-8864-4851baeec76a",
+        "left": {
+          "kind": "text",
+          "text": "Cuando sea mayor ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "When I am older ..."
+        }
+      },
+      {
+        "id": "708258d2-00a5-45d2-ba35-c8140ed92900",
+        "left": {
+          "kind": "text",
+          "text": "Cuando tenga bastante dinero ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "When I have enough money ..."
+        }
+      },
+      {
+        "id": "9fbae7c0-569a-4b75-89d0-d3c04303c57f",
+        "left": {
+          "kind": "text",
+          "text": "aprobar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to pass"
+        }
+      },
+      {
+        "id": "0b627a00-c718-4a8f-bfeb-8823204973a3",
+        "left": {
+          "kind": "text",
+          "text": "experimentar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to experience"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

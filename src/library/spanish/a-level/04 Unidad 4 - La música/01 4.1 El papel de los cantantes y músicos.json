@@ -1,0 +1,1007 @@
+{
+  "set": {
+    "id": "ae1fbdc1-0a70-49f7-9e84-969768df4213",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish A Level Unidad 4 - La música: 4.1 El papel de los cantantes y músicos",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "649bc36c-22a5-4c12-b6a5-f020c6e1a616",
+        "left": {
+          "kind": "text",
+          "text": "abuchear"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to boo"
+        }
+      },
+      {
+        "id": "b95bf9df-6803-43cc-80b5-68127c771db2",
+        "left": {
+          "kind": "text",
+          "text": "acudir a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to turn to, turn up to"
+        }
+      },
+      {
+        "id": "b2011cbf-7e22-4382-bbcd-cd8c34048ef7",
+        "left": {
+          "kind": "text",
+          "text": "afrontar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to face up to, deal with"
+        }
+      },
+      {
+        "id": "fa05e105-a65d-4dd3-9362-4c46cca25e15",
+        "left": {
+          "kind": "text",
+          "text": "ansiar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be anxious about, keen to"
+        }
+      },
+      {
+        "id": "e5580eb3-58eb-4631-8d99-1355d91b2c64",
+        "left": {
+          "kind": "text",
+          "text": "aplaudir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to applaud, clap"
+        }
+      },
+      {
+        "id": "ea9fd49b-3e72-43df-a751-a396c1f411fe",
+        "left": {
+          "kind": "text",
+          "text": "los auriculares"
+        },
+        "right": {
+          "kind": "text",
+          "text": "headphones"
+        }
+      },
+      {
+        "id": "01db1894-9640-4b48-b79b-74dd3d6d7ae6",
+        "left": {
+          "kind": "text",
+          "text": "la banda sonora"
+        },
+        "right": {
+          "kind": "text",
+          "text": "soundtrack"
+        }
+      },
+      {
+        "id": "5f3287d6-a4a9-443e-8e0b-db5f6fe7ec0f",
+        "left": {
+          "kind": "text",
+          "text": "la brecha generacional"
+        },
+        "right": {
+          "kind": "text",
+          "text": "generation gap"
+        }
+      },
+      {
+        "id": "7ec69202-06e6-4908-8c85-2a7330a3ce4d",
+        "left": {
+          "kind": "text",
+          "text": "la campaña"
+        },
+        "right": {
+          "kind": "text",
+          "text": "campaign"
+        }
+      },
+      {
+        "id": "65fe0695-dae5-430d-86dd-4f799b1b96ef",
+        "left": {
+          "kind": "text",
+          "text": "el/la cantante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "singer"
+        }
+      },
+      {
+        "id": "a8934277-68db-4030-8fd1-f278884ef4c9",
+        "left": {
+          "kind": "text",
+          "text": "el/la cantautor/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "singer-songwriter"
+        }
+      },
+      {
+        "id": "e4775780-94c6-43de-b438-21119002128f",
+        "left": {
+          "kind": "text",
+          "text": "la celebridad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "celebrity"
+        }
+      },
+      {
+        "id": "c59ea0b7-8a33-4301-a707-0ebc06d96e27",
+        "left": {
+          "kind": "text",
+          "text": "centenares de millones"
+        },
+        "right": {
+          "kind": "text",
+          "text": "hundreds of millions"
+        }
+      },
+      {
+        "id": "04114ca1-2caf-4e03-ae5a-bf64c1e61e69",
+        "left": {
+          "kind": "text",
+          "text": "centrarse en"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to home in on, concentrate on"
+        }
+      },
+      {
+        "id": "a6c36ef0-7589-4019-bf8d-97713a6e13b9",
+        "left": {
+          "kind": "text",
+          "text": "el/la compositor/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "composer"
+        }
+      },
+      {
+        "id": "055651de-4fe1-40a0-b534-45ed135b78b2",
+        "left": {
+          "kind": "text",
+          "text": "el concierto en vivo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "live concert"
+        }
+      },
+      {
+        "id": "797a2973-3b6a-4cb8-ac1d-889053aa91e1",
+        "left": {
+          "kind": "text",
+          "text": "el concierto por la paz"
+        },
+        "right": {
+          "kind": "text",
+          "text": "peace concert"
+        }
+      },
+      {
+        "id": "e5ba9919-55d4-4f04-8b3f-0c3f4afecb7e",
+        "left": {
+          "kind": "text",
+          "text": "el concurso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "competition"
+        }
+      },
+      {
+        "id": "b1175b50-c3fd-4c27-a507-f59e6edf2afa",
+        "left": {
+          "kind": "text",
+          "text": "conllevar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to imply, include"
+        }
+      },
+      {
+        "id": "f6e533b8-7864-4200-a92f-9733a40f9384",
+        "left": {
+          "kind": "text",
+          "text": "conocido por, como"
+        },
+        "right": {
+          "kind": "text",
+          "text": "known for, as"
+        }
+      },
+      {
+        "id": "0ad52813-a32b-42dc-89dd-da7b7a4a4b09",
+        "left": {
+          "kind": "text",
+          "text": "el contenido"
+        },
+        "right": {
+          "kind": "text",
+          "text": "contents"
+        }
+      },
+      {
+        "id": "00e703ad-7672-45b9-a87a-1b5f3f180fe6",
+        "left": {
+          "kind": "text",
+          "text": "la crítica"
+        },
+        "right": {
+          "kind": "text",
+          "text": "review"
+        }
+      },
+      {
+        "id": "d2ff9554-6443-4533-b947-84189500d737",
+        "left": {
+          "kind": "text",
+          "text": "darse a conocer"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to become known, recognised"
+        }
+      },
+      {
+        "id": "2b615c38-5fab-4305-93f8-338ee3e529f4",
+        "left": {
+          "kind": "text",
+          "text": "decenas de miles"
+        },
+        "right": {
+          "kind": "text",
+          "text": "tens of thousands"
+        }
+      },
+      {
+        "id": "7b1cc83d-2446-4bb5-9d4d-18265ff937c7",
+        "left": {
+          "kind": "text",
+          "text": "los derechos humanos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "human rights"
+        }
+      },
+      {
+        "id": "935e2bbb-4281-47a8-b1dd-551da47afcbb",
+        "left": {
+          "kind": "text",
+          "text": "descargar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to download"
+        }
+      },
+      {
+        "id": "47e15e8a-e23a-4a59-9810-613b9cd3eaed",
+        "left": {
+          "kind": "text",
+          "text": "difundir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to broadcast, disseminate"
+        }
+      },
+      {
+        "id": "4448cd29-c61f-49f2-bbd9-6a4ad8acf05e",
+        "left": {
+          "kind": "text",
+          "text": "la discoteca"
+        },
+        "right": {
+          "kind": "text",
+          "text": "disco"
+        }
+      },
+      {
+        "id": "9a936e4f-f6f6-47af-be97-5a829728a904",
+        "left": {
+          "kind": "text",
+          "text": "en directo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "live (programme)"
+        }
+      },
+      {
+        "id": "3fd5699d-ffe5-4365-994c-85c90808fdf1",
+        "left": {
+          "kind": "text",
+          "text": "en vivo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "live (programme)"
+        }
+      },
+      {
+        "id": "dc282342-69f9-4c0c-8e58-3dc5a506be19",
+        "left": {
+          "kind": "text",
+          "text": "el ensayo general"
+        },
+        "right": {
+          "kind": "text",
+          "text": "final (dress) rehearsal"
+        }
+      },
+      {
+        "id": "096c8d0d-1fa8-422f-ba6d-acf71cd0faa8",
+        "left": {
+          "kind": "text",
+          "text": "entrar en escena"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to go on stage"
+        }
+      },
+      {
+        "id": "bf68c943-54bc-4952-9305-dcdbbc12fbea",
+        "left": {
+          "kind": "text",
+          "text": "la entrevista"
+        },
+        "right": {
+          "kind": "text",
+          "text": "interview"
+        }
+      },
+      {
+        "id": "0816c568-8ba4-4213-9a8f-95716321b01c",
+        "left": {
+          "kind": "text",
+          "text": "el escenario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "stage"
+        }
+      },
+      {
+        "id": "c57078d3-ad06-482b-b955-cecaad8013de",
+        "left": {
+          "kind": "text",
+          "text": "el espectáculo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "show"
+        }
+      },
+      {
+        "id": "29f817e2-02da-42ef-8d66-197c200f56e5",
+        "left": {
+          "kind": "text",
+          "text": "estar a la moda"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be trendy"
+        }
+      },
+      {
+        "id": "062ed7c4-fea8-4029-a7ba-01d843ec8af6",
+        "left": {
+          "kind": "text",
+          "text": "la estrella"
+        },
+        "right": {
+          "kind": "text",
+          "text": "star"
+        }
+      },
+      {
+        "id": "40dda13b-3d4c-48c6-80e7-b92f286ca06e",
+        "left": {
+          "kind": "text",
+          "text": "el estreno"
+        },
+        "right": {
+          "kind": "text",
+          "text": "first appearance; premiere"
+        }
+      },
+      {
+        "id": "e9e550d8-bc10-4440-9dcb-9d081602a10c",
+        "left": {
+          "kind": "text",
+          "text": "el éxito rotundo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "roaring success"
+        }
+      },
+      {
+        "id": "55bb9f77-d9b9-4a65-a417-9743392c5456",
+        "left": {
+          "kind": "text",
+          "text": "el físico"
+        },
+        "right": {
+          "kind": "text",
+          "text": "physical appearance"
+        }
+      },
+      {
+        "id": "647f4b37-9517-41c9-9596-e1848fa81c29",
+        "left": {
+          "kind": "text",
+          "text": "el género"
+        },
+        "right": {
+          "kind": "text",
+          "text": "genre (of music, literature etc)"
+        }
+      },
+      {
+        "id": "dff72a53-49b6-44ef-abbf-da7473724489",
+        "left": {
+          "kind": "text",
+          "text": "grabar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to record"
+        }
+      },
+      {
+        "id": "5cb01b12-11d6-408f-a3d8-a223a3ab3572",
+        "left": {
+          "kind": "text",
+          "text": "identificarse con"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to identify, be identified with"
+        }
+      },
+      {
+        "id": "f034d92e-9dfe-428f-b05f-d7df964fee8c",
+        "left": {
+          "kind": "text",
+          "text": "el ídolo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "idol, hero"
+        }
+      },
+      {
+        "id": "66c7bd4f-de31-482d-a417-63f5b2b57b93",
+        "left": {
+          "kind": "text",
+          "text": "la imagen"
+        },
+        "right": {
+          "kind": "text",
+          "text": "image"
+        }
+      },
+      {
+        "id": "fd828df7-b335-4588-950c-44c90d729a17",
+        "left": {
+          "kind": "text",
+          "text": "influir (influyo) en"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to influence"
+        }
+      },
+      {
+        "id": "64e1d466-53e4-45da-8ea1-c5562a3981ca",
+        "left": {
+          "kind": "text",
+          "text": "interpretar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to interpret; to perform"
+        }
+      },
+      {
+        "id": "ee00e8f0-7ee2-4a14-b569-13e1fb173739",
+        "left": {
+          "kind": "text",
+          "text": "el/la intérprete"
+        },
+        "right": {
+          "kind": "text",
+          "text": "performer"
+        }
+      },
+      {
+        "id": "10c5c7d9-40cb-4860-a7f9-496b666128ea",
+        "left": {
+          "kind": "text",
+          "text": "ir de gira"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to go on tour"
+        }
+      },
+      {
+        "id": "57e0f5c2-3717-48b5-95db-bf673a51ffc4",
+        "left": {
+          "kind": "text",
+          "text": "la letra"
+        },
+        "right": {
+          "kind": "text",
+          "text": "words (of song), lyrics"
+        }
+      },
+      {
+        "id": "f189d757-0d45-40df-b1d4-5e409d973bf7",
+        "left": {
+          "kind": "text",
+          "text": "la lucha"
+        },
+        "right": {
+          "kind": "text",
+          "text": "struggle, fight"
+        }
+      },
+      {
+        "id": "0e27d376-fcb5-4dc2-b62c-c434e4ab54c3",
+        "left": {
+          "kind": "text",
+          "text": "mediático"
+        },
+        "right": {
+          "kind": "text",
+          "text": "(of the) media"
+        }
+      },
+      {
+        "id": "b6b2710d-39bc-4307-a14d-8fd297ce8209",
+        "left": {
+          "kind": "text",
+          "text": "los medios de comunicación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "media"
+        }
+      },
+      {
+        "id": "99fe2e9b-d03a-41b9-b332-87fbd1ea168d",
+        "left": {
+          "kind": "text",
+          "text": "el/la melómano/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "music-lover"
+        }
+      },
+      {
+        "id": "65619534-e3bd-4f3c-bd59-0047446be31b",
+        "left": {
+          "kind": "text",
+          "text": "el mensaje"
+        },
+        "right": {
+          "kind": "text",
+          "text": "message"
+        }
+      },
+      {
+        "id": "d45c5a58-0669-4337-a5e1-fb95b018319b",
+        "left": {
+          "kind": "text",
+          "text": "el micrófono"
+        },
+        "right": {
+          "kind": "text",
+          "text": "microphone"
+        }
+      },
+      {
+        "id": "592e0575-b860-434d-a7d9-f360d0a1e6c1",
+        "left": {
+          "kind": "text",
+          "text": "mover (muevo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to move, influence"
+        }
+      },
+      {
+        "id": "020adf51-80d5-4a0a-96a6-6c327592bf57",
+        "left": {
+          "kind": "text",
+          "text": "el/la músico/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "musician"
+        }
+      },
+      {
+        "id": "b2453754-178c-40e2-8e26-f2fa918ec927",
+        "left": {
+          "kind": "text",
+          "text": "necesitado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "needy, in need"
+        }
+      },
+      {
+        "id": "c474e93a-e1a0-4650-b991-cc440381f07f",
+        "left": {
+          "kind": "text",
+          "text": "las obras públicas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "public works"
+        }
+      },
+      {
+        "id": "d743ec46-fc69-4e0c-aa09-37181f03ba79",
+        "left": {
+          "kind": "text",
+          "text": "el/la oyente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "listener"
+        }
+      },
+      {
+        "id": "30793417-5a4b-4160-a9b2-619408b8cc30",
+        "left": {
+          "kind": "text",
+          "text": "pasar de moda"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to go out of fashion"
+        }
+      },
+      {
+        "id": "82cbda5d-479f-410e-939e-5152ec0d4159",
+        "left": {
+          "kind": "text",
+          "text": "poner (pongo) (un programa)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to put on/show (a programme)"
+        }
+      },
+      {
+        "id": "3cd3d85c-2b14-4c7a-bc3b-2066360ff0cf",
+        "left": {
+          "kind": "text",
+          "text": "el prejuicio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "prejudice"
+        }
+      },
+      {
+        "id": "f9a58d58-32b4-4e99-9a88-610eea432f83",
+        "left": {
+          "kind": "text",
+          "text": "la prensa de corazón"
+        },
+        "right": {
+          "kind": "text",
+          "text": "gossip magazines"
+        }
+      },
+      {
+        "id": "6a72dbf4-3e3a-4b63-b9a4-e04d88c93480",
+        "left": {
+          "kind": "text",
+          "text": "la prensa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "press"
+        }
+      },
+      {
+        "id": "cb978ed7-cd87-4e4d-9ce4-ca21b7d59ffd",
+        "left": {
+          "kind": "text",
+          "text": "el/la presentador/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "presenter"
+        }
+      },
+      {
+        "id": "e49c9589-2d88-4425-8590-f4e440af8781",
+        "left": {
+          "kind": "text",
+          "text": "la prueba"
+        },
+        "right": {
+          "kind": "text",
+          "text": "test"
+        }
+      },
+      {
+        "id": "fe39c8ea-cb14-4bf7-80ab-6ae6cf6813f0",
+        "left": {
+          "kind": "text",
+          "text": "la publicidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "publicity; advertising"
+        }
+      },
+      {
+        "id": "b9d55f9c-0b42-4fd9-a96f-9b635e0625ce",
+        "left": {
+          "kind": "text",
+          "text": "la puesta en escena"
+        },
+        "right": {
+          "kind": "text",
+          "text": "performance"
+        }
+      },
+      {
+        "id": "c7fea110-ea26-4cdd-8340-f87aba1fe43f",
+        "left": {
+          "kind": "text",
+          "text": "el rechazo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "rejection"
+        }
+      },
+      {
+        "id": "945f09ca-31aa-40b4-b7b3-caf0f67244c5",
+        "left": {
+          "kind": "text",
+          "text": "la rueda de prensa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "press conference"
+        }
+      },
+      {
+        "id": "060fb7e6-e08c-4b5c-a5c9-5d528fe229a6",
+        "left": {
+          "kind": "text",
+          "text": "sacar una canción"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to bring out a song"
+        }
+      },
+      {
+        "id": "45fa594b-b3e0-4d0c-9e81-890fc75de942",
+        "left": {
+          "kind": "text",
+          "text": "la sala de conciertos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "concert hall"
+        }
+      },
+      {
+        "id": "4d59b6dd-f643-47c6-a928-731a0e831ace",
+        "left": {
+          "kind": "text",
+          "text": "la sala de fiesta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "night club"
+        }
+      },
+      {
+        "id": "82648040-e98c-4a5a-9685-28a96072a2fa",
+        "left": {
+          "kind": "text",
+          "text": "ser aficionado a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be keen on"
+        }
+      },
+      {
+        "id": "a5ee8e7b-1180-403e-82b3-34a34e467b3b",
+        "left": {
+          "kind": "text",
+          "text": "ser un forofo de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be crazy about"
+        }
+      },
+      {
+        "id": "ba164c1c-af64-4303-80bc-95dbab777485",
+        "left": {
+          "kind": "text",
+          "text": "el significado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "meaning, significance"
+        }
+      },
+      {
+        "id": "c67be1f0-8b10-48cc-8734-c54a48972c06",
+        "left": {
+          "kind": "text",
+          "text": "el símbolo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "symbol"
+        }
+      },
+      {
+        "id": "d6351d8b-cfd1-433e-a11c-b67c75994143",
+        "left": {
+          "kind": "text",
+          "text": "sin igual"
+        },
+        "right": {
+          "kind": "text",
+          "text": "unrivalled, unique, exceptional"
+        }
+      },
+      {
+        "id": "baa79bbd-f1b1-4412-bc53-4eda1ac96e53",
+        "left": {
+          "kind": "text",
+          "text": "el sitio web"
+        },
+        "right": {
+          "kind": "text",
+          "text": "website"
+        }
+      },
+      {
+        "id": "099d0121-aa35-4dc8-a9ba-c1793548654a",
+        "left": {
+          "kind": "text",
+          "text": "el teclado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "keyboard"
+        }
+      },
+      {
+        "id": "8bc1ee65-8e8b-4782-83ee-1af840c2d01d",
+        "left": {
+          "kind": "text",
+          "text": "tener que ver con algo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be relevant to, to have to do with something"
+        }
+      },
+      {
+        "id": "81da41a0-c5cd-4f41-9e9d-add98e7d3319",
+        "left": {
+          "kind": "text",
+          "text": "el tiempo intermedio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "half-way stage"
+        }
+      },
+      {
+        "id": "99cacb43-b85a-45f4-8fc6-ecb887d8229f",
+        "left": {
+          "kind": "text",
+          "text": "tocar un instrumento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to play an instrument"
+        }
+      },
+      {
+        "id": "0723f81a-1901-4608-81f2-1e391fdd8ee6",
+        "left": {
+          "kind": "text",
+          "text": "transmitir en diferido"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to record and show later"
+        }
+      },
+      {
+        "id": "88beffa7-51ea-4df0-ae04-1a7fac09090f",
+        "left": {
+          "kind": "text",
+          "text": "transmitir en directo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to broadcast live"
+        }
+      },
+      {
+        "id": "6c8b26fe-f8dd-461c-b3a9-f89d0881f77b",
+        "left": {
+          "kind": "text",
+          "text": "tratar un tema"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to tackle a theme"
+        }
+      },
+      {
+        "id": "60b47700-394e-4f9e-893f-63e8c76b9857",
+        "left": {
+          "kind": "text",
+          "text": "triunfar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to triumph"
+        }
+      },
+      {
+        "id": "08db3e1f-80ed-4ff0-9c96-deec4baa9a75",
+        "left": {
+          "kind": "text",
+          "text": "el vestuario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "(artist’s) wardrobe, clothes"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

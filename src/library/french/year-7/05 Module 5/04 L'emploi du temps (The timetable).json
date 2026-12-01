@@ -1,0 +1,127 @@
+{
+  "set": {
+    "id": "32bc552a-eb79-467c-8953-3d40ada9d307",
+    "kind": "match",
+    "template": "text-match",
+    "title": "French Year 7 Module 5: L'emploi du temps (The timetable)",
+    "leftLabel": "French",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "03c38fa9-3ba7-4ead-8244-0ab24b80edb6",
+        "left": {
+          "kind": "text",
+          "text": "la cantine"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the canteen"
+        }
+      },
+      {
+        "id": "45b07726-983c-43d5-91ec-db55c61a22b1",
+        "left": {
+          "kind": "text",
+          "text": "commencer"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to start"
+        }
+      },
+      {
+        "id": "41976c36-c45d-44ac-90d5-197c44970c95",
+        "left": {
+          "kind": "text",
+          "text": "finir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to finish"
+        }
+      },
+      {
+        "id": "a3ac0537-1292-4ae6-bee3-37bdb8578cd4",
+        "left": {
+          "kind": "text",
+          "text": "un cours"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a lesson"
+        }
+      },
+      {
+        "id": "e2cd95e1-0b3a-4a09-a3cd-6e15a6db2d63",
+        "left": {
+          "kind": "text",
+          "text": "l'étude"
+        },
+        "right": {
+          "kind": "text",
+          "text": "supervised study time"
+        }
+      },
+      {
+        "id": "57ecd02a-c954-4700-9fdd-a9cbebe4c211",
+        "left": {
+          "kind": "text",
+          "text": "les maths"
+        },
+        "right": {
+          "kind": "text",
+          "text": "maths"
+        }
+      },
+      {
+        "id": "d0c1b9e5-46c8-46cb-bf87-25c76fa7742f",
+        "left": {
+          "kind": "text",
+          "text": "les sciences"
+        },
+        "right": {
+          "kind": "text",
+          "text": "science"
+        }
+      },
+      {
+        "id": "a3e7bdf7-24be-4975-af3b-09a20da639c3",
+        "left": {
+          "kind": "text",
+          "text": "le déjeuner"
+        },
+        "right": {
+          "kind": "text",
+          "text": "lunch"
+        }
+      },
+      {
+        "id": "fc3b71f5-18ac-4c09-a503-56335714786e",
+        "left": {
+          "kind": "text",
+          "text": "la récréation"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the break"
+        }
+      },
+      {
+        "id": "f1e7139f-5bef-4509-ad03-d68412eb44a5",
+        "left": {
+          "kind": "text",
+          "text": "toujours"
+        },
+        "right": {
+          "kind": "text",
+          "text": "always"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

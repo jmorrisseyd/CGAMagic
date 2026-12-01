@@ -1,0 +1,248 @@
+{
+  "set": {
+    "id": "aba6ce59-f6c0-43db-82c4-04a53096a9c3",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish GCSE Module 2: Mi aventura por Latinoamérica",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "74e95f6d-701f-4b6c-9a69-f34e700b3a5e",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué sueles hacer en verano?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What do you tend to do in summer?"
+        }
+      },
+      {
+        "id": "27ed4e37-ed06-4d4b-adba-918be27c807d",
+        "left": {
+          "kind": "text",
+          "text": "Suelo / Solemos (ir al extranjero)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I / We tend to (go abroad)"
+        }
+      },
+      {
+        "id": "40a4e290-a4ce-4fb7-a0c4-f7ef79a2db28",
+        "left": {
+          "kind": "text",
+          "text": "¿Adónde fuiste de vacaciones el año pasado?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Where did you go on holiday last year?"
+        }
+      },
+      {
+        "id": "983cbdaa-0734-4de2-bd75-5ddee9f02f58",
+        "left": {
+          "kind": "text",
+          "text": "El verano pasado ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Last summer ..."
+        }
+      },
+      {
+        "id": "0f3fff84-18c3-4f7b-95ac-0074e2771182",
+        "left": {
+          "kind": "text",
+          "text": "Hace ... días/meses/años ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "... days/months/years ago ..."
+        }
+      },
+      {
+        "id": "23719b9a-7a33-4ccb-8eea-407eb3b03c8a",
+        "left": {
+          "kind": "text",
+          "text": "fui de vacaciones a ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I went on holiday to ..."
+        }
+      },
+      {
+        "id": "d7a3651c-c187-44a7-a168-8f9fa8fdd44f",
+        "left": {
+          "kind": "text",
+          "text": "Lo mejor/peor fue cuando ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "The best/worst thing was when ..."
+        }
+      },
+      {
+        "id": "dcb2d09e-1fed-4ade-a218-55f36f06235a",
+        "left": {
+          "kind": "text",
+          "text": "aprendí (mucho) sobre ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I learned (a lot) about ..."
+        }
+      },
+      {
+        "id": "572ecc3a-7b26-47a0-8d88-554446e4546c",
+        "left": {
+          "kind": "text",
+          "text": "compré regalos / conocí a ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I bought presents / I met ..."
+        }
+      },
+      {
+        "id": "99e6418c-2d3f-43dd-882c-5b39fbfdf9e5",
+        "left": {
+          "kind": "text",
+          "text": "decidí (visitar ...) / llegué"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I decided (to visit) / I arrived"
+        }
+      },
+      {
+        "id": "bd55fa4e-ded8-414c-b158-40f6ab683c4b",
+        "left": {
+          "kind": "text",
+          "text": "fui a un parque temático"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I went to a theme park"
+        }
+      },
+      {
+        "id": "6dd6a090-1cf8-48d9-ad65-14bc8ae4c4ac",
+        "left": {
+          "kind": "text",
+          "text": "vi un partido / una exposición"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I watched a game / saw an exhibition"
+        }
+      },
+      {
+        "id": "15feac2b-e5ec-4b99-bf0f-d7e19257e236",
+        "left": {
+          "kind": "text",
+          "text": "visité / hice turismo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I visited / I went sightseeing"
+        }
+      },
+      {
+        "id": "2aa46576-32ca-47f6-af58-379679cec0e0",
+        "left": {
+          "kind": "text",
+          "text": "probé un plato típico"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I tried a typical dish"
+        }
+      },
+      {
+        "id": "0b174bb8-c3e4-455a-a698-a1ef9906eb51",
+        "left": {
+          "kind": "text",
+          "text": "Costó/Costaron ... euros."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It/They cost ... euros."
+        }
+      },
+      {
+        "id": "ff77c8f4-abb9-43a3-9e3f-43ac3170e3ec",
+        "left": {
+          "kind": "text",
+          "text": "¿Adónde vas a ir?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Where are you going?"
+        }
+      },
+      {
+        "id": "e274722b-bd63-4ea5-9314-91bc0b6cc9bd",
+        "left": {
+          "kind": "text",
+          "text": "El año próximo / que viene ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Next year ..."
+        }
+      },
+      {
+        "id": "c41fa628-4237-4c0b-a4d4-02050524a0c7",
+        "left": {
+          "kind": "text",
+          "text": "voy a / vamos a ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am / We are going to ..."
+        }
+      },
+      {
+        "id": "a65ff35e-f344-45d8-8d54-7d2a55b6b255",
+        "left": {
+          "kind": "text",
+          "text": "ir a / pasar ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "go to / spend ..."
+        }
+      },
+      {
+        "id": "6151e894-7e1e-45be-956d-888a54a31c33",
+        "left": {
+          "kind": "text",
+          "text": "hacer / ver / visitar ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "do / see/watch / visit"
+        }
+      },
+      {
+        "id": "606d0a14-0fba-4546-b1e6-669c5cec6580",
+        "left": {
+          "kind": "text",
+          "text": "Va a ser ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It is going to be ..."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

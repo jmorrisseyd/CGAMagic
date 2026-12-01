@@ -1,0 +1,138 @@
+{
+  "set": {
+    "id": "3e2640f8-e114-4dc2-89ae-ee7fcf0a3ae9",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 9 Module 1: Cartelera de cine (What's on at the cinema)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "023b8fec-aa56-48d9-a19e-c3c6a2d6e73c",
+        "left": {
+          "kind": "text",
+          "text": "Voy a ver..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am going to see..."
+        }
+      },
+      {
+        "id": "80d3d47a-eea6-4d9c-8727-105122073c90",
+        "left": {
+          "kind": "text",
+          "text": "una comedia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a comedy"
+        }
+      },
+      {
+        "id": "d6573330-76bf-4d64-924b-077249e9ea31",
+        "left": {
+          "kind": "text",
+          "text": "una película de acción"
+        },
+        "right": {
+          "kind": "text",
+          "text": "an action film"
+        }
+      },
+      {
+        "id": "ae7fad21-6868-4f8d-857e-7457f0617426",
+        "left": {
+          "kind": "text",
+          "text": "una película de animación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "an animated film"
+        }
+      },
+      {
+        "id": "94a96b14-f9f0-4c68-8a65-dfbca02cc850",
+        "left": {
+          "kind": "text",
+          "text": "una película de aventuras"
+        },
+        "right": {
+          "kind": "text",
+          "text": "an adventure film"
+        }
+      },
+      {
+        "id": "b701adad-9195-440b-a522-376db86d4625",
+        "left": {
+          "kind": "text",
+          "text": "una película de ciencia ficción"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a science-fiction film"
+        }
+      },
+      {
+        "id": "65372204-0efc-4afe-9aa1-6f6910187c1b",
+        "left": {
+          "kind": "text",
+          "text": "una película de fantasía"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a fantasy film"
+        }
+      },
+      {
+        "id": "0cb393d4-a858-4372-8022-f8719ec3c0eb",
+        "left": {
+          "kind": "text",
+          "text": "una película de superhéroes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a superhero film"
+        }
+      },
+      {
+        "id": "06dd8f3b-9d6a-4e40-90f8-3f2c81428e2d",
+        "left": {
+          "kind": "text",
+          "text": "una película de terror"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a horror film"
+        }
+      },
+      {
+        "id": "c15adf9e-5051-40b0-ac1e-e09f9916e9d3",
+        "left": {
+          "kind": "text",
+          "text": "¿Vas a venir?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Are you going to come?"
+        }
+      },
+      {
+        "id": "db4afd07-88eb-47f0-a2c0-ed4b137a2800",
+        "left": {
+          "kind": "text",
+          "text": "¿Vamos a ver ?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Are we going to see...?"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

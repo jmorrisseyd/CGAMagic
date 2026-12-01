@@ -1,0 +1,358 @@
+{
+  "set": {
+    "id": "c51ffd25-9283-468f-ba16-f28357aa6748",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish GCSE Module 4: ¡Qué rico!",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "b43e1566-d543-4adb-b1f0-7834df1306a8",
+        "left": {
+          "kind": "text",
+          "text": "Para ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "For ..."
+        }
+      },
+      {
+        "id": "604db781-6d44-4d67-8257-fdabc96ad762",
+        "left": {
+          "kind": "text",
+          "text": "el desayuno / la comida"
+        },
+        "right": {
+          "kind": "text",
+          "text": "breakfast / lunch"
+        }
+      },
+      {
+        "id": "304a4e2f-880e-4c78-9d74-1dd9c11e95a1",
+        "left": {
+          "kind": "text",
+          "text": "la merienda / la cena"
+        },
+        "right": {
+          "kind": "text",
+          "text": "afternoon snack / dinner"
+        }
+      },
+      {
+        "id": "e6d4301f-3f6c-45f6-98bf-07d701648403",
+        "left": {
+          "kind": "text",
+          "text": "una comida típica"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a typical meal"
+        }
+      },
+      {
+        "id": "469eefe0-1c86-4baf-a287-408cf3a2b89a",
+        "left": {
+          "kind": "text",
+          "text": "un plato popular"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a popular dish"
+        }
+      },
+      {
+        "id": "68da77ec-d60c-42a8-be29-20d989d19530",
+        "left": {
+          "kind": "text",
+          "text": "¿De qué país es cada plato?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What country is each dish from?"
+        }
+      },
+      {
+        "id": "5ff48872-91cb-4baf-9837-38b614aefdf1",
+        "left": {
+          "kind": "text",
+          "text": "El/La ... es de ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "... is from ..."
+        }
+      },
+      {
+        "id": "b6d2af8d-bb20-4749-8a87-bb1237e661b9",
+        "left": {
+          "kind": "text",
+          "text": "Los/Las ... son de ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "... are from ..."
+        }
+      },
+      {
+        "id": "6e1d9a14-e367-4bc7-8715-33c8fde9f836",
+        "left": {
+          "kind": "text",
+          "text": "México / España / Perú"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Mexico / Spain / Peru"
+        }
+      },
+      {
+        "id": "d3ce0ffd-53d0-4064-afab-35c14487ac09",
+        "left": {
+          "kind": "text",
+          "text": "Chile / Argentina / Cuba"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Chile / Argentina / Cuba"
+        }
+      },
+      {
+        "id": "7f43e623-fa20-4c64-b99c-be5069a196df",
+        "left": {
+          "kind": "text",
+          "text": "argentino/a / chileno/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Argentinian / Chilean"
+        }
+      },
+      {
+        "id": "95bec0d4-db97-49a7-8d55-6eb9473a9b68",
+        "left": {
+          "kind": "text",
+          "text": "colombiano/a / cubano/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Colombian / Cuban"
+        }
+      },
+      {
+        "id": "e7bf6b24-57d9-4a52-ba1b-386d73d37c7d",
+        "left": {
+          "kind": "text",
+          "text": "español(a) / inglés/inglesa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Spanish / English"
+        }
+      },
+      {
+        "id": "cc8f4042-4cfb-44e3-a36f-413ec185c4ef",
+        "left": {
+          "kind": "text",
+          "text": "mexicano/a / peruano/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Mexican / Peruvian"
+        }
+      },
+      {
+        "id": "a3e52b22-48f1-4262-9310-0e6be09e4663",
+        "left": {
+          "kind": "text",
+          "text": "venezolano/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Venezuelan"
+        }
+      },
+      {
+        "id": "adaea32e-7160-4456-8814-12bac7c2267b",
+        "left": {
+          "kind": "text",
+          "text": "¿En qué consiste(n)?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is it / are they made of?"
+        }
+      },
+      {
+        "id": "aa7db9e7-8c3f-4343-bdd7-c75aefe18564",
+        "left": {
+          "kind": "text",
+          "text": "Está hecho/a con ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It is made with ..."
+        }
+      },
+      {
+        "id": "b7bd8a98-bf94-4709-b3fb-94bba7cd5194",
+        "left": {
+          "kind": "text",
+          "text": "Están hechos/as con ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "They are made with ..."
+        }
+      },
+      {
+        "id": "9e1117bb-67e2-4301-be62-a6157ce4205f",
+        "left": {
+          "kind": "text",
+          "text": "Consiste(n) en ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It consists / They consist of ..."
+        }
+      },
+      {
+        "id": "46a0059a-e189-4bb3-96b8-53fa688e036b",
+        "left": {
+          "kind": "text",
+          "text": "verdura/carne/pollo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "vegetables/meat/chicken"
+        }
+      },
+      {
+        "id": "0eb175f9-f264-4025-b8a2-5275305ede2e",
+        "left": {
+          "kind": "text",
+          "text": "pescado/arroz"
+        },
+        "right": {
+          "kind": "text",
+          "text": "fish/rice"
+        }
+      },
+      {
+        "id": "bbba62e7-ce14-4513-8b79-4be8884c5079",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué comida o bebida te gustaría probar?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What food or drink would you like to try?"
+        }
+      },
+      {
+        "id": "3b6cac04-c08a-48e7-9e05-171e916dd20e",
+        "left": {
+          "kind": "text",
+          "text": "Me gustaría probar (la paella)."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I would like to try (paella)."
+        }
+      },
+      {
+        "id": "4ac30ee7-462b-4be3-8aac-e9779977f220",
+        "left": {
+          "kind": "text",
+          "text": "¿Por qué te gustaría probarlo/la/los/las?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Why would you like to try it/them?"
+        }
+      },
+      {
+        "id": "3c863c1e-7062-4f45-af79-31dd57668c33",
+        "left": {
+          "kind": "text",
+          "text": "Porque ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Because ..."
+        }
+      },
+      {
+        "id": "83d1419d-20ae-4d02-9fb8-36f866d476ea",
+        "left": {
+          "kind": "text",
+          "text": "parece/suena rico/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "it looks/sounds tasty"
+        }
+      },
+      {
+        "id": "2791d832-f8fb-4d4e-81ff-48b04e452dbf",
+        "left": {
+          "kind": "text",
+          "text": "me gusta(n) ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I like ..."
+        }
+      },
+      {
+        "id": "98b50dc8-9844-4d7f-b80c-e6231ff86bf0",
+        "left": {
+          "kind": "text",
+          "text": "es (muy) sano/a."
+        },
+        "right": {
+          "kind": "text",
+          "text": "it is (very) healthy."
+        }
+      },
+      {
+        "id": "4e7301fa-b478-429f-bf0f-9c21922d1202",
+        "left": {
+          "kind": "text",
+          "text": "tiene muchos beneficios para la salud."
+        },
+        "right": {
+          "kind": "text",
+          "text": "it has lots of health benefits."
+        }
+      },
+      {
+        "id": "ff431f55-fec8-43a1-9ddb-c38257441d47",
+        "left": {
+          "kind": "text",
+          "text": "¡A comer!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Let's eat!"
+        }
+      },
+      {
+        "id": "e9a8cad7-b143-4642-8318-9283a5e3fd2d",
+        "left": {
+          "kind": "text",
+          "text": "¡Buen provecho!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Enjoy your meal!"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

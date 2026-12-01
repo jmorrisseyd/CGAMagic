@@ -1,0 +1,116 @@
+{
+  "set": {
+    "id": "c7eade16-2ce4-4156-bd13-c6ec5fd2f7b0",
+    "kind": "match",
+    "template": "text-match",
+    "title": "French Year 7 Module 5: La routine du soir (Evening routine)",
+    "leftLabel": "French",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "3fb6e0a8-97f7-4eb7-b7d6-6b883ae5b1be",
+        "left": {
+          "kind": "text",
+          "text": "Je me couche."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I go to bed."
+        }
+      },
+      {
+        "id": "71be0b25-d243-42b1-bccd-4d73cd4e24a7",
+        "left": {
+          "kind": "text",
+          "text": "Je fais mes devoirs."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I do my homework."
+        }
+      },
+      {
+        "id": "065590b4-280e-4a14-8538-4e289f4cdb4f",
+        "left": {
+          "kind": "text",
+          "text": "Je fais du vélo."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I go cycling."
+        }
+      },
+      {
+        "id": "51cd1cbc-c32a-43fd-ba54-7767711a51c5",
+        "left": {
+          "kind": "text",
+          "text": "Je fais la vaisselle."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I do the washing-up."
+        }
+      },
+      {
+        "id": "c1faac63-a6bd-4b13-b656-499de6fa76d3",
+        "left": {
+          "kind": "text",
+          "text": "Je mange."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I eat."
+        }
+      },
+      {
+        "id": "e2ebd3ec-565b-42a5-9b86-65e6f16ac4ec",
+        "left": {
+          "kind": "text",
+          "text": "Je prends le goûter."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I have a snack."
+        }
+      },
+      {
+        "id": "5a2f78d6-88d4-4591-a498-c453955a8c83",
+        "left": {
+          "kind": "text",
+          "text": "Je regarde la télé."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I watch television."
+        }
+      },
+      {
+        "id": "ecacde3c-7f30-4006-be33-d176e9887f19",
+        "left": {
+          "kind": "text",
+          "text": "Je rentre à la maison."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I go home."
+        }
+      },
+      {
+        "id": "2942ac2a-58e9-4082-9214-f089507aeb01",
+        "left": {
+          "kind": "text",
+          "text": "le week-end"
+        },
+        "right": {
+          "kind": "text",
+          "text": "at the weekend"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

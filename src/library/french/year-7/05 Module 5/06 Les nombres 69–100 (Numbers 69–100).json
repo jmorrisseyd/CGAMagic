@@ -1,0 +1,281 @@
+{
+  "set": {
+    "id": "f52aa539-fc90-4f9c-8d06-aebe8997b07b",
+    "kind": "match",
+    "template": "text-match",
+    "title": "French Year 7 Module 5: Les nombres 69–100 (Numbers 69–100)",
+    "leftLabel": "French",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "49d95ce5-7c88-4dcd-83d0-b4d02ee3859d",
+        "left": {
+          "kind": "text",
+          "text": "soixante-neuf"
+        },
+        "right": {
+          "kind": "text",
+          "text": "69"
+        }
+      },
+      {
+        "id": "c572a19c-7731-43a0-8d2c-0e53085d0bd1",
+        "left": {
+          "kind": "text",
+          "text": "soixante-dix"
+        },
+        "right": {
+          "kind": "text",
+          "text": "70"
+        }
+      },
+      {
+        "id": "3e1c2574-013f-433a-96a5-634035c38361",
+        "left": {
+          "kind": "text",
+          "text": "soixante et onze"
+        },
+        "right": {
+          "kind": "text",
+          "text": "71"
+        }
+      },
+      {
+        "id": "3c9b013c-83ca-4aaf-8e40-e68fd150863e",
+        "left": {
+          "kind": "text",
+          "text": "soixante-douze"
+        },
+        "right": {
+          "kind": "text",
+          "text": "72"
+        }
+      },
+      {
+        "id": "5b269120-97f6-4d61-8b71-699871338f78",
+        "left": {
+          "kind": "text",
+          "text": "soixante-treize"
+        },
+        "right": {
+          "kind": "text",
+          "text": "73"
+        }
+      },
+      {
+        "id": "3436d9c2-091a-41e7-a087-db6529b20b31",
+        "left": {
+          "kind": "text",
+          "text": "soixante-quatorze"
+        },
+        "right": {
+          "kind": "text",
+          "text": "74"
+        }
+      },
+      {
+        "id": "404f3c00-9e72-4288-9c09-644a53fcda37",
+        "left": {
+          "kind": "text",
+          "text": "soixante-quinze"
+        },
+        "right": {
+          "kind": "text",
+          "text": "75"
+        }
+      },
+      {
+        "id": "b835ba3c-50f3-4a25-8b1f-796f4e2b6733",
+        "left": {
+          "kind": "text",
+          "text": "soixante-seize"
+        },
+        "right": {
+          "kind": "text",
+          "text": "76"
+        }
+      },
+      {
+        "id": "a9bae055-317f-4e78-ab13-3597b3de11bc",
+        "left": {
+          "kind": "text",
+          "text": "soixante-dix-sept"
+        },
+        "right": {
+          "kind": "text",
+          "text": "77"
+        }
+      },
+      {
+        "id": "e454cad5-0993-41c9-96bf-a998a82784c4",
+        "left": {
+          "kind": "text",
+          "text": "soixante-dix-huit"
+        },
+        "right": {
+          "kind": "text",
+          "text": "78"
+        }
+      },
+      {
+        "id": "4c6fe93b-2e8a-4a88-965c-48b3cf367ccb",
+        "left": {
+          "kind": "text",
+          "text": "soixante-dix-neuf"
+        },
+        "right": {
+          "kind": "text",
+          "text": "79"
+        }
+      },
+      {
+        "id": "1d59e8c1-3d73-45d6-bc2a-d3cabd8522a7",
+        "left": {
+          "kind": "text",
+          "text": "quatre-vingts"
+        },
+        "right": {
+          "kind": "text",
+          "text": "80"
+        }
+      },
+      {
+        "id": "6c46b65a-7aa9-4789-8528-6c6551f0d22e",
+        "left": {
+          "kind": "text",
+          "text": "quatre-vingt-un"
+        },
+        "right": {
+          "kind": "text",
+          "text": "81"
+        }
+      },
+      {
+        "id": "a2d7254b-e6cc-4e47-887d-3d5fc8350f94",
+        "left": {
+          "kind": "text",
+          "text": "quatre-vingt-dix"
+        },
+        "right": {
+          "kind": "text",
+          "text": "90"
+        }
+      },
+      {
+        "id": "92f8243c-a85c-49f6-9615-77447429e64b",
+        "left": {
+          "kind": "text",
+          "text": "quatre-vingt-onze"
+        },
+        "right": {
+          "kind": "text",
+          "text": "91"
+        }
+      },
+      {
+        "id": "c4fdcd24-ef22-4823-9ef6-421524b7f593",
+        "left": {
+          "kind": "text",
+          "text": "quatre-vingt-douze"
+        },
+        "right": {
+          "kind": "text",
+          "text": "92"
+        }
+      },
+      {
+        "id": "99a2d88e-2660-4bfe-afbb-50471a476da7",
+        "left": {
+          "kind": "text",
+          "text": "quatre-vingt-treize"
+        },
+        "right": {
+          "kind": "text",
+          "text": "93"
+        }
+      },
+      {
+        "id": "293f0b84-72bd-4216-8676-06f55dce8baa",
+        "left": {
+          "kind": "text",
+          "text": "quatre-vingt-quatorze"
+        },
+        "right": {
+          "kind": "text",
+          "text": "94"
+        }
+      },
+      {
+        "id": "e4d66c9f-f638-4ea5-b2b3-8dd3b8debde2",
+        "left": {
+          "kind": "text",
+          "text": "quatre-vingt-quinze"
+        },
+        "right": {
+          "kind": "text",
+          "text": "95"
+        }
+      },
+      {
+        "id": "cf3f6b86-c32c-4fa8-a0b2-147b1326ade6",
+        "left": {
+          "kind": "text",
+          "text": "quatre-vingt-seize"
+        },
+        "right": {
+          "kind": "text",
+          "text": "96"
+        }
+      },
+      {
+        "id": "74e4822a-bea1-44ba-9444-427e683fd428",
+        "left": {
+          "kind": "text",
+          "text": "quatre-vingt-dix-sept"
+        },
+        "right": {
+          "kind": "text",
+          "text": "97"
+        }
+      },
+      {
+        "id": "0c522248-0027-46ed-b37c-0c2d8020d713",
+        "left": {
+          "kind": "text",
+          "text": "quatre-vingt-dix-huit"
+        },
+        "right": {
+          "kind": "text",
+          "text": "98"
+        }
+      },
+      {
+        "id": "798fa9ad-924f-432c-abc2-d0468acdefd7",
+        "left": {
+          "kind": "text",
+          "text": "quatre-vingt-dix-neuf"
+        },
+        "right": {
+          "kind": "text",
+          "text": "99"
+        }
+      },
+      {
+        "id": "ebc6e471-8a7e-47c2-9ad8-60c38e7cb877",
+        "left": {
+          "kind": "text",
+          "text": "cent"
+        },
+        "right": {
+          "kind": "text",
+          "text": "100"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

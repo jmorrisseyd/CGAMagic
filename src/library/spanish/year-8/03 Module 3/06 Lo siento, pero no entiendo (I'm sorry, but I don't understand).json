@@ -1,0 +1,50 @@
+{
+  "set": {
+    "id": "fa6013d6-e43b-4fa5-b56b-96d4394e3b4c",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 8 Module 3: Lo siento, pero no entiendo (I'm sorry, but I don't understand)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "7fc9f5db-edaf-40cc-b552-6770f8282e4b",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué significa ‘...’?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What does ‘...’ mean?"
+        }
+      },
+      {
+        "id": "87d37f54-4a42-441c-a7e9-3e0f54778ccd",
+        "left": {
+          "kind": "text",
+          "text": "¿Puedes repetir?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Can you repeat that?"
+        }
+      },
+      {
+        "id": "b976ce89-3fa9-44ff-9868-f5fd9645852e",
+        "left": {
+          "kind": "text",
+          "text": "¿Puedes hablar más despacio,"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Can you speak more slowly, por favor? please?"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

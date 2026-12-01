@@ -1,0 +1,314 @@
+{
+  "set": {
+    "id": "dc9dda91-e685-4b9c-9682-0daf37ea961e",
+    "kind": "match",
+    "template": "text-match",
+    "title": "French Year 7 Module 4: Les endroits (Places)",
+    "leftLabel": "French",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "4bffb40b-b0ec-4a95-8ae6-3e66544b30de",
+        "left": {
+          "kind": "text",
+          "text": "la banque"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the bank"
+        }
+      },
+      {
+        "id": "cebe10f6-5f1d-4810-af42-c41e5ff139ef",
+        "left": {
+          "kind": "text",
+          "text": "la bibliothèque"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the library"
+        }
+      },
+      {
+        "id": "15b0a1b7-bdb3-44cd-99e7-780daf38db9f",
+        "left": {
+          "kind": "text",
+          "text": "le bowling"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the bowling alley"
+        }
+      },
+      {
+        "id": "88b97131-09af-4e22-8c7a-26cbf65a15b9",
+        "left": {
+          "kind": "text",
+          "text": "le café"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the café"
+        }
+      },
+      {
+        "id": "cfe81b84-1736-4c01-a135-b5ae1c67bf86",
+        "left": {
+          "kind": "text",
+          "text": "le camping"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the campsite"
+        }
+      },
+      {
+        "id": "4902b21f-15b8-426b-921f-e043b4e3b83a",
+        "left": {
+          "kind": "text",
+          "text": "le centre commercial"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the shopping centre"
+        }
+      },
+      {
+        "id": "39d9605f-b381-4a3b-be3d-a17552aa94c3",
+        "left": {
+          "kind": "text",
+          "text": "le cinéma"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the cinema"
+        }
+      },
+      {
+        "id": "7da17b17-00d1-4634-b783-dec518b8cebd",
+        "left": {
+          "kind": "text",
+          "text": "le collège"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the school"
+        }
+      },
+      {
+        "id": "f63fd3e9-4887-4523-81d2-e2db90b69f2a",
+        "left": {
+          "kind": "text",
+          "text": "le commissariat"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the police station"
+        }
+      },
+      {
+        "id": "87f8d996-d4ac-4d1b-9cb2-6f11c0b45a8f",
+        "left": {
+          "kind": "text",
+          "text": "l’église (f)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the church"
+        }
+      },
+      {
+        "id": "27acd134-6a38-4ac8-991e-83ce524896b3",
+        "left": {
+          "kind": "text",
+          "text": "la fête foraine"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the funfair"
+        }
+      },
+      {
+        "id": "c38b2145-dceb-41df-9041-e53fb83f1701",
+        "left": {
+          "kind": "text",
+          "text": "la gare (SNCF)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the station"
+        }
+      },
+      {
+        "id": "d539760f-e307-4dbd-86a9-ca84ea8f9af0",
+        "left": {
+          "kind": "text",
+          "text": "l’hôpital (m)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the hospital"
+        }
+      },
+      {
+        "id": "e341c2a8-de90-41e5-8539-88b668a25623",
+        "left": {
+          "kind": "text",
+          "text": "l’hôtel (m)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the hotel"
+        }
+      },
+      {
+        "id": "9cf640fd-e995-42f0-8b81-2e8037736de6",
+        "left": {
+          "kind": "text",
+          "text": "le magasin de vélos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the bike shop"
+        }
+      },
+      {
+        "id": "c1e83ae9-f9a0-4ef7-b238-053256e440c7",
+        "left": {
+          "kind": "text",
+          "text": "les magasins"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the shops"
+        }
+      },
+      {
+        "id": "1f0f2e22-e63f-4578-9060-8818b177d8b5",
+        "left": {
+          "kind": "text",
+          "text": "le marché"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the market"
+        }
+      },
+      {
+        "id": "14e14961-b428-4d04-8962-c6d9ed28b8b8",
+        "left": {
+          "kind": "text",
+          "text": "le musée"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the museum"
+        }
+      },
+      {
+        "id": "b9dbd8a2-0b85-4db6-9479-c4fce01b2040",
+        "left": {
+          "kind": "text",
+          "text": "le parc"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the park"
+        }
+      },
+      {
+        "id": "3e3d82f0-d8c1-4819-9868-e3929d6247ea",
+        "left": {
+          "kind": "text",
+          "text": "le parking"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the car park"
+        }
+      },
+      {
+        "id": "1f5bc1d9-bd6e-4480-92e8-fd8730640270",
+        "left": {
+          "kind": "text",
+          "text": "la patinoire"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the ice-rink"
+        }
+      },
+      {
+        "id": "a5887664-3b8d-4466-b490-27744af50bde",
+        "left": {
+          "kind": "text",
+          "text": "la piscine"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the swimming pool"
+        }
+      },
+      {
+        "id": "d094627d-1a9f-4691-aa36-89d6d64a8eb0",
+        "left": {
+          "kind": "text",
+          "text": "la poste"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the post office"
+        }
+      },
+      {
+        "id": "642633c6-2505-4c25-9b56-1946eee22bdb",
+        "left": {
+          "kind": "text",
+          "text": "le stade"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the stadium"
+        }
+      },
+      {
+        "id": "56c0b9c3-556a-405e-941a-63bf31420269",
+        "left": {
+          "kind": "text",
+          "text": "le supermarché"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the supermarket"
+        }
+      },
+      {
+        "id": "a4b14c6a-fe99-4e49-89c8-f04652966c94",
+        "left": {
+          "kind": "text",
+          "text": "le tabac"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the newsagents"
+        }
+      },
+      {
+        "id": "1f722404-0670-44ae-b191-7fb4a7a7d321",
+        "left": {
+          "kind": "text",
+          "text": "les toilettes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the toilets"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

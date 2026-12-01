@@ -1,0 +1,281 @@
+{
+  "set": {
+    "id": "14531201-6890-4470-a183-f935e1b50f4c",
+    "kind": "match",
+    "template": "text-match",
+    "title": "French Year 7 Module 5: Les opinions (Opinions)",
+    "leftLabel": "French",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "b837e2ab-8219-4196-9557-c0749824fe50",
+        "left": {
+          "kind": "text",
+          "text": "Tu aimes ...?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Do you like ...?"
+        }
+      },
+      {
+        "id": "9bae2c5e-9d09-4a04-9cb8-05ee6af384d2",
+        "left": {
+          "kind": "text",
+          "text": "J'adore ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I love ..."
+        }
+      },
+      {
+        "id": "6027d559-797f-4a73-9b8e-93864c972391",
+        "left": {
+          "kind": "text",
+          "text": "J'aime ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I like ..."
+        }
+      },
+      {
+        "id": "a5db2e5e-2b72-4eee-bcf7-4f0dc16870e9",
+        "left": {
+          "kind": "text",
+          "text": "Je n'aime pas ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I don't like ..."
+        }
+      },
+      {
+        "id": "8cb20487-d266-4208-820d-0c6b6f8aabc7",
+        "left": {
+          "kind": "text",
+          "text": "Je déteste ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I hate ..."
+        }
+      },
+      {
+        "id": "0a6ea853-a33f-40e1-885a-bafb5ef56fa7",
+        "left": {
+          "kind": "text",
+          "text": "pourquoi?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "why?"
+        }
+      },
+      {
+        "id": "4f20d933-33be-48e9-9681-2679290bbb48",
+        "left": {
+          "kind": "text",
+          "text": "parce que"
+        },
+        "right": {
+          "kind": "text",
+          "text": "because"
+        }
+      },
+      {
+        "id": "99c8fd01-664a-46c8-98a0-339df08f0b12",
+        "left": {
+          "kind": "text",
+          "text": "C'est ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It is ..."
+        }
+      },
+      {
+        "id": "a5221a32-c754-46e2-baa7-38b008574512",
+        "left": {
+          "kind": "text",
+          "text": "amusant"
+        },
+        "right": {
+          "kind": "text",
+          "text": "fun"
+        }
+      },
+      {
+        "id": "b021b22d-a8c6-4a38-9bec-c9bd71b52fdd",
+        "left": {
+          "kind": "text",
+          "text": "difficile"
+        },
+        "right": {
+          "kind": "text",
+          "text": "hard"
+        }
+      },
+      {
+        "id": "5b4ca134-04b0-4196-bb46-fb4c8ee014de",
+        "left": {
+          "kind": "text",
+          "text": "ennuyeux"
+        },
+        "right": {
+          "kind": "text",
+          "text": "boring"
+        }
+      },
+      {
+        "id": "5e10ea30-40c5-4c40-9cd0-7dbd3493930c",
+        "left": {
+          "kind": "text",
+          "text": "facile"
+        },
+        "right": {
+          "kind": "text",
+          "text": "easy"
+        }
+      },
+      {
+        "id": "fb006479-596f-46ff-afba-04f90a5573eb",
+        "left": {
+          "kind": "text",
+          "text": "intéressant"
+        },
+        "right": {
+          "kind": "text",
+          "text": "interesting"
+        }
+      },
+      {
+        "id": "4c053263-bb8e-4f57-a86e-cf9f29cc8d8b",
+        "left": {
+          "kind": "text",
+          "text": "ma matière préférée"
+        },
+        "right": {
+          "kind": "text",
+          "text": "my favourite subject"
+        }
+      },
+      {
+        "id": "9008837e-2c5c-460d-8e1e-b3a35778030f",
+        "left": {
+          "kind": "text",
+          "text": "assez"
+        },
+        "right": {
+          "kind": "text",
+          "text": "quite"
+        }
+      },
+      {
+        "id": "85585abd-d2e7-4a49-b84e-772c46545cc4",
+        "left": {
+          "kind": "text",
+          "text": "très"
+        },
+        "right": {
+          "kind": "text",
+          "text": "very"
+        }
+      },
+      {
+        "id": "93bf6217-8632-43ec-b960-f9cf9f3d29dc",
+        "left": {
+          "kind": "text",
+          "text": "trop"
+        },
+        "right": {
+          "kind": "text",
+          "text": "too"
+        }
+      },
+      {
+        "id": "74370f88-1718-4f3b-8bd5-c72808bb6ec9",
+        "left": {
+          "kind": "text",
+          "text": "un peu"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a little bit"
+        }
+      },
+      {
+        "id": "a243860e-2b17-4efb-9a08-07ce34f6b540",
+        "left": {
+          "kind": "text",
+          "text": "et"
+        },
+        "right": {
+          "kind": "text",
+          "text": "and"
+        }
+      },
+      {
+        "id": "2af65b3d-929a-468a-909f-df7b53bfb17a",
+        "left": {
+          "kind": "text",
+          "text": "mais"
+        },
+        "right": {
+          "kind": "text",
+          "text": "but"
+        }
+      },
+      {
+        "id": "164a8fc2-a607-418f-b6bf-191cf85ec0bc",
+        "left": {
+          "kind": "text",
+          "text": "le prof"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the teacher"
+        }
+      },
+      {
+        "id": "36924b02-3295-40e8-aca8-e9645700ab0d",
+        "left": {
+          "kind": "text",
+          "text": "sévère"
+        },
+        "right": {
+          "kind": "text",
+          "text": "strict"
+        }
+      },
+      {
+        "id": "7e71d569-ef65-4938-9273-9a31ed9be4e4",
+        "left": {
+          "kind": "text",
+          "text": "sympa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "nice"
+        }
+      },
+      {
+        "id": "38b9d36f-1701-4343-b729-0f80a18b1b33",
+        "left": {
+          "kind": "text",
+          "text": "Nous avons beaucoup de devoirs."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We have a lot of homework."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

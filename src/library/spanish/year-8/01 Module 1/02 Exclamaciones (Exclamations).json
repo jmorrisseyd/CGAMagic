@@ -1,0 +1,138 @@
+{
+  "set": {
+    "id": "b6e9b7cf-75f2-49f4-8d64-2cb0249eb2d0",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 8 Module 1: Exclamaciones (Exclamations)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "75ede4ab-eee4-452e-acdb-b6e80bc3a618",
+        "left": {
+          "kind": "text",
+          "text": "¡Qué bien!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How great!"
+        }
+      },
+      {
+        "id": "1260766a-f42f-447b-8012-fac231e4d0df",
+        "left": {
+          "kind": "text",
+          "text": "¡Qué bonito!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How nice!"
+        }
+      },
+      {
+        "id": "bbfef108-2a08-4d2a-9a78-b6b4d9f946a2",
+        "left": {
+          "kind": "text",
+          "text": "¡Qué divertido!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What fun!/How funny!"
+        }
+      },
+      {
+        "id": "728e5686-8291-4b9f-80ec-b53c986354c0",
+        "left": {
+          "kind": "text",
+          "text": "¡Qué guay!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How cool!"
+        }
+      },
+      {
+        "id": "0db336f1-8357-430b-bd4e-52c555964dc9",
+        "left": {
+          "kind": "text",
+          "text": "¡Qué rico!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How delicious!/How tasty!"
+        }
+      },
+      {
+        "id": "9ea67387-5160-45ce-ad44-3b2783edc1f7",
+        "left": {
+          "kind": "text",
+          "text": "¡Qué suerte!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What luck!/How lucky!"
+        }
+      },
+      {
+        "id": "0f5e41d2-3a2e-456f-952d-ba90d2bdfa44",
+        "left": {
+          "kind": "text",
+          "text": "¡Qué aburrido!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How boring!"
+        }
+      },
+      {
+        "id": "7508a7b7-26a4-497e-b20e-dbcfa7566ef4",
+        "left": {
+          "kind": "text",
+          "text": "¡Qué horror!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How dreadful!"
+        }
+      },
+      {
+        "id": "4d7ce47b-3c3c-423a-afbe-68111dc5e317",
+        "left": {
+          "kind": "text",
+          "text": "¡Qué lástima!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What a shame!"
+        }
+      },
+      {
+        "id": "04b679be-d52e-4ca5-a441-c772f7e2d7fb",
+        "left": {
+          "kind": "text",
+          "text": "¡Que mal!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How bad!"
+        }
+      },
+      {
+        "id": "869adc4a-d935-415e-be11-1b9ebd613965",
+        "left": {
+          "kind": "text",
+          "text": "¡Qué rollo!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How annoying!"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

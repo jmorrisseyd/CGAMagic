@@ -1,0 +1,193 @@
+{
+  "set": {
+    "id": "8cd0e382-e49e-4569-88ee-60258c1b35dd",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 7 Module 4: Los países (Countries)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "b7113977-9384-4e08-bebc-5dc2a869bf8f",
+        "left": {
+          "kind": "text",
+          "text": "¿Dónde vives?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Where do you live?"
+        }
+      },
+      {
+        "id": "66661350-1861-4a3e-a96a-4428e1069a3d",
+        "left": {
+          "kind": "text",
+          "text": "vivir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to live"
+        }
+      },
+      {
+        "id": "6c4e4501-1b5e-4722-977c-ba4b95275827",
+        "left": {
+          "kind": "text",
+          "text": "Vivo en ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I live in ..."
+        }
+      },
+      {
+        "id": "af02338c-80eb-4f5c-8d73-10a8298a886f",
+        "left": {
+          "kind": "text",
+          "text": "Vive en ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "He/She lives in ..."
+        }
+      },
+      {
+        "id": "e4c80d5e-87c1-44c9-874a-191da085c8cb",
+        "left": {
+          "kind": "text",
+          "text": "Vivimos en ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We live in ..."
+        }
+      },
+      {
+        "id": "0e6ad73e-d09e-4ea3-b8e4-54dc4efdeb24",
+        "left": {
+          "kind": "text",
+          "text": "Viven en ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "They live in ..."
+        }
+      },
+      {
+        "id": "83153e65-83ae-44bb-aa12-1316e7903d47",
+        "left": {
+          "kind": "text",
+          "text": "Alemania"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Germany"
+        }
+      },
+      {
+        "id": "1ba09573-ec6a-4bb0-b9e8-803a886d0175",
+        "left": {
+          "kind": "text",
+          "text": "Escocia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Scotland"
+        }
+      },
+      {
+        "id": "a1b3390f-0463-472b-b998-376b514bda4c",
+        "left": {
+          "kind": "text",
+          "text": "España"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Spain"
+        }
+      },
+      {
+        "id": "fefbbb20-4a6f-4ef7-867b-fd05df0dd5c3",
+        "left": {
+          "kind": "text",
+          "text": "Francia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "France"
+        }
+      },
+      {
+        "id": "05b14dfc-2a65-4231-b267-59c19e0f67a3",
+        "left": {
+          "kind": "text",
+          "text": "Gales"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Wales"
+        }
+      },
+      {
+        "id": "18ddf622-00cb-400f-a1cd-e28c04d6d574",
+        "left": {
+          "kind": "text",
+          "text": "Grecia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Greece"
+        }
+      },
+      {
+        "id": "63786777-47c7-45c4-8cb2-0d095cfc95ee",
+        "left": {
+          "kind": "text",
+          "text": "Inglaterra"
+        },
+        "right": {
+          "kind": "text",
+          "text": "England"
+        }
+      },
+      {
+        "id": "43cb3f6b-d3f8-4b61-a00c-052f2fbfd22f",
+        "left": {
+          "kind": "text",
+          "text": "Irlanda"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Ireland"
+        }
+      },
+      {
+        "id": "c90c64de-8484-45dd-81ff-da0fe4db5a58",
+        "left": {
+          "kind": "text",
+          "text": "Italia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Italy"
+        }
+      },
+      {
+        "id": "a354b2fc-f29d-4968-8773-c16921120e34",
+        "left": {
+          "kind": "text",
+          "text": "Portugal"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Portugal"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

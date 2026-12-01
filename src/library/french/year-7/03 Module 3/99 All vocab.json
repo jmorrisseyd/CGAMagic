@@ -1,0 +1,952 @@
+{
+  "set": {
+    "id": "dc48af4f-f01f-43b4-a575-f9f020caae47",
+    "kind": "match",
+    "template": "text-match",
+    "title": "French Year 7 Module 3: All vocab",
+    "leftLabel": "French",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "0efee878-b9e2-484b-bca9-d725a80cf1ec",
+        "left": {
+          "kind": "text",
+          "text": "habiter"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to live"
+        }
+      },
+      {
+        "id": "fd8516b4-b6d3-4e8b-a9a6-5f5b19deffd1",
+        "left": {
+          "kind": "text",
+          "text": "J'habite à Bristol."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I live in Bristol."
+        }
+      },
+      {
+        "id": "389bc527-fc3b-4962-9323-e6e1fc6fee56",
+        "left": {
+          "kind": "text",
+          "text": "Il/Elle habite à Bradford."
+        },
+        "right": {
+          "kind": "text",
+          "text": "He/She lives in Bradford."
+        }
+      },
+      {
+        "id": "27d8b882-3688-4bb0-a213-42d9add592cf",
+        "left": {
+          "kind": "text",
+          "text": "C'est ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It is ..."
+        }
+      },
+      {
+        "id": "6cd1596b-888d-4733-85d4-eaaeba31c717",
+        "left": {
+          "kind": "text",
+          "text": "un village"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a village"
+        }
+      },
+      {
+        "id": "84c7c008-8547-4cbe-bcfc-d3f2520a28b0",
+        "left": {
+          "kind": "text",
+          "text": "une ville"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a town"
+        }
+      },
+      {
+        "id": "607b09f8-08b3-4599-90be-8a01eada8eb1",
+        "left": {
+          "kind": "text",
+          "text": "une grande ville"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a city"
+        }
+      },
+      {
+        "id": "23edce65-020c-4d28-a47c-3288a8d2e688",
+        "left": {
+          "kind": "text",
+          "text": "la capitale"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the capital"
+        }
+      },
+      {
+        "id": "9ec0ead5-38ae-49f5-830b-beec97d76a8f",
+        "left": {
+          "kind": "text",
+          "text": "à la campagne"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the country"
+        }
+      },
+      {
+        "id": "91ad7ba0-3cca-4a96-9cac-60e89115105c",
+        "left": {
+          "kind": "text",
+          "text": "à la montagne"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the mountains"
+        }
+      },
+      {
+        "id": "fe036f65-31e7-4a7a-bf1a-0a5301b2ddca",
+        "left": {
+          "kind": "text",
+          "text": "au bord de la mer"
+        },
+        "right": {
+          "kind": "text",
+          "text": "at the seaside"
+        }
+      },
+      {
+        "id": "4b9bfe64-9925-40b1-96b8-19600283baed",
+        "left": {
+          "kind": "text",
+          "text": "en Afrique"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in Africa"
+        }
+      },
+      {
+        "id": "1024637a-68c2-4113-beeb-70ae8f4acd7c",
+        "left": {
+          "kind": "text",
+          "text": "en Belgique"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in Belgium"
+        }
+      },
+      {
+        "id": "521eafc9-7479-42f7-a0f1-df7ba564671a",
+        "left": {
+          "kind": "text",
+          "text": "au Canada"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in Canada"
+        }
+      },
+      {
+        "id": "d51add46-1968-4982-a684-88073d55dba4",
+        "left": {
+          "kind": "text",
+          "text": "en France"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in France"
+        }
+      },
+      {
+        "id": "c419519c-e98f-4995-99c9-c8951e09b983",
+        "left": {
+          "kind": "text",
+          "text": "en Guadeloupe"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in Guadeloupe"
+        }
+      },
+      {
+        "id": "c32dddf6-ae4c-4a88-8491-fc04556aa91e",
+        "left": {
+          "kind": "text",
+          "text": "en Tunisie"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in Tunisia"
+        }
+      },
+      {
+        "id": "74c993c2-909a-4658-82c4-4ad1bca2ee4b",
+        "left": {
+          "kind": "text",
+          "text": "J'habite dans ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I live in ..."
+        }
+      },
+      {
+        "id": "390cdbd7-8c9c-4b80-8729-2792e72b8bee",
+        "left": {
+          "kind": "text",
+          "text": "une maison jumelle"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a semi-detached house"
+        }
+      },
+      {
+        "id": "2690b0b0-316b-4d83-91ae-105e7695a786",
+        "left": {
+          "kind": "text",
+          "text": "une grande maison"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a big house"
+        }
+      },
+      {
+        "id": "de13c2d3-99bc-4aa8-8ec5-b6f643f7c3e3",
+        "left": {
+          "kind": "text",
+          "text": "une petite maison"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a small house"
+        }
+      },
+      {
+        "id": "83d084a7-648b-48dd-adf6-02a15aa91e3a",
+        "left": {
+          "kind": "text",
+          "text": "un appartement"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a flat"
+        }
+      },
+      {
+        "id": "72ab6cec-247c-429b-a8d9-34ca3e44dc5b",
+        "left": {
+          "kind": "text",
+          "text": "une ferme"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a farm"
+        }
+      },
+      {
+        "id": "e1bfd835-5f63-46d2-977d-fb8b1093ead1",
+        "left": {
+          "kind": "text",
+          "text": "Au premier étage"
+        },
+        "right": {
+          "kind": "text",
+          "text": "On the first floor"
+        }
+      },
+      {
+        "id": "0fa32774-2352-4bb8-a432-bc0770227b9b",
+        "left": {
+          "kind": "text",
+          "text": "Au rez-de-chaussée"
+        },
+        "right": {
+          "kind": "text",
+          "text": "On the ground floor"
+        }
+      },
+      {
+        "id": "f2de6245-cecb-432a-8dc4-0be7631c7e0b",
+        "left": {
+          "kind": "text",
+          "text": "il y a ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "there is/are ..."
+        }
+      },
+      {
+        "id": "22b0bd9c-9388-4f04-b959-ec35b8384dcd",
+        "left": {
+          "kind": "text",
+          "text": "la chambre"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the bedroom"
+        }
+      },
+      {
+        "id": "16201d16-fd47-468a-a03e-b3bdfc3b8636",
+        "left": {
+          "kind": "text",
+          "text": "la cuisine"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the kitchen"
+        }
+      },
+      {
+        "id": "1d10c348-9d18-4a20-bf65-3d1776316b45",
+        "left": {
+          "kind": "text",
+          "text": "l'entrée"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the hall"
+        }
+      },
+      {
+        "id": "e4df93f3-4ec4-4702-8048-39e22f68e9fb",
+        "left": {
+          "kind": "text",
+          "text": "le garage"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the garage"
+        }
+      },
+      {
+        "id": "9169d760-5c49-447b-a58b-efc2dc2f0404",
+        "left": {
+          "kind": "text",
+          "text": "le jardin"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the garden"
+        }
+      },
+      {
+        "id": "60ebda0b-00a2-472f-8ffe-2d9ed65d4af1",
+        "left": {
+          "kind": "text",
+          "text": "la salle à manger"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the dining-room"
+        }
+      },
+      {
+        "id": "bf7f73ec-7ace-4f1d-9e91-8ab578ffe299",
+        "left": {
+          "kind": "text",
+          "text": "la salle de bains"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the bathroom"
+        }
+      },
+      {
+        "id": "c42ee77a-4535-4130-8ce8-858c179a3623",
+        "left": {
+          "kind": "text",
+          "text": "le salon"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the living-room"
+        }
+      },
+      {
+        "id": "fffdec35-d71d-4121-9477-d6aa5df34f11",
+        "left": {
+          "kind": "text",
+          "text": "beaucoup de ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "lots of ..."
+        }
+      },
+      {
+        "id": "725d96c8-a657-41e1-b9a6-fc2b6ea3b026",
+        "left": {
+          "kind": "text",
+          "text": "une armoire"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a wardrobe"
+        }
+      },
+      {
+        "id": "8a858aaa-9e6b-483c-8c07-c5da2c9037b8",
+        "left": {
+          "kind": "text",
+          "text": "un bureau"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a desk"
+        }
+      },
+      {
+        "id": "ee74b269-991a-4487-96d6-c83f86b452c9",
+        "left": {
+          "kind": "text",
+          "text": "une chaise"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a chair"
+        }
+      },
+      {
+        "id": "3bda1638-bdcb-4481-bd02-63118c3a688d",
+        "left": {
+          "kind": "text",
+          "text": "un chien en peluche"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a cuddly toy dog"
+        }
+      },
+      {
+        "id": "c577157b-9978-4a5c-a876-2289f7931af0",
+        "left": {
+          "kind": "text",
+          "text": "une commode"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a chest of drawers"
+        }
+      },
+      {
+        "id": "65a3285b-c9f8-494a-a3ae-4d4e3932fbe8",
+        "left": {
+          "kind": "text",
+          "text": "une étagère"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a bookshelf"
+        }
+      },
+      {
+        "id": "ca234c35-a898-4e57-a09b-bda58f31fcc2",
+        "left": {
+          "kind": "text",
+          "text": "une lampe"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a lamp"
+        }
+      },
+      {
+        "id": "a9a58700-5073-48b3-8182-bff2b603ea9f",
+        "left": {
+          "kind": "text",
+          "text": "un lit"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a bed"
+        }
+      },
+      {
+        "id": "8d10f3de-d636-4058-9447-18ed658670ae",
+        "left": {
+          "kind": "text",
+          "text": "la moquette"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the carpet"
+        }
+      },
+      {
+        "id": "50e40e8b-0dc0-4f0c-9e9a-9cc07ba515f8",
+        "left": {
+          "kind": "text",
+          "text": "le mur"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the wall"
+        }
+      },
+      {
+        "id": "d0b35e0b-0720-42db-8941-78cc1f1b2bdb",
+        "left": {
+          "kind": "text",
+          "text": "un ordinateur"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a computer"
+        }
+      },
+      {
+        "id": "b05fe8f3-f426-4b9a-92a2-9ed89d95ff22",
+        "left": {
+          "kind": "text",
+          "text": "un poster de ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "a poster of ..."
+        }
+      },
+      {
+        "id": "02735d0f-62ae-4868-bba4-f0733ad3fd29",
+        "left": {
+          "kind": "text",
+          "text": "les rideaux"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the curtains"
+        }
+      },
+      {
+        "id": "52523ecd-c506-4296-aee6-16b204675263",
+        "left": {
+          "kind": "text",
+          "text": "une table"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a table"
+        }
+      },
+      {
+        "id": "3e3ebec6-bdf9-4e4e-b2f2-ad3630960cde",
+        "left": {
+          "kind": "text",
+          "text": "une télé"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a TV"
+        }
+      },
+      {
+        "id": "1005876d-ed2b-4dea-9acf-401dd73b4415",
+        "left": {
+          "kind": "text",
+          "text": "Où est ...?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Where is ...?"
+        }
+      },
+      {
+        "id": "373709a5-3d06-455c-8d8e-bddd52606dda",
+        "left": {
+          "kind": "text",
+          "text": "Où sont ...?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Where are ...?"
+        }
+      },
+      {
+        "id": "4d31aa55-773f-4886-a021-365d9a03c9d3",
+        "left": {
+          "kind": "text",
+          "text": "dans"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in"
+        }
+      },
+      {
+        "id": "83c391c0-6b28-4573-aaa4-e63cf91ef19f",
+        "left": {
+          "kind": "text",
+          "text": "derrière"
+        },
+        "right": {
+          "kind": "text",
+          "text": "behind"
+        }
+      },
+      {
+        "id": "ba438141-f19c-45be-a2a2-b5303cd82781",
+        "left": {
+          "kind": "text",
+          "text": "devant"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in front of"
+        }
+      },
+      {
+        "id": "14e61ccb-e77f-4939-baed-b45aee90405d",
+        "left": {
+          "kind": "text",
+          "text": "sous"
+        },
+        "right": {
+          "kind": "text",
+          "text": "under"
+        }
+      },
+      {
+        "id": "2a02305f-ed5e-4804-a6bd-f8970c0395a1",
+        "left": {
+          "kind": "text",
+          "text": "sur"
+        },
+        "right": {
+          "kind": "text",
+          "text": "on"
+        }
+      },
+      {
+        "id": "36fcc6f1-1428-41f4-bb7c-473fae05fd19",
+        "left": {
+          "kind": "text",
+          "text": "on"
+        },
+        "right": {
+          "kind": "text",
+          "text": "we"
+        }
+      },
+      {
+        "id": "ff1c25ed-3d88-4568-b21b-04fc19f5c48f",
+        "left": {
+          "kind": "text",
+          "text": "On écoute de la musique."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We listen to music/We're listening to music."
+        }
+      },
+      {
+        "id": "591c7716-5a43-4024-9da5-c26afd0509bd",
+        "left": {
+          "kind": "text",
+          "text": "On n'écoute pas de musique."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We don't listen to music/We aren't listening to music."
+        }
+      },
+      {
+        "id": "cb222bf2-ac6b-4c62-a420-86ff5ceec70b",
+        "left": {
+          "kind": "text",
+          "text": "On joue au foot."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We play football/We're playing football."
+        }
+      },
+      {
+        "id": "be24abbe-5b96-4bde-b860-9f5f597c0c6c",
+        "left": {
+          "kind": "text",
+          "text": "On mange."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We eat/We're eating."
+        }
+      },
+      {
+        "id": "cefd40a5-ba28-460d-b2b2-09694d037af8",
+        "left": {
+          "kind": "text",
+          "text": "On prépare le dîner."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We prepare the dinner/We're preparing the dinner."
+        }
+      },
+      {
+        "id": "cc713d7f-56e3-4adc-947b-2f7264c22752",
+        "left": {
+          "kind": "text",
+          "text": "On range."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We tidy/We're tidying."
+        }
+      },
+      {
+        "id": "ce2cd639-aeb7-4db9-b03c-13b0f3be8dad",
+        "left": {
+          "kind": "text",
+          "text": "On regarde la télé."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We watch TV/We're watching TV."
+        }
+      },
+      {
+        "id": "c80a1874-bdb4-43ad-8028-eac60ef353bf",
+        "left": {
+          "kind": "text",
+          "text": "On téléphone à des copains."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We phone friends/We're phoning friends."
+        }
+      },
+      {
+        "id": "85509fb5-6ef6-45f4-a117-3a6be14c1938",
+        "left": {
+          "kind": "text",
+          "text": "On travaille."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We work/We're working."
+        }
+      },
+      {
+        "id": "adea2ba5-d86e-4eec-8bca-fa8a154f4716",
+        "left": {
+          "kind": "text",
+          "text": "vingt"
+        },
+        "right": {
+          "kind": "text",
+          "text": "20"
+        }
+      },
+      {
+        "id": "7a49ee3a-4a7d-464b-b9b9-ab18ee7abdff",
+        "left": {
+          "kind": "text",
+          "text": "trente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "30"
+        }
+      },
+      {
+        "id": "bf65827f-59d5-410d-8952-0f59ef28a7d7",
+        "left": {
+          "kind": "text",
+          "text": "trente et un"
+        },
+        "right": {
+          "kind": "text",
+          "text": "31"
+        }
+      },
+      {
+        "id": "1124f737-1426-42fb-91bf-c5b3595491b1",
+        "left": {
+          "kind": "text",
+          "text": "trente-deux"
+        },
+        "right": {
+          "kind": "text",
+          "text": "32"
+        }
+      },
+      {
+        "id": "0494c2d2-3c05-4c45-a692-627e89f65b17",
+        "left": {
+          "kind": "text",
+          "text": "trente-trois"
+        },
+        "right": {
+          "kind": "text",
+          "text": "33"
+        }
+      },
+      {
+        "id": "d0b6a158-e3c3-4d9d-87cd-cb52cb6de743",
+        "left": {
+          "kind": "text",
+          "text": "trente-quatre"
+        },
+        "right": {
+          "kind": "text",
+          "text": "34"
+        }
+      },
+      {
+        "id": "41b3daf6-5380-4d50-9a96-40bbbb5cc710",
+        "left": {
+          "kind": "text",
+          "text": "trente-cinq"
+        },
+        "right": {
+          "kind": "text",
+          "text": "35"
+        }
+      },
+      {
+        "id": "27f6c3ca-0abc-445a-ab6d-d93713c05020",
+        "left": {
+          "kind": "text",
+          "text": "quarante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "40"
+        }
+      },
+      {
+        "id": "928d3c74-458b-4c82-80a7-05f64781de76",
+        "left": {
+          "kind": "text",
+          "text": "cinquante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "50"
+        }
+      },
+      {
+        "id": "c14b4ad7-7838-499d-a4a4-80c6f142408b",
+        "left": {
+          "kind": "text",
+          "text": "soixante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "60"
+        }
+      },
+      {
+        "id": "ed2ea444-0fad-4eec-a8f3-bc3d20beabb1",
+        "left": {
+          "kind": "text",
+          "text": "Il est sept heures."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's seven o'clock."
+        }
+      },
+      {
+        "id": "aa69278d-3099-4a48-95e1-f1fb8c04297e",
+        "left": {
+          "kind": "text",
+          "text": "Il est sept heures dix."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's ten past seven."
+        }
+      },
+      {
+        "id": "45696349-d5e0-49a9-aab1-5cf25912895c",
+        "left": {
+          "kind": "text",
+          "text": "Il est sept heures et quart."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's quarter past seven."
+        }
+      },
+      {
+        "id": "1dffc958-b8aa-490f-8fbb-7a506f37f462",
+        "left": {
+          "kind": "text",
+          "text": "Il est sept heures et demie."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's half past seven."
+        }
+      },
+      {
+        "id": "edbcdf94-9372-4ebe-a3e5-c83b617ccf39",
+        "left": {
+          "kind": "text",
+          "text": "Il est huit heures moins le quart."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's quarter to eight."
+        }
+      },
+      {
+        "id": "3a148230-1018-4420-aee6-4a5745af111d",
+        "left": {
+          "kind": "text",
+          "text": "Il est huit heures moins dix."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's ten to eight."
+        }
+      },
+      {
+        "id": "35a21dd4-e20a-4643-8014-786855e9dc67",
+        "left": {
+          "kind": "text",
+          "text": "Il est midi."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's midday."
+        }
+      },
+      {
+        "id": "783106e1-93bd-4f80-9d6d-874e9bb710f7",
+        "left": {
+          "kind": "text",
+          "text": "Il est minuit."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's midnight."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

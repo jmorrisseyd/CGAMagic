@@ -1,0 +1,127 @@
+{
+  "set": {
+    "id": "2c905e8a-bc89-4f6c-8d10-f968584bece7",
+    "kind": "match",
+    "template": "text-match",
+    "title": "French Year 7 Module 6: La musique (Music)",
+    "leftLabel": "French",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "2fae8c7a-094e-48a7-98d4-06d5a422d9d0",
+        "left": {
+          "kind": "text",
+          "text": "Je joue du saxophone/ du piano/du violon/ du clavier."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I play the saxophone/ piano/violin/ keyboard."
+        }
+      },
+      {
+        "id": "7d15342a-b52f-49e8-8980-96ef17ff07ce",
+        "left": {
+          "kind": "text",
+          "text": "Je joue de la guitare (électrique)."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I play the (electric) guitar."
+        }
+      },
+      {
+        "id": "24d37a6d-28fa-48f4-b85f-c4431769bb53",
+        "left": {
+          "kind": "text",
+          "text": "Je joue de la trompette/ de la batterie."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I play the trumpet/drums."
+        }
+      },
+      {
+        "id": "9bef463a-3ea2-456a-9510-2e3e1e3d5a41",
+        "left": {
+          "kind": "text",
+          "text": "Je ne joue pas d'instrument"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I don't play an instrument."
+        }
+      },
+      {
+        "id": "f5bb8f10-8410-4766-888f-c11165ab07f1",
+        "left": {
+          "kind": "text",
+          "text": "Je chante."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I sing."
+        }
+      },
+      {
+        "id": "5312483d-6349-4269-a907-2136f361857f",
+        "left": {
+          "kind": "text",
+          "text": "une fois par semaine"
+        },
+        "right": {
+          "kind": "text",
+          "text": "once a week"
+        }
+      },
+      {
+        "id": "e2ef35e6-3f33-49fe-bbae-8a86c9da6742",
+        "left": {
+          "kind": "text",
+          "text": "deux fois par semaine"
+        },
+        "right": {
+          "kind": "text",
+          "text": "twice a week"
+        }
+      },
+      {
+        "id": "2c136708-24a0-4de4-80c3-ea1cfe7f7829",
+        "left": {
+          "kind": "text",
+          "text": "trois fois par semaine"
+        },
+        "right": {
+          "kind": "text",
+          "text": "three times a week"
+        }
+      },
+      {
+        "id": "cc07668c-da1f-40a0-9d66-f14a809590de",
+        "left": {
+          "kind": "text",
+          "text": "Il joue bien/mal."
+        },
+        "right": {
+          "kind": "text",
+          "text": "He plays well/ badly."
+        }
+      },
+      {
+        "id": "a3849215-7607-4f46-9a05-71c72a2aab3b",
+        "left": {
+          "kind": "text",
+          "text": "un groupe"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a band"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

@@ -1,0 +1,182 @@
+{
+  "set": {
+    "id": "d7e64c22-82fc-4474-8034-a15daaca8152",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 8 Module 5: ¿Dónde está...? (Where is...?)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "597fe438-129c-4bcd-8f2e-f626df373398",
+        "left": {
+          "kind": "text",
+          "text": "la catedral"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the cathedral"
+        }
+      },
+      {
+        "id": "a1db5d99-f030-4b43-a3ea-115ab2d38386",
+        "left": {
+          "kind": "text",
+          "text": "la estación de tren"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the railway station"
+        }
+      },
+      {
+        "id": "44c0be53-7804-4ada-a8e5-477bef48fea0",
+        "left": {
+          "kind": "text",
+          "text": "el minigolf"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the minigolf"
+        }
+      },
+      {
+        "id": "85010337-859f-423b-b2fb-f741ebd19d58",
+        "left": {
+          "kind": "text",
+          "text": "el parque de atracciones"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the theme park"
+        }
+      },
+      {
+        "id": "c2c3b550-6b8d-4a2b-9f7c-27e6c4cece56",
+        "left": {
+          "kind": "text",
+          "text": "el parque acuático"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the water park"
+        }
+      },
+      {
+        "id": "7ed6e455-317d-4c59-a946-bf83d19e4e36",
+        "left": {
+          "kind": "text",
+          "text": "la pista de karting"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the go-kart track"
+        }
+      },
+      {
+        "id": "f190535b-b48d-4e55-b9b8-1e9d0087d1dd",
+        "left": {
+          "kind": "text",
+          "text": "el zoo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the zoo"
+        }
+      },
+      {
+        "id": "cdc6cd59-4645-4beb-a387-3c5ae9942cff",
+        "left": {
+          "kind": "text",
+          "text": "Sigue todo recto."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Keep straight on."
+        }
+      },
+      {
+        "id": "06defe27-f5e0-45c3-b1b1-17c02571ba79",
+        "left": {
+          "kind": "text",
+          "text": "Dobla a la derecha."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Turn right."
+        }
+      },
+      {
+        "id": "487b5b77-0792-40c1-9f50-41aaf2cdaa03",
+        "left": {
+          "kind": "text",
+          "text": "Dobla a la izquierda."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Turn left."
+        }
+      },
+      {
+        "id": "10c99768-c751-4d0f-b71d-5a87b7730e2e",
+        "left": {
+          "kind": "text",
+          "text": "Toma la primera a la derecha."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Take the first on the right."
+        }
+      },
+      {
+        "id": "6acbf408-2a5f-4e9c-8c92-ca8feb707df7",
+        "left": {
+          "kind": "text",
+          "text": "Toma la segunda a la izquierda."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Take the second on the left."
+        }
+      },
+      {
+        "id": "3f74fbed-4038-483d-ba71-b7eced09e0b0",
+        "left": {
+          "kind": "text",
+          "text": "Cruza la plaza"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Cross the square."
+        }
+      },
+      {
+        "id": "81705f67-cca9-4439-9034-6118fa14d54b",
+        "left": {
+          "kind": "text",
+          "text": "Está a la derecha."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's on the right."
+        }
+      },
+      {
+        "id": "712a5f0f-1e88-4c2a-9bc9-70e99758fe3a",
+        "left": {
+          "kind": "text",
+          "text": "Está a la izquierda."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's on the left."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

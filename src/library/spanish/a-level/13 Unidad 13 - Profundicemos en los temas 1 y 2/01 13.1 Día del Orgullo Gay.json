@@ -1,0 +1,1084 @@
+{
+  "set": {
+    "id": "3ca07390-d88a-4e54-afe5-43dbf7d521f0",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish A Level Unidad 13 - Profundicemos en los temas 1 y 2: 13.1 Día del Orgullo Gay",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "2408afbb-12ac-4b38-818b-c11eaad78f97",
+        "left": {
+          "kind": "text",
+          "text": "acatar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to respect, to comply with"
+        }
+      },
+      {
+        "id": "3f54059d-bdac-4154-8c15-a53a99c62024",
+        "left": {
+          "kind": "text",
+          "text": "acoger (acojo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to embrace"
+        }
+      },
+      {
+        "id": "61580f56-7e87-4e69-b295-f4e713cf2d5e",
+        "left": {
+          "kind": "text",
+          "text": "afeminado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "effeminate"
+        }
+      },
+      {
+        "id": "025856fa-4849-4836-aaac-def18b844e95",
+        "left": {
+          "kind": "text",
+          "text": "el anonimato"
+        },
+        "right": {
+          "kind": "text",
+          "text": "anonymity"
+        }
+      },
+      {
+        "id": "a5908e4a-7a7f-44db-b089-83189da0e8a8",
+        "left": {
+          "kind": "text",
+          "text": "anhelar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to long for"
+        }
+      },
+      {
+        "id": "52ed2165-ef40-4fec-a9a2-874b10059808",
+        "left": {
+          "kind": "text",
+          "text": "ante la ley"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the eyes of the law"
+        }
+      },
+      {
+        "id": "2f316a53-3929-4786-affb-6127177129df",
+        "left": {
+          "kind": "text",
+          "text": "apostatar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to give up religion"
+        }
+      },
+      {
+        "id": "cf2d9b46-0106-4a24-9d7e-524accf9ee40",
+        "left": {
+          "kind": "text",
+          "text": "la aprobación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "approval"
+        }
+      },
+      {
+        "id": "2d3a6ecb-8b94-4823-976f-f56465ee5157",
+        "left": {
+          "kind": "text",
+          "text": "la bandera"
+        },
+        "right": {
+          "kind": "text",
+          "text": "flag"
+        }
+      },
+      {
+        "id": "d2ba1a6c-e5c4-4acd-9881-e61c179b3583",
+        "left": {
+          "kind": "text",
+          "text": "bollera (pej)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "lesbian"
+        }
+      },
+      {
+        "id": "06886e88-5167-4b9a-b70e-ccbaf14c4dbe",
+        "left": {
+          "kind": "text",
+          "text": "la cabecera"
+        },
+        "right": {
+          "kind": "text",
+          "text": "head"
+        }
+      },
+      {
+        "id": "6f506a92-9d6d-41d7-b6c9-3f6c536d30cd",
+        "left": {
+          "kind": "text",
+          "text": "calentar el debate (caliento)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to heat up the debate"
+        }
+      },
+      {
+        "id": "ef3d2844-b909-44ab-9ca2-6e62c56bdf25",
+        "left": {
+          "kind": "text",
+          "text": "el chupetón"
+        },
+        "right": {
+          "kind": "text",
+          "text": "lovebite"
+        }
+      },
+      {
+        "id": "35339daf-8dd9-4efe-9eb2-da7a39e10fa5",
+        "left": {
+          "kind": "text",
+          "text": "la clandestinidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "secrecy"
+        }
+      },
+      {
+        "id": "13fceb4e-182f-4ae8-a376-e574087f8595",
+        "left": {
+          "kind": "text",
+          "text": "el colectivo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "group"
+        }
+      },
+      {
+        "id": "fd472853-9fea-4222-9537-741de7219f04",
+        "left": {
+          "kind": "text",
+          "text": "la comitiva"
+        },
+        "right": {
+          "kind": "text",
+          "text": "procession"
+        }
+      },
+      {
+        "id": "f03135a9-3cc2-4172-b53d-6b99485c1d16",
+        "left": {
+          "kind": "text",
+          "text": "el compromiso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "engagement"
+        }
+      },
+      {
+        "id": "e58a72bd-890a-4b20-9d94-144af83ea187",
+        "left": {
+          "kind": "text",
+          "text": "conceder la adopción"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to grant the right to adopt"
+        }
+      },
+      {
+        "id": "b2ae9b88-28b6-4342-8b74-85f043b67019",
+        "left": {
+          "kind": "text",
+          "text": "contra natura"
+        },
+        "right": {
+          "kind": "text",
+          "text": "unnatural"
+        }
+      },
+      {
+        "id": "7eeab57e-1655-4bb1-adab-d62afb01d9e7",
+        "left": {
+          "kind": "text",
+          "text": "criar (crío)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to bring up"
+        }
+      },
+      {
+        "id": "b114e050-c90b-4271-b44d-028c51b0af4d",
+        "left": {
+          "kind": "text",
+          "text": "desenfrenado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "immoderate, excessive"
+        }
+      },
+      {
+        "id": "04b70c7c-fac9-4a83-97b6-6c08c0d8e2d6",
+        "left": {
+          "kind": "text",
+          "text": "defraudado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "disappointed"
+        }
+      },
+      {
+        "id": "0067663e-2b15-40a8-8706-7ff6f6e94394",
+        "left": {
+          "kind": "text",
+          "text": "desmarcarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to dissociate oneself"
+        }
+      },
+      {
+        "id": "ca9bddce-70f4-400c-b5d6-83e420695ad0",
+        "left": {
+          "kind": "text",
+          "text": "desnaturalizar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to distort, to pervert"
+        }
+      },
+      {
+        "id": "1899b340-71bb-4b88-91b3-647359eaf424",
+        "left": {
+          "kind": "text",
+          "text": "despojar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to strip, to dispossess"
+        }
+      },
+      {
+        "id": "b62d93f3-6654-40cb-9a5a-fdbdaa8cc7d9",
+        "left": {
+          "kind": "text",
+          "text": "despreciar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to despise"
+        }
+      },
+      {
+        "id": "d962ba02-8783-4771-b169-6055d208d7a1",
+        "left": {
+          "kind": "text",
+          "text": "el Día del Orgullo Gay"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Gay Pride Day"
+        }
+      },
+      {
+        "id": "38f93d50-8164-4bf8-b7ab-4352f900052c",
+        "left": {
+          "kind": "text",
+          "text": "el/la diputado/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "deputy, member of parliament"
+        }
+      },
+      {
+        "id": "048d7388-acd7-4d39-88ca-bfe32cbd2771",
+        "left": {
+          "kind": "text",
+          "text": "el dirigente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "leader"
+        }
+      },
+      {
+        "id": "91e6e613-058a-4034-aa1e-3eb76b812aea",
+        "left": {
+          "kind": "text",
+          "text": "el/la edil"
+        },
+        "right": {
+          "kind": "text",
+          "text": "councillor"
+        }
+      },
+      {
+        "id": "48fc4a75-e6bd-4375-a939-6c40af88e1b0",
+        "left": {
+          "kind": "text",
+          "text": "engalanarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be adorned"
+        }
+      },
+      {
+        "id": "135af28d-348b-4ff3-b919-5e759bcbe8a7",
+        "left": {
+          "kind": "text",
+          "text": "engrandecer (engrandezco)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to ennoble, to glorify"
+        }
+      },
+      {
+        "id": "8d859ce8-0cd5-46d5-8dfb-299ede4cb570",
+        "left": {
+          "kind": "text",
+          "text": "la entidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "organisation"
+        }
+      },
+      {
+        "id": "5ec90e5f-e3af-47a4-bd31-15165c03f62b",
+        "left": {
+          "kind": "text",
+          "text": "¿Entiendes? (fam)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Are you gay?"
+        }
+      },
+      {
+        "id": "e3f05e70-9228-462e-9db1-13ca53557ea6",
+        "left": {
+          "kind": "text",
+          "text": "el entorno"
+        },
+        "right": {
+          "kind": "text",
+          "text": "environment"
+        }
+      },
+      {
+        "id": "020326be-05ed-408c-9772-199725b1776c",
+        "left": {
+          "kind": "text",
+          "text": "la equiparación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "comparison"
+        }
+      },
+      {
+        "id": "8ed8b41a-6440-486a-bb1b-5450e29cf507",
+        "left": {
+          "kind": "text",
+          "text": "esconderse de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to hide from"
+        }
+      },
+      {
+        "id": "e11d7405-22e9-449f-9841-2d5ee3c3c2ca",
+        "left": {
+          "kind": "text",
+          "text": "estar de moda (estoy)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be fashionable, trendy"
+        }
+      },
+      {
+        "id": "37ff5af1-8821-4e97-bd38-49eec9af9439",
+        "left": {
+          "kind": "text",
+          "text": "estar superado (estoy)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be over/behind"
+        }
+      },
+      {
+        "id": "d537c53d-a6df-4085-935c-12e0f3887685",
+        "left": {
+          "kind": "text",
+          "text": "la fertilización asistida"
+        },
+        "right": {
+          "kind": "text",
+          "text": "assisted reproduction"
+        }
+      },
+      {
+        "id": "84016d44-e9ae-4d87-94d3-c7d5471dc1f4",
+        "left": {
+          "kind": "text",
+          "text": "el friki"
+        },
+        "right": {
+          "kind": "text",
+          "text": "extravagant, eccentric, nerdy person"
+        }
+      },
+      {
+        "id": "4c4d2d00-469f-4a17-aa67-1f719d0f72ac",
+        "left": {
+          "kind": "text",
+          "text": "el grupo ultraderechista"
+        },
+        "right": {
+          "kind": "text",
+          "text": "extreme right"
+        }
+      },
+      {
+        "id": "e236d594-f730-4079-a5bb-bc3039186376",
+        "left": {
+          "kind": "text",
+          "text": "la guinda"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the icing on the cake"
+        }
+      },
+      {
+        "id": "edee0ac2-5804-437e-bed8-12e79ade6d89",
+        "left": {
+          "kind": "text",
+          "text": "hacerse cargo de (me hago)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to take charge of"
+        }
+      },
+      {
+        "id": "07baa5d5-091c-41f9-886b-dbb399513203",
+        "left": {
+          "kind": "text",
+          "text": "la herencia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "inheritance"
+        }
+      },
+      {
+        "id": "f1a70e57-2197-4f79-ae0d-4a14133c6cc2",
+        "left": {
+          "kind": "text",
+          "text": "hoy por hoy"
+        },
+        "right": {
+          "kind": "text",
+          "text": "at the present time"
+        }
+      },
+      {
+        "id": "5076757d-97e6-4bcd-91b5-42eec4dbd10d",
+        "left": {
+          "kind": "text",
+          "text": "impedir (impido)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to prevent"
+        }
+      },
+      {
+        "id": "702e404f-9472-44f8-a0fc-8fc64ae2a29f",
+        "left": {
+          "kind": "text",
+          "text": "imprescindible"
+        },
+        "right": {
+          "kind": "text",
+          "text": "essential"
+        }
+      },
+      {
+        "id": "d2da354a-79ed-4c5b-841b-bdf03c2ae441",
+        "left": {
+          "kind": "text",
+          "text": "laico"
+        },
+        "right": {
+          "kind": "text",
+          "text": "secular"
+        }
+      },
+      {
+        "id": "79c94bd9-4485-4ea4-932c-d3df1fd6fcf3",
+        "left": {
+          "kind": "text",
+          "text": "el lema"
+        },
+        "right": {
+          "kind": "text",
+          "text": "motto"
+        }
+      },
+      {
+        "id": "a919d891-d73c-4e77-907c-90297d6a2a72",
+        "left": {
+          "kind": "text",
+          "text": "lícito"
+        },
+        "right": {
+          "kind": "text",
+          "text": "legal"
+        }
+      },
+      {
+        "id": "ec5d45be-3dee-4063-837e-79fec0874e1c",
+        "left": {
+          "kind": "text",
+          "text": "llamativo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "showy, flashy"
+        }
+      },
+      {
+        "id": "d19dd9f0-86c8-4c20-ad8e-5075474b807a",
+        "left": {
+          "kind": "text",
+          "text": "machacón"
+        },
+        "right": {
+          "kind": "text",
+          "text": "insistent, tiresome"
+        }
+      },
+      {
+        "id": "1d46f27c-0cad-446f-b698-8a3871a6c5d8",
+        "left": {
+          "kind": "text",
+          "text": "la manifestación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "demonstration"
+        }
+      },
+      {
+        "id": "cf40a5fe-dbcd-47b0-b0b1-3853120ceee6",
+        "left": {
+          "kind": "text",
+          "text": "la medida"
+        },
+        "right": {
+          "kind": "text",
+          "text": "measure"
+        }
+      },
+      {
+        "id": "901f7886-45f4-43d4-8f6d-445128305de2",
+        "left": {
+          "kind": "text",
+          "text": "el militante católico"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Catholic activist"
+        }
+      },
+      {
+        "id": "f5204a9b-db26-477a-9c4e-b188e635a626",
+        "left": {
+          "kind": "text",
+          "text": "la muestra de cariño"
+        },
+        "right": {
+          "kind": "text",
+          "text": "display of affection"
+        }
+      },
+      {
+        "id": "933ee96f-3cf5-4a31-85c1-7b1daa3e649f",
+        "left": {
+          "kind": "text",
+          "text": "multitudinario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "mass"
+        }
+      },
+      {
+        "id": "c0cb75f5-7f78-42a7-9833-1bc1d90200b3",
+        "left": {
+          "kind": "text",
+          "text": "normalizar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to normalise"
+        }
+      },
+      {
+        "id": "ee82cf51-ab44-4f77-89f1-9b9942b7d6ff",
+        "left": {
+          "kind": "text",
+          "text": "el número dos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "second in command"
+        }
+      },
+      {
+        "id": "7c8131a7-510a-41a3-b7c2-19647289533b",
+        "left": {
+          "kind": "text",
+          "text": "ocultar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to hide"
+        }
+      },
+      {
+        "id": "1e5a5722-c838-49e0-954c-3336745f66b7",
+        "left": {
+          "kind": "text",
+          "text": "el oso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "bear (gay with beard, moustache, body hair...)"
+        }
+      },
+      {
+        "id": "3aa03d53-8fb9-4214-a462-7fb4142a7cd1",
+        "left": {
+          "kind": "text",
+          "text": "pasadista"
+        },
+        "right": {
+          "kind": "text",
+          "text": "someone who clings on to the past"
+        }
+      },
+      {
+        "id": "d7a96059-2f0c-4f0b-97dd-e4814117b61d",
+        "left": {
+          "kind": "text",
+          "text": "el patrón"
+        },
+        "right": {
+          "kind": "text",
+          "text": "pattern"
+        }
+      },
+      {
+        "id": "6d7728a0-000a-4fe8-8447-59f6d24fa71e",
+        "left": {
+          "kind": "text",
+          "text": "perder aceite (pej)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to bat for the other side"
+        }
+      },
+      {
+        "id": "3882f445-cc01-407a-9a7d-8367f19e0a88",
+        "left": {
+          "kind": "text",
+          "text": "perder su atractivo (pierdo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to become uninteresting"
+        }
+      },
+      {
+        "id": "a3ec8cbe-9e50-45ec-baa5-fa93567ab92e",
+        "left": {
+          "kind": "text",
+          "text": "polémico"
+        },
+        "right": {
+          "kind": "text",
+          "text": "controversial"
+        }
+      },
+      {
+        "id": "71218664-11dd-49c9-8af3-897b63533eae",
+        "left": {
+          "kind": "text",
+          "text": "polemizar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to start an argument"
+        }
+      },
+      {
+        "id": "8611ccf8-9428-4dab-8b30-f191ad6f2a0d",
+        "left": {
+          "kind": "text",
+          "text": "por norma"
+        },
+        "right": {
+          "kind": "text",
+          "text": "as a general rule"
+        }
+      },
+      {
+        "id": "2ab6a39c-dd01-4c0b-a5fe-b64a7f11303c",
+        "left": {
+          "kind": "text",
+          "text": "privar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to deprive"
+        }
+      },
+      {
+        "id": "7e6def88-1fdd-4600-88e9-e9432c0b2a3f",
+        "left": {
+          "kind": "text",
+          "text": "progre (inf)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "leftish, liberal"
+        }
+      },
+      {
+        "id": "ea5894d5-826b-4f11-b7c5-043409ff7a2c",
+        "left": {
+          "kind": "text",
+          "text": "propinar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to give"
+        }
+      },
+      {
+        "id": "4a928027-0543-4ecf-bf13-10c98e516c65",
+        "left": {
+          "kind": "text",
+          "text": "provocar arcadas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to make someone sick"
+        }
+      },
+      {
+        "id": "53bb3195-c0c4-4a6e-8de3-ec2fe740f633",
+        "left": {
+          "kind": "text",
+          "text": "un puñetazo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a punch"
+        }
+      },
+      {
+        "id": "4e803558-25f9-4c62-8cc5-2e3a2be3a239",
+        "left": {
+          "kind": "text",
+          "text": "recorrer"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to go through/over"
+        }
+      },
+      {
+        "id": "6da7c169-a398-4663-91a4-253c212f7a57",
+        "left": {
+          "kind": "text",
+          "text": "recular"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to back down"
+        }
+      },
+      {
+        "id": "f55faa98-58c7-4e8d-9bb5-30e9b3500c2c",
+        "left": {
+          "kind": "text",
+          "text": "la reivindicación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "recognition"
+        }
+      },
+      {
+        "id": "4bcd15dd-1ae7-479f-a960-584cd9fa62f0",
+        "left": {
+          "kind": "text",
+          "text": "salir del armario (salgo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to come out of the closet"
+        }
+      },
+      {
+        "id": "599bdedb-5bae-4756-8c54-ea9df21b26d6",
+        "left": {
+          "kind": "text",
+          "text": "salvaguardar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to safeguard"
+        }
+      },
+      {
+        "id": "85dc5748-9ccf-4d14-8b10-2ffe4173e97c",
+        "left": {
+          "kind": "text",
+          "text": "sarasa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "gay"
+        }
+      },
+      {
+        "id": "d6986b7c-05f5-4637-b2cb-c4e07c8e2fde",
+        "left": {
+          "kind": "text",
+          "text": "la sede"
+        },
+        "right": {
+          "kind": "text",
+          "text": "headquarters, seat"
+        }
+      },
+      {
+        "id": "b845276c-99ae-4c35-86f1-197b2c774de8",
+        "left": {
+          "kind": "text",
+          "text": "sentirse (me siento) cómodo con"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to feel comfortable with"
+        }
+      },
+      {
+        "id": "c9712137-19c4-4f0d-b2d6-5b6324a1a420",
+        "left": {
+          "kind": "text",
+          "text": "sentirse (me siento) culpable"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to feel guilty"
+        }
+      },
+      {
+        "id": "2e190515-a85f-4161-8599-576573a11967",
+        "left": {
+          "kind": "text",
+          "text": "solícito"
+        },
+        "right": {
+          "kind": "text",
+          "text": "attentive"
+        }
+      },
+      {
+        "id": "cc3fed11-059e-4595-bb6a-c781ad8e72d3",
+        "left": {
+          "kind": "text",
+          "text": "sumarse a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to adhere to"
+        }
+      },
+      {
+        "id": "ff506b21-9335-42c7-abff-4051842ee0ea",
+        "left": {
+          "kind": "text",
+          "text": "surgir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to arise"
+        }
+      },
+      {
+        "id": "cbf0b304-e098-4cca-a6f1-aa79ea6cc904",
+        "left": {
+          "kind": "text",
+          "text": "la supervivencia de la especie"
+        },
+        "right": {
+          "kind": "text",
+          "text": "survival of the species"
+        }
+      },
+      {
+        "id": "7cb3abe4-29d0-4d22-a11d-8d091c3cab6a",
+        "left": {
+          "kind": "text",
+          "text": "el taco"
+        },
+        "right": {
+          "kind": "text",
+          "text": "swearword"
+        }
+      },
+      {
+        "id": "8ab71c5f-2eb5-4bab-868f-15f6598ac5f5",
+        "left": {
+          "kind": "text",
+          "text": "el tacón alto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "high heel"
+        }
+      },
+      {
+        "id": "bc61595a-1d5d-42de-b889-5bdb17faeda9",
+        "left": {
+          "kind": "text",
+          "text": "tener pluma (tengo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be effeminate"
+        }
+      },
+      {
+        "id": "cf7eb78e-e23b-448f-9d66-29d14503a60f",
+        "left": {
+          "kind": "text",
+          "text": "tortillera (pej)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "lesbian"
+        }
+      },
+      {
+        "id": "6b184a18-603c-4fb3-8c53-e1fb9ad38780",
+        "left": {
+          "kind": "text",
+          "text": "la vergüenza ajena"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to feel embarrassed on behalf of"
+        }
+      },
+      {
+        "id": "12402165-775a-479d-bb08-947225fee8d2",
+        "left": {
+          "kind": "text",
+          "text": "verse reprimido"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to feel repressed"
+        }
+      },
+      {
+        "id": "851ddf78-02d9-46bd-9344-1bd2a817e677",
+        "left": {
+          "kind": "text",
+          "text": "un viandante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "passer-by"
+        }
+      },
+      {
+        "id": "eba5842f-0315-4d23-844d-1a70c858d368",
+        "left": {
+          "kind": "text",
+          "text": "vigente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "current, in force"
+        }
+      },
+      {
+        "id": "671e6b9c-60ab-475c-b207-5a61c1e7cd3f",
+        "left": {
+          "kind": "text",
+          "text": "violar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to rape"
+        }
+      },
+      {
+        "id": "a1777e02-d2f9-43e7-9532-4a2748481acc",
+        "left": {
+          "kind": "text",
+          "text": "zanjar un asunto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to settle the matter"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

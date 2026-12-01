@@ -1,0 +1,116 @@
+{
+  "set": {
+    "id": "0735e510-20c1-42bd-b441-d24c98de284d",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 9 Module 2: ¿En qué consiste tu trabajo? (What does your job involve?)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "77e23304-666d-4b91-9516-45bfb3537a39",
+        "left": {
+          "kind": "text",
+          "text": "Tengo que..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I have to..."
+        }
+      },
+      {
+        "id": "886a01ba-fda5-4b22-90b9-b71d6a9ff439",
+        "left": {
+          "kind": "text",
+          "text": "contestar al teléfono y ayudar a los clientes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "answer the phone and help customers"
+        }
+      },
+      {
+        "id": "49db821f-c656-4394-bfc1-433f4ff12297",
+        "left": {
+          "kind": "text",
+          "text": "cortar el pelo a los clientes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "cut customers' hair"
+        }
+      },
+      {
+        "id": "d5337ab7-1301-4ed0-a53f-b29338b7a0c3",
+        "left": {
+          "kind": "text",
+          "text": "cuidar las plantas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "look after the plants"
+        }
+      },
+      {
+        "id": "82704c3f-db0a-4474-b54a-d255575c0ad4",
+        "left": {
+          "kind": "text",
+          "text": "hacer manicuras"
+        },
+        "right": {
+          "kind": "text",
+          "text": "do manicures"
+        }
+      },
+      {
+        "id": "c84415c2-d977-48d9-8b60-fa5b68aa17cc",
+        "left": {
+          "kind": "text",
+          "text": "limpiar habitaciones"
+        },
+        "right": {
+          "kind": "text",
+          "text": "clean rooms"
+        }
+      },
+      {
+        "id": "76a75a21-ee31-4afa-b0d1-b969f3ab85c7",
+        "left": {
+          "kind": "text",
+          "text": "preparar comida"
+        },
+        "right": {
+          "kind": "text",
+          "text": "prepare food"
+        }
+      },
+      {
+        "id": "7b45a3ad-231c-42d6-856e-dda86747ceab",
+        "left": {
+          "kind": "text",
+          "text": "servir la comida en el restaurante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "serve food in the restaurant"
+        }
+      },
+      {
+        "id": "1f19b07f-b733-4925-9ec2-c46ff89ad32f",
+        "left": {
+          "kind": "text",
+          "text": "vender productos en la tienda"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sell products in the shop"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

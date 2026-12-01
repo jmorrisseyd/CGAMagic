@@ -1,0 +1,204 @@
+{
+  "set": {
+    "id": "af767f8c-2ca6-4bf0-8465-411bc2d29580",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 9 Module 5: En la tienda de recuerdos (In the souvenir shop)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "323351ab-f698-4cd1-af13-6b413b9ffdc3",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué vas a comprar?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What are you going to buy?"
+        }
+      },
+      {
+        "id": "6e8bc914-7e49-49e6-ad2e-0a806ce8ae8a",
+        "left": {
+          "kind": "text",
+          "text": "Quiero (comprar) algo para mi madre / hermano."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I want (to buy) something for my mother / brother."
+        }
+      },
+      {
+        "id": "794eb39c-948f-4215-9ead-ae320dcb5bec",
+        "left": {
+          "kind": "text",
+          "text": "Voy a comprar..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am going to buy..."
+        }
+      },
+      {
+        "id": "814afd78-2ad0-4c55-903b-c33d290447a1",
+        "left": {
+          "kind": "text",
+          "text": "un collar / un imán / un llavero"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a necklace / a magnet / a key ring"
+        }
+      },
+      {
+        "id": "b528761c-6438-4be8-ad99-4e51548f33f7",
+        "left": {
+          "kind": "text",
+          "text": "una camiseta / una figurita / una taza"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a T-shirt / a figurine / a cup"
+        }
+      },
+      {
+        "id": "57d7896b-15c9-416f-88de-15dfd2b45c72",
+        "left": {
+          "kind": "text",
+          "text": "unos pendientes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "earrings"
+        }
+      },
+      {
+        "id": "08bdcecf-ab6b-4bd8-80b8-9a2f621a3461",
+        "left": {
+          "kind": "text",
+          "text": "unas castañuelas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "castanets"
+        }
+      },
+      {
+        "id": "9ed2a604-ec4f-45d1-88fd-28d739d80c40",
+        "left": {
+          "kind": "text",
+          "text": "el turrón"
+        },
+        "right": {
+          "kind": "text",
+          "text": "nougat"
+        }
+      },
+      {
+        "id": "e1db47d6-347d-4968-b6a5-1f1ee90ecd0c",
+        "left": {
+          "kind": "text",
+          "text": "El imán es más barato que la taza."
+        },
+        "right": {
+          "kind": "text",
+          "text": "The magnet is cheaper than the cup."
+        }
+      },
+      {
+        "id": "4c7d87a6-8841-43bd-9ed6-9cbbb5f5c6f2",
+        "left": {
+          "kind": "text",
+          "text": "La camiseta es menos cara que el turrón."
+        },
+        "right": {
+          "kind": "text",
+          "text": "The T-shirt is less expensive than the nougat."
+        }
+      },
+      {
+        "id": "34678300-c2b7-4980-a379-b706c39c13ed",
+        "left": {
+          "kind": "text",
+          "text": "Los pendientes son más bonitos que el collar."
+        },
+        "right": {
+          "kind": "text",
+          "text": "The earrings are nicer than the necklace."
+        }
+      },
+      {
+        "id": "3807fe2f-3592-453d-a84c-c2f2732f2246",
+        "left": {
+          "kind": "text",
+          "text": "Las castañuelas son menos prácticas que el llavero."
+        },
+        "right": {
+          "kind": "text",
+          "text": "The castanets are less practical than the key ring."
+        }
+      },
+      {
+        "id": "b20a4cd9-06f5-4423-a1fd-d90aaece1370",
+        "left": {
+          "kind": "text",
+          "text": "¿En qué puedo ayudarle?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How can I help you? (polite form)"
+        }
+      },
+      {
+        "id": "5328309c-96a6-49c7-bfa1-2713cc5ff57d",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué busca(n) usted(es)?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What are you looking for? (polite form)"
+        }
+      },
+      {
+        "id": "5925c28a-7024-4f39-b581-eeadfcb98449",
+        "left": {
+          "kind": "text",
+          "text": "¿Cuánto es?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How much is it?"
+        }
+      },
+      {
+        "id": "a91847c5-2323-4d52-ab89-51093855bf50",
+        "left": {
+          "kind": "text",
+          "text": "Son... euros."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It is... euros."
+        }
+      },
+      {
+        "id": "287f1b65-9395-4ac6-b8f0-9b49368526da",
+        "left": {
+          "kind": "text",
+          "text": "Me lo / la / los / las llevo."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I'll take it / them."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

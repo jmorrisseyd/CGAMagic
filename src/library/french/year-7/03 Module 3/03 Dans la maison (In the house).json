@@ -1,0 +1,138 @@
+{
+  "set": {
+    "id": "706d97aa-db15-4be4-83ea-a4cd32710caf",
+    "kind": "match",
+    "template": "text-match",
+    "title": "French Year 7 Module 3: Dans la maison (In the house)",
+    "leftLabel": "French",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "dc56cbd8-a87a-4438-9b6c-e54adc6c11ac",
+        "left": {
+          "kind": "text",
+          "text": "Au premier étage"
+        },
+        "right": {
+          "kind": "text",
+          "text": "On the first floor"
+        }
+      },
+      {
+        "id": "60b5c95a-02e9-4598-8ae1-7e9f9d1ba33f",
+        "left": {
+          "kind": "text",
+          "text": "Au rez-de-chaussée"
+        },
+        "right": {
+          "kind": "text",
+          "text": "On the ground floor"
+        }
+      },
+      {
+        "id": "71947316-3f42-420a-8297-7e91f9f70f7c",
+        "left": {
+          "kind": "text",
+          "text": "il y a ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "there is/are ..."
+        }
+      },
+      {
+        "id": "741a8bb7-d19c-4af7-855a-4daec99285bb",
+        "left": {
+          "kind": "text",
+          "text": "la chambre"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the bedroom"
+        }
+      },
+      {
+        "id": "5c947a29-20a5-4d3d-a10d-88f8cfb80744",
+        "left": {
+          "kind": "text",
+          "text": "la cuisine"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the kitchen"
+        }
+      },
+      {
+        "id": "23fd4dbb-ec2a-4a0d-890d-d4b548621a83",
+        "left": {
+          "kind": "text",
+          "text": "l'entrée"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the hall"
+        }
+      },
+      {
+        "id": "c19eb428-de3f-4258-9724-90970ed87e82",
+        "left": {
+          "kind": "text",
+          "text": "le garage"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the garage"
+        }
+      },
+      {
+        "id": "1a8a01f0-6595-475d-9414-e6c1ff2b0e09",
+        "left": {
+          "kind": "text",
+          "text": "le jardin"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the garden"
+        }
+      },
+      {
+        "id": "f10cba70-03f3-4de6-b79e-ef62373214b9",
+        "left": {
+          "kind": "text",
+          "text": "la salle à manger"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the dining-room"
+        }
+      },
+      {
+        "id": "0e6d9935-7244-4e09-b9b9-ee7e9b478c42",
+        "left": {
+          "kind": "text",
+          "text": "la salle de bains"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the bathroom"
+        }
+      },
+      {
+        "id": "04d0d046-0a6c-489d-8b3f-3f3086883d4e",
+        "left": {
+          "kind": "text",
+          "text": "le salon"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the living-room"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

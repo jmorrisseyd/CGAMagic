@@ -1,0 +1,204 @@
+{
+  "set": {
+    "id": "42bd6071-5c95-4505-845b-e4bc9bffda54",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish GCSE Module 4: Mi salud, de la cabeza a los pies",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "f780236e-0efd-4801-a7e5-a5b4b4b4d149",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo cambiarás tu estilo de vida?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How will you change your lifestyle?"
+        }
+      },
+      {
+        "id": "7581a51a-9a56-4d0f-b758-f0ac311a7096",
+        "left": {
+          "kind": "text",
+          "text": "Si dejo de comer/beber/fumar, ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "If I stop eating/drinking/smoking, ..."
+        }
+      },
+      {
+        "id": "323367c8-b83a-4061-b5dd-a634495a413f",
+        "left": {
+          "kind": "text",
+          "text": "Si duermo (al menos ocho horas), ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "If I sleep (at least eight hours), ..."
+        }
+      },
+      {
+        "id": "a445d17a-566a-476f-86ea-f39a344a9368",
+        "left": {
+          "kind": "text",
+          "text": "Si practico más deporte, ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "If I practise more sport, ..."
+        }
+      },
+      {
+        "id": "276623ad-5ecf-41d4-aa86-1f2ec1ed49df",
+        "left": {
+          "kind": "text",
+          "text": "Si tengo (una vida más activa), ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "If I have (a more active life), ..."
+        }
+      },
+      {
+        "id": "5e3a5e8b-92db-4edd-8967-bb02b67a7d0b",
+        "left": {
+          "kind": "text",
+          "text": "me sentiré más feliz"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will be happier"
+        }
+      },
+      {
+        "id": "98c93081-9528-4d08-89cf-6f6b490136f0",
+        "left": {
+          "kind": "text",
+          "text": "mi salud física/mental mejorará"
+        },
+        "right": {
+          "kind": "text",
+          "text": "my physical/mental health will improve"
+        }
+      },
+      {
+        "id": "1203b1a9-2c2c-4f97-8493-d6f168f6df7d",
+        "left": {
+          "kind": "text",
+          "text": "dormiré mejor"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will sleep better"
+        }
+      },
+      {
+        "id": "16007434-3de8-4a69-b00e-6e2545a4af26",
+        "left": {
+          "kind": "text",
+          "text": "me levantaré con más energía"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will wake up with more energy"
+        }
+      },
+      {
+        "id": "954001f5-82ea-4715-95da-e0edb81287bd",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué harás para mejorar tu salud en el futuro?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What will you do to improve your health in the future?"
+        }
+      },
+      {
+        "id": "142f3cec-7c79-461d-b26b-0879c0683538",
+        "left": {
+          "kind": "text",
+          "text": "Para cambiar esta mala costumbre, ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "To change this bad habit, ..."
+        }
+      },
+      {
+        "id": "8b492fc6-0343-4d10-a6e4-dcf3a484b63d",
+        "left": {
+          "kind": "text",
+          "text": "Para mejorar mi dieta/salud ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "To improve my diet/health ..."
+        }
+      },
+      {
+        "id": "2137bb7f-ae11-4d14-bcd2-a0ef55ba1e39",
+        "left": {
+          "kind": "text",
+          "text": "dormiré más tiempo / beberé agua"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will sleep longer / I will drink water"
+        }
+      },
+      {
+        "id": "a2b5ecaa-6fff-4a17-9405-e76ef9a614e0",
+        "left": {
+          "kind": "text",
+          "text": "no usaré el móvil (después de las nueve)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I won't use my mobile (after nine o'clock)"
+        }
+      },
+      {
+        "id": "914f4a1b-80e1-4e3d-8b93-b229dea9cc53",
+        "left": {
+          "kind": "text",
+          "text": "iré (al gimnasio)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will go (to the gym)"
+        }
+      },
+      {
+        "id": "f72a26de-9d2e-4c0c-af31-2105f4b90f0b",
+        "left": {
+          "kind": "text",
+          "text": "evitaré beber alcohol y fumar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will avoid drinking alcohol and smoking"
+        }
+      },
+      {
+        "id": "2f9bbd1e-94f2-4eaf-af5c-9826a6fc8b7e",
+        "left": {
+          "kind": "text",
+          "text": "empezaré a practicar deporte"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will start practising sport"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

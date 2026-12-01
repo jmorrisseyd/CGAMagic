@@ -1,0 +1,182 @@
+{
+  "set": {
+    "id": "aeb6d7a7-4676-4694-8f39-b7efa19e2aaf",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 9 Module 3: ¿Qué tal estás? (How are you?)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "51096ea8-eb70-4c96-a714-faa0ee187675",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué te duele?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What hurts?"
+        }
+      },
+      {
+        "id": "d13e3b93-7176-4787-921c-1ca963fd2e14",
+        "left": {
+          "kind": "text",
+          "text": "¿Te duele el estómago?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Does your stomach hurt?"
+        }
+      },
+      {
+        "id": "da207e9a-4830-443b-a131-70ee21536af1",
+        "left": {
+          "kind": "text",
+          "text": "Me duele el brazo / el estómago / el pie."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My arm / stomach / foot hurts."
+        }
+      },
+      {
+        "id": "1b6525fd-f12f-45cd-8ef9-721357ae8346",
+        "left": {
+          "kind": "text",
+          "text": "Me duele la cabeza / la espalda / la garganta."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My head / back / throat hurts."
+        }
+      },
+      {
+        "id": "9b4a25ba-204d-49b1-9e0e-7d7fcada694e",
+        "left": {
+          "kind": "text",
+          "text": "Me duele la mano / la pierna."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My hand / leg hurts."
+        }
+      },
+      {
+        "id": "a1b584fb-bdd2-4e40-9d52-e3b1f8ef491c",
+        "left": {
+          "kind": "text",
+          "text": "Me duelen los dientes."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My teeth hurt."
+        }
+      },
+      {
+        "id": "3760e3f7-5f8a-419e-a4ac-cec5b70f5bfa",
+        "left": {
+          "kind": "text",
+          "text": "Me duelen los oídos."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My ears hurt / I have earache."
+        }
+      },
+      {
+        "id": "225939e7-8201-4d43-8c8b-a83f82df2bb9",
+        "left": {
+          "kind": "text",
+          "text": "Me duelen los ojos."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My eyes hurt."
+        }
+      },
+      {
+        "id": "9597cecd-3f20-4a44-9a95-c001b3223965",
+        "left": {
+          "kind": "text",
+          "text": "Tengo catarro."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I have a cold."
+        }
+      },
+      {
+        "id": "c0bb6a7d-b242-40f3-8e2a-270268332b42",
+        "left": {
+          "kind": "text",
+          "text": "Tengo náuseas."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I feel sick / nauseous."
+        }
+      },
+      {
+        "id": "8ee93c2f-e636-4667-ad45-ffdff58acf48",
+        "left": {
+          "kind": "text",
+          "text": "Tengo quemaduras del sol."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I have sunburn."
+        }
+      },
+      {
+        "id": "bfa8b6e4-b6d4-415f-b37c-27dad7c8273c",
+        "left": {
+          "kind": "text",
+          "text": "Tengo tos."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I have a cough."
+        }
+      },
+      {
+        "id": "c54e95b4-f7ab-491a-9f33-3ac5a0f3671b",
+        "left": {
+          "kind": "text",
+          "text": "Estoy cansado/a."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I’m tired."
+        }
+      },
+      {
+        "id": "ee28dabe-cb3c-4523-9d65-b3d99aae358a",
+        "left": {
+          "kind": "text",
+          "text": "Estoy enfermo/a."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I’m ill."
+        }
+      },
+      {
+        "id": "89270919-31f7-4629-92c2-5a747bedbbdb",
+        "left": {
+          "kind": "text",
+          "text": "No me encuentro bien."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I don’t feel well."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

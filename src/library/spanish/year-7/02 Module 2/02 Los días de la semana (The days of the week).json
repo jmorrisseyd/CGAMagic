@@ -1,0 +1,105 @@
+{
+  "set": {
+    "id": "12ca1415-d21d-4d3c-bc63-2dff2712527b",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 7 Module 2: Los días de la semana (The days of the week)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "725101e9-e7a5-4841-8820-d8c03d86398f",
+        "left": {
+          "kind": "text",
+          "text": "lunes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Monday"
+        }
+      },
+      {
+        "id": "c97148ce-738b-4b6b-8b99-8481d9afed99",
+        "left": {
+          "kind": "text",
+          "text": "martes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Tuesday"
+        }
+      },
+      {
+        "id": "4754014d-8dd7-4847-a721-cbc20eed17f7",
+        "left": {
+          "kind": "text",
+          "text": "miércoles"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Wednesday"
+        }
+      },
+      {
+        "id": "146209c2-cf65-4579-b5f7-493d90fb71f8",
+        "left": {
+          "kind": "text",
+          "text": "jueves"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Thursday"
+        }
+      },
+      {
+        "id": "c31680d4-fb4e-4c59-9b40-e0a2f23e1709",
+        "left": {
+          "kind": "text",
+          "text": "viernes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Friday"
+        }
+      },
+      {
+        "id": "127a2131-518c-4789-9800-c7eacd6cdf31",
+        "left": {
+          "kind": "text",
+          "text": "sábado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Saturday"
+        }
+      },
+      {
+        "id": "b7f30cba-3777-4642-b07f-aad6d307cc80",
+        "left": {
+          "kind": "text",
+          "text": "domingo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Sunday"
+        }
+      },
+      {
+        "id": "a249d72b-2896-43b0-96a7-61c459b50eb9",
+        "left": {
+          "kind": "text",
+          "text": "los lunes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "every Monday"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

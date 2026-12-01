@@ -1,0 +1,347 @@
+{
+  "set": {
+    "id": "023e44b1-9998-4a58-89c8-e5c9057e3d78",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish GCSE Module 4: ¡Qué mal estoy!",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "2f1cff81-2f13-4093-8cd1-266f987bbdff",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué te pasa?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What's the matter with you?"
+        }
+      },
+      {
+        "id": "3cf7be88-38b9-40c8-baa5-17981abc894f",
+        "left": {
+          "kind": "text",
+          "text": "Me / te / le duele(n) ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My / your / his/her ... hurt(s)"
+        }
+      },
+      {
+        "id": "5944a2d5-64c0-42f3-b5fc-74b780ed116a",
+        "left": {
+          "kind": "text",
+          "text": "el brazo / el estomago"
+        },
+        "right": {
+          "kind": "text",
+          "text": "arm / stomach"
+        }
+      },
+      {
+        "id": "05450e29-700e-4953-92f5-6b3d9b4ae221",
+        "left": {
+          "kind": "text",
+          "text": "el pie / la boca / la mano"
+        },
+        "right": {
+          "kind": "text",
+          "text": "foot / mouth / hand"
+        }
+      },
+      {
+        "id": "b54fb764-f075-4960-ba2f-d0b85c465449",
+        "left": {
+          "kind": "text",
+          "text": "la cabeza / la espalda"
+        },
+        "right": {
+          "kind": "text",
+          "text": "head / back"
+        }
+      },
+      {
+        "id": "24b47f5d-53d6-4212-b232-fd72f588fb92",
+        "left": {
+          "kind": "text",
+          "text": "la garganta / la nariz"
+        },
+        "right": {
+          "kind": "text",
+          "text": "throat / nose"
+        }
+      },
+      {
+        "id": "f923de08-b4b3-4d4b-8e2e-639bafc01200",
+        "left": {
+          "kind": "text",
+          "text": "la rodilla / la pierna"
+        },
+        "right": {
+          "kind": "text",
+          "text": "knee / leg"
+        }
+      },
+      {
+        "id": "a9ba1eea-64b5-4f28-93c7-8514ec0dddb7",
+        "left": {
+          "kind": "text",
+          "text": "los oídos / los ojos / los dedos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "ears / eyes / fingers"
+        }
+      },
+      {
+        "id": "09728f5f-a021-4469-a593-2fa3d1fff55c",
+        "left": {
+          "kind": "text",
+          "text": "los dientes / (todo) el cuerpo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "teeth / (whole) body"
+        }
+      },
+      {
+        "id": "39b09c22-143a-4a2f-a88f-afcaa66dc1f6",
+        "left": {
+          "kind": "text",
+          "text": "Estoy (muy) enfermo/a."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am (very) sick."
+        }
+      },
+      {
+        "id": "73edff38-8dc7-4645-acbf-ce255bbb4a2e",
+        "left": {
+          "kind": "text",
+          "text": "Me siento (muy) mal."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I feel (very) unwell."
+        }
+      },
+      {
+        "id": "643b8c60-07b0-4059-90cf-b120af0e183c",
+        "left": {
+          "kind": "text",
+          "text": "No me siento bien porque tengo ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I don't feel well because I have ..."
+        }
+      },
+      {
+        "id": "a750e3cc-f478-4edf-a79b-40257e6b4ae5",
+        "left": {
+          "kind": "text",
+          "text": "fiebre / dolor de cabeza"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a fever / a headache"
+        }
+      },
+      {
+        "id": "2d0741ae-ac98-4c3d-a6f4-149139bce7e0",
+        "left": {
+          "kind": "text",
+          "text": "una herida"
+        },
+        "right": {
+          "kind": "text",
+          "text": "an injury"
+        }
+      },
+      {
+        "id": "8d6da807-6031-4c86-853d-8ad074600b79",
+        "left": {
+          "kind": "text",
+          "text": "Ayer / La semana pasada ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Yesterday / Last week ..."
+        }
+      },
+      {
+        "id": "2e63e3f0-142b-43ff-b1f9-39a7d37a5828",
+        "left": {
+          "kind": "text",
+          "text": "me rompí / me corté ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I broke my / I cut my ..."
+        }
+      },
+      {
+        "id": "4025f080-9274-4c8f-9af6-bdfa0b5d6ba3",
+        "left": {
+          "kind": "text",
+          "text": "me quemé ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I burned my ..."
+        }
+      },
+      {
+        "id": "ff6fd85a-22b2-4680-a456-68b553dc6d52",
+        "left": {
+          "kind": "text",
+          "text": "la pierna/piel"
+        },
+        "right": {
+          "kind": "text",
+          "text": "leg/skin"
+        }
+      },
+      {
+        "id": "a623bd64-6193-4441-948f-6c4e47f9addc",
+        "left": {
+          "kind": "text",
+          "text": "¿Desde cuándo estás así?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Since when have you been like this?"
+        }
+      },
+      {
+        "id": "18f41f52-c0a5-4a8e-a704-0d2e0090c561",
+        "left": {
+          "kind": "text",
+          "text": "desde (ayer)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "since (yesterday)"
+        }
+      },
+      {
+        "id": "dfdb2a34-fae3-4a4a-8f19-2b6c2cd04b91",
+        "left": {
+          "kind": "text",
+          "text": "desde hace una hora / más de (dos días)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "for an hour / more than (two days)"
+        }
+      },
+      {
+        "id": "b3a8a1f8-db13-4b4d-a384-fbdf28028bc8",
+        "left": {
+          "kind": "text",
+          "text": "Debes / Necesitas ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "You must / You need to ..."
+        }
+      },
+      {
+        "id": "c84dcced-7e76-4157-ab22-dfe8e79b5a03",
+        "left": {
+          "kind": "text",
+          "text": "Tienes que ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "You have to ..."
+        }
+      },
+      {
+        "id": "eb7f970b-7887-4a71-8df5-bd5980d88594",
+        "left": {
+          "kind": "text",
+          "text": "quedarte en la cama / en casa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "stay in bed / at home"
+        }
+      },
+      {
+        "id": "4c015d8a-f0cc-4a76-806e-70beec04b112",
+        "left": {
+          "kind": "text",
+          "text": "descansar/dormir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "rest/sleep"
+        }
+      },
+      {
+        "id": "59c1a6ab-e64a-4a28-a82e-fc0d41d46af5",
+        "left": {
+          "kind": "text",
+          "text": "comprar medicinas (en la farmacia)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "buy medicine (at the chemist's)"
+        }
+      },
+      {
+        "id": "467480b5-9693-475f-a329-f6658c1b58fb",
+        "left": {
+          "kind": "text",
+          "text": "evitar el sol"
+        },
+        "right": {
+          "kind": "text",
+          "text": "avoid the sun"
+        }
+      },
+      {
+        "id": "c3ab7319-97bb-40aa-9877-32fac1b17ae3",
+        "left": {
+          "kind": "text",
+          "text": "recuperarte/relajarte"
+        },
+        "right": {
+          "kind": "text",
+          "text": "recover/relax"
+        }
+      },
+      {
+        "id": "d233fd40-5a6a-4497-a070-b2b9243d074b",
+        "left": {
+          "kind": "text",
+          "text": "ir al médico/hospital"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go to the doctor's/hospital"
+        }
+      },
+      {
+        "id": "707b1cba-1615-4538-b97c-e01d402905b7",
+        "left": {
+          "kind": "text",
+          "text": "Voy a pedir cita con el médico."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am going to ask for a doctor's appointment."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

@@ -1,0 +1,116 @@
+{
+  "set": {
+    "id": "c0c615fd-d258-4a41-9fdd-daae0df6df7e",
+    "kind": "match",
+    "template": "text-match",
+    "title": "French Year 7 Module 1: On se rencontre (Meeting people)",
+    "leftLabel": "French",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "0e1ccaa5-af99-4588-a00f-5eebb9676a56",
+        "left": {
+          "kind": "text",
+          "text": "Bonjour!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Hello!"
+        }
+      },
+      {
+        "id": "bf404b58-1bf2-413e-88b5-bb7f7eb2696d",
+        "left": {
+          "kind": "text",
+          "text": "Salut!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Hi!"
+        }
+      },
+      {
+        "id": "5da3c433-ee0b-48cf-babe-ee352fdc0416",
+        "left": {
+          "kind": "text",
+          "text": "Comment t'appelles-tu?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What's your name?"
+        }
+      },
+      {
+        "id": "95312ce5-41ed-4c20-94e1-4e54a542d478",
+        "left": {
+          "kind": "text",
+          "text": "Je m'appelle ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My name's ..."
+        }
+      },
+      {
+        "id": "ef2f1970-ff85-4d2e-b6bf-b7034d334462",
+        "left": {
+          "kind": "text",
+          "text": "Ça va?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How are you?"
+        }
+      },
+      {
+        "id": "40102723-72cb-4d11-a0bc-8707afa94733",
+        "left": {
+          "kind": "text",
+          "text": "Oui, ça va bien, merci."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Yes, I'm OK, thanks."
+        }
+      },
+      {
+        "id": "e3da748a-3eb7-4b69-98aa-5da4fd99c7cc",
+        "left": {
+          "kind": "text",
+          "text": "Pas mal."
+        },
+        "right": {
+          "kind": "text",
+          "text": "So-so."
+        }
+      },
+      {
+        "id": "d1f370a2-738e-4e2d-805b-58a68a69050b",
+        "left": {
+          "kind": "text",
+          "text": "Non, ça ne va pas."
+        },
+        "right": {
+          "kind": "text",
+          "text": "No, I'm not OK."
+        }
+      },
+      {
+        "id": "d1f89bcc-bb20-4416-a1c7-ed27ffc90d28",
+        "left": {
+          "kind": "text",
+          "text": "Au revoir."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Goodbye."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

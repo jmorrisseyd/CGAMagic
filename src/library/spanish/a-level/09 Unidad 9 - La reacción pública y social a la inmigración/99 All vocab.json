@@ -1,0 +1,2822 @@
+{
+  "set": {
+    "id": "166486f7-84e4-42c6-8c7a-ded31f6a740e",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish A Level Unidad 9 - La reacción pública y social a la inmigración: All vocab",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "af855058-86ae-4ad7-9c45-45ca5cc2c6d6",
+        "left": {
+          "kind": "text",
+          "text": "adoptar medidas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to take steps"
+        }
+      },
+      {
+        "id": "c6c412ae-6aa3-4c21-8280-4aeee00e31eb",
+        "left": {
+          "kind": "text",
+          "text": "agilizar los trámites"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to speed up the red tape"
+        }
+      },
+      {
+        "id": "5c522ef8-5ce0-4f76-bedf-ec5bd4496fb0",
+        "left": {
+          "kind": "text",
+          "text": "alcanzar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to reach"
+        }
+      },
+      {
+        "id": "118dee20-c731-44ea-976d-06f979b2ffdc",
+        "left": {
+          "kind": "text",
+          "text": "agravar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to exacerbate"
+        }
+      },
+      {
+        "id": "ff7ae156-2006-4ba7-96d3-2ddcf62a0e47",
+        "left": {
+          "kind": "text",
+          "text": "la alambrada"
+        },
+        "right": {
+          "kind": "text",
+          "text": "wire fence"
+        }
+      },
+      {
+        "id": "92d4e1e9-594c-4245-8537-7e97e0787954",
+        "left": {
+          "kind": "text",
+          "text": "amenazar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to threaten"
+        }
+      },
+      {
+        "id": "12fa2f00-a036-4e0a-871e-860f888a61c8",
+        "left": {
+          "kind": "text",
+          "text": "la apertura"
+        },
+        "right": {
+          "kind": "text",
+          "text": "opening"
+        }
+      },
+      {
+        "id": "8a1f6d25-e4e8-44be-8046-85cb76f1c5e5",
+        "left": {
+          "kind": "text",
+          "text": "aportar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to bring in"
+        }
+      },
+      {
+        "id": "6a9dfd6e-42e4-4123-9f1f-794eff777267",
+        "left": {
+          "kind": "text",
+          "text": "arraigado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "rooted"
+        }
+      },
+      {
+        "id": "3d81fd61-fac7-4086-9f1a-e34bc1c632a6",
+        "left": {
+          "kind": "text",
+          "text": "la asociación sin ánimo de lucro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "charity"
+        }
+      },
+      {
+        "id": "20411773-5ab9-4068-b743-69b0071aa3ad",
+        "left": {
+          "kind": "text",
+          "text": "el ayuno"
+        },
+        "right": {
+          "kind": "text",
+          "text": "fast"
+        }
+      },
+      {
+        "id": "dd6ac687-4d28-4840-b221-d72f6da52bad",
+        "left": {
+          "kind": "text",
+          "text": "la barrera"
+        },
+        "right": {
+          "kind": "text",
+          "text": "barrier"
+        }
+      },
+      {
+        "id": "b4a6883b-7f25-48b3-99c2-af02ab86454c",
+        "left": {
+          "kind": "text",
+          "text": "el centro de acogida"
+        },
+        "right": {
+          "kind": "text",
+          "text": "shelter"
+        }
+      },
+      {
+        "id": "fe69bd46-ba65-4622-bfb8-93692528db56",
+        "left": {
+          "kind": "text",
+          "text": "la ciudadanía"
+        },
+        "right": {
+          "kind": "text",
+          "text": "citizenship"
+        }
+      },
+      {
+        "id": "3886ec8e-b1cc-4265-b5a8-c24ed20b7325",
+        "left": {
+          "kind": "text",
+          "text": "complicarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to become complicated"
+        }
+      },
+      {
+        "id": "d4dbf1d7-5d41-42f5-ad06-b73373e59dda",
+        "left": {
+          "kind": "text",
+          "text": "la concentración"
+        },
+        "right": {
+          "kind": "text",
+          "text": "protest meeting"
+        }
+      },
+      {
+        "id": "fc83f0cc-8e71-4ba6-9a3e-0decb4944b35",
+        "left": {
+          "kind": "text",
+          "text": "con destino a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "heading for"
+        }
+      },
+      {
+        "id": "244ab767-ad82-4d86-bca2-7e5ed865c128",
+        "left": {
+          "kind": "text",
+          "text": "concertar matrimonios (concierto)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to arrange marriages"
+        }
+      },
+      {
+        "id": "212d7f12-6fba-4fa1-a5f5-2e2d0bbfe641",
+        "left": {
+          "kind": "text",
+          "text": "el convenio bilateral"
+        },
+        "right": {
+          "kind": "text",
+          "text": "two-way agreement"
+        }
+      },
+      {
+        "id": "55f80303-1ddc-49c9-a40f-6bfe6ea7174d",
+        "left": {
+          "kind": "text",
+          "text": "la convivencia pacífica"
+        },
+        "right": {
+          "kind": "text",
+          "text": "peaceful co-existence"
+        }
+      },
+      {
+        "id": "f18c6743-8576-446e-a9c1-0967403c62fb",
+        "left": {
+          "kind": "text",
+          "text": "la crisis"
+        },
+        "right": {
+          "kind": "text",
+          "text": "recession"
+        }
+      },
+      {
+        "id": "24e45327-f929-4233-b41f-9d2e5393a7dd",
+        "left": {
+          "kind": "text",
+          "text": "darse por vencido (me doy)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to give up"
+        }
+      },
+      {
+        "id": "1794c989-250a-45a9-985d-dc7c1fc01441",
+        "left": {
+          "kind": "text",
+          "text": "la decepción"
+        },
+        "right": {
+          "kind": "text",
+          "text": "disappointment"
+        }
+      },
+      {
+        "id": "4c2009e2-d2b4-441d-9d57-1d060b581b40",
+        "left": {
+          "kind": "text",
+          "text": "la delincuencia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "crime"
+        }
+      },
+      {
+        "id": "4bb3c9f6-11ca-4a52-853f-84df062b70e6",
+        "left": {
+          "kind": "text",
+          "text": "la deportación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "deportation"
+        }
+      },
+      {
+        "id": "eb439037-0e2a-4857-b20f-544b6a456a26",
+        "left": {
+          "kind": "text",
+          "text": "el derecho de culto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "right of worship"
+        }
+      },
+      {
+        "id": "7baa3e6e-b6d9-4aa0-b97e-098ddef75cbd",
+        "left": {
+          "kind": "text",
+          "text": "desalentar (desaliento)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to discourage"
+        }
+      },
+      {
+        "id": "3ab376ed-9197-4f54-a93c-ea4a098f1f29",
+        "left": {
+          "kind": "text",
+          "text": "desechar prejuicios"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to reject prejudices"
+        }
+      },
+      {
+        "id": "a752adf7-8399-4296-8920-7e6a12dfa98d",
+        "left": {
+          "kind": "text",
+          "text": "desenvolverse (me desenvuelvo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to manage, to cope"
+        }
+      },
+      {
+        "id": "13a8a256-d429-4d12-b2b3-2b1bfc29ffc6",
+        "left": {
+          "kind": "text",
+          "text": "desmentir (desmiento)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to give the lie to"
+        }
+      },
+      {
+        "id": "646fe962-b5eb-4155-9871-39da8e660c9c",
+        "left": {
+          "kind": "text",
+          "text": "despotricar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to rant and rave"
+        }
+      },
+      {
+        "id": "e5512c14-06df-4027-93bc-9d69ff36576a",
+        "left": {
+          "kind": "text",
+          "text": "el despliegue policial"
+        },
+        "right": {
+          "kind": "text",
+          "text": "police deployment"
+        }
+      },
+      {
+        "id": "69e17979-d5a7-41c3-9d31-7e1a4a40f997",
+        "left": {
+          "kind": "text",
+          "text": "detener (detengo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to arrest"
+        }
+      },
+      {
+        "id": "59aceaeb-af51-4972-8828-e626b0886ef4",
+        "left": {
+          "kind": "text",
+          "text": "educar en valores"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to instil values"
+        }
+      },
+      {
+        "id": "64003073-eaa3-4876-b3be-376b41f476e4",
+        "left": {
+          "kind": "text",
+          "text": "el enriquecimiento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "enrichment, prosperity"
+        }
+      },
+      {
+        "id": "a49d55b0-cc23-4931-a577-faabe73c7575",
+        "left": {
+          "kind": "text",
+          "text": "estar en condición de legalidad (estoy)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be legal"
+        }
+      },
+      {
+        "id": "0b68e187-f364-4bd6-8bd9-8cf723202873",
+        "left": {
+          "kind": "text",
+          "text": "el estorbo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "hindrance"
+        }
+      },
+      {
+        "id": "606b16f0-27e4-4a7d-8101-c1fd5aaad471",
+        "left": {
+          "kind": "text",
+          "text": "fabricar mentiras"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to make up lies"
+        }
+      },
+      {
+        "id": "1698f078-d033-4437-99aa-0b52e799ee52",
+        "left": {
+          "kind": "text",
+          "text": "el flujo migratorio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "migratory flux"
+        }
+      },
+      {
+        "id": "6a3e3372-3fa4-4759-a564-091d1a09149d",
+        "left": {
+          "kind": "text",
+          "text": "fomentar la cohesión"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to encourage unity"
+        }
+      },
+      {
+        "id": "2ad41c86-34ad-4cfe-856f-e9a5d882399e",
+        "left": {
+          "kind": "text",
+          "text": "la frontera"
+        },
+        "right": {
+          "kind": "text",
+          "text": "border"
+        }
+      },
+      {
+        "id": "707d2e22-3d33-4e76-8fcd-6cee837b7e59",
+        "left": {
+          "kind": "text",
+          "text": "ganarse el sustento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to earn a living"
+        }
+      },
+      {
+        "id": "bf0462a1-2240-424d-ab67-85facc3a2743",
+        "left": {
+          "kind": "text",
+          "text": "el germen de reflexión"
+        },
+        "right": {
+          "kind": "text",
+          "text": "source for reflection"
+        }
+      },
+      {
+        "id": "1890ebfc-2691-4298-ba39-a5c75149401f",
+        "left": {
+          "kind": "text",
+          "text": "el giro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "turn"
+        }
+      },
+      {
+        "id": "3d1162b2-81ab-44d4-8bcc-a18c20e8bdbe",
+        "left": {
+          "kind": "text",
+          "text": "hacer piña (hago)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to stick together"
+        }
+      },
+      {
+        "id": "18b69c96-0dd6-4aca-97dd-47e5f9c97e86",
+        "left": {
+          "kind": "text",
+          "text": "el índice de criminalidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "crime rate"
+        }
+      },
+      {
+        "id": "bd6933ef-b662-4c08-994c-58a2d7168b98",
+        "left": {
+          "kind": "text",
+          "text": "la inestabilidad económica"
+        },
+        "right": {
+          "kind": "text",
+          "text": "economic instability"
+        }
+      },
+      {
+        "id": "56988cbb-6d6d-4c01-8c9b-3f0d636a416e",
+        "left": {
+          "kind": "text",
+          "text": "la inmigración irregular"
+        },
+        "right": {
+          "kind": "text",
+          "text": "illegal immigration"
+        }
+      },
+      {
+        "id": "53e9d11c-6265-41e0-bc7f-3d4de5668e14",
+        "left": {
+          "kind": "text",
+          "text": "la inseguridad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "insecurity"
+        }
+      },
+      {
+        "id": "466174a0-a155-412d-924d-523bbaf381f7",
+        "left": {
+          "kind": "text",
+          "text": "invadir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to invade"
+        }
+      },
+      {
+        "id": "e8740726-1f81-42bc-b281-22b0c6836e65",
+        "left": {
+          "kind": "text",
+          "text": "la magnitud"
+        },
+        "right": {
+          "kind": "text",
+          "text": "magnitude, scale"
+        }
+      },
+      {
+        "id": "fafabf5e-cae7-4237-8af8-fc785070b356",
+        "left": {
+          "kind": "text",
+          "text": "el malestar social"
+        },
+        "right": {
+          "kind": "text",
+          "text": "social malaise"
+        }
+      },
+      {
+        "id": "459f3ce8-f903-46ef-a288-1054176e347f",
+        "left": {
+          "kind": "text",
+          "text": "la manifestación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "demonstration"
+        }
+      },
+      {
+        "id": "f474b134-256b-4493-8529-dc68031fa51a",
+        "left": {
+          "kind": "text",
+          "text": "la mano de obra barata"
+        },
+        "right": {
+          "kind": "text",
+          "text": "cheap work force"
+        }
+      },
+      {
+        "id": "0e598ebf-647d-497f-81c4-93be3178a9f3",
+        "left": {
+          "kind": "text",
+          "text": "el motivo de orgullo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "reason to be proud"
+        }
+      },
+      {
+        "id": "c43299aa-9e17-4aa0-b0a5-a485bbcb6da8",
+        "left": {
+          "kind": "text",
+          "text": "el muro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "wall"
+        }
+      },
+      {
+        "id": "54cb92bb-a6e6-4076-b397-fcfd18051758",
+        "left": {
+          "kind": "text",
+          "text": "los necesitados"
+        },
+        "right": {
+          "kind": "text",
+          "text": "people in need"
+        }
+      },
+      {
+        "id": "ba6b7590-c216-4397-885d-282111a511a6",
+        "left": {
+          "kind": "text",
+          "text": "negarse a (me niego)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to oppose, refuse"
+        }
+      },
+      {
+        "id": "590adfa4-f54a-4c3c-8443-89828aafff94",
+        "left": {
+          "kind": "text",
+          "text": "la oleada"
+        },
+        "right": {
+          "kind": "text",
+          "text": "wave"
+        }
+      },
+      {
+        "id": "d2991052-f81b-4554-a3ca-98fbdcace416",
+        "left": {
+          "kind": "text",
+          "text": "padecer (persecución) (padezco)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to suffer (persecution)"
+        }
+      },
+      {
+        "id": "b7ac1570-540b-41ff-9cc3-ee8bef4c09a6",
+        "left": {
+          "kind": "text",
+          "text": "el país no comunitario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "non-EU country"
+        }
+      },
+      {
+        "id": "de9a32df-9b7b-4e4d-a9dc-0adf9118b5b7",
+        "left": {
+          "kind": "text",
+          "text": "pedir dinero prestado (pido)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to borrow money"
+        }
+      },
+      {
+        "id": "e9ca22da-657e-474a-aa57-e77f28ebaa76",
+        "left": {
+          "kind": "text",
+          "text": "perder la causa (pierdo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to lose the cause"
+        }
+      },
+      {
+        "id": "510c22bc-e892-4438-8509-917da50ef2b8",
+        "left": {
+          "kind": "text",
+          "text": "la política de austeridad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "austerity policy"
+        }
+      },
+      {
+        "id": "cca881de-0799-4457-b957-4900bf834bab",
+        "left": {
+          "kind": "text",
+          "text": "ponerse en la piel del otro (me pongo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to put yourself in somebody else’s shoes"
+        }
+      },
+      {
+        "id": "6d6cb2b7-991a-4320-af89-55d7909f1cc0",
+        "left": {
+          "kind": "text",
+          "text": "la presión policial"
+        },
+        "right": {
+          "kind": "text",
+          "text": "police pressure"
+        }
+      },
+      {
+        "id": "5414223d-f4a6-46ac-a142-9ca0107b0926",
+        "left": {
+          "kind": "text",
+          "text": "la protección social"
+        },
+        "right": {
+          "kind": "text",
+          "text": "social protection"
+        }
+      },
+      {
+        "id": "593b9463-584b-46ab-af85-040ef01460e4",
+        "left": {
+          "kind": "text",
+          "text": "quitarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to take off"
+        }
+      },
+      {
+        "id": "3f00d763-f348-4a00-b0b3-27a469f4e0a9",
+        "left": {
+          "kind": "text",
+          "text": "el recién llegado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "recently arrived person"
+        }
+      },
+      {
+        "id": "2c1f096c-76f5-4eae-87e2-3fc956110986",
+        "left": {
+          "kind": "text",
+          "text": "el/la refugiado/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "refugee"
+        }
+      },
+      {
+        "id": "54279d22-35a4-4217-aa39-76f37d2d9c76",
+        "left": {
+          "kind": "text",
+          "text": "reivindicar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to claim"
+        }
+      },
+      {
+        "id": "a6209f39-96a5-4fd5-a5ca-467a70c403d6",
+        "left": {
+          "kind": "text",
+          "text": "la remesa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "remittance"
+        }
+      },
+      {
+        "id": "686e64d4-e6d3-4cef-b6d7-de738316ae47",
+        "left": {
+          "kind": "text",
+          "text": "la rendición"
+        },
+        "right": {
+          "kind": "text",
+          "text": "surrender"
+        }
+      },
+      {
+        "id": "245f5b80-e83f-4711-8690-e7ed76c8d383",
+        "left": {
+          "kind": "text",
+          "text": "retener (retengo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to retain"
+        }
+      },
+      {
+        "id": "19b1e4b3-570f-4450-9c7b-1c3ecf73e107",
+        "left": {
+          "kind": "text",
+          "text": "la sensibilidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sensibility"
+        }
+      },
+      {
+        "id": "a1f65e0d-165d-49f1-9fa4-47f3af165f8d",
+        "left": {
+          "kind": "text",
+          "text": "ser afín a (soy)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be similar to"
+        }
+      },
+      {
+        "id": "4f2142bb-a200-4868-be85-591a1cb84d70",
+        "left": {
+          "kind": "text",
+          "text": "ser ciudadano de segunda (soy)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be a second-class citizen"
+        }
+      },
+      {
+        "id": "cd78b394-0c38-4337-a110-2d5604f45450",
+        "left": {
+          "kind": "text",
+          "text": "ser descendiente de (soy)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be a descendant of"
+        }
+      },
+      {
+        "id": "e68f488f-0078-48cc-817f-4b4a74bfe52a",
+        "left": {
+          "kind": "text",
+          "text": "ser proveniente de (soy)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to come from"
+        }
+      },
+      {
+        "id": "3c9c6946-f029-470f-b81a-e2e2e61e41d1",
+        "left": {
+          "kind": "text",
+          "text": "sembrar el odio (siembro)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to spread hate"
+        }
+      },
+      {
+        "id": "377edb41-ecc0-4407-bd32-e658c0a64a5c",
+        "left": {
+          "kind": "text",
+          "text": "a simple vista"
+        },
+        "right": {
+          "kind": "text",
+          "text": "at first sight"
+        }
+      },
+      {
+        "id": "a5f9ffa1-9ffa-4ceb-85cb-c017f90d60c1",
+        "left": {
+          "kind": "text",
+          "text": "el suelo español"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Spanish soil"
+        }
+      },
+      {
+        "id": "e07b93fa-ec8a-4d44-a474-092132b7153b",
+        "left": {
+          "kind": "text",
+          "text": "superar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to overcome"
+        }
+      },
+      {
+        "id": "909ed628-9164-4b05-9377-94c8a396c9b6",
+        "left": {
+          "kind": "text",
+          "text": "la tarjeta de residencia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "residence permit"
+        }
+      },
+      {
+        "id": "29962f0f-6666-48b5-b772-bba60241cf14",
+        "left": {
+          "kind": "text",
+          "text": "tomar otro rumbo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to change direction"
+        }
+      },
+      {
+        "id": "e546a01a-6056-4720-b8bd-d605e9999810",
+        "left": {
+          "kind": "text",
+          "text": "el traficante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "trafficker"
+        }
+      },
+      {
+        "id": "9b13ad54-3bf2-4554-ac42-6cc8f9085af5",
+        "left": {
+          "kind": "text",
+          "text": "el Tribunal Supremo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Supreme Court"
+        }
+      },
+      {
+        "id": "695a0798-fcd6-4951-8b3d-d9cb2153ecf3",
+        "left": {
+          "kind": "text",
+          "text": "la valla"
+        },
+        "right": {
+          "kind": "text",
+          "text": "fence"
+        }
+      },
+      {
+        "id": "aded7e8b-03ab-449c-956b-9eefdcf3a36b",
+        "left": {
+          "kind": "text",
+          "text": "vencer (venzo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to overcome"
+        }
+      },
+      {
+        "id": "39657412-98f4-45a8-84af-d243f73f3008",
+        "left": {
+          "kind": "text",
+          "text": "la vestimenta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "clothing"
+        }
+      },
+      {
+        "id": "abef2c01-f709-4968-8c65-6a99e3e9ca38",
+        "left": {
+          "kind": "text",
+          "text": "la visión estereotipada"
+        },
+        "right": {
+          "kind": "text",
+          "text": "stereotyped outlook"
+        }
+      },
+      {
+        "id": "2695a890-30ce-4943-9274-408568b8afda",
+        "left": {
+          "kind": "text",
+          "text": "abrir un negocio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to start a business"
+        }
+      },
+      {
+        "id": "1f8e4077-d670-4ddb-ba36-b98f3e1d3428",
+        "left": {
+          "kind": "text",
+          "text": "aceptar la fatalidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to give in to fate"
+        }
+      },
+      {
+        "id": "3c169a88-8b35-485a-a3b9-9d345b669b91",
+        "left": {
+          "kind": "text",
+          "text": "acoger (acojo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to accept"
+        }
+      },
+      {
+        "id": "d1c5c9d1-62e1-4d0b-a00d-373216c69895",
+        "left": {
+          "kind": "text",
+          "text": "a escala mundial"
+        },
+        "right": {
+          "kind": "text",
+          "text": "on a world scale"
+        }
+      },
+      {
+        "id": "31ec23a3-86b8-4a67-bdad-869426d0f114",
+        "left": {
+          "kind": "text",
+          "text": "aperturista"
+        },
+        "right": {
+          "kind": "text",
+          "text": "liberal"
+        }
+      },
+      {
+        "id": "9082fd03-a19d-4e81-873c-b38858155e19",
+        "left": {
+          "kind": "text",
+          "text": "apostar por (apuesto)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to back up"
+        }
+      },
+      {
+        "id": "55a647b7-c1c6-4db1-8341-db078771f8c2",
+        "left": {
+          "kind": "text",
+          "text": "el arma electoral"
+        },
+        "right": {
+          "kind": "text",
+          "text": "electoral weapon"
+        }
+      },
+      {
+        "id": "777dc25d-c2a2-4096-a0cd-9702ab7780f4",
+        "left": {
+          "kind": "text",
+          "text": "el barómetro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "barometer"
+        }
+      },
+      {
+        "id": "f653ef12-a5e6-45ed-8e81-43a9e0e38bf3",
+        "left": {
+          "kind": "text",
+          "text": "el barrendero"
+        },
+        "right": {
+          "kind": "text",
+          "text": "street sweeper"
+        }
+      },
+      {
+        "id": "c1688e0b-7528-41f7-90d4-6cbc40ed0b39",
+        "left": {
+          "kind": "text",
+          "text": "la bonanza económica"
+        },
+        "right": {
+          "kind": "text",
+          "text": "prosperity"
+        }
+      },
+      {
+        "id": "86f4d46b-f4d5-4bd6-97b7-22ccc56a6757",
+        "left": {
+          "kind": "text",
+          "text": "la cárcel"
+        },
+        "right": {
+          "kind": "text",
+          "text": "prison"
+        }
+      },
+      {
+        "id": "54b39fa7-a7c1-44f9-a5e0-8c1c220fc7a1",
+        "left": {
+          "kind": "text",
+          "text": "ciego ante la realidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "blind to reality"
+        }
+      },
+      {
+        "id": "f97b9fa1-e348-4285-90f1-c2f0280b90fc",
+        "left": {
+          "kind": "text",
+          "text": "la cifra"
+        },
+        "right": {
+          "kind": "text",
+          "text": "figure"
+        }
+      },
+      {
+        "id": "8a15a0dd-6831-4c1f-9272-965bf786ac25",
+        "left": {
+          "kind": "text",
+          "text": "el ciudadano de pleno derecho"
+        },
+        "right": {
+          "kind": "text",
+          "text": "full citizen"
+        }
+      },
+      {
+        "id": "2c644536-40a7-4cfa-b963-f6d0733eb764",
+        "left": {
+          "kind": "text",
+          "text": "el ciudadano de segunda clase"
+        },
+        "right": {
+          "kind": "text",
+          "text": "second-class citizen"
+        }
+      },
+      {
+        "id": "20735be9-7db5-4ae6-bbf1-71ad304e4654",
+        "left": {
+          "kind": "text",
+          "text": "compartir la carga"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to share the burden"
+        }
+      },
+      {
+        "id": "0a6124df-2e17-41a6-a4b9-fd02e86b1a8b",
+        "left": {
+          "kind": "text",
+          "text": "considerarse superior"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to feel superior"
+        }
+      },
+      {
+        "id": "95a30008-37e2-4963-abac-ad24e417f292",
+        "left": {
+          "kind": "text",
+          "text": "el control fronterizo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "border control"
+        }
+      },
+      {
+        "id": "33b36f28-82b3-4f13-a994-3f283399ab0d",
+        "left": {
+          "kind": "text",
+          "text": "la convivencia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "co-existence"
+        }
+      },
+      {
+        "id": "0eb33eed-a043-45fc-8ee6-560f4f658e5f",
+        "left": {
+          "kind": "text",
+          "text": "la creciente polémica"
+        },
+        "right": {
+          "kind": "text",
+          "text": "increasing controversy"
+        }
+      },
+      {
+        "id": "1e859b41-1d45-47e4-8e9f-31e67604958f",
+        "left": {
+          "kind": "text",
+          "text": "culpabilizar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to blame"
+        }
+      },
+      {
+        "id": "a2c2bb68-57bc-41e6-b033-883dd3bd65f6",
+        "left": {
+          "kind": "text",
+          "text": "el debate mediático"
+        },
+        "right": {
+          "kind": "text",
+          "text": "debate in the media"
+        }
+      },
+      {
+        "id": "579a9249-8fb8-4a88-bae5-656116327f5b",
+        "left": {
+          "kind": "text",
+          "text": "de forma ordenada"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in an orderly way"
+        }
+      },
+      {
+        "id": "356bcd5f-2ee6-4582-882d-4b8e995d66bf",
+        "left": {
+          "kind": "text",
+          "text": "de golpe"
+        },
+        "right": {
+          "kind": "text",
+          "text": "suddenly"
+        }
+      },
+      {
+        "id": "2f3b9b38-bd12-415d-8570-f686eee8a539",
+        "left": {
+          "kind": "text",
+          "text": "desconfiar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to distrust"
+        }
+      },
+      {
+        "id": "71b54a9f-6311-483d-988e-294de1d7dfde",
+        "left": {
+          "kind": "text",
+          "text": "la desigualdad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "inequality"
+        }
+      },
+      {
+        "id": "7210560d-10f9-4c0c-8ba3-fd03b128e2aa",
+        "left": {
+          "kind": "text",
+          "text": "el desplazado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "displaced person"
+        }
+      },
+      {
+        "id": "f6ba51d0-f519-481c-92a3-008ff8ba3b4e",
+        "left": {
+          "kind": "text",
+          "text": "el desprecio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "scorn"
+        }
+      },
+      {
+        "id": "591fa728-214f-42da-bcc5-42f5ee40c58a",
+        "left": {
+          "kind": "text",
+          "text": "echar (echo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to expel"
+        }
+      },
+      {
+        "id": "de2b7c65-213c-4312-9189-53b3852277f3",
+        "left": {
+          "kind": "text",
+          "text": "eludir a la justicia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to escape justice"
+        }
+      },
+      {
+        "id": "f55b50c0-4204-4d07-9790-44e17a6a971f",
+        "left": {
+          "kind": "text",
+          "text": "una encuesta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a survey"
+        }
+      },
+      {
+        "id": "5e0d5c1f-4153-4ffe-9911-979f74f78728",
+        "left": {
+          "kind": "text",
+          "text": "encontrarse en situación irregular (me encuentro)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be an illegal resident"
+        }
+      },
+      {
+        "id": "f4648da4-adf0-4de1-9b8f-61cb16555810",
+        "left": {
+          "kind": "text",
+          "text": "endurecer las medidas (endurezco)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to harden the measures"
+        }
+      },
+      {
+        "id": "b8055edd-0c1f-4902-9913-20113ac4e7bb",
+        "left": {
+          "kind": "text",
+          "text": "la escasez"
+        },
+        "right": {
+          "kind": "text",
+          "text": "lack"
+        }
+      },
+      {
+        "id": "edb68427-f0e7-48d0-be9c-be30e412ac45",
+        "left": {
+          "kind": "text",
+          "text": "exigir (exijo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to demand"
+        }
+      },
+      {
+        "id": "70b18d5f-6a99-4fb1-acae-d6b1bb4d8623",
+        "left": {
+          "kind": "text",
+          "text": "la experiencia directa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "direct experience"
+        }
+      },
+      {
+        "id": "8de84e7e-46d3-4e00-aadc-1ff49fa9bd93",
+        "left": {
+          "kind": "text",
+          "text": "el flujo legal de inmigrantes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "flow of legal immigrants"
+        }
+      },
+      {
+        "id": "1d327f4c-cdcb-456f-94ca-90c6b6d62313",
+        "left": {
+          "kind": "text",
+          "text": "hacerse a un país (me hago)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to get used to a country"
+        }
+      },
+      {
+        "id": "96a4f17c-651c-4a54-a035-887f466d150b",
+        "left": {
+          "kind": "text",
+          "text": "huir (huyo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to flee"
+        }
+      },
+      {
+        "id": "298dc37b-ded7-4696-80fc-ef8f5cbc5262",
+        "left": {
+          "kind": "text",
+          "text": "importar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to mind"
+        }
+      },
+      {
+        "id": "ca55a1ab-69aa-4809-a659-4f718a144514",
+        "left": {
+          "kind": "text",
+          "text": "la indiferencia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "indifference"
+        }
+      },
+      {
+        "id": "c04d6761-ba67-4289-9645-21b78a3a88df",
+        "left": {
+          "kind": "text",
+          "text": "infringir la ley (infrinjo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to break the law"
+        }
+      },
+      {
+        "id": "e64f9c47-1da6-4a82-bdb0-f4cc88922a2b",
+        "left": {
+          "kind": "text",
+          "text": "inquietar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to worry"
+        }
+      },
+      {
+        "id": "41ee773c-d6c6-4332-af82-e4eb1e6fab30",
+        "left": {
+          "kind": "text",
+          "text": "la inseguridad ciudadana"
+        },
+        "right": {
+          "kind": "text",
+          "text": "lack of civil law and order"
+        }
+      },
+      {
+        "id": "71ff1aa8-6a37-47f4-89da-d011aa5cc062",
+        "left": {
+          "kind": "text",
+          "text": "ir más allá de los estereotipos (voy)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to go beyond stereotypes"
+        }
+      },
+      {
+        "id": "a3f1e4a0-7fb2-413e-ba5d-24b1639f931c",
+        "left": {
+          "kind": "text",
+          "text": "el lazo de sangre"
+        },
+        "right": {
+          "kind": "text",
+          "text": "blood tie"
+        }
+      },
+      {
+        "id": "1497c28e-5407-4d1b-a06d-38809070c615",
+        "left": {
+          "kind": "text",
+          "text": "lidiar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to fight against"
+        }
+      },
+      {
+        "id": "b126f691-1a20-4527-b18f-1615912763a4",
+        "left": {
+          "kind": "text",
+          "text": "mantener la identidad cultural (mantengo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to preserve one’s cultural identity"
+        }
+      },
+      {
+        "id": "e7a43463-b4db-4c4e-bc48-17186c726448",
+        "left": {
+          "kind": "text",
+          "text": "el miedo a la diferencia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "fear of what is different"
+        }
+      },
+      {
+        "id": "b68aa65f-c0d1-480c-8d80-402eed1383c4",
+        "left": {
+          "kind": "text",
+          "text": "molestar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to disturb"
+        }
+      },
+      {
+        "id": "9dda519d-5321-4fbe-8cdb-488cfbd600f0",
+        "left": {
+          "kind": "text",
+          "text": "mostrarse de acuerdo (me muestro)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to show agreement"
+        }
+      },
+      {
+        "id": "687ad9a5-23cf-47a4-a1d7-492e95d3fd80",
+        "left": {
+          "kind": "text",
+          "text": "el muestreo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "focus group"
+        }
+      },
+      {
+        "id": "1369c193-7b84-43a0-9287-97462b385cd0",
+        "left": {
+          "kind": "text",
+          "text": "el nivel de estudios"
+        },
+        "right": {
+          "kind": "text",
+          "text": "level of education"
+        }
+      },
+      {
+        "id": "b2d6078a-c9fa-4543-b312-731e5dc9d745",
+        "left": {
+          "kind": "text",
+          "text": "no hay sitio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "there’s no room"
+        }
+      },
+      {
+        "id": "5dc25eee-38a1-48fb-9648-73e6999b3adb",
+        "left": {
+          "kind": "text",
+          "text": "no tener más remedio (tengo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to have no choice"
+        }
+      },
+      {
+        "id": "06edddf9-dc5d-44f3-ba36-b71ed1b5601b",
+        "left": {
+          "kind": "text",
+          "text": "el peligro en potencia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "potential danger"
+        }
+      },
+      {
+        "id": "431123aa-7711-401e-aef0-5f6030655587",
+        "left": {
+          "kind": "text",
+          "text": "perder su posición social (pierdo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to lose one’s social status"
+        }
+      },
+      {
+        "id": "208f0051-7c29-40d2-8ca9-0d34f07348a9",
+        "left": {
+          "kind": "text",
+          "text": "la postura"
+        },
+        "right": {
+          "kind": "text",
+          "text": "stance"
+        }
+      },
+      {
+        "id": "6fc467aa-54b3-4263-8182-d48e569359d7",
+        "left": {
+          "kind": "text",
+          "text": "la prensa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "press"
+        }
+      },
+      {
+        "id": "3e1459e2-df98-4fb7-8925-4d0b243e0a82",
+        "left": {
+          "kind": "text",
+          "text": "quitar el trabajo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to take away jobs"
+        }
+      },
+      {
+        "id": "44fdefdd-8cdd-4c79-8fbd-8569ec8a5abc",
+        "left": {
+          "kind": "text",
+          "text": "reacio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "reluctant"
+        }
+      },
+      {
+        "id": "e49ce3ee-5a92-4a9a-95ac-41dfcbfb6a57",
+        "left": {
+          "kind": "text",
+          "text": "la reagrupación familiar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "family reunification"
+        }
+      },
+      {
+        "id": "07d45433-de5c-4bb8-9f6e-7befbac08621",
+        "left": {
+          "kind": "text",
+          "text": "el recelo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "mistrust"
+        }
+      },
+      {
+        "id": "ae5227da-ec05-4651-9f1f-6e233762e8bb",
+        "left": {
+          "kind": "text",
+          "text": "rechazar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to reject"
+        }
+      },
+      {
+        "id": "03d340ce-e244-4ec4-8d79-4c0e299b42a3",
+        "left": {
+          "kind": "text",
+          "text": "la reclusión en guetos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "confinement in ghettos"
+        }
+      },
+      {
+        "id": "1bf3ca54-3da0-46e4-a2f2-042bde7883be",
+        "left": {
+          "kind": "text",
+          "text": "resaltar lo diferente/lo común"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to highlight the difference/the common aspects"
+        }
+      },
+      {
+        "id": "c0af83c0-9fb7-4dac-8f73-e9d1317ccd21",
+        "left": {
+          "kind": "text",
+          "text": "el respeto por la ley"
+        },
+        "right": {
+          "kind": "text",
+          "text": "respect for the law"
+        }
+      },
+      {
+        "id": "e13147d9-5283-427c-8423-8603c054cb04",
+        "left": {
+          "kind": "text",
+          "text": "restringir la entrada (restrinjo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to limit access"
+        }
+      },
+      {
+        "id": "fa290797-2eea-4163-9079-d0fd68d901d6",
+        "left": {
+          "kind": "text",
+          "text": "retrógrado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "antiquated"
+        }
+      },
+      {
+        "id": "a2bf5813-e863-48c9-adc8-2d4bb58fdf26",
+        "left": {
+          "kind": "text",
+          "text": "la rueda de prensa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "press conference"
+        }
+      },
+      {
+        "id": "9babb207-9455-408d-9372-d07052c5ba14",
+        "left": {
+          "kind": "text",
+          "text": "el sello de entrada"
+        },
+        "right": {
+          "kind": "text",
+          "text": "entry stamp"
+        }
+      },
+      {
+        "id": "58998e66-842a-436f-a026-fb80bef78ae6",
+        "left": {
+          "kind": "text",
+          "text": "ser comprensivo (soy)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be understanding"
+        }
+      },
+      {
+        "id": "65821406-0dc7-4890-934e-8d44fea88682",
+        "left": {
+          "kind": "text",
+          "text": "ser partidario de (soy)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be in favour of"
+        }
+      },
+      {
+        "id": "1a6fb6d5-6c74-45f9-b2c3-5cf12435f96d",
+        "left": {
+          "kind": "text",
+          "text": "ser una carga (soy)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be a burden"
+        }
+      },
+      {
+        "id": "b06194e7-12f1-4fa5-941f-1e114fda5c8b",
+        "left": {
+          "kind": "text",
+          "text": "sobrar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be unnecessary"
+        }
+      },
+      {
+        "id": "41df3b59-0dff-4560-82f8-cf5ce4ebaa08",
+        "left": {
+          "kind": "text",
+          "text": "el sondeo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "poll"
+        }
+      },
+      {
+        "id": "4af81062-48d0-43d2-99c9-81b53f9b311f",
+        "left": {
+          "kind": "text",
+          "text": "tratar como iguales"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to treat as equals"
+        }
+      },
+      {
+        "id": "397a857a-9d17-4894-9bff-3cb363615e78",
+        "left": {
+          "kind": "text",
+          "text": "valorar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to value"
+        }
+      },
+      {
+        "id": "fbf063d7-df90-4c21-955c-5a538f9f9337",
+        "left": {
+          "kind": "text",
+          "text": "a costa de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "at the expense of"
+        }
+      },
+      {
+        "id": "3984f2d1-239e-4e3b-95a7-5108ca066d3c",
+        "left": {
+          "kind": "text",
+          "text": "agobiado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "overwhelmed"
+        }
+      },
+      {
+        "id": "198e9739-6308-4e22-b445-fc46e2db6226",
+        "left": {
+          "kind": "text",
+          "text": "el altercado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "quarrel"
+        }
+      },
+      {
+        "id": "bc373c57-e75e-4677-87ea-c11e8626f135",
+        "left": {
+          "kind": "text",
+          "text": "antidisturbios"
+        },
+        "right": {
+          "kind": "text",
+          "text": "anti-riot squad"
+        }
+      },
+      {
+        "id": "a0a9cb7a-ea9e-4826-9208-af9752a0e99e",
+        "left": {
+          "kind": "text",
+          "text": "asesoramiento legal"
+        },
+        "right": {
+          "kind": "text",
+          "text": "legal advice"
+        }
+      },
+      {
+        "id": "747c6254-0292-4b67-a203-4735191ad719",
+        "left": {
+          "kind": "text",
+          "text": "la asistencia humanitaria"
+        },
+        "right": {
+          "kind": "text",
+          "text": "humanitarian aid"
+        }
+      },
+      {
+        "id": "311c9e15-855b-4f7f-9bb8-1ed7c78196ad",
+        "left": {
+          "kind": "text",
+          "text": "atentar contra la vida privada"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to threaten somebody’s private life"
+        }
+      },
+      {
+        "id": "30584aed-3067-46f4-a4fe-923d0a6c1a31",
+        "left": {
+          "kind": "text",
+          "text": "atraco"
+        },
+        "right": {
+          "kind": "text",
+          "text": "robbery"
+        }
+      },
+      {
+        "id": "802ca649-273c-4759-a2dd-333505506a36",
+        "left": {
+          "kind": "text",
+          "text": "ayudarse mutuamente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to help one another"
+        }
+      },
+      {
+        "id": "58447e4c-0155-46ac-88e0-541ed426ea44",
+        "left": {
+          "kind": "text",
+          "text": "el barrio desfavorecido"
+        },
+        "right": {
+          "kind": "text",
+          "text": "underprivileged area"
+        }
+      },
+      {
+        "id": "0ae89c3d-0acb-4893-8f34-aa0398bddbd8",
+        "left": {
+          "kind": "text",
+          "text": "la bolsa de pobreza"
+        },
+        "right": {
+          "kind": "text",
+          "text": "pocket of poverty"
+        }
+      },
+      {
+        "id": "9daeba45-7fbc-482b-9f38-9b0513d73fae",
+        "left": {
+          "kind": "text",
+          "text": "la búsqueda de vivienda"
+        },
+        "right": {
+          "kind": "text",
+          "text": "search for a property"
+        }
+      },
+      {
+        "id": "59cb738c-e44a-4e78-bd05-783a922ac475",
+        "left": {
+          "kind": "text",
+          "text": "cachear"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to frisk, search"
+        }
+      },
+      {
+        "id": "a97e71c5-b9b1-481d-9908-0749c749fd24",
+        "left": {
+          "kind": "text",
+          "text": "la charla"
+        },
+        "right": {
+          "kind": "text",
+          "text": "informal talk"
+        }
+      },
+      {
+        "id": "13db8f77-762f-43a5-8002-cf767e93b3fb",
+        "left": {
+          "kind": "text",
+          "text": "la clase pudiente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "wealthy classes"
+        }
+      },
+      {
+        "id": "ed9fcf34-f329-4fce-a3d8-36ff749384d9",
+        "left": {
+          "kind": "text",
+          "text": "el compinche"
+        },
+        "right": {
+          "kind": "text",
+          "text": "partner in crime"
+        }
+      },
+      {
+        "id": "1e2e5c19-1c04-4aca-b407-aa9137756e73",
+        "left": {
+          "kind": "text",
+          "text": "el consentimiento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "permission"
+        }
+      },
+      {
+        "id": "8514afcf-7124-4acb-be97-7e303bfd17bb",
+        "left": {
+          "kind": "text",
+          "text": "correr riesgos innecesarios"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to take unnecessary risks"
+        }
+      },
+      {
+        "id": "755a84a6-68a5-495c-842e-f467fc00d8f6",
+        "left": {
+          "kind": "text",
+          "text": "crear un vínculo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to establish, create a link"
+        }
+      },
+      {
+        "id": "258ee952-32c9-4be3-867f-4f028d5ab393",
+        "left": {
+          "kind": "text",
+          "text": "el declive"
+        },
+        "right": {
+          "kind": "text",
+          "text": "decline"
+        }
+      },
+      {
+        "id": "9a6cfdb3-3a1a-48a3-a990-998c38b91c04",
+        "left": {
+          "kind": "text",
+          "text": "desaconsejar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to advise somebody against"
+        }
+      },
+      {
+        "id": "71062eda-2538-45e9-be4a-41ef08a9d259",
+        "left": {
+          "kind": "text",
+          "text": "desalojar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to evict"
+        }
+      },
+      {
+        "id": "0b8e5b99-6486-4989-861b-596bdd5c428c",
+        "left": {
+          "kind": "text",
+          "text": "el desarraigo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "disaffection"
+        }
+      },
+      {
+        "id": "5c58f0b7-9ff6-4956-a65f-40b24946e0c3",
+        "left": {
+          "kind": "text",
+          "text": "desmantelar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to dismantle"
+        }
+      },
+      {
+        "id": "20ebc1c6-26e1-4884-a0bc-8ccabce48eb8",
+        "left": {
+          "kind": "text",
+          "text": "desplazarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to move around"
+        }
+      },
+      {
+        "id": "9bcee474-8e06-4608-8193-3ebcca7c18ae",
+        "left": {
+          "kind": "text",
+          "text": "el distanciamiento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "dissociating"
+        }
+      },
+      {
+        "id": "88289c70-6ab7-4ab9-8efa-1a1dc594dc6c",
+        "left": {
+          "kind": "text",
+          "text": "empeñarse en"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be set on"
+        }
+      },
+      {
+        "id": "8cacf581-10ba-44ea-88df-8945a88bff9f",
+        "left": {
+          "kind": "text",
+          "text": "estar alerta (estoy)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be alert"
+        }
+      },
+      {
+        "id": "6d1e9308-75d4-415e-bac9-8b5db88359f3",
+        "left": {
+          "kind": "text",
+          "text": "estar prevenido (estoy)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be prepared"
+        }
+      },
+      {
+        "id": "3653c973-2fce-4df5-ab24-28238248544c",
+        "left": {
+          "kind": "text",
+          "text": "evitar el peligro (evito)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to avoid danger"
+        }
+      },
+      {
+        "id": "e43027dc-6fc4-4ab6-92b4-9ab3e5593129",
+        "left": {
+          "kind": "text",
+          "text": "la falsificación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "forgery"
+        }
+      },
+      {
+        "id": "0a109711-d404-4a64-826f-09c362b595e4",
+        "left": {
+          "kind": "text",
+          "text": "la falta de memoria"
+        },
+        "right": {
+          "kind": "text",
+          "text": "lack of memory"
+        }
+      },
+      {
+        "id": "0396c570-b5c6-44e7-8a70-d688f27b226a",
+        "left": {
+          "kind": "text",
+          "text": "el folleto informativo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "information brochure"
+        }
+      },
+      {
+        "id": "6bb8cc32-8f0f-4919-8b2e-747ec4065d37",
+        "left": {
+          "kind": "text",
+          "text": "las habilidades sociales"
+        },
+        "right": {
+          "kind": "text",
+          "text": "social skills"
+        }
+      },
+      {
+        "id": "5d223d7d-fb13-465f-9aea-378777df668d",
+        "left": {
+          "kind": "text",
+          "text": "hacer un intercambio (hago)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to have an exchange"
+        }
+      },
+      {
+        "id": "be21d093-21d3-407b-b360-a6954e9efa58",
+        "left": {
+          "kind": "text",
+          "text": "el hacinamiento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "overcrowding"
+        }
+      },
+      {
+        "id": "f1849dee-6341-4358-851b-187e79e71909",
+        "left": {
+          "kind": "text",
+          "text": "herir (hiero)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to hurt"
+        }
+      },
+      {
+        "id": "fd468d3a-4883-4bf2-b109-b36efbb5a9ee",
+        "left": {
+          "kind": "text",
+          "text": "inasequible"
+        },
+        "right": {
+          "kind": "text",
+          "text": "unaffordable"
+        }
+      },
+      {
+        "id": "89189774-8d30-4fad-a8c8-7b728c5d9999",
+        "left": {
+          "kind": "text",
+          "text": "incomprendido"
+        },
+        "right": {
+          "kind": "text",
+          "text": "misunderstood"
+        }
+      },
+      {
+        "id": "d3f7a325-c844-40cb-948b-10ede1aa60de",
+        "left": {
+          "kind": "text",
+          "text": "el/la indigente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "destitute"
+        }
+      },
+      {
+        "id": "509334ec-2db3-400a-be60-cfb40e1c0572",
+        "left": {
+          "kind": "text",
+          "text": "ir de ruta por las calles"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to go out on the streets (on a mission)"
+        }
+      },
+      {
+        "id": "e5463714-103b-420b-b99e-416b2f91e2b1",
+        "left": {
+          "kind": "text",
+          "text": "labores de rescate"
+        },
+        "right": {
+          "kind": "text",
+          "text": "rescue operations"
+        }
+      },
+      {
+        "id": "cd2b84a5-4225-4e64-9ae9-6b18ace6e89e",
+        "left": {
+          "kind": "text",
+          "text": "loable"
+        },
+        "right": {
+          "kind": "text",
+          "text": "plausible"
+        }
+      },
+      {
+        "id": "a499248a-b8fb-44a0-a25b-5293e9ca2c46",
+        "left": {
+          "kind": "text",
+          "text": "el lugar de aglomeración"
+        },
+        "right": {
+          "kind": "text",
+          "text": "conurbation"
+        }
+      },
+      {
+        "id": "794d3cdc-31da-41af-8404-61145c8223d2",
+        "left": {
+          "kind": "text",
+          "text": "malvivir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to live poorly"
+        }
+      },
+      {
+        "id": "713500f6-7010-4726-85fd-5f52962f8479",
+        "left": {
+          "kind": "text",
+          "text": "la manutención"
+        },
+        "right": {
+          "kind": "text",
+          "text": "maintenance, upkeep"
+        }
+      },
+      {
+        "id": "5a2cbc84-f0f1-492e-afa5-6d1bc0f51fec",
+        "left": {
+          "kind": "text",
+          "text": "la mediación social"
+        },
+        "right": {
+          "kind": "text",
+          "text": "social arbitration"
+        }
+      },
+      {
+        "id": "a87a1981-2c11-4bc9-8911-a00bc0e0c9ee",
+        "left": {
+          "kind": "text",
+          "text": "merecer (merezco)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to deserve"
+        }
+      },
+      {
+        "id": "2c61d861-a7b7-4760-869f-9b771c37df10",
+        "left": {
+          "kind": "text",
+          "text": "ONG"
+        },
+        "right": {
+          "kind": "text",
+          "text": "NGO"
+        }
+      },
+      {
+        "id": "a3656cc2-bd6f-4426-ba48-b608f8f9214d",
+        "left": {
+          "kind": "text",
+          "text": "paupérrimo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "extremely poor"
+        }
+      },
+      {
+        "id": "f2f273a5-b23f-4f14-a1ab-26c086fa9af4",
+        "left": {
+          "kind": "text",
+          "text": "la periferia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "outskirts"
+        }
+      },
+      {
+        "id": "f88b1a5b-4843-4336-b07f-9ee5c36bc59c",
+        "left": {
+          "kind": "text",
+          "text": "la persona sin hogar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "homeless"
+        }
+      },
+      {
+        "id": "91d8c257-38af-4849-9665-39c68cca33ad",
+        "left": {
+          "kind": "text",
+          "text": "percatarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to notice"
+        }
+      },
+      {
+        "id": "9faa6ea2-5d2c-499b-9737-72486d6873b9",
+        "left": {
+          "kind": "text",
+          "text": "la pesadilla"
+        },
+        "right": {
+          "kind": "text",
+          "text": "nightmare"
+        }
+      },
+      {
+        "id": "05c2e166-fb42-4b0b-a91b-e83a4586a902",
+        "left": {
+          "kind": "text",
+          "text": "el piso tutelado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "guarded flat"
+        }
+      },
+      {
+        "id": "1d3f209c-f087-4aee-b2b4-8482bf4a1be9",
+        "left": {
+          "kind": "text",
+          "text": "el pleno goce"
+        },
+        "right": {
+          "kind": "text",
+          "text": "full enjoyment"
+        }
+      },
+      {
+        "id": "1a8f31e0-57e4-4c9b-9629-444ccc2ea2ed",
+        "left": {
+          "kind": "text",
+          "text": "la precariedad laboral"
+        },
+        "right": {
+          "kind": "text",
+          "text": "job insecurity"
+        }
+      },
+      {
+        "id": "ce7d8a9d-e61d-43f6-9178-985c6cfea837",
+        "left": {
+          "kind": "text",
+          "text": "el poblado de chabolas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "shanty town"
+        }
+      },
+      {
+        "id": "2fdb18b3-b940-4bc3-99cb-ead1c6fce41b",
+        "left": {
+          "kind": "text",
+          "text": "prestar asistencia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to provide help"
+        }
+      },
+      {
+        "id": "07b69b93-4986-4a09-b168-24681e055c6e",
+        "left": {
+          "kind": "text",
+          "text": "el protocolo disuasivo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "deterrent procedure"
+        }
+      },
+      {
+        "id": "101944f2-4d25-4383-8928-75fc1b3a3625",
+        "left": {
+          "kind": "text",
+          "text": "el proyecto migratorio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "migratory project"
+        }
+      },
+      {
+        "id": "86729567-b3f0-4cc3-975d-0c407ffaad84",
+        "left": {
+          "kind": "text",
+          "text": "quemar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to burn"
+        }
+      },
+      {
+        "id": "7db3f839-1d01-45b4-9a13-495c47708990",
+        "left": {
+          "kind": "text",
+          "text": "la realidad lejana"
+        },
+        "right": {
+          "kind": "text",
+          "text": "distant reality"
+        }
+      },
+      {
+        "id": "7c5b8c50-6bb6-40be-8e58-06fccbd4f989",
+        "left": {
+          "kind": "text",
+          "text": "el reconocimiento médico"
+        },
+        "right": {
+          "kind": "text",
+          "text": "medical check-up"
+        }
+      },
+      {
+        "id": "53789079-6d24-4196-8b5f-ca09dccca153",
+        "left": {
+          "kind": "text",
+          "text": "la redada"
+        },
+        "right": {
+          "kind": "text",
+          "text": "raid"
+        }
+      },
+      {
+        "id": "0da155b2-74a0-41ca-8297-8059cf815251",
+        "left": {
+          "kind": "text",
+          "text": "el refuerzo escolar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "school reinforcement classes"
+        }
+      },
+      {
+        "id": "ccb9fec0-c5b7-4886-ac2f-f454aeaf38c8",
+        "left": {
+          "kind": "text",
+          "text": "repugnante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "despicable"
+        }
+      },
+      {
+        "id": "58901011-b5f2-4134-afed-d301a43a8d8d",
+        "left": {
+          "kind": "text",
+          "text": "el retorno voluntario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "voluntary return"
+        }
+      },
+      {
+        "id": "ee5ace9b-22a0-496b-8863-42d88b689123",
+        "left": {
+          "kind": "text",
+          "text": "la revuelta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "riot"
+        }
+      },
+      {
+        "id": "ff5fd77d-f5f4-406d-b78e-92e329076245",
+        "left": {
+          "kind": "text",
+          "text": "sacar una sonrisa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "get a smile out of somebody"
+        }
+      },
+      {
+        "id": "179dc37e-3b85-405e-949f-4c8e0c329749",
+        "left": {
+          "kind": "text",
+          "text": "la sensibilización"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sensitizing"
+        }
+      },
+      {
+        "id": "f7de4106-e7d7-4edd-8418-90c7f1ad1932",
+        "left": {
+          "kind": "text",
+          "text": "la señal de alarma"
+        },
+        "right": {
+          "kind": "text",
+          "text": "warning signal"
+        }
+      },
+      {
+        "id": "67c2b729-847d-432d-8398-6a9fe7fa0854",
+        "left": {
+          "kind": "text",
+          "text": "sentirse afortunado (me siento)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to feel lucky"
+        }
+      },
+      {
+        "id": "9bc2449d-7c65-49b4-8e37-3b18f33f1035",
+        "left": {
+          "kind": "text",
+          "text": "sentirse desanimado (me siento)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to feel down"
+        }
+      },
+      {
+        "id": "d5e93855-6758-4eb5-982e-b9326b0d0077",
+        "left": {
+          "kind": "text",
+          "text": "la situación de estancamiento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "stagnating situation"
+        }
+      },
+      {
+        "id": "018dab7b-747d-4a03-a96e-436dc98b6b49",
+        "left": {
+          "kind": "text",
+          "text": "el/la subsahariano/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sub-Saharan"
+        }
+      },
+      {
+        "id": "0592e36d-ac40-4b2d-96f8-886694900e8a",
+        "left": {
+          "kind": "text",
+          "text": "el tejido social"
+        },
+        "right": {
+          "kind": "text",
+          "text": "social fabric"
+        }
+      },
+      {
+        "id": "dd59b8ee-8945-4e8f-90dc-7b8f5bc60a0a",
+        "left": {
+          "kind": "text",
+          "text": "tirar la toalla"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to throw in the towel"
+        }
+      },
+      {
+        "id": "34bfce8d-f80c-4277-bf87-2ad118558793",
+        "left": {
+          "kind": "text",
+          "text": "trabajar codo con codo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to work elbow to elbow"
+        }
+      },
+      {
+        "id": "0af2b490-9c43-4036-ae77-69c0350c593b",
+        "left": {
+          "kind": "text",
+          "text": "traer consigo (traigo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to bring with oneself"
+        }
+      },
+      {
+        "id": "4de0e577-acd1-4b53-b4e1-d53cd2856059",
+        "left": {
+          "kind": "text",
+          "text": "trasladar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to transport, to move"
+        }
+      },
+      {
+        "id": "3e459354-cab5-4e5b-93c9-bcc641c1fefb",
+        "left": {
+          "kind": "text",
+          "text": "la vandalización"
+        },
+        "right": {
+          "kind": "text",
+          "text": "vandalisation"
+        }
+      },
+      {
+        "id": "f95c1a28-1974-4bf4-8370-4aaa9a84ea4c",
+        "left": {
+          "kind": "text",
+          "text": "el vertedero"
+        },
+        "right": {
+          "kind": "text",
+          "text": "rubbish tip"
+        }
+      },
+      {
+        "id": "9ef315ae-d373-4fb2-8f82-9d74b131e6de",
+        "left": {
+          "kind": "text",
+          "text": "la violación de derechos humanos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "violation of human rights"
+        }
+      },
+      {
+        "id": "edff2d18-66bd-468c-ab47-db3492e22e93",
+        "left": {
+          "kind": "text",
+          "text": "la zona conflictiva"
+        },
+        "right": {
+          "kind": "text",
+          "text": "conflict zone"
+        }
+      },
+      {
+        "id": "5d66b663-b1a9-4127-aa7a-4a0a2242de75",
+        "left": {
+          "kind": "text",
+          "text": "vivir bajo el umbral de la pobreza"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to live below the poverty threshold"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

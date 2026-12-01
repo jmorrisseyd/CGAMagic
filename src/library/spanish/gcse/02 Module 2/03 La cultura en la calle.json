@@ -1,0 +1,413 @@
+{
+  "set": {
+    "id": "4556d788-ae77-43e3-aaa7-0ea6a418172c",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish GCSE Module 2: La cultura en la calle",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "d0c89148-cfdf-4155-a6cb-fc970f071cdf",
+        "left": {
+          "kind": "text",
+          "text": "Las fiestas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Festivals"
+        }
+      },
+      {
+        "id": "89059db9-4c2f-4e83-80f8-25d53f05c922",
+        "left": {
+          "kind": "text",
+          "text": "Si te gusta/interesa ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "If you like/are interested in ..."
+        }
+      },
+      {
+        "id": "6d9fc442-cb69-42e1-9382-8f72409cb9f1",
+        "left": {
+          "kind": "text",
+          "text": "hay que ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "you/one must ..."
+        }
+      },
+      {
+        "id": "70f81df0-a454-4d13-9419-3c2d210637d3",
+        "left": {
+          "kind": "text",
+          "text": "ver las Fallas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "see the Fallas"
+        }
+      },
+      {
+        "id": "153fcb5e-fdf8-4018-8557-422c43d30263",
+        "left": {
+          "kind": "text",
+          "text": "ir a la Tomatina"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go to the Tomatina"
+        }
+      },
+      {
+        "id": "e390ce4e-df38-4853-bd22-e730855488dc",
+        "left": {
+          "kind": "text",
+          "text": "las costumbres / los desfiles"
+        },
+        "right": {
+          "kind": "text",
+          "text": "customs / parades"
+        }
+      },
+      {
+        "id": "e85e3bb4-63c2-4123-8b3a-46cb7eb48642",
+        "left": {
+          "kind": "text",
+          "text": "los festivales / las fiestas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "festivals"
+        }
+      },
+      {
+        "id": "c8cac8b7-16d7-42ec-bb19-f1011177bfe9",
+        "left": {
+          "kind": "text",
+          "text": "los fuegos artificiales / las tradiciones"
+        },
+        "right": {
+          "kind": "text",
+          "text": "fireworks / traditions"
+        }
+      },
+      {
+        "id": "547191cb-472c-43d0-9454-2bde0a068702",
+        "left": {
+          "kind": "text",
+          "text": "El/La/Los/Las más / menos ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "The most / least ..."
+        }
+      },
+      {
+        "id": "c94456d9-e128-49bc-87b6-dbe7568391e6",
+        "left": {
+          "kind": "text",
+          "text": "conocido/a(s) / divertido/a(s)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "well-known / fun"
+        }
+      },
+      {
+        "id": "1a08b1ab-43fa-49e5-b7a1-20bc2fa5678a",
+        "left": {
+          "kind": "text",
+          "text": "emocionante(s) / histórico/a(s)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "exciting / historic"
+        }
+      },
+      {
+        "id": "e0cd6cf6-f76b-41a8-8485-5af393d010bd",
+        "left": {
+          "kind": "text",
+          "text": "interesante(s) / lindo/a(s)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "interesting / beautiful"
+        }
+      },
+      {
+        "id": "b8eb6eb3-8f6a-4e4a-a1b6-a026961acc0d",
+        "left": {
+          "kind": "text",
+          "text": "peligroso/a(s) / popular(es)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "dangerous / popular"
+        }
+      },
+      {
+        "id": "df05e66a-a963-4800-974e-0f04d3ebfaf2",
+        "left": {
+          "kind": "text",
+          "text": "rico/a(s) / típico/a(s)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "rich, tasty / typical"
+        }
+      },
+      {
+        "id": "02c539e8-4f0c-43b0-a9d6-5fe4bbe15a87",
+        "left": {
+          "kind": "text",
+          "text": "mayor / menor"
+        },
+        "right": {
+          "kind": "text",
+          "text": "biggest / smallest"
+        }
+      },
+      {
+        "id": "57e9826b-89c8-43c8-9787-1abc3f4fa6b3",
+        "left": {
+          "kind": "text",
+          "text": "mejor / peor"
+        },
+        "right": {
+          "kind": "text",
+          "text": "best / worst"
+        }
+      },
+      {
+        "id": "694b7934-e780-4527-92b3-09266a3b88ff",
+        "left": {
+          "kind": "text",
+          "text": "Cada día/mañana ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Every day/morning ..."
+        }
+      },
+      {
+        "id": "2322e08e-9917-475a-b0ee-79552e4f88d8",
+        "left": {
+          "kind": "text",
+          "text": "queman / participan"
+        },
+        "right": {
+          "kind": "text",
+          "text": "they burn / participate"
+        }
+      },
+      {
+        "id": "163a02ec-2306-4ab6-b953-e9262e5763eb",
+        "left": {
+          "kind": "text",
+          "text": "corren (delante de los toros)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "they run (in front of the bulls)"
+        }
+      },
+      {
+        "id": "300af62e-f62f-4ac6-9e05-2abd380555d4",
+        "left": {
+          "kind": "text",
+          "text": "organizan / tiran"
+        },
+        "right": {
+          "kind": "text",
+          "text": "they organise / throw"
+        }
+      },
+      {
+        "id": "9c9464c1-5d09-43f3-ae8b-b94d4897d8e9",
+        "left": {
+          "kind": "text",
+          "text": "celebran / bailan"
+        },
+        "right": {
+          "kind": "text",
+          "text": "they celebrate / dance"
+        }
+      },
+      {
+        "id": "4b99ab6a-cab3-4136-88bf-ff92d2613a54",
+        "left": {
+          "kind": "text",
+          "text": "llevan / comen"
+        },
+        "right": {
+          "kind": "text",
+          "text": "they wear / eat"
+        }
+      },
+      {
+        "id": "a0cb8284-c1d8-490a-a62b-a29fd1b9e937",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué van a tomar?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What are you going to have?"
+        }
+      },
+      {
+        "id": "d6156e43-1f28-45ed-9a8b-604729bcf882",
+        "left": {
+          "kind": "text",
+          "text": "Quisiera ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I would like ..."
+        }
+      },
+      {
+        "id": "c94b549b-dcd2-4dd5-bdc4-0bd0bc49c5be",
+        "left": {
+          "kind": "text",
+          "text": "la carta / la cuenta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the menu / the bill"
+        }
+      },
+      {
+        "id": "f2090f02-49e6-44b0-8058-b6fe40962dcd",
+        "left": {
+          "kind": "text",
+          "text": "una mesa para ... personas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a table for ... people"
+        }
+      },
+      {
+        "id": "c3cb9ec6-e473-44b5-a5e0-0591eaaa3f31",
+        "left": {
+          "kind": "text",
+          "text": "dentro / fuera"
+        },
+        "right": {
+          "kind": "text",
+          "text": "inside / outside"
+        }
+      },
+      {
+        "id": "60888f47-9bf7-4619-9f62-4b4f36c40c73",
+        "left": {
+          "kind": "text",
+          "text": "Voy / Vamos a pedir / tomar ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I / We are going to order / have ..."
+        }
+      },
+      {
+        "id": "27e443d0-cfed-4184-8c60-3d4bb41141ca",
+        "left": {
+          "kind": "text",
+          "text": "arroz / fruta / helado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "rice / fruit / ice-cream"
+        }
+      },
+      {
+        "id": "649feab4-e03d-4854-a69f-d4d87e339682",
+        "left": {
+          "kind": "text",
+          "text": "una hamburguesa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a hamburger"
+        }
+      },
+      {
+        "id": "35e27a11-1d35-47c6-b0b8-b7379b2991d6",
+        "left": {
+          "kind": "text",
+          "text": "patatas fritas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "chips"
+        }
+      },
+      {
+        "id": "3cb4febd-39f5-4721-838a-2244fdce0b33",
+        "left": {
+          "kind": "text",
+          "text": "paella / pastel / postre"
+        },
+        "right": {
+          "kind": "text",
+          "text": "paella / cake / dessert"
+        }
+      },
+      {
+        "id": "cb097484-ca5a-4ccd-b836-5e144a86281b",
+        "left": {
+          "kind": "text",
+          "text": "tortilla española"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Spanish omelette"
+        }
+      },
+      {
+        "id": "d4c1d7eb-cdae-4f96-998e-f4944b109876",
+        "left": {
+          "kind": "text",
+          "text": "una botella de agua (para compartir)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a bottle of water (to share)"
+        }
+      },
+      {
+        "id": "437f508a-51ae-4a2f-b709-7755ebde638d",
+        "left": {
+          "kind": "text",
+          "text": "Necesito / Necesitamos ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I / We need ..."
+        }
+      },
+      {
+        "id": "08bc68df-b0df-4051-a311-8a7367d62f19",
+        "left": {
+          "kind": "text",
+          "text": "un vaso / un plato"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a glass / a dish/plate"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

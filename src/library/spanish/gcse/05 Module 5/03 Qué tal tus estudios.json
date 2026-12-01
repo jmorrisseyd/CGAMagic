@@ -1,0 +1,391 @@
+{
+  "set": {
+    "id": "1f5fb442-11fe-4cfd-8507-9e1d5c66593d",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish GCSE Module 5: ¿Qué tal tus estudios?",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "1ddfa088-45b7-401f-a32c-ff731e758829",
+        "left": {
+          "kind": "text",
+          "text": "¿Cuál es tu asignatura favorita?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is your favourite subject?"
+        }
+      },
+      {
+        "id": "4b0bc88e-ca21-43b2-98b7-23c45b88b22b",
+        "left": {
+          "kind": "text",
+          "text": "Mi asignatura favorita es ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My favourite subject is ..."
+        }
+      },
+      {
+        "id": "247725a7-6ca5-4cf1-a161-6f331c2c0d18",
+        "left": {
+          "kind": "text",
+          "text": "Lo que más/menos me gusta es ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "What I like the most/least is ..."
+        }
+      },
+      {
+        "id": "1d3f982b-23aa-4ea5-88b9-6253c3897b61",
+        "left": {
+          "kind": "text",
+          "text": "Se me da(n) bien/mal ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am good/bad at ..."
+        }
+      },
+      {
+        "id": "1da91dd4-93f2-4061-8f63-415be5e813c1",
+        "left": {
+          "kind": "text",
+          "text": "el dibujo/teatro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Art/ Drama"
+        }
+      },
+      {
+        "id": "76101d1e-8dd4-4818-9a9d-b9a30b071c72",
+        "left": {
+          "kind": "text",
+          "text": "el español/inglés"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Spanish/English"
+        }
+      },
+      {
+        "id": "c79f2a93-bdd5-4674-90fe-c0fcfb114ae1",
+        "left": {
+          "kind": "text",
+          "text": "la geografía/historia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Geography/ History"
+        }
+      },
+      {
+        "id": "db78fa64-900d-4956-8c72-ec3132a31f39",
+        "left": {
+          "kind": "text",
+          "text": "la literatura/música"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Literature/Music"
+        }
+      },
+      {
+        "id": "5be1054d-0b2f-4fbb-bbbc-615660e1981b",
+        "left": {
+          "kind": "text",
+          "text": "la religión/educación física"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Religión/PE"
+        }
+      },
+      {
+        "id": "8b1d5414-3c06-43aa-b6bc-39bd854e5343",
+        "left": {
+          "kind": "text",
+          "text": "la tecnología/informática"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Technology/IT"
+        }
+      },
+      {
+        "id": "4dc1e269-b272-4a24-8b34-dcf115158352",
+        "left": {
+          "kind": "text",
+          "text": "las ciencias/matemáticas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Science(s)/Maths"
+        }
+      },
+      {
+        "id": "2a79ab84-2bf5-431f-b5ed-dd9d185f1135",
+        "left": {
+          "kind": "text",
+          "text": "los idiomas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "languages"
+        }
+      },
+      {
+        "id": "266f51c7-4540-46d1-bb70-ca73b1d1237c",
+        "left": {
+          "kind": "text",
+          "text": "porque / ya que es/son ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "because it is / they are ..."
+        }
+      },
+      {
+        "id": "e7928658-d5ec-40b8-ab63-cc4802432b6d",
+        "left": {
+          "kind": "text",
+          "text": "aburrido/a(s) / difícil(es)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "boring / difficult"
+        }
+      },
+      {
+        "id": "d9577e33-17db-4449-b6f2-c324639e0d91",
+        "left": {
+          "kind": "text",
+          "text": "divertido/a(s) / duro/a(s)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "fun/amusing / hard"
+        }
+      },
+      {
+        "id": "0050fa08-23d7-4128-bcac-d2a0d7196746",
+        "left": {
+          "kind": "text",
+          "text": "fácil(es) / importante(s)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "easy / important"
+        }
+      },
+      {
+        "id": "e7ee9738-3dcc-4979-b7b6-1c71c7baa176",
+        "left": {
+          "kind": "text",
+          "text": "imposible(s) / interesante(s)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "impossible / interesting"
+        }
+      },
+      {
+        "id": "b0514a70-9f51-4214-807d-aae5a08f17da",
+        "left": {
+          "kind": "text",
+          "text": "útil(es) / práctico/a(s)."
+        },
+        "right": {
+          "kind": "text",
+          "text": "useful / practical"
+        }
+      },
+      {
+        "id": "5aaf2c8f-b5de-4597-ab41-87d2bc3a37c0",
+        "left": {
+          "kind": "text",
+          "text": "complejo/a(s)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "complex"
+        }
+      },
+      {
+        "id": "c148daf2-d51e-4719-9ae7-f2174a3ae941",
+        "left": {
+          "kind": "text",
+          "text": "pesado/a(s)."
+        },
+        "right": {
+          "kind": "text",
+          "text": "annoying/boring"
+        }
+      },
+      {
+        "id": "647e854a-4066-4317-83bd-dba7e6274ef4",
+        "left": {
+          "kind": "text",
+          "text": "Me cuesta (mucho) ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I find it very difficult to ..."
+        }
+      },
+      {
+        "id": "7d509ed9-91af-49d6-8533-76b8ef0ab2a0",
+        "left": {
+          "kind": "text",
+          "text": "Es difícil ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It is difficult ..."
+        }
+      },
+      {
+        "id": "070e836c-77a1-4c5d-abf2-9f39ec57fb80",
+        "left": {
+          "kind": "text",
+          "text": "recordar todas las fechas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to remember all the dates"
+        }
+      },
+      {
+        "id": "c3d3ce7c-edf5-4659-b066-4914db259d27",
+        "left": {
+          "kind": "text",
+          "text": "resolver los problemas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to resolve problems"
+        }
+      },
+      {
+        "id": "ee83b34e-361e-4ed5-8762-698318a0f349",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué vas a hacer para tener éxito?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What are you going to do to be successful?"
+        }
+      },
+      {
+        "id": "727cf2b6-b15e-40f8-9e69-5a58fff52124",
+        "left": {
+          "kind": "text",
+          "text": "Para aprobar mis exámenes, ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "To pass my exams, ..."
+        }
+      },
+      {
+        "id": "6f7aaed0-aa09-4d29-a24a-1cba8d74e0bc",
+        "left": {
+          "kind": "text",
+          "text": "Para mejorar mi nivel, ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "To improve my level, ..."
+        }
+      },
+      {
+        "id": "66680152-43aa-4da6-b4fd-d3d0a55c1de0",
+        "left": {
+          "kind": "text",
+          "text": "Para sacar buenas/mejores notas, ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "To get good/better marks, ..."
+        }
+      },
+      {
+        "id": "7485a77e-b6ce-406f-9a93-3bf35c4ec3ac",
+        "left": {
+          "kind": "text",
+          "text": "Para tener éxito en la prueba, ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "To be successful in the test, ..."
+        }
+      },
+      {
+        "id": "8040785b-03ae-4d2e-82d8-bdaf5606c1d3",
+        "left": {
+          "kind": "text",
+          "text": "aprenderé de mis errores"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will learn from my mistakes"
+        }
+      },
+      {
+        "id": "50dc0cd7-716e-44f6-a3c4-a8ff18847ed7",
+        "left": {
+          "kind": "text",
+          "text": "participaré más en clase"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will participate more in class"
+        }
+      },
+      {
+        "id": "adbc314b-8724-4a20-a744-bedd418b84a9",
+        "left": {
+          "kind": "text",
+          "text": "preguntaré al profesor si no entiendo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will ask the teacher if I don't understand"
+        }
+      },
+      {
+        "id": "27bd9aab-a459-4925-97a4-249ff327fea9",
+        "left": {
+          "kind": "text",
+          "text": "pasaré más tiempo repasando"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will spend more time revising"
+        }
+      },
+      {
+        "id": "d60ef256-93ca-4014-aa78-7fc42102ce09",
+        "left": {
+          "kind": "text",
+          "text": "asistiré a clases de repaso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will attend revision classes"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

@@ -1,0 +1,1161 @@
+{
+  "set": {
+    "id": "366a65dc-c263-479c-acbb-4368bb76a7d7",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 9 Module 2: All vocab",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "17636a13-d8df-4d21-8ddf-876e3940a188",
+        "left": {
+          "kind": "text",
+          "text": "Soy..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am..."
+        }
+      },
+      {
+        "id": "8d6cc2f4-04ef-47ca-8600-c8d56e5d7261",
+        "left": {
+          "kind": "text",
+          "text": "camarero/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a waiter"
+        }
+      },
+      {
+        "id": "1a031840-4a35-4cb2-b79e-117e34f0e45b",
+        "left": {
+          "kind": "text",
+          "text": "cocinero/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a cook"
+        }
+      },
+      {
+        "id": "1180886e-b0f4-412f-93cb-0e75781512f5",
+        "left": {
+          "kind": "text",
+          "text": "dependiente/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a shop assistant"
+        }
+      },
+      {
+        "id": "b627c392-45f7-4cda-8dcd-e8aef4277191",
+        "left": {
+          "kind": "text",
+          "text": "esteticista"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a beautician"
+        }
+      },
+      {
+        "id": "f03782d9-68aa-4bf0-bdae-b134839e5038",
+        "left": {
+          "kind": "text",
+          "text": "jardinero/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a gardener"
+        }
+      },
+      {
+        "id": "3d08c560-ed2f-473e-ab1f-81177a3c41d8",
+        "left": {
+          "kind": "text",
+          "text": "limpiador(a)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a cleaner"
+        }
+      },
+      {
+        "id": "32d32426-5d45-44d8-ac68-03301d39ebdb",
+        "left": {
+          "kind": "text",
+          "text": "peluquero/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a hairdresser"
+        }
+      },
+      {
+        "id": "512275f3-c90d-47e4-b76d-9e7fd452fcc7",
+        "left": {
+          "kind": "text",
+          "text": "recepcionista"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a receptionist"
+        }
+      },
+      {
+        "id": "42055b32-9dae-4475-ad9d-35f123a86015",
+        "left": {
+          "kind": "text",
+          "text": "Tengo que..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I have to..."
+        }
+      },
+      {
+        "id": "b4a14b7f-6b3b-4192-bb30-c9849f4615af",
+        "left": {
+          "kind": "text",
+          "text": "contestar al teléfono y ayudar a los clientes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "answer the phone and help customers"
+        }
+      },
+      {
+        "id": "c6d6acf7-ee4a-4c47-803e-a55ed69da4a0",
+        "left": {
+          "kind": "text",
+          "text": "cortar el pelo a los clientes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "cut customers' hair"
+        }
+      },
+      {
+        "id": "55a4ba3e-01ba-4c67-b9b1-264586fe12dc",
+        "left": {
+          "kind": "text",
+          "text": "cuidar las plantas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "look after the plants"
+        }
+      },
+      {
+        "id": "246c9a97-396c-4217-bb8d-fc68bf1f9f6c",
+        "left": {
+          "kind": "text",
+          "text": "hacer manicuras"
+        },
+        "right": {
+          "kind": "text",
+          "text": "do manicures"
+        }
+      },
+      {
+        "id": "c3a01c7c-8384-42f2-a157-5db7dd9c8b10",
+        "left": {
+          "kind": "text",
+          "text": "limpiar habitaciones"
+        },
+        "right": {
+          "kind": "text",
+          "text": "clean rooms"
+        }
+      },
+      {
+        "id": "be55ffa8-34de-4025-bfd6-f9e2ec9b76d7",
+        "left": {
+          "kind": "text",
+          "text": "preparar comida"
+        },
+        "right": {
+          "kind": "text",
+          "text": "prepare food"
+        }
+      },
+      {
+        "id": "ca861c3c-5da6-442d-a941-24c5af7a2d8c",
+        "left": {
+          "kind": "text",
+          "text": "servir la comida en el restaurante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "serve food in the restaurant"
+        }
+      },
+      {
+        "id": "5fa03950-628e-417c-a9a3-19930da6dd5d",
+        "left": {
+          "kind": "text",
+          "text": "vender productos en la tienda"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sell products in the shop"
+        }
+      },
+      {
+        "id": "6fd951c5-715a-4b0e-a173-fd751014d215",
+        "left": {
+          "kind": "text",
+          "text": "¿Te gusta tu trabajo?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Do you like your job?"
+        }
+      },
+      {
+        "id": "cc22e2fb-5053-42e7-a9cf-8c277433692c",
+        "left": {
+          "kind": "text",
+          "text": "(No) Me gusta (nada) mi trabajo porque es..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I (don't) like my job (at all) because it is..."
+        }
+      },
+      {
+        "id": "1c177143-b549-4518-8bf7-6fc4f57f9db7",
+        "left": {
+          "kind": "text",
+          "text": "difícil"
+        },
+        "right": {
+          "kind": "text",
+          "text": "difficult"
+        }
+      },
+      {
+        "id": "9e7db148-1548-45b7-a81a-fbbf1db77ad0",
+        "left": {
+          "kind": "text",
+          "text": "duro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "hard"
+        }
+      },
+      {
+        "id": "04fcac92-e057-4cfd-abe8-dd9df891a49f",
+        "left": {
+          "kind": "text",
+          "text": "estimulante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "stimulating"
+        }
+      },
+      {
+        "id": "8d21512b-cbf0-4199-95d8-3c8283d47347",
+        "left": {
+          "kind": "text",
+          "text": "estresante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "stressful"
+        }
+      },
+      {
+        "id": "2f084501-7e84-4a4f-921a-c3f4b420c7e2",
+        "left": {
+          "kind": "text",
+          "text": "interesante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "interesting"
+        }
+      },
+      {
+        "id": "115e4c0c-edee-4db5-856b-a81bc8875893",
+        "left": {
+          "kind": "text",
+          "text": "monótono"
+        },
+        "right": {
+          "kind": "text",
+          "text": "monotonous"
+        }
+      },
+      {
+        "id": "1ea27181-8319-49ba-97b4-d5fadf050890",
+        "left": {
+          "kind": "text",
+          "text": "repetitivo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "repetitive"
+        }
+      },
+      {
+        "id": "83113208-2ee7-48c4-a9dd-539569499870",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo es tu jefe?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is your boss like?"
+        }
+      },
+      {
+        "id": "5acafb5f-f41a-40f8-a72c-6ea7b752d773",
+        "left": {
+          "kind": "text",
+          "text": "Mi jefe/a (no) es muy educado/a."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My boss is (not) very polite."
+        }
+      },
+      {
+        "id": "67f2d62a-c602-421a-960c-24802ebf4649",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo son los clientes?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What are the customers like?"
+        }
+      },
+      {
+        "id": "43e5a506-612d-479c-8499-a441f4a0f1ce",
+        "left": {
+          "kind": "text",
+          "text": "Los clientes son exigentes / maleducados."
+        },
+        "right": {
+          "kind": "text",
+          "text": "The customers are demanding / rude."
+        }
+      },
+      {
+        "id": "66a52015-3a28-402a-a820-a4fef25070df",
+        "left": {
+          "kind": "text",
+          "text": "Mis compañeros son simpáticos."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My colleagues are nice."
+        }
+      },
+      {
+        "id": "e445c3a5-b0a4-463a-aa71-0f495400be3d",
+        "left": {
+          "kind": "text",
+          "text": "En mi opinión, soy..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "In my opinion, I am..."
+        }
+      },
+      {
+        "id": "1c790162-321e-4d0c-a234-5834581f5014",
+        "left": {
+          "kind": "text",
+          "text": "Creo / Pienso que soy..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I think I am..."
+        }
+      },
+      {
+        "id": "64434776-00ea-49d1-9edc-9c4dfadd6eac",
+        "left": {
+          "kind": "text",
+          "text": "Soy muy / bastante..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am very / quite..."
+        }
+      },
+      {
+        "id": "38f39152-205f-45c9-b3d4-873a077e6869",
+        "left": {
+          "kind": "text",
+          "text": "ambicioso/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "ambitious"
+        }
+      },
+      {
+        "id": "a0ef504d-2baa-48c6-9571-9ce684588fab",
+        "left": {
+          "kind": "text",
+          "text": "creativo/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "creative"
+        }
+      },
+      {
+        "id": "afe96423-b97c-4a9c-b18b-967cc9f96d15",
+        "left": {
+          "kind": "text",
+          "text": "independiente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "independent"
+        }
+      },
+      {
+        "id": "61ff4c1e-95ae-48ff-ada3-2fde7da2f5a0",
+        "left": {
+          "kind": "text",
+          "text": "inteligente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "intelligent"
+        }
+      },
+      {
+        "id": "10d85f42-c8f6-40bb-b450-d352f72b5b1e",
+        "left": {
+          "kind": "text",
+          "text": "organizado/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "organised"
+        }
+      },
+      {
+        "id": "c8f43459-ca83-4484-abce-1b653b35da71",
+        "left": {
+          "kind": "text",
+          "text": "paciente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "patient"
+        }
+      },
+      {
+        "id": "a66e24d7-e226-4357-861f-a4b945896132",
+        "left": {
+          "kind": "text",
+          "text": "práctico/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "practical"
+        }
+      },
+      {
+        "id": "34f2333d-a72b-437a-8c92-eff9f0f73c82",
+        "left": {
+          "kind": "text",
+          "text": "responsable"
+        },
+        "right": {
+          "kind": "text",
+          "text": "responsible"
+        }
+      },
+      {
+        "id": "60158c57-80c4-419d-9b16-c181447176d5",
+        "left": {
+          "kind": "text",
+          "text": "serio/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "serious"
+        }
+      },
+      {
+        "id": "5cb1a07c-4876-4d59-bb44-7fb9852d4efd",
+        "left": {
+          "kind": "text",
+          "text": "sociable"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sociable"
+        }
+      },
+      {
+        "id": "8a7d508c-9959-4447-b4bb-8ea441a6b5f7",
+        "left": {
+          "kind": "text",
+          "text": "Me gustaría ser..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I would like to be..."
+        }
+      },
+      {
+        "id": "025c3abf-65d6-4fe8-a932-29f22bad5121",
+        "left": {
+          "kind": "text",
+          "text": "Quiero ser..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I want to be..."
+        }
+      },
+      {
+        "id": "f7a666f5-dc00-41d3-b587-49cc236136ff",
+        "left": {
+          "kind": "text",
+          "text": "abogado/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a lawyer"
+        }
+      },
+      {
+        "id": "f5a764b4-9eb7-4d74-9dd3-36e86bb56c23",
+        "left": {
+          "kind": "text",
+          "text": "cantante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a singer"
+        }
+      },
+      {
+        "id": "88639cd4-63ef-4c26-a236-4f456977cd30",
+        "left": {
+          "kind": "text",
+          "text": "diseñador(a)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a designer"
+        }
+      },
+      {
+        "id": "248317e4-4fe2-4368-8f78-84c1b3bb2daf",
+        "left": {
+          "kind": "text",
+          "text": "enfermero/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a nurse"
+        }
+      },
+      {
+        "id": "88f78660-6299-4df4-a62b-9aec25b07ce2",
+        "left": {
+          "kind": "text",
+          "text": "mecánico/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a mechanic"
+        }
+      },
+      {
+        "id": "8e813f3b-f1e0-4170-8f71-2065e1f32456",
+        "left": {
+          "kind": "text",
+          "text": "periodista"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a journalist"
+        }
+      },
+      {
+        "id": "91ad6fc3-f634-449f-a192-3def206a0b70",
+        "left": {
+          "kind": "text",
+          "text": "policía"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a police officer"
+        }
+      },
+      {
+        "id": "555f3e82-b51a-4241-89fa-b488ba64b96a",
+        "left": {
+          "kind": "text",
+          "text": "taxista"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a taxi driver"
+        }
+      },
+      {
+        "id": "9c768dd2-c852-4090-b7bd-0f0a16656eea",
+        "left": {
+          "kind": "text",
+          "text": "Me gustaría..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I would like..."
+        }
+      },
+      {
+        "id": "1b872fee-4729-430c-806d-ab4fb069ef5c",
+        "left": {
+          "kind": "text",
+          "text": "No me gustaría (nada)..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I wouldn't like... (at all)"
+        }
+      },
+      {
+        "id": "b887f996-6ed1-462d-a23a-0db2204ae903",
+        "left": {
+          "kind": "text",
+          "text": "trabajar al aire libre"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to work in the open air"
+        }
+      },
+      {
+        "id": "003d7c75-436d-457e-b7eb-06d2a3845097",
+        "left": {
+          "kind": "text",
+          "text": "trabajar con animales"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to work with animals"
+        }
+      },
+      {
+        "id": "9b75a4ac-1e19-4b51-b287-6fb1622f8223",
+        "left": {
+          "kind": "text",
+          "text": "trabajar con niños"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to work with children"
+        }
+      },
+      {
+        "id": "8e1a60eb-d8c7-41d5-aa8e-d3051479c628",
+        "left": {
+          "kind": "text",
+          "text": "trabajar en equipo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to work in a team"
+        }
+      },
+      {
+        "id": "f31f4821-34f0-444b-81c4-1e712d3b0da0",
+        "left": {
+          "kind": "text",
+          "text": "trabajar en una oficina"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to work in an office"
+        }
+      },
+      {
+        "id": "edbdc295-a1ed-4e3f-a325-a11cdcf73a60",
+        "left": {
+          "kind": "text",
+          "text": "trabajar solo/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to work alone"
+        }
+      },
+      {
+        "id": "3b79c97a-4031-43b5-8384-a20551232a91",
+        "left": {
+          "kind": "text",
+          "text": "hacer un trabajo creativo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to do a creative job"
+        }
+      },
+      {
+        "id": "d7064903-eac1-414e-b069-63ee0c5a6365",
+        "left": {
+          "kind": "text",
+          "text": "hacer un trabajo manual"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to do a manual job"
+        }
+      },
+      {
+        "id": "69c4fb52-299c-40bc-b1f2-ed23f71157b0",
+        "left": {
+          "kind": "text",
+          "text": "En el futuro..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "In the future..."
+        }
+      },
+      {
+        "id": "692e3f18-1fe4-43d0-8942-c25d89500cdc",
+        "left": {
+          "kind": "text",
+          "text": "Voy a..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am going to..."
+        }
+      },
+      {
+        "id": "0ecba411-2ece-4ae9-9faf-9fe1d2267240",
+        "left": {
+          "kind": "text",
+          "text": "ganar mucho dinero"
+        },
+        "right": {
+          "kind": "text",
+          "text": "earn lots of money"
+        }
+      },
+      {
+        "id": "52b90134-c2ce-4d62-9197-a34212a7691c",
+        "left": {
+          "kind": "text",
+          "text": "hacer un trabajo interesante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "do an interesting job"
+        }
+      },
+      {
+        "id": "14da6f6d-7c50-4788-b76a-412ff65b827d",
+        "left": {
+          "kind": "text",
+          "text": "ir a la universidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go to university"
+        }
+      },
+      {
+        "id": "5f561113-64fe-4629-b7a4-869c8c66af37",
+        "left": {
+          "kind": "text",
+          "text": "ser famoso/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "be famous"
+        }
+      },
+      {
+        "id": "a923e016-3e90-482a-ba82-49f8e7499999",
+        "left": {
+          "kind": "text",
+          "text": "ser voluntario/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "be a volunteer"
+        }
+      },
+      {
+        "id": "ce1c7594-5d0d-47b6-86f9-ae5e42459478",
+        "left": {
+          "kind": "text",
+          "text": "tener hijos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "have children"
+        }
+      },
+      {
+        "id": "e9ae06e6-904f-4d6b-8c7d-efe3ddb72d86",
+        "left": {
+          "kind": "text",
+          "text": "viajar (mucho)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "travel (a lot)"
+        }
+      },
+      {
+        "id": "35b22b4f-ca0e-4728-b02f-7e658a9db6a0",
+        "left": {
+          "kind": "text",
+          "text": "vivir en el extranjero"
+        },
+        "right": {
+          "kind": "text",
+          "text": "live abroad"
+        }
+      },
+      {
+        "id": "c12311c1-5137-49b7-a312-91af33405c78",
+        "left": {
+          "kind": "text",
+          "text": "Va a ser (muy) interesante."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It is going to be (very) interesting."
+        }
+      },
+      {
+        "id": "89898692-a79b-4580-9cca-beda9c8675f4",
+        "left": {
+          "kind": "text",
+          "text": "¿En qué trabajas?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What do you do for a living?"
+        }
+      },
+      {
+        "id": "43168b2a-3b36-4276-a5f3-5cf8dae01b0e",
+        "left": {
+          "kind": "text",
+          "text": "¿Por qué decidiste ser...?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Why did you decide to be a...?"
+        }
+      },
+      {
+        "id": "45ada8b2-5d6e-4255-93d4-dd18cc940dbb",
+        "left": {
+          "kind": "text",
+          "text": "Me gusta mucho... y por eso decidí ser..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I really like... and so I decided to be a..."
+        }
+      },
+      {
+        "id": "852ed6ae-7f40-408d-9d6e-6cf527e3f729",
+        "left": {
+          "kind": "text",
+          "text": "Estudié... y me encantó."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I studied... and I loved it."
+        }
+      },
+      {
+        "id": "9fdbd228-bb06-4418-a464-28e75665b430",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo es un día de trabajo típico?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is a typical working day like?"
+        }
+      },
+      {
+        "id": "b1da7baf-a97f-4fa4-a903-7ea9fb7cefd2",
+        "left": {
+          "kind": "text",
+          "text": "Hablo con clientes."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I talk to customers."
+        }
+      },
+      {
+        "id": "059de1c5-820e-460b-9705-9c8befda48f3",
+        "left": {
+          "kind": "text",
+          "text": "Leo mi agenda."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I read my diary."
+        }
+      },
+      {
+        "id": "31f07cdf-1743-45fd-bf95-5a64992fbbc1",
+        "left": {
+          "kind": "text",
+          "text": "Preparo mis cosas."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I prepare my things."
+        }
+      },
+      {
+        "id": "3966b978-0fec-4d69-b5c5-18c086ae4278",
+        "left": {
+          "kind": "text",
+          "text": "Trabajo con mi equipo."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I work with my team."
+        }
+      },
+      {
+        "id": "cbb443f3-4d44-4722-88ac-fa69e1989c8e",
+        "left": {
+          "kind": "text",
+          "text": "Voy a la oficina."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I go to the office."
+        }
+      },
+      {
+        "id": "fea1a582-bc8d-4944-85d5-85c75f8e1821",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué cualidades tienes que tener?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What qualities do you need to have?"
+        }
+      },
+      {
+        "id": "a3e928a7-f603-4ceb-9b9e-2ee34318e5e0",
+        "left": {
+          "kind": "text",
+          "text": "Tienes que ser..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "You need to be..."
+        }
+      },
+      {
+        "id": "2efbde0e-e2b8-482c-909b-84f0163d6505",
+        "left": {
+          "kind": "text",
+          "text": "En mi trabajo, los idiomas son muy importantes."
+        },
+        "right": {
+          "kind": "text",
+          "text": "In my job, languages are very important."
+        }
+      },
+      {
+        "id": "af8d2b45-1ef8-4a81-aa3b-ceb1f44edc7a",
+        "left": {
+          "kind": "text",
+          "text": "Hablo español, alemán e inglés."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I speak Spanish, German and English."
+        }
+      },
+      {
+        "id": "ef085151-1f8e-479c-93f1-690b3a42dc2c",
+        "left": {
+          "kind": "text",
+          "text": "¿Cuáles son tus ambiciones para el futuro?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What are your future ambitions?"
+        }
+      },
+      {
+        "id": "29ecafad-0be2-4e96-80af-1ee7d4a09ae3",
+        "left": {
+          "kind": "text",
+          "text": "Voy a estudiar / trabajar en..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am going to study / work in..."
+        }
+      },
+      {
+        "id": "166b2a9d-d9ab-476a-bfb9-99b5accf37f0",
+        "left": {
+          "kind": "text",
+          "text": "¡Va a ser guay / fenomenal / flipante!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "It is going to be cool / fantastic / awesome!"
+        }
+      },
+      {
+        "id": "293fe94c-2156-4da3-be2c-ec389b251e6a",
+        "left": {
+          "kind": "text",
+          "text": "mi/mis"
+        },
+        "right": {
+          "kind": "text",
+          "text": "my"
+        }
+      },
+      {
+        "id": "6bc8f97c-b0ff-4255-8019-d8315f53fefe",
+        "left": {
+          "kind": "text",
+          "text": "tu/tus"
+        },
+        "right": {
+          "kind": "text",
+          "text": "your"
+        }
+      },
+      {
+        "id": "53515e8f-961c-43c4-8605-ee45a138ab4a",
+        "left": {
+          "kind": "text",
+          "text": "además"
+        },
+        "right": {
+          "kind": "text",
+          "text": "what's more"
+        }
+      },
+      {
+        "id": "67f9e98d-9873-49e5-81b2-77ee72465967",
+        "left": {
+          "kind": "text",
+          "text": "más"
+        },
+        "right": {
+          "kind": "text",
+          "text": "more"
+        }
+      },
+      {
+        "id": "2f128ead-2f86-486c-a75d-486634104a2a",
+        "left": {
+          "kind": "text",
+          "text": "a veces"
+        },
+        "right": {
+          "kind": "text",
+          "text": "at times"
+        }
+      },
+      {
+        "id": "a3f9ae3b-c1ca-494d-84d7-4d2b08ba2682",
+        "left": {
+          "kind": "text",
+          "text": "también"
+        },
+        "right": {
+          "kind": "text",
+          "text": "also"
+        }
+      },
+      {
+        "id": "5b34ba7f-eaa6-4cc2-9ac9-0cd3f126304c",
+        "left": {
+          "kind": "text",
+          "text": "a ver / bueno / pues"
+        },
+        "right": {
+          "kind": "text",
+          "text": "well"
+        }
+      },
+      {
+        "id": "125c9598-2a29-406c-ad20-f96da19fc226",
+        "left": {
+          "kind": "text",
+          "text": "por eso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "so / therefore"
+        }
+      },
+      {
+        "id": "dba19a17-1f0c-41bf-93bf-be419b8a8504",
+        "left": {
+          "kind": "text",
+          "text": "así que"
+        },
+        "right": {
+          "kind": "text",
+          "text": "so / therefore"
+        }
+      },
+      {
+        "id": "3e4b6303-46ea-4a5f-9672-8c205af4b2c2",
+        "left": {
+          "kind": "text",
+          "text": "primero"
+        },
+        "right": {
+          "kind": "text",
+          "text": "first"
+        }
+      },
+      {
+        "id": "02b8e51a-2ad3-4bf4-b526-c4c75c336234",
+        "left": {
+          "kind": "text",
+          "text": "luego"
+        },
+        "right": {
+          "kind": "text",
+          "text": "then"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

@@ -1,0 +1,820 @@
+{
+  "set": {
+    "id": "11a98a4d-9113-4058-8178-63345b061488",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish A Level Unidad 5 - Los medios de comunicación: 5.3 ¡Sígueme en Facebook!",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "2b444ae9-58c8-4b88-91ca-088d0f048c2c",
+        "left": {
+          "kind": "text",
+          "text": "el/la activista"
+        },
+        "right": {
+          "kind": "text",
+          "text": "activist"
+        }
+      },
+      {
+        "id": "162d3484-1849-4b94-a671-9cc0e37fd522",
+        "left": {
+          "kind": "text",
+          "text": "a cuentagotas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "by dribs and drabs"
+        }
+      },
+      {
+        "id": "27cfe6f7-1d7e-468a-b900-85a55b7e181a",
+        "left": {
+          "kind": "text",
+          "text": "actualizar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to update"
+        }
+      },
+      {
+        "id": "af90938b-52d3-4761-8d12-10a9f6483d80",
+        "left": {
+          "kind": "text",
+          "text": "adicto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "addicted, hooked"
+        }
+      },
+      {
+        "id": "b307032f-f96c-4830-9d88-3d6974334ccc",
+        "left": {
+          "kind": "text",
+          "text": "adjuntar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to attach"
+        }
+      },
+      {
+        "id": "f6c3d7e5-9009-463a-ac63-8b05ae1e0708",
+        "left": {
+          "kind": "text",
+          "text": "alimentar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to feed"
+        }
+      },
+      {
+        "id": "2f53200a-42ac-4037-a83b-291daac4f46b",
+        "left": {
+          "kind": "text",
+          "text": "la almohadilla (#)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "hash (#)"
+        }
+      },
+      {
+        "id": "b823e7f0-920e-46d4-9e25-2e55bd32408e",
+        "left": {
+          "kind": "text",
+          "text": "aportar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to bring in"
+        }
+      },
+      {
+        "id": "b79482a5-3367-4d9a-8bf7-e08fba937903",
+        "left": {
+          "kind": "text",
+          "text": "arrasar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to triumph"
+        }
+      },
+      {
+        "id": "e6d3297e-e79c-4bb5-adba-31a9e426a566",
+        "left": {
+          "kind": "text",
+          "text": "bajar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to download"
+        }
+      },
+      {
+        "id": "c22722d8-1d03-4f24-a22a-da0efef2fe54",
+        "left": {
+          "kind": "text",
+          "text": "borrar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to erase"
+        }
+      },
+      {
+        "id": "613d43c4-aa89-462d-97d8-a681c8ebf9e4",
+        "left": {
+          "kind": "text",
+          "text": "captar talento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to head hunt"
+        }
+      },
+      {
+        "id": "da606043-2bd4-4d91-b277-40277a913fb1",
+        "left": {
+          "kind": "text",
+          "text": "el carácter"
+        },
+        "right": {
+          "kind": "text",
+          "text": "character, digit"
+        }
+      },
+      {
+        "id": "97549c6e-aa6c-4f2a-ba87-30f0a1a7e67c",
+        "left": {
+          "kind": "text",
+          "text": "categorizar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to classify, to categorise"
+        }
+      },
+      {
+        "id": "72a6824b-80f6-4564-aadc-e5b04a1c4b1a",
+        "left": {
+          "kind": "text",
+          "text": "chatear"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to chat"
+        }
+      },
+      {
+        "id": "e64e8965-6f90-4417-9a97-0d90d6379b67",
+        "left": {
+          "kind": "text",
+          "text": "colgar (cuelgo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to upload, to post"
+        }
+      },
+      {
+        "id": "1e3bd0ec-cabf-46ff-8036-0dc81048ddc5",
+        "left": {
+          "kind": "text",
+          "text": "compartir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to share"
+        }
+      },
+      {
+        "id": "3a920b99-4786-4516-816f-720eb72fc12a",
+        "left": {
+          "kind": "text",
+          "text": "contar nuestra vida (cuento)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to reveal your life"
+        }
+      },
+      {
+        "id": "33a1fdc5-f953-4092-9f33-bc7bc25cf5ca",
+        "left": {
+          "kind": "text",
+          "text": "conversar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to have a conversation"
+        }
+      },
+      {
+        "id": "fd7fb27b-3089-4cae-86f3-488094035314",
+        "left": {
+          "kind": "text",
+          "text": "crear eventos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to create events"
+        }
+      },
+      {
+        "id": "5f79d4ee-74fa-4009-9efc-2bbe4726bc5a",
+        "left": {
+          "kind": "text",
+          "text": "la crítica"
+        },
+        "right": {
+          "kind": "text",
+          "text": "criticism"
+        }
+      },
+      {
+        "id": "087f438e-ff80-437d-a633-77daee20cfac",
+        "left": {
+          "kind": "text",
+          "text": "darse (doy) de alta/baja"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to join, to sign up/to unsubscribe"
+        }
+      },
+      {
+        "id": "4173c82f-0917-415b-81ae-1bc70f792392",
+        "left": {
+          "kind": "text",
+          "text": "dejarse influir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be influenced"
+        }
+      },
+      {
+        "id": "6ab960e7-a104-4885-ab4f-f300a8440147",
+        "left": {
+          "kind": "text",
+          "text": "descargar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to download"
+        }
+      },
+      {
+        "id": "c0f238ac-68c1-476a-9256-b8b7f7396169",
+        "left": {
+          "kind": "text",
+          "text": "destacar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to stand out"
+        }
+      },
+      {
+        "id": "a0d70d14-680b-4276-b773-48cf3f24edd5",
+        "left": {
+          "kind": "text",
+          "text": "detectar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to detect"
+        }
+      },
+      {
+        "id": "200c1139-c9d4-425c-af03-851495924299",
+        "left": {
+          "kind": "text",
+          "text": "el emoticón"
+        },
+        "right": {
+          "kind": "text",
+          "text": "emoticon"
+        }
+      },
+      {
+        "id": "823a7aae-1883-4c12-957a-72461ee9a1aa",
+        "left": {
+          "kind": "text",
+          "text": "el enfoque comercial"
+        },
+        "right": {
+          "kind": "text",
+          "text": "commercial approach"
+        }
+      },
+      {
+        "id": "8d4808ad-0482-452e-9e68-ab14fcee4ad1",
+        "left": {
+          "kind": "text",
+          "text": "enviar (envío)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to send"
+        }
+      },
+      {
+        "id": "cfd1fd02-6589-409c-ab46-eeeaf030f7c5",
+        "left": {
+          "kind": "text",
+          "text": "espaciar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to space out"
+        }
+      },
+      {
+        "id": "7f1f16b3-b010-4ef3-90ba-867447a56951",
+        "left": {
+          "kind": "text",
+          "text": "el estudio de mercado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "market research"
+        }
+      },
+      {
+        "id": "6aea3183-17c2-4ae0-92d1-d05244c64d35",
+        "left": {
+          "kind": "text",
+          "text": "etiquetar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to label"
+        }
+      },
+      {
+        "id": "3f062911-9eb4-4112-aa48-458a1159b19b",
+        "left": {
+          "kind": "text",
+          "text": "generar tráfico"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to generate traffic"
+        }
+      },
+      {
+        "id": "fc9cb008-de61-4312-9d1f-e58a3611ec69",
+        "left": {
+          "kind": "text",
+          "text": "la geolocalización"
+        },
+        "right": {
+          "kind": "text",
+          "text": "geopositioning"
+        }
+      },
+      {
+        "id": "0d4d96b2-aaae-4fe4-979a-cbdc91f9c9af",
+        "left": {
+          "kind": "text",
+          "text": "gestionar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to manage"
+        }
+      },
+      {
+        "id": "c45a9ded-d75c-4848-8b24-28315066ffb0",
+        "left": {
+          "kind": "text",
+          "text": "guardar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to save"
+        }
+      },
+      {
+        "id": "828e381b-4d60-4eaf-8fd2-1978a385be38",
+        "left": {
+          "kind": "text",
+          "text": "hablar de productos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to talk about products"
+        }
+      },
+      {
+        "id": "6b7444b1-94e0-4426-983f-5aa17949b80a",
+        "left": {
+          "kind": "text",
+          "text": "hacer contactos (hago)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to network, to make contacts"
+        }
+      },
+      {
+        "id": "33ca081c-75c7-470b-8943-ef258e1c1a40",
+        "left": {
+          "kind": "text",
+          "text": "la herramienta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "tool"
+        }
+      },
+      {
+        "id": "c1d7939c-c1be-433c-8ecc-416113c25126",
+        "left": {
+          "kind": "text",
+          "text": "el icono"
+        },
+        "right": {
+          "kind": "text",
+          "text": "icon"
+        }
+      },
+      {
+        "id": "812c0bd8-8c28-4846-903b-d044e0c4e588",
+        "left": {
+          "kind": "text",
+          "text": "la interactividad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "interactivity"
+        }
+      },
+      {
+        "id": "aaee9dc7-eadc-4314-a625-cafce3844f73",
+        "left": {
+          "kind": "text",
+          "text": "interactuar (interactúo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to interact"
+        }
+      },
+      {
+        "id": "b523a7c8-a6f4-4e03-8999-8100813d9011",
+        "left": {
+          "kind": "text",
+          "text": "intercambiar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to exchange"
+        }
+      },
+      {
+        "id": "5139f0fe-bab3-4edc-92c4-5d15340aa496",
+        "left": {
+          "kind": "text",
+          "text": "el lanzamiento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a launch"
+        }
+      },
+      {
+        "id": "05637484-ae5d-4d36-8564-6d04015ba3ae",
+        "left": {
+          "kind": "text",
+          "text": "la limitación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "limitation"
+        }
+      },
+      {
+        "id": "0f7d296b-8be3-4db9-bd32-88f69f6313ca",
+        "left": {
+          "kind": "text",
+          "text": "mantenerse en contacto con (mantengo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to keep in touch"
+        }
+      },
+      {
+        "id": "455882e7-bccc-4f56-871c-26c8d3dce526",
+        "left": {
+          "kind": "text",
+          "text": "moderar una comunidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to moderate a community"
+        }
+      },
+      {
+        "id": "700eacd3-04c8-4b81-877c-679f09e21775",
+        "left": {
+          "kind": "text",
+          "text": "monitorizar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to monitor"
+        }
+      },
+      {
+        "id": "0c86c2d8-69bc-4eb7-ab83-f6f956a7a406",
+        "left": {
+          "kind": "text",
+          "text": "mostrar (muestro)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to show, to share"
+        }
+      },
+      {
+        "id": "ac4cb3e1-a4e8-40a2-8e10-40f25b9ef481",
+        "left": {
+          "kind": "text",
+          "text": "el motor de búsqueda"
+        },
+        "right": {
+          "kind": "text",
+          "text": "search engine"
+        }
+      },
+      {
+        "id": "35c5c21f-5487-4d6a-b26d-5410cdb96cf3",
+        "left": {
+          "kind": "text",
+          "text": "el navegador"
+        },
+        "right": {
+          "kind": "text",
+          "text": "browser"
+        }
+      },
+      {
+        "id": "1c1f06c9-a371-474e-ba49-2d292288e153",
+        "left": {
+          "kind": "text",
+          "text": "participar en concursos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to take part in a competition"
+        }
+      },
+      {
+        "id": "616b6982-21a2-4111-a79c-8a0bd7f2f7f3",
+        "left": {
+          "kind": "text",
+          "text": "patrocinar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to sponsor"
+        }
+      },
+      {
+        "id": "2cdaab54-43d1-4396-8c87-da2263a1e408",
+        "left": {
+          "kind": "text",
+          "text": "pedir opinión (pido)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to ask for an opinion"
+        }
+      },
+      {
+        "id": "5ca8b7ef-ec16-47fb-9937-8fe8042fcf73",
+        "left": {
+          "kind": "text",
+          "text": "el perfil"
+        },
+        "right": {
+          "kind": "text",
+          "text": "profile"
+        }
+      },
+      {
+        "id": "e2e56c97-7e60-45aa-82b0-64fd433568c1",
+        "left": {
+          "kind": "text",
+          "text": "ponerse al día (pongo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to get up to date"
+        }
+      },
+      {
+        "id": "1d696197-5eb3-4311-8081-086ce021fce6",
+        "left": {
+          "kind": "text",
+          "text": "postear"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to post"
+        }
+      },
+      {
+        "id": "ae804145-6cb0-470b-95c7-25e02749b743",
+        "left": {
+          "kind": "text",
+          "text": "potente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "powerful"
+        }
+      },
+      {
+        "id": "21faeb80-9d69-4b1c-aba3-653752c054ac",
+        "left": {
+          "kind": "text",
+          "text": "promocionar una marca"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to promote a brand"
+        }
+      },
+      {
+        "id": "59593fb2-c227-48f9-a62c-5a5429349837",
+        "left": {
+          "kind": "text",
+          "text": "la puntuación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "score"
+        }
+      },
+      {
+        "id": "377b77c6-4db7-40c7-b29e-144e6af6061d",
+        "left": {
+          "kind": "text",
+          "text": "la queja"
+        },
+        "right": {
+          "kind": "text",
+          "text": "complaint"
+        }
+      },
+      {
+        "id": "d3d11dd6-bb26-4afc-82a3-badd0c476186",
+        "left": {
+          "kind": "text",
+          "text": "registrarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to register"
+        }
+      },
+      {
+        "id": "c9312cda-823d-47e8-a008-a2a073703cf6",
+        "left": {
+          "kind": "text",
+          "text": "la saturación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "overload"
+        }
+      },
+      {
+        "id": "d8328dbc-4df1-45ba-8094-bf678609caa9",
+        "left": {
+          "kind": "text",
+          "text": "el/la seguidor/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "follower"
+        }
+      },
+      {
+        "id": "afcaee2b-074c-437d-8a38-25b100b22c43",
+        "left": {
+          "kind": "text",
+          "text": "seguir (sigo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to follow"
+        }
+      },
+      {
+        "id": "6f8f5d90-016e-4051-9c5e-2dfe7157a580",
+        "left": {
+          "kind": "text",
+          "text": "el servicio al cliente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "customer service"
+        }
+      },
+      {
+        "id": "e5d8164d-ce8d-419b-8d61-877694c338c6",
+        "left": {
+          "kind": "text",
+          "text": "sobrepasar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to go over"
+        }
+      },
+      {
+        "id": "908fd9b5-ab57-454a-ad91-8ff053c2f11c",
+        "left": {
+          "kind": "text",
+          "text": "la solicitud de amistad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "friend request"
+        }
+      },
+      {
+        "id": "4db6c891-e1a2-4f07-92d3-69085abe54ba",
+        "left": {
+          "kind": "text",
+          "text": "subir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to upload"
+        }
+      },
+      {
+        "id": "9f426113-25a5-4ea4-ada7-f78083b2279b",
+        "left": {
+          "kind": "text",
+          "text": "unir fuerzas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to join forces"
+        }
+      },
+      {
+        "id": "f8b21004-9db7-4d9a-84b8-f42aff7624b3",
+        "left": {
+          "kind": "text",
+          "text": "el/la usuario/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "user"
+        }
+      },
+      {
+        "id": "449e63b2-48d1-45e7-904f-75c1b1eb0a7e",
+        "left": {
+          "kind": "text",
+          "text": "viral"
+        },
+        "right": {
+          "kind": "text",
+          "text": "viral"
+        }
+      },
+      {
+        "id": "d6c1e94f-274a-4549-83e4-5dd2570be015",
+        "left": {
+          "kind": "text",
+          "text": "la visibilidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "visibility"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

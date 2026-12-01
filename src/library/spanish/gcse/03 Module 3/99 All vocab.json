@@ -1,0 +1,2008 @@
+{
+  "set": {
+    "id": "8133732e-8c0d-424a-8e29-0198db158ce8",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish GCSE Module 3: All vocab",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "2902d475-e5a0-49aa-bb0e-9bb55d0609dc",
+        "left": {
+          "kind": "text",
+          "text": "¿Quién es mi familia?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Who is my family?"
+        }
+      },
+      {
+        "id": "eea1bdea-6b76-435f-ba25-78695edb6d8e",
+        "left": {
+          "kind": "text",
+          "text": "mi(s) / tu(s)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "my / your"
+        }
+      },
+      {
+        "id": "17f33b34-b706-4d00-a09c-2f2f204e0c3d",
+        "left": {
+          "kind": "text",
+          "text": "su(s)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "his/her/their"
+        }
+      },
+      {
+        "id": "4760e98c-e170-413c-82d2-981016994350",
+        "left": {
+          "kind": "text",
+          "text": "nuestro/a(s) / vuestro/a(s)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "our / your"
+        }
+      },
+      {
+        "id": "4fd5a2db-0eb6-4b0b-b3e9-615cc3bd5829",
+        "left": {
+          "kind": "text",
+          "text": "el padre / el padrastro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "father / step-father"
+        }
+      },
+      {
+        "id": "a620ad7b-d15d-42b0-afac-3c3e94830957",
+        "left": {
+          "kind": "text",
+          "text": "la madre / la madrastra"
+        },
+        "right": {
+          "kind": "text",
+          "text": "mother / step-mother"
+        }
+      },
+      {
+        "id": "e3724f1c-143a-4e23-8460-6d60c4150b48",
+        "left": {
+          "kind": "text",
+          "text": "el hermano / el hermanastro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "brother / step-brother"
+        }
+      },
+      {
+        "id": "105d2aa6-b570-419b-a93c-ff94e12a976a",
+        "left": {
+          "kind": "text",
+          "text": "la hermana / la hermanastra"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sister / step-sister"
+        }
+      },
+      {
+        "id": "258cfd04-6147-4ef9-9ea7-c771b2561a27",
+        "left": {
+          "kind": "text",
+          "text": "el primo / la prima"
+        },
+        "right": {
+          "kind": "text",
+          "text": "(male) cousin / (female) cousin"
+        }
+      },
+      {
+        "id": "5c7831c0-d9b6-4973-95bc-c05df587363d",
+        "left": {
+          "kind": "text",
+          "text": "los padres / los hermanos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "parents / siblings"
+        }
+      },
+      {
+        "id": "8b6caf53-91d5-4a5c-9d32-79165b3a149c",
+        "left": {
+          "kind": "text",
+          "text": "el hijo (único) / la hija (única)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "(only) son / (only) daughter"
+        }
+      },
+      {
+        "id": "5fb6fc1d-84e1-4bb8-bbb3-1b4db3601973",
+        "left": {
+          "kind": "text",
+          "text": "el abuelo / la abuela"
+        },
+        "right": {
+          "kind": "text",
+          "text": "grandfather / grandmother"
+        }
+      },
+      {
+        "id": "689c10dc-5e33-449a-adf3-1a1a24511861",
+        "left": {
+          "kind": "text",
+          "text": "los abuelos / los gemelos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "grandparents / twins"
+        }
+      },
+      {
+        "id": "bd40020e-eb1e-4c20-9092-4d19f26bbfec",
+        "left": {
+          "kind": "text",
+          "text": "el tío / la tía"
+        },
+        "right": {
+          "kind": "text",
+          "text": "uncle / aunt"
+        }
+      },
+      {
+        "id": "c158c5f8-2162-4daa-9871-3e3009f9c793",
+        "left": {
+          "kind": "text",
+          "text": "el bebé"
+        },
+        "right": {
+          "kind": "text",
+          "text": "baby"
+        }
+      },
+      {
+        "id": "46fb8b8a-afcb-4ab6-8db3-e4d5499c9636",
+        "left": {
+          "kind": "text",
+          "text": "los miembros de la familia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "members of the family"
+        }
+      },
+      {
+        "id": "3404ce7c-5431-45a8-93a8-75c4bb1140a0",
+        "left": {
+          "kind": "text",
+          "text": "¿Quién está en la foto?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Who is in the photo?"
+        }
+      },
+      {
+        "id": "91bdf952-7539-4d46-8ac8-ce67811de071",
+        "left": {
+          "kind": "text",
+          "text": "Aquí hay una foto de ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Here is a photo of ..."
+        }
+      },
+      {
+        "id": "8bb4fe38-337b-44bc-82e2-4ea350a5cc4e",
+        "left": {
+          "kind": "text",
+          "text": "¿Dónde están?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Where are they?"
+        }
+      },
+      {
+        "id": "15403dec-5ffe-43c0-a04a-fca7b2c0e4c5",
+        "left": {
+          "kind": "text",
+          "text": "Está / Están ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "He/She is / They are ..."
+        }
+      },
+      {
+        "id": "ef971b56-827a-4ad6-9e2d-ce6bd59ce448",
+        "left": {
+          "kind": "text",
+          "text": "en el jardín"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the garden"
+        }
+      },
+      {
+        "id": "fc4ce94c-5ea3-4acf-829b-eed72af5e96b",
+        "left": {
+          "kind": "text",
+          "text": "en la sala"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the living room"
+        }
+      },
+      {
+        "id": "5e15af2a-0654-43aa-b5c6-defb60a99afa",
+        "left": {
+          "kind": "text",
+          "text": "en casa / en la cocina"
+        },
+        "right": {
+          "kind": "text",
+          "text": "at home / in the kitchen"
+        }
+      },
+      {
+        "id": "eec071af-dabd-497b-a22e-b3bd1c0a2438",
+        "left": {
+          "kind": "text",
+          "text": "en su habitación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in his/her/their room"
+        }
+      },
+      {
+        "id": "0c8033b2-a542-4168-8407-59c2348cf84d",
+        "left": {
+          "kind": "text",
+          "text": "al fondo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the background"
+        }
+      },
+      {
+        "id": "7f1bfe2c-04be-4a60-916c-b887dc1fb508",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué están haciendo?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What are they doing?"
+        }
+      },
+      {
+        "id": "780ed909-50c9-44c5-b943-ef80bf522a4d",
+        "left": {
+          "kind": "text",
+          "text": "Estoy / Estamos ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am / We are ..."
+        }
+      },
+      {
+        "id": "68707236-5dcb-4bb8-9c9e-5be127ae3e46",
+        "left": {
+          "kind": "text",
+          "text": "bebiendo / chateando"
+        },
+        "right": {
+          "kind": "text",
+          "text": "drinking / chatting"
+        }
+      },
+      {
+        "id": "6cac9afb-14b8-4bc1-9940-0f64ba14b025",
+        "left": {
+          "kind": "text",
+          "text": "cocinando / comiendo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "cooking / eating"
+        }
+      },
+      {
+        "id": "691ceb07-5c00-464c-aed2-37445284e705",
+        "left": {
+          "kind": "text",
+          "text": "escuchando (música) / hablando"
+        },
+        "right": {
+          "kind": "text",
+          "text": "listening (to music) / talking"
+        }
+      },
+      {
+        "id": "a09e4510-4b36-4ed3-9fdb-f0fa1c25e2fe",
+        "left": {
+          "kind": "text",
+          "text": "haciendo / jugando"
+        },
+        "right": {
+          "kind": "text",
+          "text": "doing / playing"
+        }
+      },
+      {
+        "id": "d3fd4c77-f9ea-43ad-8377-e6dd924011d7",
+        "left": {
+          "kind": "text",
+          "text": "leyendo / mandando (un mensaje)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "reading / sending (a message)"
+        }
+      },
+      {
+        "id": "916d1ac9-3f5e-492a-ac6d-42988bfc86cf",
+        "left": {
+          "kind": "text",
+          "text": "sacando (fotos) / sonriendo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "taking (photos) / smiling"
+        }
+      },
+      {
+        "id": "9f3ec15d-193a-4e17-9750-2d92fb9674b4",
+        "left": {
+          "kind": "text",
+          "text": "trabajando / viendo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "working / watching"
+        }
+      },
+      {
+        "id": "9ce84dcb-bfb9-462a-b13a-f311da36328a",
+        "left": {
+          "kind": "text",
+          "text": "¿A quién te pareces?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Who are you like?"
+        }
+      },
+      {
+        "id": "a63ba017-1699-4328-9e94-1df7dcdfceb6",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo eres?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What are you like?"
+        }
+      },
+      {
+        "id": "60dd3ab3-bf39-4332-94b0-a4b34b3db8eb",
+        "left": {
+          "kind": "text",
+          "text": "Soy / Es ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am / He/She is ..."
+        }
+      },
+      {
+        "id": "3f0182da-9125-4e2e-900f-50f35cdbbaf3",
+        "left": {
+          "kind": "text",
+          "text": "(bastante) alto/a / bajo/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "(quite) tall / short"
+        }
+      },
+      {
+        "id": "cfe77c8f-0b61-42c1-bcc5-75a6809bb0da",
+        "left": {
+          "kind": "text",
+          "text": "moreno/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "dark-haired, tanned"
+        }
+      },
+      {
+        "id": "865a3239-c44d-4d36-b9df-c5534a4d17cd",
+        "left": {
+          "kind": "text",
+          "text": "rubio/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "blonde"
+        }
+      },
+      {
+        "id": "0ae783a4-cfcc-4fd1-b4c8-01ac0e397678",
+        "left": {
+          "kind": "text",
+          "text": "más alto/a que yo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "taller than me"
+        }
+      },
+      {
+        "id": "0ba8969d-d0c0-4a0a-9555-0ecde7defc1f",
+        "left": {
+          "kind": "text",
+          "text": "más bajo/a que él/ella"
+        },
+        "right": {
+          "kind": "text",
+          "text": "shorter than him/her"
+        }
+      },
+      {
+        "id": "f627908b-f382-4c77-b09e-49f1b9d24cd5",
+        "left": {
+          "kind": "text",
+          "text": "Somos / Son ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We are / They are ..."
+        }
+      },
+      {
+        "id": "0bea0a4b-723c-46c2-a28c-ac66f3528156",
+        "left": {
+          "kind": "text",
+          "text": "bajos/as"
+        },
+        "right": {
+          "kind": "text",
+          "text": "short"
+        }
+      },
+      {
+        "id": "badf9d30-d2f3-4c9a-9aef-a671075c35ca",
+        "left": {
+          "kind": "text",
+          "text": "pelirrojos/as"
+        },
+        "right": {
+          "kind": "text",
+          "text": "redheads"
+        }
+      },
+      {
+        "id": "980ccf03-afcf-407e-a8c7-a224e9341182",
+        "left": {
+          "kind": "text",
+          "text": "¿De qué color tienes los ojos?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What colour are your eyes?"
+        }
+      },
+      {
+        "id": "7033d727-44d6-4dc6-8fbc-827bf5d1241a",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo tienes el pelo?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is your hair like?"
+        }
+      },
+      {
+        "id": "a00358b1-4366-4def-b83e-23978477a9ed",
+        "left": {
+          "kind": "text",
+          "text": "Tengo / Tenemos ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I have / We have ..."
+        }
+      },
+      {
+        "id": "69d374cd-b0c2-432c-98b5-5860c40e8055",
+        "left": {
+          "kind": "text",
+          "text": "Tiene(n) ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "He/She has / They have ..."
+        }
+      },
+      {
+        "id": "198ba875-6755-41ac-9ddc-24d984e4dfaa",
+        "left": {
+          "kind": "text",
+          "text": "el pelo ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "... hair"
+        }
+      },
+      {
+        "id": "0616f125-295f-405d-adb7-27ffb201a65c",
+        "left": {
+          "kind": "text",
+          "text": "castaño / negro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "brown / black"
+        }
+      },
+      {
+        "id": "b0b0e456-577e-497b-afe2-c306be257c6a",
+        "left": {
+          "kind": "text",
+          "text": "pelirrojo / rubio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "red / blonde"
+        }
+      },
+      {
+        "id": "9b240d62-fb6b-444a-920b-d8293b0b2e4f",
+        "left": {
+          "kind": "text",
+          "text": "largo / corto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "long / short"
+        }
+      },
+      {
+        "id": "edccbdca-567d-41c6-b227-5f36f6aed6f2",
+        "left": {
+          "kind": "text",
+          "text": "los ojos ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "... eyes"
+        }
+      },
+      {
+        "id": "a0fd7c7e-2f07-4f2e-9fcd-820e3628e0fe",
+        "left": {
+          "kind": "text",
+          "text": "azules / marrones / verdes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "blue / brown / green"
+        }
+      },
+      {
+        "id": "25ed32fb-96ad-46f4-bab0-6188adf84734",
+        "left": {
+          "kind": "text",
+          "text": "la misma nariz"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the same nose"
+        }
+      },
+      {
+        "id": "d0c4177c-b31e-4f4e-9f41-0cb36c78b34d",
+        "left": {
+          "kind": "text",
+          "text": "Llevo / Lleva gafas."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I wear / He/She wears glasses."
+        }
+      },
+      {
+        "id": "d7d8522f-ad0d-4f3e-bec2-ab23c74d85c3",
+        "left": {
+          "kind": "text",
+          "text": "¿A quién te pareces de tu familia?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Who are you like in your family?"
+        }
+      },
+      {
+        "id": "5fb80d22-77b7-49d3-803e-a2241653926b",
+        "left": {
+          "kind": "text",
+          "text": "(No) Me parezco (nada) a ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am (not at all) like ..."
+        }
+      },
+      {
+        "id": "1c88ffaf-ff2b-4781-8b18-70103bc2469d",
+        "left": {
+          "kind": "text",
+          "text": "(No) Se parece a ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "He/She is (not) like ..."
+        }
+      },
+      {
+        "id": "51a78cb0-e1e5-4ae3-a6b5-7a3fd9cdec85",
+        "left": {
+          "kind": "text",
+          "text": "nadie de mi/su familia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "anyone in my/his/her family"
+        }
+      },
+      {
+        "id": "fcb2d85e-f6e9-493e-a2eb-e7e978579486",
+        "left": {
+          "kind": "text",
+          "text": "mis dos hermanos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "my two siblings"
+        }
+      },
+      {
+        "id": "49a1e17b-3634-438a-9a17-e49450b58708",
+        "left": {
+          "kind": "text",
+          "text": "¿A quién sigues en las redes sociales?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Who do you follow on social media?"
+        }
+      },
+      {
+        "id": "24278a49-5eb1-41c0-bde4-482df014e37f",
+        "left": {
+          "kind": "text",
+          "text": "Sigo ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I follow ..."
+        }
+      },
+      {
+        "id": "d47de270-23c0-4766-8c44-9eb2bba07837",
+        "left": {
+          "kind": "text",
+          "text": "a artistas / cantantes latinos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "artists / Latin singers"
+        }
+      },
+      {
+        "id": "298cc2ed-3028-4d83-9874-3b06d6e71123",
+        "left": {
+          "kind": "text",
+          "text": "canales de cocina/videojuegos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "cooking/videogames channels"
+        }
+      },
+      {
+        "id": "a4107be5-113a-4fa3-b455-2799f2f1b174",
+        "left": {
+          "kind": "text",
+          "text": "vlogs de ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "... vlogs"
+        }
+      },
+      {
+        "id": "ea4d3d1d-d448-4686-9ef2-51e099e3cb0f",
+        "left": {
+          "kind": "text",
+          "text": "rutinas / estilo de vida / moda"
+        },
+        "right": {
+          "kind": "text",
+          "text": "routines / lifestyle / fashion"
+        }
+      },
+      {
+        "id": "c43a49d8-127a-425e-96cd-3ad5dc8b14a1",
+        "left": {
+          "kind": "text",
+          "text": "¿Desde hace cuánto tiempo?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "For how long?"
+        }
+      },
+      {
+        "id": "ed8de8aa-c7a5-45b8-a0ba-6f1045bd14e3",
+        "left": {
+          "kind": "text",
+          "text": "Desde hace ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "For ..."
+        }
+      },
+      {
+        "id": "093762f1-51d4-4bf6-b283-b19a1827d851",
+        "left": {
+          "kind": "text",
+          "text": "un mes/año"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a month/year"
+        }
+      },
+      {
+        "id": "98ed21ae-945b-42bd-bde8-1f6783a5b789",
+        "left": {
+          "kind": "text",
+          "text": "meses / (mucho) tiempo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "months / a long time"
+        }
+      },
+      {
+        "id": "169bbf80-4b2c-4b58-8e84-069a3de915ba",
+        "left": {
+          "kind": "text",
+          "text": "¿Por qué te gusta?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Why do you like it?"
+        }
+      },
+      {
+        "id": "06f98135-5171-403d-bae2-f8d7582a7c1d",
+        "left": {
+          "kind": "text",
+          "text": "Me gusta porque ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I like it because ..."
+        }
+      },
+      {
+        "id": "f4fffe82-bda3-474b-8169-937c00bb2834",
+        "left": {
+          "kind": "text",
+          "text": "aprendo mucho"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I learn a lot"
+        }
+      },
+      {
+        "id": "a05c3ead-089d-44e1-8c70-13d82d8bc233",
+        "left": {
+          "kind": "text",
+          "text": "quiero aprender más"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I want to learn more"
+        }
+      },
+      {
+        "id": "75f971b4-f1ed-46a9-8582-09f367fdba8e",
+        "left": {
+          "kind": "text",
+          "text": "la música es mi vida"
+        },
+        "right": {
+          "kind": "text",
+          "text": "music is my life"
+        }
+      },
+      {
+        "id": "d8a2eac3-e4d0-441c-8f36-7b22c095ad8d",
+        "left": {
+          "kind": "text",
+          "text": "los vídeos son divertidos/útiles/virales"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the videos are fun/useful/viral"
+        }
+      },
+      {
+        "id": "2ff92884-d379-4551-8df0-e6cf09ad712c",
+        "left": {
+          "kind": "text",
+          "text": "soy aficionado/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am a fan ..."
+        }
+      },
+      {
+        "id": "8dc6d8c7-c16a-4129-bae0-04f93ca76e67",
+        "left": {
+          "kind": "text",
+          "text": "al deporte"
+        },
+        "right": {
+          "kind": "text",
+          "text": "of sport"
+        }
+      },
+      {
+        "id": "0b7f7c3a-6494-4ef4-973f-ab6a2d1fc0a4",
+        "left": {
+          "kind": "text",
+          "text": "a la música latina"
+        },
+        "right": {
+          "kind": "text",
+          "text": "of Latin music"
+        }
+      },
+      {
+        "id": "49377564-a924-4b33-9473-a99ee23f13c4",
+        "left": {
+          "kind": "text",
+          "text": "¿A quién admiras?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Who do you admire?"
+        }
+      },
+      {
+        "id": "5739c0a8-1000-4083-9b55-30658a5533e5",
+        "left": {
+          "kind": "text",
+          "text": "Admiro a ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I admire ..."
+        }
+      },
+      {
+        "id": "ecdd3afa-aa21-49bb-88f7-ec31e5cf83ef",
+        "left": {
+          "kind": "text",
+          "text": "Lo/La sigo / admiro porque ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I follow / admire him/her because ..."
+        }
+      },
+      {
+        "id": "18fc0030-e317-4e74-bdf0-dfaa10a95aec",
+        "left": {
+          "kind": "text",
+          "text": "apoya a otras personas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "he/she supports other people"
+        }
+      },
+      {
+        "id": "3e5758e9-ae62-4caa-b7ad-b03ffa49ebc2",
+        "left": {
+          "kind": "text",
+          "text": "es un buen modelo de conducta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "he/she is a good role model"
+        }
+      },
+      {
+        "id": "409433df-4565-4d38-8aa3-f6864c25240f",
+        "left": {
+          "kind": "text",
+          "text": "es una inspiración para otros"
+        },
+        "right": {
+          "kind": "text",
+          "text": "he/she is an inspiration to others"
+        }
+      },
+      {
+        "id": "7788df53-77ed-4d76-b12a-c4559f87518b",
+        "left": {
+          "kind": "text",
+          "text": "Lucha / Luchó por ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "He/She fights/fought for ..."
+        }
+      },
+      {
+        "id": "a7555904-696d-4e0b-9959-8fc7ebb76646",
+        "left": {
+          "kind": "text",
+          "text": "los derechos de las personas transgénero"
+        },
+        "right": {
+          "kind": "text",
+          "text": "transgender rights"
+        }
+      },
+      {
+        "id": "acdef09b-f84e-4615-8342-a40e254e0910",
+        "left": {
+          "kind": "text",
+          "text": "la igualdad de oportunidades"
+        },
+        "right": {
+          "kind": "text",
+          "text": "equal opportunities"
+        }
+      },
+      {
+        "id": "346c83b4-c6bf-44e7-b19b-37f9b93c0487",
+        "left": {
+          "kind": "text",
+          "text": "Fue ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "He/She was ..."
+        }
+      },
+      {
+        "id": "f35f793d-83b7-437e-98b6-d8b8e7eecaee",
+        "left": {
+          "kind": "text",
+          "text": "la primera persona en ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "the first person to ..."
+        }
+      },
+      {
+        "id": "ac069d1c-22ed-4dca-93e1-502a39b164d0",
+        "left": {
+          "kind": "text",
+          "text": "participar / ganar ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "participate / win ..."
+        }
+      },
+      {
+        "id": "253dd146-048e-4f6c-b7c3-2931d205c88c",
+        "left": {
+          "kind": "text",
+          "text": "El año pasado / Hace dos años ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Last year / Two years ago ..."
+        }
+      },
+      {
+        "id": "d25a623c-e10f-41b6-8a91-d57806cb9169",
+        "left": {
+          "kind": "text",
+          "text": "participó en / ganó ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "he/she participated in / won ..."
+        }
+      },
+      {
+        "id": "e9509c5a-debe-4732-ba84-bfff252a0439",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo es tu relación con tus amigos?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is your relationship with your friends like?"
+        }
+      },
+      {
+        "id": "0acd6258-aa72-4568-8c82-05c1dba2e06b",
+        "left": {
+          "kind": "text",
+          "text": "¿Te llevas bien con tus amigos?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Do you get on well with your friends?"
+        }
+      },
+      {
+        "id": "59d18b66-1b0e-49f8-b9a3-ee1bfc38e4d4",
+        "left": {
+          "kind": "text",
+          "text": "(No) Me llevo bien con ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I (don't) get on well with ..."
+        }
+      },
+      {
+        "id": "2ab81241-6006-4575-acf3-e2541a6c152d",
+        "left": {
+          "kind": "text",
+          "text": "Me divierto mucho con ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I have lots of fun with ..."
+        }
+      },
+      {
+        "id": "b607dc68-1efb-4705-89af-8adbdc4eff76",
+        "left": {
+          "kind": "text",
+          "text": "Mi mejor amigo/a y yo ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My best friend and I ..."
+        }
+      },
+      {
+        "id": "0afb2905-bc69-4e7e-b62d-ba3ce1d50000",
+        "left": {
+          "kind": "text",
+          "text": "Mis amigos/as y yo ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My friends and I ..."
+        }
+      },
+      {
+        "id": "2a5f4c34-ccf1-4d30-ae64-1bc5d4b82c61",
+        "left": {
+          "kind": "text",
+          "text": "nos llevamos genial"
+        },
+        "right": {
+          "kind": "text",
+          "text": "get on really well/great"
+        }
+      },
+      {
+        "id": "3591c7d5-fa25-4d77-b692-0f8be4e6677a",
+        "left": {
+          "kind": "text",
+          "text": "nos divertimos mucho juntos/as"
+        },
+        "right": {
+          "kind": "text",
+          "text": "have lots of fun together"
+        }
+      },
+      {
+        "id": "fabe6f25-cf7a-4f41-b203-aaa304931a03",
+        "left": {
+          "kind": "text",
+          "text": "porque ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "because ..."
+        }
+      },
+      {
+        "id": "92e2f95e-bb74-4c9a-a7cf-c57d47f01ca2",
+        "left": {
+          "kind": "text",
+          "text": "hacemos muchas cosas juntos/as"
+        },
+        "right": {
+          "kind": "text",
+          "text": "we do lots of things together"
+        }
+      },
+      {
+        "id": "4ec0d6ff-2f3f-4855-adf8-03137a48572a",
+        "left": {
+          "kind": "text",
+          "text": "me hace(n) reír"
+        },
+        "right": {
+          "kind": "text",
+          "text": "he/she/they make(s) me laugh"
+        }
+      },
+      {
+        "id": "e015183e-36af-4867-8323-88da4daec7ac",
+        "left": {
+          "kind": "text",
+          "text": "me conoce(n) bien"
+        },
+        "right": {
+          "kind": "text",
+          "text": "he/she/they know(s) me well"
+        }
+      },
+      {
+        "id": "55b12ed4-5411-4e52-b84c-c9ef73d779f9",
+        "left": {
+          "kind": "text",
+          "text": "puedo confiar en él/ella totalmente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I can trust him/her totally"
+        }
+      },
+      {
+        "id": "abaecbf5-d85a-4246-b3d2-dbee63bf5121",
+        "left": {
+          "kind": "text",
+          "text": "siempre estamos juntos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "we are always together"
+        }
+      },
+      {
+        "id": "57f5f6c8-d79d-4767-ad44-0448e3fd02fe",
+        "left": {
+          "kind": "text",
+          "text": "casi nunca nos peleamos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "we hardly ever fight"
+        }
+      },
+      {
+        "id": "2b8332c9-4204-4950-af9f-53822393fcd3",
+        "left": {
+          "kind": "text",
+          "text": "puedo contar con él/ella/ellos/ellas (para todo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I can count on him/her/them (for everything)"
+        }
+      },
+      {
+        "id": "5cabf41c-d815-4984-ab53-ab6d62a78db4",
+        "left": {
+          "kind": "text",
+          "text": "tenemos los mismos intereses"
+        },
+        "right": {
+          "kind": "text",
+          "text": "we have the same interests"
+        }
+      },
+      {
+        "id": "d0e87d33-7301-4079-9678-d1070ef56118",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo es un buen amigo?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is a good friend like?"
+        }
+      },
+      {
+        "id": "b17edc9a-0649-487b-98a5-2be257a2545b",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo te ayuda tu mejor amigo/a?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How does your best friend help you?"
+        }
+      },
+      {
+        "id": "0ce47781-f822-472e-a7c2-ea0a588cfdcf",
+        "left": {
+          "kind": "text",
+          "text": "Mi mejor amigo/a ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My best friend ..."
+        }
+      },
+      {
+        "id": "6f14cf8a-4732-4f78-939a-34caf05909b9",
+        "left": {
+          "kind": "text",
+          "text": "Un buen amigo / Una buena amiga ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "A good friend ..."
+        }
+      },
+      {
+        "id": "603a45de-3efc-4c7a-b236-6d80ae96a192",
+        "left": {
+          "kind": "text",
+          "text": "te comprende"
+        },
+        "right": {
+          "kind": "text",
+          "text": "understands you"
+        }
+      },
+      {
+        "id": "ec1d7df6-b1a2-4529-8fe8-858857430cb5",
+        "left": {
+          "kind": "text",
+          "text": "te conoce bien"
+        },
+        "right": {
+          "kind": "text",
+          "text": "knows you well"
+        }
+      },
+      {
+        "id": "8f07e107-4158-47f1-a122-e0cb5fb2d22c",
+        "left": {
+          "kind": "text",
+          "text": "te hace reír"
+        },
+        "right": {
+          "kind": "text",
+          "text": "makes you laugh"
+        }
+      },
+      {
+        "id": "183c189c-66ab-4a4a-a873-a6738101caa5",
+        "left": {
+          "kind": "text",
+          "text": "te respeta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "respects you"
+        }
+      },
+      {
+        "id": "c1fd1196-459b-4e90-8b05-fdf4b865b15d",
+        "left": {
+          "kind": "text",
+          "text": "me acepta como soy"
+        },
+        "right": {
+          "kind": "text",
+          "text": "accepts me as I am"
+        }
+      },
+      {
+        "id": "f77f8a60-11da-43b9-8304-fff9a0ef5655",
+        "left": {
+          "kind": "text",
+          "text": "te acepta como eres"
+        },
+        "right": {
+          "kind": "text",
+          "text": "accepts you as you are"
+        }
+      },
+      {
+        "id": "ba17488c-16df-4ac8-8f8c-49899b02177c",
+        "left": {
+          "kind": "text",
+          "text": "te ayuda cuando tienes problemas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "helps you when you have problems"
+        }
+      },
+      {
+        "id": "942817fc-5f67-485e-8a4c-c7372b4f934c",
+        "left": {
+          "kind": "text",
+          "text": "te apoya en lo bueno y en lo malo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "supports you in the good and the bad"
+        }
+      },
+      {
+        "id": "f4a86644-0e47-4d21-ad60-f352d3d2185e",
+        "left": {
+          "kind": "text",
+          "text": "te da buenos consejos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "gives you good advice"
+        }
+      },
+      {
+        "id": "21fdf328-6ce1-4024-b2e5-885a422b9045",
+        "left": {
+          "kind": "text",
+          "text": "no te critica"
+        },
+        "right": {
+          "kind": "text",
+          "text": "does not criticise you"
+        }
+      },
+      {
+        "id": "0ff9bc48-6fa7-44f6-9404-19d05ee584a3",
+        "left": {
+          "kind": "text",
+          "text": "es fiel"
+        },
+        "right": {
+          "kind": "text",
+          "text": "is loyal"
+        }
+      },
+      {
+        "id": "de532c85-3103-4dc8-b699-c71c99dc9193",
+        "left": {
+          "kind": "text",
+          "text": "puede guardar un secreto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "can keep a secret"
+        }
+      },
+      {
+        "id": "e1484864-c692-4d1d-99ea-3fed427c24c3",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué es lo más importante para ti?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is the most import thing to you?"
+        }
+      },
+      {
+        "id": "9082941e-c386-4f68-b69c-38b51401316a",
+        "left": {
+          "kind": "text",
+          "text": "Para mí, lo más importante es / son ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "For me, the most important thing is ..."
+        }
+      },
+      {
+        "id": "fbf4f993-81c5-4fce-bdf2-6f9091b11fda",
+        "left": {
+          "kind": "text",
+          "text": "mi familia / mi educación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "my family / my education"
+        }
+      },
+      {
+        "id": "8d7a0de4-a422-4523-be9e-49e1f2ff2648",
+        "left": {
+          "kind": "text",
+          "text": "mi cultura / mis derechos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "my culture / my rights"
+        }
+      },
+      {
+        "id": "dc414048-ffe7-46a2-9232-be824aec0f07",
+        "left": {
+          "kind": "text",
+          "text": "mis amigos / la amistad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "my friends / friendship"
+        }
+      },
+      {
+        "id": "0a2fb716-e27b-41c3-a87c-a594fdc37dc8",
+        "left": {
+          "kind": "text",
+          "text": "mi religión / mi fe"
+        },
+        "right": {
+          "kind": "text",
+          "text": "my religión / my faith"
+        }
+      },
+      {
+        "id": "c6da42ba-c4ba-40c4-801e-9a1b50696ad5",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué cosas te interesan/preocupan?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What things interest/worry you?"
+        }
+      },
+      {
+        "id": "66c63ab8-8177-487f-a80b-38d79d7136eb",
+        "left": {
+          "kind": "text",
+          "text": "Las cosas que me interesan/preocupan son ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "The things that interest/worry me are ..."
+        }
+      },
+      {
+        "id": "f497cd7a-235c-4be6-b0d9-b431ab6a4fa8",
+        "left": {
+          "kind": "text",
+          "text": "el amor / la paz / el planeta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "love / peace / the planet"
+        }
+      },
+      {
+        "id": "1ad8fed3-869e-40cd-b3ac-7c66c55adcca",
+        "left": {
+          "kind": "text",
+          "text": "la justicia / el futuro del mundo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "justice / the future of the world"
+        }
+      },
+      {
+        "id": "d6b6309e-fb34-4042-a194-6b3f0b5d991c",
+        "left": {
+          "kind": "text",
+          "text": "¿Cuáles son tus sueños?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What are your dreams?"
+        }
+      },
+      {
+        "id": "fb95ce52-24af-4233-bf48-ef1bc2ef22b9",
+        "left": {
+          "kind": "text",
+          "text": "Mi objetivo/sueño es ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My objective/dream is to ..."
+        }
+      },
+      {
+        "id": "516fb977-8472-4509-ad61-ecfc2f035c76",
+        "left": {
+          "kind": "text",
+          "text": "En el futuro voy a ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "In the future I am going to ..."
+        }
+      },
+      {
+        "id": "d778a683-dbe2-47dc-8f76-7e1849fe927c",
+        "left": {
+          "kind": "text",
+          "text": "ser jefe/a (de una compañía)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "be a/the boss (of a company)"
+        }
+      },
+      {
+        "id": "b7c9e591-dabf-4c1c-a986-cd6f91d71dc5",
+        "left": {
+          "kind": "text",
+          "text": "ser rico/a / tener éxito"
+        },
+        "right": {
+          "kind": "text",
+          "text": "be wealthy / be successful"
+        }
+      },
+      {
+        "id": "78d0bed0-0935-4c28-a809-440a22d55650",
+        "left": {
+          "kind": "text",
+          "text": "luchar por un mundo mejor"
+        },
+        "right": {
+          "kind": "text",
+          "text": "fight for a better world"
+        }
+      },
+      {
+        "id": "fc8f0756-f9e9-4a53-9453-2508047a4b89",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué piensas de las redes sociales?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What do you think about social media?"
+        }
+      },
+      {
+        "id": "7d4024f0-5d99-4ab5-9eac-26caf56a18e7",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué es lo bueno/lo malo de las redes sociales?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is the good/bad thing about social media?"
+        }
+      },
+      {
+        "id": "4cdff7b5-b3e6-4922-a94a-4a66fbad24a3",
+        "left": {
+          "kind": "text",
+          "text": "Lo bueno/malo es que ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "The good/bad thing is that ..."
+        }
+      },
+      {
+        "id": "e6cde1b8-eb2a-4cf5-8929-51b1b537615e",
+        "left": {
+          "kind": "text",
+          "text": "causan adicción/presión/acoso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "it (social media) causes addiction/pressure/bullying"
+        }
+      },
+      {
+        "id": "d8c28d27-1310-488e-8225-125d332c703c",
+        "left": {
+          "kind": "text",
+          "text": "causan problemas para dormir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "it (social media) causes sleeping problems"
+        }
+      },
+      {
+        "id": "d569e551-a645-4fcf-815a-c7350d52284d",
+        "left": {
+          "kind": "text",
+          "text": "son una gran distracción"
+        },
+        "right": {
+          "kind": "text",
+          "text": "it (social media) is a big distraction"
+        }
+      },
+      {
+        "id": "27b7cba2-d273-417d-be2d-59a78c81a760",
+        "left": {
+          "kind": "text",
+          "text": "son buenas/útiles para ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "it (social media) is good/useful for..."
+        }
+      },
+      {
+        "id": "25d8e9ea-6c20-4a6f-bd27-053672722a07",
+        "left": {
+          "kind": "text",
+          "text": "compartir fotos/vídeos/ideas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sharing photos/videos/ideas"
+        }
+      },
+      {
+        "id": "aa3a63b6-aca9-4c7a-8e74-79ca263b976e",
+        "left": {
+          "kind": "text",
+          "text": "buscar información sobre ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "searching for information about ..."
+        }
+      },
+      {
+        "id": "fd0cb59f-c9da-4bcb-8e70-a3ac4c1a72a5",
+        "left": {
+          "kind": "text",
+          "text": "estar en contacto con tus amigos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "being in touch with your friends"
+        }
+      },
+      {
+        "id": "87a1b22c-3c8f-46b0-9a16-dcbc6a18300c",
+        "left": {
+          "kind": "text",
+          "text": "participar en la comunidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "participating in the community"
+        }
+      },
+      {
+        "id": "02dca952-3dd1-4147-9d9d-18c32e8c2f58",
+        "left": {
+          "kind": "text",
+          "text": "expresarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "expressing yourself"
+        }
+      },
+      {
+        "id": "ac186945-69f0-42c9-b585-6c48bc2bd9b9",
+        "left": {
+          "kind": "text",
+          "text": "chatear con ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "chatting with ..."
+        }
+      },
+      {
+        "id": "7f32700e-4932-4d15-a41b-e9ac0ee39eb0",
+        "left": {
+          "kind": "text",
+          "text": "escuchar / ver ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "listening to / watching ..."
+        }
+      },
+      {
+        "id": "05b0a4e3-2448-4dcd-b535-a39c8c35b013",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué puedo hacer?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What can I do?"
+        }
+      },
+      {
+        "id": "aad41039-8a0a-49f6-9508-d74049cb44d1",
+        "left": {
+          "kind": "text",
+          "text": "Mi problema es que ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My problem is that ..."
+        }
+      },
+      {
+        "id": "d39778fa-4855-4542-84e8-534072a64e1b",
+        "left": {
+          "kind": "text",
+          "text": "me siento / estoy ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I feel / I am ..."
+        }
+      },
+      {
+        "id": "b73ca30c-e3e0-40aa-aff4-3d5cf4f37114",
+        "left": {
+          "kind": "text",
+          "text": "diferente / triste"
+        },
+        "right": {
+          "kind": "text",
+          "text": "different / sad"
+        }
+      },
+      {
+        "id": "6ce03ee1-db1a-49e7-9ffd-fa3fa7231e76",
+        "left": {
+          "kind": "text",
+          "text": "solo/a / muy mal"
+        },
+        "right": {
+          "kind": "text",
+          "text": "alone/ very bad"
+        }
+      },
+      {
+        "id": "a35ef39f-dcc3-4251-8f2e-bf81dbbf0080",
+        "left": {
+          "kind": "text",
+          "text": "no me relaciono con nadie"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I don't interact with anyone"
+        }
+      },
+      {
+        "id": "6ce674f2-aad1-4090-9721-0b236affdd20",
+        "left": {
+          "kind": "text",
+          "text": "ignora todos mis mensajes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "he/she ignores all my messages"
+        }
+      },
+      {
+        "id": "1c7b39f7-8834-4389-9fff-59e8556e9295",
+        "left": {
+          "kind": "text",
+          "text": "es muy negativo/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "he/she is very negative"
+        }
+      },
+      {
+        "id": "cff93f52-89be-40a8-82ef-01c8dd524061",
+        "left": {
+          "kind": "text",
+          "text": "me peleo mucho con él/ella"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I fight with him/her a lot"
+        }
+      },
+      {
+        "id": "a2079e8f-b89d-49df-abb2-4c9e0402ab00",
+        "left": {
+          "kind": "text",
+          "text": "se ríen de mí"
+        },
+        "right": {
+          "kind": "text",
+          "text": "they laugh at me"
+        }
+      },
+      {
+        "id": "f99c4980-d8d1-49d1-b135-98f8e25dae73",
+        "left": {
+          "kind": "text",
+          "text": "siempre me critica"
+        },
+        "right": {
+          "kind": "text",
+          "text": "he/she is always criticising me"
+        }
+      },
+      {
+        "id": "33b87cfc-2af1-4e44-9d55-a737df3e5036",
+        "left": {
+          "kind": "text",
+          "text": "Deberías ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "You should ..."
+        }
+      },
+      {
+        "id": "8a5c7477-7d1e-4d29-b216-632768e15a61",
+        "left": {
+          "kind": "text",
+          "text": "Podrías ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "You could ..."
+        }
+      },
+      {
+        "id": "dc695e04-3c07-4c1b-b6ed-9ad46e18957a",
+        "left": {
+          "kind": "text",
+          "text": "Es importante/necesario ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It is important/necessary to ..."
+        }
+      },
+      {
+        "id": "0d7a5ef7-4f9e-4198-8690-ecd3d4d431d0",
+        "left": {
+          "kind": "text",
+          "text": "limitar el tiempo en línea"
+        },
+        "right": {
+          "kind": "text",
+          "text": "limit your time online"
+        }
+      },
+      {
+        "id": "f5d25721-c930-46c0-9134-6822937f3254",
+        "left": {
+          "kind": "text",
+          "text": "organizar actividades"
+        },
+        "right": {
+          "kind": "text",
+          "text": "organise activities"
+        }
+      },
+      {
+        "id": "6c2cd895-1666-4722-a1fc-e4566e2641f1",
+        "left": {
+          "kind": "text",
+          "text": "apoyar a tu familia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "support your family"
+        }
+      },
+      {
+        "id": "e6af8a2b-acb7-49b9-b56b-34b5adeec5ea",
+        "left": {
+          "kind": "text",
+          "text": "buscar ayuda profesional"
+        },
+        "right": {
+          "kind": "text",
+          "text": "seek professional help"
+        }
+      },
+      {
+        "id": "0b4faba8-c282-46e1-9932-4e1d8ba96f27",
+        "left": {
+          "kind": "text",
+          "text": "explicarles cómo te sientes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "explain to them how you feel"
+        }
+      },
+      {
+        "id": "f5a0b077-5c71-4210-8708-a1ef154e3f22",
+        "left": {
+          "kind": "text",
+          "text": "expresar tus sentimientos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "express your feelings"
+        }
+      },
+      {
+        "id": "5d96dfa6-be14-4bb5-9f76-b4643b30489c",
+        "left": {
+          "kind": "text",
+          "text": "hablar con él/ella/ellos/ellas cara a cara"
+        },
+        "right": {
+          "kind": "text",
+          "text": "speak to him/her/them face to face"
+        }
+      },
+      {
+        "id": "8b1effb6-1ac1-4a43-8a97-934e10b514cf",
+        "left": {
+          "kind": "text",
+          "text": "crear nuevas rutinas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "create new routines"
+        }
+      },
+      {
+        "id": "22a760cf-3c89-4459-b9fb-15dcccc1b8a3",
+        "left": {
+          "kind": "text",
+          "text": "Tienes que ser fuerte."
+        },
+        "right": {
+          "kind": "text",
+          "text": "You have to be strong."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

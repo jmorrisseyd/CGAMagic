@@ -1,0 +1,380 @@
+{
+  "set": {
+    "id": "a2fc625e-37ac-470e-9dd9-66a1342867d2",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish GCSE Module 2: Mis últimas vacaciones",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "60df2069-d9fd-46cf-b6f0-62db3c75ae3f",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué tal tus últimas vacaciones?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How was your last holiday?"
+        }
+      },
+      {
+        "id": "7d06a94e-6de4-4a76-a915-e4edd1dfc003",
+        "left": {
+          "kind": "text",
+          "text": "Acabo / Acabamos de ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I / We have just ..."
+        }
+      },
+      {
+        "id": "a1317c3c-dfdc-4732-aaaa-0a27c2ff6dd1",
+        "left": {
+          "kind": "text",
+          "text": "volver / regresar de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "come back / returned from"
+        }
+      },
+      {
+        "id": "e181dc39-f279-42f4-893e-a6170d2cc8c7",
+        "left": {
+          "kind": "text",
+          "text": "visitar / ir a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "visited / been to"
+        }
+      },
+      {
+        "id": "ee7947cd-9d87-4bdf-8b97-2b5fe8b18bbb",
+        "left": {
+          "kind": "text",
+          "text": "Viajé / Viajamos en ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I / We travelled by ..."
+        }
+      },
+      {
+        "id": "b48a9772-82b2-402c-b61a-ed987920a831",
+        "left": {
+          "kind": "text",
+          "text": "donde pasé / pasamos ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "where I / we spent ..."
+        }
+      },
+      {
+        "id": "df3f8ff8-bfc2-407a-9110-0d144b799683",
+        "left": {
+          "kind": "text",
+          "text": "el fin de semana / una semana"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the weekend / a week"
+        }
+      },
+      {
+        "id": "5d1674b8-d807-4b86-9cdb-050b2b668eee",
+        "left": {
+          "kind": "text",
+          "text": "cinco días / la Nochevieja"
+        },
+        "right": {
+          "kind": "text",
+          "text": "five days / New Year's Eve"
+        }
+      },
+      {
+        "id": "8474fceb-93e4-495f-89bd-569d04bd5f7d",
+        "left": {
+          "kind": "text",
+          "text": "Me / Nos gustó / encantó"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I / We liked / loved it"
+        }
+      },
+      {
+        "id": "67b9426f-4ad2-47e0-80e2-df867501054e",
+        "left": {
+          "kind": "text",
+          "text": "Fue genial / estupendo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "It was great / amazing"
+        }
+      },
+      {
+        "id": "690635b7-d0cc-43bc-884f-b389269cddf0",
+        "left": {
+          "kind": "text",
+          "text": "Lo pasé bien / mal / fatal"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I had a good / bad / terrible time"
+        }
+      },
+      {
+        "id": "787a19bf-ac5b-401c-9a76-f9029c602204",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué hiciste?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What did you do?"
+        }
+      },
+      {
+        "id": "f3955ee9-48e8-4ddf-8d14-10436ebc081e",
+        "left": {
+          "kind": "text",
+          "text": "Por la mañana/tarde ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "In the morning/afternoon ..."
+        }
+      },
+      {
+        "id": "ea1d6030-b8f6-4e5f-be76-c721fee29fa3",
+        "left": {
+          "kind": "text",
+          "text": "Por la noche..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "In the evening / at night ..."
+        }
+      },
+      {
+        "id": "51c18231-79c5-410a-b5f0-6c2bc5c07856",
+        "left": {
+          "kind": "text",
+          "text": "compré / decidí"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I bought / I decided to"
+        }
+      },
+      {
+        "id": "3f934c59-32c6-49da-b40e-8aa3f90a6b91",
+        "left": {
+          "kind": "text",
+          "text": "encontré / fui (de compras)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I found / I went (shopping)"
+        }
+      },
+      {
+        "id": "5e52e316-f690-45e0-913f-2500e646d165",
+        "left": {
+          "kind": "text",
+          "text": "jugué / asistí a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I played / I attended"
+        }
+      },
+      {
+        "id": "3dd66717-2024-4f30-b5d4-efd2660ea449",
+        "left": {
+          "kind": "text",
+          "text": "recorrí / vi"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I travelled all over / I saw"
+        }
+      },
+      {
+        "id": "06ac4fc6-13b8-4b37-ac5a-59a39e46675f",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué tiempo hizo?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What was the weather like?"
+        }
+      },
+      {
+        "id": "ce095ad1-c2aa-4758-838f-4089cb28f49e",
+        "left": {
+          "kind": "text",
+          "text": "Hizo buen/mal tiempo."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It was good/bad weather."
+        }
+      },
+      {
+        "id": "7dc9fbfe-b2b8-4f34-b7ae-fc87e1d8ec92",
+        "left": {
+          "kind": "text",
+          "text": "Hizo calor/frío/sol/viento."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It was hot/cold/sunny/windy."
+        }
+      },
+      {
+        "id": "59b75132-f59a-49a2-890d-0a6a6471f951",
+        "left": {
+          "kind": "text",
+          "text": "Llovió. / Nevó."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It rained. / It snowed."
+        }
+      },
+      {
+        "id": "7889e547-6c04-4a8a-a004-ed72f7558fcb",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué fue lo mejor/peor de tu visita?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What was the best/worst thing about your visit?"
+        }
+      },
+      {
+        "id": "95067ae3-c8eb-4b2d-b516-68a01637f5e1",
+        "left": {
+          "kind": "text",
+          "text": "El primer/último día ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "The first/last day ..."
+        }
+      },
+      {
+        "id": "54546a97-2cbe-433e-a0d4-6520b53cfbe6",
+        "left": {
+          "kind": "text",
+          "text": "Al día siguiente ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "The next day ..."
+        }
+      },
+      {
+        "id": "5f251596-ae07-414d-899c-f2d8a98c2978",
+        "left": {
+          "kind": "text",
+          "text": "Lo bueno/malo fue cuando ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "The good/bad thing was when ..."
+        }
+      },
+      {
+        "id": "a9b8c131-2034-4672-8359-2cd822458eef",
+        "left": {
+          "kind": "text",
+          "text": "comí algo malo y vomité"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I ate something bad and vomited"
+        }
+      },
+      {
+        "id": "6839d90b-f449-4ce3-931b-ab60c2dd6ce0",
+        "left": {
+          "kind": "text",
+          "text": "me puse enfermo/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I became ill"
+        }
+      },
+      {
+        "id": "2a656932-515d-41bc-b1ba-c6ef4af39814",
+        "left": {
+          "kind": "text",
+          "text": "tuvimos que (volver a casa)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "we had to (go back home)"
+        }
+      },
+      {
+        "id": "8566db21-aa72-41ed-b135-86569e426162",
+        "left": {
+          "kind": "text",
+          "text": "dejé / perdí / rompí"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I left / lost / broke"
+        }
+      },
+      {
+        "id": "614588f4-7cb4-4b68-836c-f7e6cd57fb3f",
+        "left": {
+          "kind": "text",
+          "text": "mi bolsa / mi cámara / mi reloj"
+        },
+        "right": {
+          "kind": "text",
+          "text": "my bag / camera / watch"
+        }
+      },
+      {
+        "id": "e9b40869-6d37-400c-a79c-c7584956d9aa",
+        "left": {
+          "kind": "text",
+          "text": "mi maleta / tarjeta de crédito"
+        },
+        "right": {
+          "kind": "text",
+          "text": "my suitcase / credit card"
+        }
+      },
+      {
+        "id": "febbc1c1-4177-4e06-987b-3cba056dfd91",
+        "left": {
+          "kind": "text",
+          "text": "mi pasaporte / mis llaves"
+        },
+        "right": {
+          "kind": "text",
+          "text": "my passport / my keys"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

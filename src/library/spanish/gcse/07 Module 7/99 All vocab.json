@@ -1,0 +1,1843 @@
+{
+  "set": {
+    "id": "e204e7b5-4596-4a69-9c1c-4b5014fdf1aa",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish GCSE Module 7: All vocab",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "c3bea14e-5114-4654-bb1c-a147abf20821",
+        "left": {
+          "kind": "text",
+          "text": "¿A ti qué te parece?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What do you think?"
+        }
+      },
+      {
+        "id": "5f48dc12-6271-4ea3-b327-0ea659afbdf8",
+        "left": {
+          "kind": "text",
+          "text": "A mí me gusta(n) / me encanta(n) ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I love / I like ..."
+        }
+      },
+      {
+        "id": "3f59a0e6-2664-455e-92db-dbd33d4d53b5",
+        "left": {
+          "kind": "text",
+          "text": "A mí me interesa(n) ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am interested in ..."
+        }
+      },
+      {
+        "id": "795baaff-c12a-4c7c-a706-e763e09e7d20",
+        "left": {
+          "kind": "text",
+          "text": "A mí me parece(n) ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It seems / They seem ... to me"
+        }
+      },
+      {
+        "id": "81733c68-43d4-4feb-9b30-00c82314216b",
+        "left": {
+          "kind": "text",
+          "text": "¿A ti qué lugar te gustaría / te interesaría visitar?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Which place would you like to visit / be interested in visiting?"
+        }
+      },
+      {
+        "id": "7750f589-368e-453f-b5fb-4be2c48c0988",
+        "left": {
+          "kind": "text",
+          "text": "A mí me interesaría / me gustaría visitar (el museo) ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I would be / like to visit interested in visiting (the museum) ..."
+        }
+      },
+      {
+        "id": "de87597e-5871-4039-8b7e-87a060aa686c",
+        "left": {
+          "kind": "text",
+          "text": "¿Por qué te gustaría / te interesaría visitarlo?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Why would you like to visit / be interested in visiting it?"
+        }
+      },
+      {
+        "id": "b75f1357-c96c-406a-ad12-61a45920da27",
+        "left": {
+          "kind": "text",
+          "text": "(A mí) Me gustaría visitarlo porque suena/parece ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I would like to visit it because it sounds/seems ..."
+        }
+      },
+      {
+        "id": "c4fb34e9-c33f-4050-9ecb-9c01dedb51db",
+        "left": {
+          "kind": "text",
+          "text": "increíble / emocionante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "incredible / exciting"
+        }
+      },
+      {
+        "id": "1bdbdf12-ebe9-460e-a5f5-ad74ed065536",
+        "left": {
+          "kind": "text",
+          "text": "Hay que ir ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "You have to / One has to go ..."
+        }
+      },
+      {
+        "id": "3536e98a-c614-4994-8c33-255fc9a78ef0",
+        "left": {
+          "kind": "text",
+          "text": "cuando hace buen tiempo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "when it is good weather"
+        }
+      },
+      {
+        "id": "85d56752-fe15-4ca0-9e37-0cfd897e5daa",
+        "left": {
+          "kind": "text",
+          "text": "durante el mes de (julio)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "during the month of (July)"
+        }
+      },
+      {
+        "id": "cdb1dc9a-2f54-4f8a-9038-539db2c0aad2",
+        "left": {
+          "kind": "text",
+          "text": "El sitio más hermoso/alto del mundo ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "The prettiest/tallest place in the world ..."
+        }
+      },
+      {
+        "id": "380fc847-1392-4f94-8a51-3e91219972b9",
+        "left": {
+          "kind": "text",
+          "text": "está en ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "is in ..."
+        }
+      },
+      {
+        "id": "2b3a5791-2a1f-4b9a-95ee-15f3d5728570",
+        "left": {
+          "kind": "text",
+          "text": "América Latina / España"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Latin America / Spain"
+        }
+      },
+      {
+        "id": "4de69eba-221a-49bc-952f-3ed2656195a6",
+        "left": {
+          "kind": "text",
+          "text": "el medio del mar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the middle of the sea"
+        }
+      },
+      {
+        "id": "a467ce33-7ea8-44c9-b8ee-e3bc6741bd13",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo ayudas en la sociedad?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How do you help in society?"
+        }
+      },
+      {
+        "id": "fc8a5c76-11a7-4763-b3b6-a445e9698551",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué haces para ayudar ... ?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What do you do to help ...?"
+        }
+      },
+      {
+        "id": "a57f2e6b-6dd6-4c37-8896-69bbb7ef4078",
+        "left": {
+          "kind": "text",
+          "text": "en tu comunidad / la sociedad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in your community / society"
+        }
+      },
+      {
+        "id": "de0ee3fd-8c2a-4961-955e-6a4855074e88",
+        "left": {
+          "kind": "text",
+          "text": "Para ayudar en mi comunidad / la sociedad,"
+        },
+        "right": {
+          "kind": "text",
+          "text": "To help in my community / society,"
+        }
+      },
+      {
+        "id": "d8086855-8a31-418b-b162-86b6b655127b",
+        "left": {
+          "kind": "text",
+          "text": "compro ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I buy ..."
+        }
+      },
+      {
+        "id": "dffcb2fd-e43e-40f3-be83-0cb3101a329c",
+        "left": {
+          "kind": "text",
+          "text": "ropa de segunda mano"
+        },
+        "right": {
+          "kind": "text",
+          "text": "secondhand clothes"
+        }
+      },
+      {
+        "id": "1e1122fa-6305-4e2e-8bc0-d239c7ef57d2",
+        "left": {
+          "kind": "text",
+          "text": "productos de comercio justo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "fairtrade products"
+        }
+      },
+      {
+        "id": "51076d4b-3e7a-47be-afb4-350940151052",
+        "left": {
+          "kind": "text",
+          "text": "ayudo/participo en proyectos sociales"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I help/participate in social projects"
+        }
+      },
+      {
+        "id": "2bf14fad-cde1-4c4f-99c5-42996f3319ab",
+        "left": {
+          "kind": "text",
+          "text": "doy/llevo comida a los bancos de alimentos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I give/take food to food banks"
+        }
+      },
+      {
+        "id": "230673e6-12de-4d16-856b-584e652b202c",
+        "left": {
+          "kind": "text",
+          "text": "hago campañas para apoyar a las personas sin hogar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I do campaigns to support homeless people"
+        }
+      },
+      {
+        "id": "cb6111af-8f3f-4854-a5e9-7305f3074a36",
+        "left": {
+          "kind": "text",
+          "text": "¿Por qué lo haces?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Why do you do it?"
+        }
+      },
+      {
+        "id": "77e71312-fcb8-4ee1-822a-3d8f1b7a71a1",
+        "left": {
+          "kind": "text",
+          "text": "Es importante hacerlo porque ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It is important to do it because ..."
+        }
+      },
+      {
+        "id": "7ec00c51-0b2a-4e59-8105-219f4db4bef9",
+        "left": {
+          "kind": "text",
+          "text": "vale la pena apoyar buenas causas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "it is worth supporting good causes"
+        }
+      },
+      {
+        "id": "2d1ff333-ecf1-471f-a8a7-9b2640ba5f91",
+        "left": {
+          "kind": "text",
+          "text": "hace falta ayudar / ser responsable"
+        },
+        "right": {
+          "kind": "text",
+          "text": "it is necessary to help / be responsible"
+        }
+      },
+      {
+        "id": "6cd55531-697c-47bb-919d-8940f9f638ba",
+        "left": {
+          "kind": "text",
+          "text": "¿Y qué hiciste en el pasado para ayudar a otras personas?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What did you do in the past to help other people?"
+        }
+      },
+      {
+        "id": "d7f95d67-71a9-4cc7-92d0-013d85a1bb43",
+        "left": {
+          "kind": "text",
+          "text": "El mes/año/verano pasado ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Last month/year/summer ..."
+        }
+      },
+      {
+        "id": "0ed21b6c-9e95-4725-b1fd-131435364d2e",
+        "left": {
+          "kind": "text",
+          "text": "El fin de semana pasado ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Last weekend ..."
+        }
+      },
+      {
+        "id": "41e74ce3-333b-42d9-8452-16597dbc0458",
+        "left": {
+          "kind": "text",
+          "text": "di dinero a ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I gave money to ..."
+        }
+      },
+      {
+        "id": "b5a13143-2c45-41ea-93ac-33487b16fdca",
+        "left": {
+          "kind": "text",
+          "text": "organicé / compré / hice ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I organised / I bought / I did/ made ..."
+        }
+      },
+      {
+        "id": "db10cbd2-2e8d-499c-bae0-d4f06b00289d",
+        "left": {
+          "kind": "text",
+          "text": "ayudé en un hogar de ancianos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I helped in a care home"
+        }
+      },
+      {
+        "id": "e744dace-5d93-4e13-a3ae-a7929e8c6971",
+        "left": {
+          "kind": "text",
+          "text": "ayudé a personas sin hogar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I helped homeless people"
+        }
+      },
+      {
+        "id": "a0461e5b-3a12-4929-bd3c-e26e710fffa2",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué más te gustaría hacer en el futuro?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What else would you like to do in the future?"
+        }
+      },
+      {
+        "id": "10c4112e-d579-46c4-8b77-0e801b040991",
+        "left": {
+          "kind": "text",
+          "text": "El próximo verano/año ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Next summer/year ..."
+        }
+      },
+      {
+        "id": "4c98e02c-8590-489f-9647-a3f286dbbbeb",
+        "left": {
+          "kind": "text",
+          "text": "haré / daré ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will do/make / I will give ..."
+        }
+      },
+      {
+        "id": "5bd23385-22e6-47b0-a81a-01a53f95949e",
+        "left": {
+          "kind": "text",
+          "text": "ayudaré / participaré en ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will help / participate in ..."
+        }
+      },
+      {
+        "id": "e095a6c9-e579-4092-8802-d60ba994cae4",
+        "left": {
+          "kind": "text",
+          "text": "un proyecto de conservación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a conservation project"
+        }
+      },
+      {
+        "id": "2318803a-700f-4a02-90a8-a997266e3663",
+        "left": {
+          "kind": "text",
+          "text": "una campaña para ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "a campaign to ..."
+        }
+      },
+      {
+        "id": "5ed755ce-e264-4ab7-b0c3-20726a37f364",
+        "left": {
+          "kind": "text",
+          "text": "compraré productos de comercio justo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will buy fairtrade products"
+        }
+      },
+      {
+        "id": "9c7bb316-33db-4e78-b0c2-26b0479fca57",
+        "left": {
+          "kind": "text",
+          "text": "me gustaría ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I would like to ..."
+        }
+      },
+      {
+        "id": "d0deeed1-d6d6-404f-8d35-b40173dcb484",
+        "left": {
+          "kind": "text",
+          "text": "ayudar / participar en ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "help / participate in ..."
+        }
+      },
+      {
+        "id": "53129bc8-e5d8-47a2-88ee-5d6d952ee81d",
+        "left": {
+          "kind": "text",
+          "text": "dar/recoger ropa y zapatos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "give/collect clothes and shoes"
+        }
+      },
+      {
+        "id": "67191936-d7e8-4dc9-8c3d-772d878498e0",
+        "left": {
+          "kind": "text",
+          "text": "¿Cuál es el problema más grave para el planeta?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is the most serious problem for the planet?"
+        }
+      },
+      {
+        "id": "82aaf8b0-16dc-4b59-84ce-c02636054355",
+        "left": {
+          "kind": "text",
+          "text": "Pues, para mí, el problema más grave es ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Well, for me, the most serious problem is ..."
+        }
+      },
+      {
+        "id": "d9f08aa6-8467-47ff-8fe0-5abff4282da9",
+        "left": {
+          "kind": "text",
+          "text": "el hambre / la polución"
+        },
+        "right": {
+          "kind": "text",
+          "text": "hunger / pollution"
+        }
+      },
+      {
+        "id": "fb5a0033-9929-4ffc-b189-fc4eaf54372e",
+        "left": {
+          "kind": "text",
+          "text": "el cambio climático"
+        },
+        "right": {
+          "kind": "text",
+          "text": "climate change"
+        }
+      },
+      {
+        "id": "2935d501-2aec-44d7-86bc-88754af4508f",
+        "left": {
+          "kind": "text",
+          "text": "la falta de agua/comida"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the lack of water/food"
+        }
+      },
+      {
+        "id": "fa95b036-b466-4db1-b97d-0be3093aa4fc",
+        "left": {
+          "kind": "text",
+          "text": "porque creo/pienso que ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Because I think (that) ..."
+        }
+      },
+      {
+        "id": "7b5aa498-cc5f-4b09-8caa-e775bc6aa4ed",
+        "left": {
+          "kind": "text",
+          "text": "porque me parece que ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Because it seems to me that ..."
+        }
+      },
+      {
+        "id": "d07bf312-3013-479b-8b00-a3574758d801",
+        "left": {
+          "kind": "text",
+          "text": "afecta a nuestro planeta / nuestra salud"
+        },
+        "right": {
+          "kind": "text",
+          "text": "it affects our planet / our health"
+        }
+      },
+      {
+        "id": "bcb1df76-d961-418c-892e-9a6a44771994",
+        "left": {
+          "kind": "text",
+          "text": "hay personas que no tienen acceso a comida"
+        },
+        "right": {
+          "kind": "text",
+          "text": "there are people who don't have access to food"
+        }
+      },
+      {
+        "id": "747ae092-1f1b-4a81-88a8-5170a59b70c6",
+        "left": {
+          "kind": "text",
+          "text": "no se puede vivir sin agua limpia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "you/one can't live without clean water"
+        }
+      },
+      {
+        "id": "5e1e1c51-d764-41aa-819c-15c338119c40",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué estabas haciendo cuando vino la tormenta?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What were you doing when the storm came?"
+        }
+      },
+      {
+        "id": "607b940a-c552-4be5-b375-cfb4179dc048",
+        "left": {
+          "kind": "text",
+          "text": "Estaba ayudando a mi madre en el jardín."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I was helping my mother in the garden."
+        }
+      },
+      {
+        "id": "a196f993-904e-4a26-94b8-cb0cc0d23d1c",
+        "left": {
+          "kind": "text",
+          "text": "Estaba viendo una película."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I was watching a film."
+        }
+      },
+      {
+        "id": "7606a61c-f3b2-47f2-913b-d03219b1f6d3",
+        "left": {
+          "kind": "text",
+          "text": "Mi amiga y yo estábamos paseando a su perro."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My friend and I were walking her dog."
+        }
+      },
+      {
+        "id": "69eb4022-5cfc-4d8e-930e-01fa295353d7",
+        "left": {
+          "kind": "text",
+          "text": "Mis amigos y yo estábamos jugando un partido de fútbol."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My friends and I were playing a football match."
+        }
+      },
+      {
+        "id": "371234e1-cca3-43f9-ad89-c5dc611471e4",
+        "left": {
+          "kind": "text",
+          "text": "Estaban escuchando un pódcast."
+        },
+        "right": {
+          "kind": "text",
+          "text": "They were listening to a podcast."
+        }
+      },
+      {
+        "id": "ab0f8835-1699-462c-b059-50be1a35b6e9",
+        "left": {
+          "kind": "text",
+          "text": "el medioambiente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the environment"
+        }
+      },
+      {
+        "id": "4ae024ce-4336-4a21-8616-def4aa53ee12",
+        "left": {
+          "kind": "text",
+          "text": "llover / nevar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to rain / to snow"
+        }
+      },
+      {
+        "id": "ba08ae5d-2d0c-4918-95c1-d6533105d4e0",
+        "left": {
+          "kind": "text",
+          "text": "mientras"
+        },
+        "right": {
+          "kind": "text",
+          "text": "while"
+        }
+      },
+      {
+        "id": "140d3c4b-9f61-4be4-9d5f-b680f3026332",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué haces para cuidar el medioambiente en casa?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What do you do to look after the environment at home?"
+        }
+      },
+      {
+        "id": "932c1695-acab-46ec-95d8-f22b614e1658",
+        "left": {
+          "kind": "text",
+          "text": "Para ayudar al medioambiente, en casa ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "To help the environment, at home ..."
+        }
+      },
+      {
+        "id": "07a56dab-8479-48fc-8ce0-8ba167742114",
+        "left": {
+          "kind": "text",
+          "text": "no uso bolsas/botellas de plástico"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I don't use plastic bags/ bottles"
+        }
+      },
+      {
+        "id": "08f5f290-d662-408a-bd78-3ed2126e6ea6",
+        "left": {
+          "kind": "text",
+          "text": "trato de/intento limitar el uso de ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I try to limit the use of ..."
+        }
+      },
+      {
+        "id": "d7d38e93-e1c6-4d66-839e-ff6378883a55",
+        "left": {
+          "kind": "text",
+          "text": "viajo en ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I travel by ..."
+        }
+      },
+      {
+        "id": "070e06ca-11fa-4064-8d67-d260ad5b5919",
+        "left": {
+          "kind": "text",
+          "text": "reciclo / separo la basura"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I recycle / separate the rubbish"
+        }
+      },
+      {
+        "id": "abb623b3-66b5-4b59-adc6-9a72239485b6",
+        "left": {
+          "kind": "text",
+          "text": "utilizo botellas de vidrio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I use glass bottles"
+        }
+      },
+      {
+        "id": "452cf098-382b-4b7e-a1c9-9abd737ba2df",
+        "left": {
+          "kind": "text",
+          "text": "¿Y en tu colegio? ¿Qué cosas hacéis para ayudar?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What about at your school? What do you do to help?"
+        }
+      },
+      {
+        "id": "b8d4a0b5-f424-4984-825e-e3c821b533f2",
+        "left": {
+          "kind": "text",
+          "text": "Para ayudar al medioambiente en el colegio ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "To help the environment, at school ..."
+        }
+      },
+      {
+        "id": "bfac8d53-66c1-44f4-9761-af2c4869e8f2",
+        "left": {
+          "kind": "text",
+          "text": "se sigue la regla de 'las tres erres'"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the 'three Rs' rule is followed"
+        }
+      },
+      {
+        "id": "b6904ed2-71da-4b6e-a753-bafa894990e4",
+        "left": {
+          "kind": "text",
+          "text": "se apagan las luces"
+        },
+        "right": {
+          "kind": "text",
+          "text": "lights are switched off"
+        }
+      },
+      {
+        "id": "e1b3ce2b-6044-4dcd-bd8e-7ea837b16620",
+        "left": {
+          "kind": "text",
+          "text": "se recicla el papel/vidrio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "paper/glass is recycled"
+        }
+      },
+      {
+        "id": "a045c204-c992-49ce-8f46-3d7541a0eef6",
+        "left": {
+          "kind": "text",
+          "text": "se ahorra energía/agua"
+        },
+        "right": {
+          "kind": "text",
+          "text": "energy/water is saved"
+        }
+      },
+      {
+        "id": "d6fb30f8-e3e1-416b-85af-2e586567dfcc",
+        "left": {
+          "kind": "text",
+          "text": "se organizan/hacen campañas de reciclaje ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "recycling campaigns are organised/done ..."
+        }
+      },
+      {
+        "id": "ad912c77-2a2b-41e0-ac30-39e5115bbae6",
+        "left": {
+          "kind": "text",
+          "text": "cada mes / todos los meses"
+        },
+        "right": {
+          "kind": "text",
+          "text": "each month / every month"
+        }
+      },
+      {
+        "id": "3b3744f2-b4a2-4c3a-b1c2-8ac1d967b258",
+        "left": {
+          "kind": "text",
+          "text": "se mantienen limpias las zonas verdes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "green spaces are kept clean"
+        }
+      },
+      {
+        "id": "82deafc6-0a90-46d7-b8fc-65a6bec4a578",
+        "left": {
+          "kind": "text",
+          "text": "la comida se recicla, no se tira"
+        },
+        "right": {
+          "kind": "text",
+          "text": "food is recycled, it isn't thrown away"
+        }
+      },
+      {
+        "id": "fa905e0e-7264-484f-9967-fba6a08860ad",
+        "left": {
+          "kind": "text",
+          "text": "se usa para crear compost para el jardín"
+        },
+        "right": {
+          "kind": "text",
+          "text": "it is used to create compost for the garden"
+        }
+      },
+      {
+        "id": "784113a8-0e7d-425f-ac78-7e3b228adc06",
+        "left": {
+          "kind": "text",
+          "text": "se apagan los ordenadores, las pantallas y las luces"
+        },
+        "right": {
+          "kind": "text",
+          "text": "computers, screens and lights are switched off"
+        }
+      },
+      {
+        "id": "a4ddce7f-70db-46e3-a111-2db1953b8c70",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué hiciste en el pasado para ayudar?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What did you do in the past to help?"
+        }
+      },
+      {
+        "id": "0190b44b-5486-45e0-bd3f-217ab7bc2caf",
+        "left": {
+          "kind": "text",
+          "text": "aprendí a ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I learned to ..."
+        }
+      },
+      {
+        "id": "0b3ffb6c-953b-4198-80a9-9b5b4dd19991",
+        "left": {
+          "kind": "text",
+          "text": "ayudé a ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I helped to ..."
+        }
+      },
+      {
+        "id": "22e7fcf4-c2c0-46b6-9c1c-e54ba1f4eef8",
+        "left": {
+          "kind": "text",
+          "text": "hice ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I did/made ..."
+        }
+      },
+      {
+        "id": "30be8cc5-474c-4de5-81fa-5507f759b12d",
+        "left": {
+          "kind": "text",
+          "text": "organicé ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I organised ..."
+        }
+      },
+      {
+        "id": "85cdfe82-bb3d-4534-83e1-f67f62841c2c",
+        "left": {
+          "kind": "text",
+          "text": "participé en ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I participated in ..."
+        }
+      },
+      {
+        "id": "766d95ba-26af-4d0c-91f6-84b4364eff98",
+        "left": {
+          "kind": "text",
+          "text": "viajé en ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I travelled by ..."
+        }
+      },
+      {
+        "id": "cf100c2f-e68e-45ac-8f97-0f065c664b38",
+        "left": {
+          "kind": "text",
+          "text": "ahorré ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I saved ..."
+        }
+      },
+      {
+        "id": "859ff889-967e-4d63-a1bc-7fc7fadd110b",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué más te gustaría hacer para ayudar?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What else would you like to do to help?"
+        }
+      },
+      {
+        "id": "ff7c42f0-1ae1-41c3-a3d3-6c7651c91b64",
+        "left": {
+          "kind": "text",
+          "text": "El verano/año próximo ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Next summer/year ..."
+        }
+      },
+      {
+        "id": "488aa6a8-4885-4930-ad89-8d9c0750df7b",
+        "left": {
+          "kind": "text",
+          "text": "me gustaría ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I would like ..."
+        }
+      },
+      {
+        "id": "d0c532ad-a530-49d7-9b12-0a463439de67",
+        "left": {
+          "kind": "text",
+          "text": "ayudar a los animales en peligro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to help animals at risk"
+        }
+      },
+      {
+        "id": "7276d12e-ad2c-45a4-aeba-2a38e031cdf3",
+        "left": {
+          "kind": "text",
+          "text": "reciclar la ropa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to recycle clothes"
+        }
+      },
+      {
+        "id": "a9fab1ce-4f00-4a0c-a2e8-ccee0df52566",
+        "left": {
+          "kind": "text",
+          "text": "organizar un mercado para comprar/vender ropa y objetos de segunda mano"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to organise a market to buy/sell secondhand clothes and objects"
+        }
+      },
+      {
+        "id": "2f1cc3dd-5817-4a41-89e3-8bae491e52e8",
+        "left": {
+          "kind": "text",
+          "text": "aprender a arreglar aparatos electrónicos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to learn to fix electronic devices"
+        }
+      },
+      {
+        "id": "114b5bd3-619e-4e74-a8ee-b0d40eee07c9",
+        "left": {
+          "kind": "text",
+          "text": "organizar campañas de reciclaje"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to organise recycling campaigns"
+        }
+      },
+      {
+        "id": "9c356ddf-61cd-483c-a087-90f15b192d98",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué problema(s) te preocupa(n) más?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Which problem(s) worry/ worries you the most?"
+        }
+      },
+      {
+        "id": "748629a4-f1ab-4549-8f3d-97c8eca76d06",
+        "left": {
+          "kind": "text",
+          "text": "(A mí) me preocupa(n) ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I worry about ..."
+        }
+      },
+      {
+        "id": "89c5a5eb-3571-48e2-95fe-7cb4b6bb19a9",
+        "left": {
+          "kind": "text",
+          "text": "el racismo/sexismo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "racismo/sexism"
+        }
+      },
+      {
+        "id": "933f4a17-1140-4e61-b88c-434e5e11ef7d",
+        "left": {
+          "kind": "text",
+          "text": "la discriminación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "discrimination"
+        }
+      },
+      {
+        "id": "3e363ca6-83a9-4687-b918-23d05f3fb909",
+        "left": {
+          "kind": "text",
+          "text": "la polución de los bosques/ mares"
+        },
+        "right": {
+          "kind": "text",
+          "text": "pollution of forests/seas"
+        }
+      },
+      {
+        "id": "20e57ad9-af48-4ead-8d29-06c9532fe69f",
+        "left": {
+          "kind": "text",
+          "text": "la violencia contra ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "violence against ..."
+        }
+      },
+      {
+        "id": "fa3e7964-d19c-45e9-b245-00faa8a666f9",
+        "left": {
+          "kind": "text",
+          "text": "las mujeres"
+        },
+        "right": {
+          "kind": "text",
+          "text": "women"
+        }
+      },
+      {
+        "id": "06becaf0-ace3-49ea-a08b-d163c84f147d",
+        "left": {
+          "kind": "text",
+          "text": "las personas transgénero"
+        },
+        "right": {
+          "kind": "text",
+          "text": "transgender people"
+        }
+      },
+      {
+        "id": "0a0ffe47-78ef-4089-b31e-4d6f9b7a4d8e",
+        "left": {
+          "kind": "text",
+          "text": "la falta de agua"
+        },
+        "right": {
+          "kind": "text",
+          "text": "lack of water"
+        }
+      },
+      {
+        "id": "02a6c561-49b9-47c5-969d-ef9ec89bd40d",
+        "left": {
+          "kind": "text",
+          "text": "porque / ya que ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "because ..."
+        }
+      },
+      {
+        "id": "edca2b9c-cbf2-4b8f-9c3b-ef12f468d249",
+        "left": {
+          "kind": "text",
+          "text": "debido a que ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "due to (the fact that) ..."
+        }
+      },
+      {
+        "id": "89e87f2f-7613-4699-a961-5721c3e121b3",
+        "left": {
+          "kind": "text",
+          "text": "muchos animales ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "many / lots of animals ..."
+        }
+      },
+      {
+        "id": "68185d85-51a8-4d4d-9bf4-d89abe1bba20",
+        "left": {
+          "kind": "text",
+          "text": "muchas personas ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "many / lots of people ..."
+        }
+      },
+      {
+        "id": "5ea3c8e6-6267-410a-8259-3d6f4dd36714",
+        "left": {
+          "kind": "text",
+          "text": "no tienen suficiente comida"
+        },
+        "right": {
+          "kind": "text",
+          "text": "don't have enough food"
+        }
+      },
+      {
+        "id": "eddd075f-eed4-4efc-bbc8-e158baa6528e",
+        "left": {
+          "kind": "text",
+          "text": "son afectados/as"
+        },
+        "right": {
+          "kind": "text",
+          "text": "are affected"
+        }
+      },
+      {
+        "id": "62408012-07cd-42c8-9ba5-b07bb7d53046",
+        "left": {
+          "kind": "text",
+          "text": "sufren"
+        },
+        "right": {
+          "kind": "text",
+          "text": "suffer"
+        }
+      },
+      {
+        "id": "287b546d-8f42-47c4-9df4-075b443f169f",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué acción quieres ver?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What action do you want to see?"
+        }
+      },
+      {
+        "id": "d86b41e2-2edc-426c-a902-9f9b87ee16cf",
+        "left": {
+          "kind": "text",
+          "text": "Quiero/Espero que ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I want/hope (that) ..."
+        }
+      },
+      {
+        "id": "7a2a4966-817d-48ce-9d6b-3c86c67617c3",
+        "left": {
+          "kind": "text",
+          "text": "Recomiendo que ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I recommend (that) ..."
+        }
+      },
+      {
+        "id": "8188bc91-f593-4265-855b-06a6930e0f23",
+        "left": {
+          "kind": "text",
+          "text": "el gobierno ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "government ..."
+        }
+      },
+      {
+        "id": "81e18d10-be7d-461b-8d37-9d85f125a281",
+        "left": {
+          "kind": "text",
+          "text": "la gente/juventud/sociedad..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "people/youths/society..."
+        }
+      },
+      {
+        "id": "dbe0eec7-f692-4eab-b978-5a4ad14c66a9",
+        "left": {
+          "kind": "text",
+          "text": "haga acciones positivas ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "do(es) positive actions"
+        }
+      },
+      {
+        "id": "8dea34bd-c7f2-4a84-8d1e-c1ddc4a9668c",
+        "left": {
+          "kind": "text",
+          "text": "haga campañas contra ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "do(es) campaigns against"
+        }
+      },
+      {
+        "id": "9b48e91e-01d6-45ee-91ee-75289547784d",
+        "left": {
+          "kind": "text",
+          "text": "sea responsable"
+        },
+        "right": {
+          "kind": "text",
+          "text": "be responsible"
+        }
+      },
+      {
+        "id": "51d3b02c-fb15-433d-adf2-52711099da4a",
+        "left": {
+          "kind": "text",
+          "text": "tenga cuidado con ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "be careful with ..."
+        }
+      },
+      {
+        "id": "b87dab07-9c2d-479e-ae41-f3ed40f66217",
+        "left": {
+          "kind": "text",
+          "text": "vaya a manifestaciones contra ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "go(es) to demonstrations against ..."
+        }
+      },
+      {
+        "id": "9614fbe4-3527-48ca-809d-e63c4de15afa",
+        "left": {
+          "kind": "text",
+          "text": "Odio que ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I hate that ..."
+        }
+      },
+      {
+        "id": "436661b7-94cb-4dec-ae08-1eb97541f175",
+        "left": {
+          "kind": "text",
+          "text": "Me pone triste que ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It makes me sad that ..."
+        }
+      },
+      {
+        "id": "44ff04ce-1fe7-4b86-8881-ca116973c726",
+        "left": {
+          "kind": "text",
+          "text": "el gobierno"
+        },
+        "right": {
+          "kind": "text",
+          "text": "government ..."
+        }
+      },
+      {
+        "id": "1764b04a-46b0-409a-8f28-c2279d2e310c",
+        "left": {
+          "kind": "text",
+          "text": "la gente/juventud/sociedad ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "people/youths/society ..."
+        }
+      },
+      {
+        "id": "526230ba-29a3-4fd5-95b2-dfb0db402ec9",
+        "left": {
+          "kind": "text",
+          "text": "no haga acciones positivas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "do(es) not do positive actions"
+        }
+      },
+      {
+        "id": "d008c33d-90ee-435c-bd4c-b9e3f66a0667",
+        "left": {
+          "kind": "text",
+          "text": "no haga campañas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "do(es) not do campaigns"
+        }
+      },
+      {
+        "id": "305ed15e-646f-4c59-82af-c991706fcb10",
+        "left": {
+          "kind": "text",
+          "text": "no sea responsable"
+        },
+        "right": {
+          "kind": "text",
+          "text": "is/are not responsible"
+        }
+      },
+      {
+        "id": "66878bcc-f5ed-408b-b9a0-a30c592391b3",
+        "left": {
+          "kind": "text",
+          "text": "no tenga cuidado con ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "is/are not careful with ..."
+        }
+      },
+      {
+        "id": "771183b1-a743-4d41-a96b-2ae7b7e75de9",
+        "left": {
+          "kind": "text",
+          "text": "hacer un esfuerzo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to make an effort"
+        }
+      },
+      {
+        "id": "b67acf7c-a0b3-4c08-a4cf-62f32d802f86",
+        "left": {
+          "kind": "text",
+          "text": "proteger / cuidar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to protect / to look after"
+        }
+      },
+      {
+        "id": "30f8d1c8-8d75-468e-8c96-2e60551ad85a",
+        "left": {
+          "kind": "text",
+          "text": "preocuparse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to worry"
+        }
+      },
+      {
+        "id": "de811b8b-7026-43dc-b89c-1bb8f179b4ee",
+        "left": {
+          "kind": "text",
+          "text": "tener cuidado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be careful"
+        }
+      },
+      {
+        "id": "81651c44-fe0e-4f9f-b2d5-da138d142496",
+        "left": {
+          "kind": "text",
+          "text": "Jóvenes en acción"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Young people in action"
+        }
+      },
+      {
+        "id": "e2f0fc88-2167-471e-92be-987897ed708f",
+        "left": {
+          "kind": "text",
+          "text": "Se debería ayudar a solucionar los problemas sociales."
+        },
+        "right": {
+          "kind": "text",
+          "text": "You/One should help to solve social problems."
+        }
+      },
+      {
+        "id": "156134b1-9d7b-4ad3-bcc1-7273e41805e3",
+        "left": {
+          "kind": "text",
+          "text": "¿Quién es tu modelo de conducta favorito?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Who is your favourite role model?"
+        }
+      },
+      {
+        "id": "7abbc40e-f2d5-4eb9-b2bc-b63454e0ded4",
+        "left": {
+          "kind": "text",
+          "text": "Mi modelo de conducta favorito es ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My favourite role model is ..."
+        }
+      },
+      {
+        "id": "9dc1ce51-9aa0-43a1-9440-60d5b0ab0f65",
+        "left": {
+          "kind": "text",
+          "text": "porque ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "because ..."
+        }
+      },
+      {
+        "id": "9ce22f9f-06a6-42f5-94f0-63f08afcd3dd",
+        "left": {
+          "kind": "text",
+          "text": "usa su popularidad en TikTok para ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "he/she uses his/her popularity on TikTok to ..."
+        }
+      },
+      {
+        "id": "97d35216-7f63-444c-bfc5-6f7d76cee277",
+        "left": {
+          "kind": "text",
+          "text": "ayuda a mucha gente ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "he/she helps a lot of people ..."
+        }
+      },
+      {
+        "id": "b7fd7b7b-d59e-46ad-8e24-af48d3594c95",
+        "left": {
+          "kind": "text",
+          "text": "¿Te gustaría hacer trabajo voluntario? ¿Por qué (no)?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Would you like to volunteer work? Why (not)?"
+        }
+      },
+      {
+        "id": "70ee8954-51f6-496e-97e7-f81e4e7a3b1f",
+        "left": {
+          "kind": "text",
+          "text": "Sí, me gustaría hacer ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Yes, I would like to do ..."
+        }
+      },
+      {
+        "id": "0e118ad3-71f6-4196-8613-ae7c519332fb",
+        "left": {
+          "kind": "text",
+          "text": "Creo que es importante ayudar / participar en ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I think it is important to help / participate in ..."
+        }
+      },
+      {
+        "id": "1837292b-1167-49c5-b39b-e9e1e1b7b2e4",
+        "left": {
+          "kind": "text",
+          "text": "No me gustaría hacer ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I would not like to do ..."
+        }
+      },
+      {
+        "id": "a9211491-b34f-447a-933c-1263c9bc3e06",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué se debería hacer para ser un buen voluntario?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What should you/one do to be a good volunteer?"
+        }
+      },
+      {
+        "id": "be183d82-74b7-4fd0-b4e1-526b14209634",
+        "left": {
+          "kind": "text",
+          "text": "Para ser un buen voluntario, se debería ayudar a solucionar ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "To be a good volunteer, you/one should help to solve ..."
+        }
+      },
+      {
+        "id": "07b786b8-4a03-46cd-87ad-ad2604f60b1a",
+        "left": {
+          "kind": "text",
+          "text": "Yo pienso que se debería hacer todo lo posible ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I think that you/one should do everything ..."
+        }
+      },
+      {
+        "id": "5426399a-f981-4a50-af55-42d28cea4183",
+        "left": {
+          "kind": "text",
+          "text": "A mí me parece que ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I think that ..."
+        }
+      },
+      {
+        "id": "fb307fe4-9e3b-4286-9183-dcd0df43bbfe",
+        "left": {
+          "kind": "text",
+          "text": "Yo estoy de acuerdo con sus acciones porque ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I agree with his/her actions because ..."
+        }
+      },
+      {
+        "id": "bc0279b0-beab-47eb-a1da-2d2ba15e5ed6",
+        "left": {
+          "kind": "text",
+          "text": "(no) se debería"
+        },
+        "right": {
+          "kind": "text",
+          "text": "you/one should (not)"
+        }
+      },
+      {
+        "id": "7bbb916f-031a-45d5-a88a-6d8061a51c02",
+        "left": {
+          "kind": "text",
+          "text": "gracias a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "thanks to"
+        }
+      },
+      {
+        "id": "ba67734f-ab86-4820-80b5-3ca9541ee080",
+        "left": {
+          "kind": "text",
+          "text": "igual que"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the same as"
+        }
+      },
+      {
+        "id": "ab5012f7-fb15-4aa6-a376-3616d845f279",
+        "left": {
+          "kind": "text",
+          "text": "a / para / sin"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to / for / without"
+        }
+      },
+      {
+        "id": "1150bb1b-505b-4f69-bf57-a1a59a29d822",
+        "left": {
+          "kind": "text",
+          "text": "mí / ti / él/ella"
+        },
+        "right": {
+          "kind": "text",
+          "text": "me / you / him/her"
+        }
+      },
+      {
+        "id": "f84b37b1-7203-4b82-bdbd-057eadc53ba2",
+        "left": {
+          "kind": "text",
+          "text": "nosotros/as / vosotros/as"
+        },
+        "right": {
+          "kind": "text",
+          "text": "us / you (plural)"
+        }
+      },
+      {
+        "id": "673d35b4-555d-490d-86cb-1e2ed80cf3d6",
+        "left": {
+          "kind": "text",
+          "text": "ellos/ellas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "them"
+        }
+      },
+      {
+        "id": "616a5e4e-da51-4b63-83b7-ddd7b1cdf0e3",
+        "left": {
+          "kind": "text",
+          "text": "haz / pon / sal"
+        },
+        "right": {
+          "kind": "text",
+          "text": "do / put / go out"
+        }
+      },
+      {
+        "id": "4ef2815d-ff93-45ef-a289-ce871381cbab",
+        "left": {
+          "kind": "text",
+          "text": "sé / ten / ve / ven"
+        },
+        "right": {
+          "kind": "text",
+          "text": "be / have / go / come"
+        }
+      },
+      {
+        "id": "fa323509-ac8f-48f7-9b92-ae34db2c7735",
+        "left": {
+          "kind": "text",
+          "text": "escuchad / participad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "listen / participate"
+        }
+      },
+      {
+        "id": "3e259c02-b176-456e-b593-ea46ac6db713",
+        "left": {
+          "kind": "text",
+          "text": "pedid / respetad / evitad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "ask for / respect / avoid"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

@@ -1,0 +1,61 @@
+{
+  "set": {
+    "id": "eceec188-4fce-4eef-ad11-84faedc3f76a",
+    "kind": "match",
+    "template": "text-match",
+    "title": "French Year 7 Module 4: Où vas-tu? (Where are you going?)",
+    "leftLabel": "French",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "ab0c918f-1310-4eb7-8eaa-942971aeba5e",
+        "left": {
+          "kind": "text",
+          "text": "Je vais au café."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I’m going to the café."
+        }
+      },
+      {
+        "id": "fe81c13e-8897-440a-b0f5-b30906d53c77",
+        "left": {
+          "kind": "text",
+          "text": "Je vais à la bibliothèque."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I’m going to the library."
+        }
+      },
+      {
+        "id": "44d07a01-24d8-41fa-873c-e686f132424c",
+        "left": {
+          "kind": "text",
+          "text": "Je vais à l’hôpital."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I’m going to hospital."
+        }
+      },
+      {
+        "id": "d2be1d6b-214c-454d-8b6c-5374e4bc8631",
+        "left": {
+          "kind": "text",
+          "text": "Je vais aux magasins."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I’m going to the shops."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

@@ -1,0 +1,61 @@
+{
+  "set": {
+    "id": "247c5730-989a-4f4b-adfc-eea5a79d00a8",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 7 Module 5: Los deportes (Sports) (continued) (continued) (continued)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "af703de0-7de5-430a-b1b7-2aa2f4ecd05c",
+        "left": {
+          "kind": "text",
+          "text": "mañana"
+        },
+        "right": {
+          "kind": "text",
+          "text": "tomorrow"
+        }
+      },
+      {
+        "id": "fc092424-757c-4a31-b6c9-28e6bd429870",
+        "left": {
+          "kind": "text",
+          "text": "la semana que viene"
+        },
+        "right": {
+          "kind": "text",
+          "text": "next week"
+        }
+      },
+      {
+        "id": "8e31f5e8-aa6c-46e9-8e56-2d818a218fab",
+        "left": {
+          "kind": "text",
+          "text": "este fin de semana"
+        },
+        "right": {
+          "kind": "text",
+          "text": "this weekend"
+        }
+      },
+      {
+        "id": "52899af0-1604-47c4-9718-7f532e07e8ad",
+        "left": {
+          "kind": "text",
+          "text": "en las vacaciones"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the holidays"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

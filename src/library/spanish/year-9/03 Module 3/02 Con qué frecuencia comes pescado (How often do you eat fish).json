@@ -1,0 +1,127 @@
+{
+  "set": {
+    "id": "836781e3-8bc6-4388-87c2-1b347c7ce896",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 9 Module 3: ¿Con qué frecuencia comes pescado? (How often do you eat fish?)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "b26a732a-872c-41d0-a4b1-ff0d41708b1f",
+        "left": {
+          "kind": "text",
+          "text": "Lo / La / Los / Las como..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I eat it / them..."
+        }
+      },
+      {
+        "id": "97c3a6ca-f78d-45ea-8904-f435603659c9",
+        "left": {
+          "kind": "text",
+          "text": "tres veces al día"
+        },
+        "right": {
+          "kind": "text",
+          "text": "three times a day"
+        }
+      },
+      {
+        "id": "347af0bf-77b0-4409-aabd-e52f3eb2ef3e",
+        "left": {
+          "kind": "text",
+          "text": "cada día / todos los días"
+        },
+        "right": {
+          "kind": "text",
+          "text": "every day"
+        }
+      },
+      {
+        "id": "0de632f9-21d2-4d31-a0b9-2499f6e2bd9a",
+        "left": {
+          "kind": "text",
+          "text": "dos veces a la semana"
+        },
+        "right": {
+          "kind": "text",
+          "text": "twice a week"
+        }
+      },
+      {
+        "id": "712dc8ef-ed9b-4e69-9986-651d3cefbf2b",
+        "left": {
+          "kind": "text",
+          "text": "los fines de semana"
+        },
+        "right": {
+          "kind": "text",
+          "text": "at weekends"
+        }
+      },
+      {
+        "id": "6be17adb-39e3-4cb3-8423-f62b43b2e077",
+        "left": {
+          "kind": "text",
+          "text": "una vez al mes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "once a month"
+        }
+      },
+      {
+        "id": "71254bc9-c156-4a4b-99f8-319961abe799",
+        "left": {
+          "kind": "text",
+          "text": "muy a menudo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "very often"
+        }
+      },
+      {
+        "id": "02ea0cdf-3c78-44d2-af95-f8b0e61f1b88",
+        "left": {
+          "kind": "text",
+          "text": "a veces"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sometimes"
+        }
+      },
+      {
+        "id": "0263d762-bbc1-41b8-98c2-4ee3cd1194bf",
+        "left": {
+          "kind": "text",
+          "text": "de vez en cuando"
+        },
+        "right": {
+          "kind": "text",
+          "text": "from time to time"
+        }
+      },
+      {
+        "id": "c2e8d438-295e-40af-a8ff-abdee59e676d",
+        "left": {
+          "kind": "text",
+          "text": "(Casi) nunca lo / la / los / las como."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I (almost) never eat it / them."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

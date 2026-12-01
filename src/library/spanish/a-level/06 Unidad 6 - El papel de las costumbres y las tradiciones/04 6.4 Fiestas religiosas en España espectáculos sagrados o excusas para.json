@@ -1,0 +1,930 @@
+{
+  "set": {
+    "id": "80631073-2268-41c5-99e9-08b0a304a118",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish A Level Unidad 6 - El papel de las costumbres y las tradiciones: 6.4 Fiestas religiosas en España: ¿espectáculos sagrados o excusas para ir de marcha?",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "f0ed2422-fce0-466b-89e7-e148acd321c1",
+        "left": {
+          "kind": "text",
+          "text": "el ambiente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "atmosphere"
+        }
+      },
+      {
+        "id": "43cc7e7c-cef7-4783-a9a2-f8bbd90b63e9",
+        "left": {
+          "kind": "text",
+          "text": "antiquísimo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "very old, ancient"
+        }
+      },
+      {
+        "id": "2d323531-cce4-42c6-9982-3e91413fbab0",
+        "left": {
+          "kind": "text",
+          "text": "el/la ateo/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "atheist"
+        }
+      },
+      {
+        "id": "7b793dea-2634-460e-863c-fc18c2a07a99",
+        "left": {
+          "kind": "text",
+          "text": "el buñuelo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "doughnut, fritter"
+        }
+      },
+      {
+        "id": "57d17f93-a72b-425a-82e1-e346bcf5e9ab",
+        "left": {
+          "kind": "text",
+          "text": "la capucha"
+        },
+        "right": {
+          "kind": "text",
+          "text": "hood"
+        }
+      },
+      {
+        "id": "e70db281-7704-401f-9b9c-5a21c08660e9",
+        "left": {
+          "kind": "text",
+          "text": "el catolicismo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Catholicism"
+        }
+      },
+      {
+        "id": "a176a1e2-30dc-4785-bb75-bbff741642b1",
+        "left": {
+          "kind": "text",
+          "text": "la comparsa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "group, band"
+        }
+      },
+      {
+        "id": "d02f1cba-424e-4982-8a56-7efc1bbf0f19",
+        "left": {
+          "kind": "text",
+          "text": "conmemorar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to commemorate"
+        }
+      },
+      {
+        "id": "8e30e675-ba1c-4f81-ba7c-75777598abeb",
+        "left": {
+          "kind": "text",
+          "text": "el consumo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "consumption, commercialism"
+        }
+      },
+      {
+        "id": "e6c064a0-d8d9-4019-bc50-ae13cd436495",
+        "left": {
+          "kind": "text",
+          "text": "el/la creyente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "believer"
+        }
+      },
+      {
+        "id": "ccf6e1de-a4f4-4d82-bacc-21a7c4ee0523",
+        "left": {
+          "kind": "text",
+          "text": "cristiano"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Christian"
+        }
+      },
+      {
+        "id": "8dff3461-c25d-4566-a51d-3eb1dd753c81",
+        "left": {
+          "kind": "text",
+          "text": "el crucifijo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "crucifix"
+        }
+      },
+      {
+        "id": "1803c5db-21b6-4ebb-bf21-d0a10bb6db83",
+        "left": {
+          "kind": "text",
+          "text": "el culto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "cult; worship"
+        }
+      },
+      {
+        "id": "0ae75e53-e2ea-40d9-830f-711950fd3f04",
+        "left": {
+          "kind": "text",
+          "text": "el cura"
+        },
+        "right": {
+          "kind": "text",
+          "text": "priest"
+        }
+      },
+      {
+        "id": "1fcd9b01-6883-42d2-923f-84fc16cc08ae",
+        "left": {
+          "kind": "text",
+          "text": "descalzo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "barefoot"
+        }
+      },
+      {
+        "id": "be7fd239-a96d-40d8-8a90-52825a497174",
+        "left": {
+          "kind": "text",
+          "text": "la devoción"
+        },
+        "right": {
+          "kind": "text",
+          "text": "devotion"
+        }
+      },
+      {
+        "id": "9604e60a-14b9-41d6-be64-f95e2678eb80",
+        "left": {
+          "kind": "text",
+          "text": "devoto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "devout"
+        }
+      },
+      {
+        "id": "898ae0ec-3dcb-42b4-83fe-f111bc69278c",
+        "left": {
+          "kind": "text",
+          "text": "el Día de Todos los Santos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "All Saints Day"
+        }
+      },
+      {
+        "id": "3057c3d7-3f7f-4ce0-b6ec-c887614bb076",
+        "left": {
+          "kind": "text",
+          "text": "el dulce"
+        },
+        "right": {
+          "kind": "text",
+          "text": "pastry, sweet"
+        }
+      },
+      {
+        "id": "53a469b2-969b-4618-93d6-e3778cee6777",
+        "left": {
+          "kind": "text",
+          "text": "enjugar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to wipe away"
+        }
+      },
+      {
+        "id": "5c68a200-9ed4-4ab0-8251-6f4ecc92a2d2",
+        "left": {
+          "kind": "text",
+          "text": "la ermita"
+        },
+        "right": {
+          "kind": "text",
+          "text": "hermitage"
+        }
+      },
+      {
+        "id": "e132b179-f6c4-4d34-80bc-8692a4c2b7d4",
+        "left": {
+          "kind": "text",
+          "text": "esforzarse (me esfuerzo) por"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to struggle to"
+        }
+      },
+      {
+        "id": "fbdf5664-eff5-44a4-9582-a765ca3894c5",
+        "left": {
+          "kind": "text",
+          "text": "el espectador"
+        },
+        "right": {
+          "kind": "text",
+          "text": "spectator"
+        }
+      },
+      {
+        "id": "fcd2f3d9-7c18-443b-898a-3fe8c63b6b18",
+        "left": {
+          "kind": "text",
+          "text": "estar que no cabe un alfiler"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be packed (literally so a pin can’t fit in)"
+        }
+      },
+      {
+        "id": "3890d7a8-8b78-4cf4-af25-594ea677749e",
+        "left": {
+          "kind": "text",
+          "text": "el éxtasis"
+        },
+        "right": {
+          "kind": "text",
+          "text": "ecstasy"
+        }
+      },
+      {
+        "id": "9ee4e0fa-2a92-4e3b-9387-a68ae58ed41f",
+        "left": {
+          "kind": "text",
+          "text": "fallecer"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to pass away, die"
+        }
+      },
+      {
+        "id": "6663403c-ce84-498b-9f98-fe33b2f55310",
+        "left": {
+          "kind": "text",
+          "text": "la fe"
+        },
+        "right": {
+          "kind": "text",
+          "text": "faith"
+        }
+      },
+      {
+        "id": "08603842-f8e9-4c5f-a996-39d78a2dcfdf",
+        "left": {
+          "kind": "text",
+          "text": "festivo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "festive"
+        }
+      },
+      {
+        "id": "ad739699-8527-4ae9-8ee2-66fc6dcc1038",
+        "left": {
+          "kind": "text",
+          "text": "la fila"
+        },
+        "right": {
+          "kind": "text",
+          "text": "line, row"
+        }
+      },
+      {
+        "id": "a08a23b3-2252-40ff-a5f8-f2842afd4638",
+        "left": {
+          "kind": "text",
+          "text": "el guerrero"
+        },
+        "right": {
+          "kind": "text",
+          "text": "warrior"
+        }
+      },
+      {
+        "id": "37642e8b-98c8-4ffa-a5a5-f2eac43c0e14",
+        "left": {
+          "kind": "text",
+          "text": "el hueso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "bone"
+        }
+      },
+      {
+        "id": "3dd09ed5-e47a-433b-9b96-de9d7eeaa37a",
+        "left": {
+          "kind": "text",
+          "text": "la imagen"
+        },
+        "right": {
+          "kind": "text",
+          "text": "image"
+        }
+      },
+      {
+        "id": "ba5c1eb5-fc93-43ab-b946-214dc7fc74c7",
+        "left": {
+          "kind": "text",
+          "text": "ir caminando"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to walk"
+        }
+      },
+      {
+        "id": "3e6b4ff6-93af-428a-ae52-d7840b433753",
+        "left": {
+          "kind": "text",
+          "text": "juntarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to join together"
+        }
+      },
+      {
+        "id": "4e8e234e-ff01-43ac-ae5f-8767b33b48d6",
+        "left": {
+          "kind": "text",
+          "text": "lamentarse por"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to mourn"
+        }
+      },
+      {
+        "id": "3d1ecffd-8ded-4133-9c3a-c722e663dbbf",
+        "left": {
+          "kind": "text",
+          "text": "la lucha"
+        },
+        "right": {
+          "kind": "text",
+          "text": "struggle, fight"
+        }
+      },
+      {
+        "id": "11ebc638-5396-49b8-8f3b-e82653c8a4df",
+        "left": {
+          "kind": "text",
+          "text": "el lucro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "profit"
+        }
+      },
+      {
+        "id": "d17d4973-786f-4b7b-ab7d-abe89b8706cf",
+        "left": {
+          "kind": "text",
+          "text": "el milagro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "miracle"
+        }
+      },
+      {
+        "id": "59074a11-7949-477c-b316-bc7b01705e13",
+        "left": {
+          "kind": "text",
+          "text": "la misa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "mass"
+        }
+      },
+      {
+        "id": "1d02fefc-9fff-4345-a38d-f0d2c04e683d",
+        "left": {
+          "kind": "text",
+          "text": "el musulmán"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Muslim"
+        }
+      },
+      {
+        "id": "61b77112-fccc-4c0d-9bcb-71578a105e62",
+        "left": {
+          "kind": "text",
+          "text": "el nazareno"
+        },
+        "right": {
+          "kind": "text",
+          "text": "penitent (in religious procession)"
+        }
+      },
+      {
+        "id": "3c9e4243-325b-4dd0-9d77-917ced899f75",
+        "left": {
+          "kind": "text",
+          "text": "la ofrenda"
+        },
+        "right": {
+          "kind": "text",
+          "text": "offering"
+        }
+      },
+      {
+        "id": "ee842615-bf24-4f8d-b4c3-1f255f84836b",
+        "left": {
+          "kind": "text",
+          "text": "el paño"
+        },
+        "right": {
+          "kind": "text",
+          "text": "cloth, rag"
+        }
+      },
+      {
+        "id": "8cd55f60-001f-4f05-88ae-9bd5ac4d13dc",
+        "left": {
+          "kind": "text",
+          "text": "la Pasión (de Cristo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "(Christ’s) Passion"
+        }
+      },
+      {
+        "id": "e7f07405-f6a4-4392-9c91-9182915aeb83",
+        "left": {
+          "kind": "text",
+          "text": "el paso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "float (in carnival, procession)"
+        }
+      },
+      {
+        "id": "1483a0ff-32b9-4f68-b15a-c0f3ab7f6c38",
+        "left": {
+          "kind": "text",
+          "text": "la peña"
+        },
+        "right": {
+          "kind": "text",
+          "text": "group, band"
+        }
+      },
+      {
+        "id": "af99c108-b1d7-4860-8b72-a0d8d1880dfa",
+        "left": {
+          "kind": "text",
+          "text": "el/la penitente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "penitent (in religious procession)"
+        }
+      },
+      {
+        "id": "8aa5246e-8a64-4ad2-89fd-a149c93796e5",
+        "left": {
+          "kind": "text",
+          "text": "picudo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "pointed"
+        }
+      },
+      {
+        "id": "a8ed353b-38ba-4c14-90b8-1678c63431d7",
+        "left": {
+          "kind": "text",
+          "text": "el piñón"
+        },
+        "right": {
+          "kind": "text",
+          "text": "pine-nut"
+        }
+      },
+      {
+        "id": "3a977213-6f1f-4de9-86f3-a4a0c70751b8",
+        "left": {
+          "kind": "text",
+          "text": "presenciar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to witness, see"
+        }
+      },
+      {
+        "id": "1a81db2d-4339-4527-9930-7e2c661bfa69",
+        "left": {
+          "kind": "text",
+          "text": "el recogimiento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "withdrawal, recollection"
+        }
+      },
+      {
+        "id": "af336549-261c-42dc-b620-163a13071200",
+        "left": {
+          "kind": "text",
+          "text": "la Reconquista"
+        },
+        "right": {
+          "kind": "text",
+          "text": "The Reconquest (of Spain from the Moors)"
+        }
+      },
+      {
+        "id": "6185c12a-72e2-48f3-9ef3-915104668017",
+        "left": {
+          "kind": "text",
+          "text": "la reflexión"
+        },
+        "right": {
+          "kind": "text",
+          "text": "reflection"
+        }
+      },
+      {
+        "id": "3ebfa549-71f6-4617-95bd-8d601ca91753",
+        "left": {
+          "kind": "text",
+          "text": "rellenar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to fill"
+        }
+      },
+      {
+        "id": "1daf1b7d-7704-4bde-b042-ac98e41b112d",
+        "left": {
+          "kind": "text",
+          "text": "rememorar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to remember, commemorate"
+        }
+      },
+      {
+        "id": "7fb397fe-5fd7-45a5-96c8-ab466b24b682",
+        "left": {
+          "kind": "text",
+          "text": "reunirse (me reúno)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to meet"
+        }
+      },
+      {
+        "id": "758ddbf0-02c5-4748-885f-36e65c066b4b",
+        "left": {
+          "kind": "text",
+          "text": "reverenciar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to venerate"
+        }
+      },
+      {
+        "id": "a130a004-af78-4668-be5f-c2a9226ca02c",
+        "left": {
+          "kind": "text",
+          "text": "rezar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to pray"
+        }
+      },
+      {
+        "id": "c2393024-5bd3-43a6-aad3-ac4f4ad19a5e",
+        "left": {
+          "kind": "text",
+          "text": "el sacrificio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sacrifice"
+        }
+      },
+      {
+        "id": "f40eeb2d-1008-474e-9699-1028ae3739f1",
+        "left": {
+          "kind": "text",
+          "text": "sagrado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sacred"
+        }
+      },
+      {
+        "id": "317f175a-95eb-4619-847b-7749e59790fd",
+        "left": {
+          "kind": "text",
+          "text": "la sangre"
+        },
+        "right": {
+          "kind": "text",
+          "text": "blood"
+        }
+      },
+      {
+        "id": "2c6cb9b7-adfa-49d7-8269-38c996a43e0b",
+        "left": {
+          "kind": "text",
+          "text": "la Santa Faz"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Holy Face (Spanish religious fiesta)"
+        }
+      },
+      {
+        "id": "9ff74394-7cbb-4e41-9e12-3f9e3e9aa3d1",
+        "left": {
+          "kind": "text",
+          "text": "santiguarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to cross oneself"
+        }
+      },
+      {
+        "id": "f410b884-4940-487e-b032-609e33c9b305",
+        "left": {
+          "kind": "text",
+          "text": "el santuario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sanctuary"
+        }
+      },
+      {
+        "id": "8d2072a0-1b0f-4ee6-bed4-ed40ecbdeedb",
+        "left": {
+          "kind": "text",
+          "text": "la Semana Santa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Holy Week"
+        }
+      },
+      {
+        "id": "8f382e99-473e-47f2-b2e7-66c20122505b",
+        "left": {
+          "kind": "text",
+          "text": "la sepultura"
+        },
+        "right": {
+          "kind": "text",
+          "text": "grave(stone)"
+        }
+      },
+      {
+        "id": "88fd0121-08e3-4009-9c33-c9bd8856bc3c",
+        "left": {
+          "kind": "text",
+          "text": "los seres queridos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "loved ones"
+        }
+      },
+      {
+        "id": "692717f7-329b-4bbe-8be9-6ac232dbddd8",
+        "left": {
+          "kind": "text",
+          "text": "simbólico"
+        },
+        "right": {
+          "kind": "text",
+          "text": "symbolic"
+        }
+      },
+      {
+        "id": "dc5efeea-78b8-404a-be48-f4411d180869",
+        "left": {
+          "kind": "text",
+          "text": "el sitio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "siege"
+        }
+      },
+      {
+        "id": "a3e3ce7a-3b00-4ad5-bad2-f41953babab4",
+        "left": {
+          "kind": "text",
+          "text": "sofocante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "suffocating, overwhelming"
+        }
+      },
+      {
+        "id": "aab1d722-ec79-4b3c-8867-0bad6d4b20bd",
+        "left": {
+          "kind": "text",
+          "text": "solemne"
+        },
+        "right": {
+          "kind": "text",
+          "text": "solemn"
+        }
+      },
+      {
+        "id": "75fb7896-abce-40e9-b09b-8246a10d6404",
+        "left": {
+          "kind": "text",
+          "text": "spiritual"
+        },
+        "right": {
+          "kind": "text",
+          "text": "spiritual"
+        }
+      },
+      {
+        "id": "2f501720-90ed-4425-aaa9-0ee4cc517a00",
+        "left": {
+          "kind": "text",
+          "text": "sucederse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to take place"
+        }
+      },
+      {
+        "id": "5071620d-fab7-4809-9251-ab37512a9e5a",
+        "left": {
+          "kind": "text",
+          "text": "el sudor"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sweat"
+        }
+      },
+      {
+        "id": "b4754268-eac7-4110-84c1-9dbbfd92cda5",
+        "left": {
+          "kind": "text",
+          "text": "sujetar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to hold, support"
+        }
+      },
+      {
+        "id": "dc79930d-a170-4113-824d-681fe656f93c",
+        "left": {
+          "kind": "text",
+          "text": "suponer (supongo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to mean, imply"
+        }
+      },
+      {
+        "id": "cda98109-a9d8-42fb-a8ac-f4c65447d12d",
+        "left": {
+          "kind": "text",
+          "text": "el tambor"
+        },
+        "right": {
+          "kind": "text",
+          "text": "drum"
+        }
+      },
+      {
+        "id": "6471a08b-91f8-4b2a-a27e-6e329ecee673",
+        "left": {
+          "kind": "text",
+          "text": "tender (tiendo) a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to tend to"
+        }
+      },
+      {
+        "id": "826383e5-e84d-42c6-a390-1abb0018c087",
+        "left": {
+          "kind": "text",
+          "text": "el trapo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "cloth, rag"
+        }
+      },
+      {
+        "id": "eb59afb9-afae-43b7-8b10-a8f8014cfeef",
+        "left": {
+          "kind": "text",
+          "text": "la vela"
+        },
+        "right": {
+          "kind": "text",
+          "text": "candle"
+        }
+      },
+      {
+        "id": "c4ec5ae8-ae26-4ae5-9e0b-5b657dc7c468",
+        "left": {
+          "kind": "text",
+          "text": "las vestimentas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "clothes, vestments"
+        }
+      },
+      {
+        "id": "03946b37-dadd-4070-8253-d916e5c35501",
+        "left": {
+          "kind": "text",
+          "text": "el (vino) moscatel"
+        },
+        "right": {
+          "kind": "text",
+          "text": "muscatel (wine)"
+        }
+      },
+      {
+        "id": "53e0d4f6-f353-4e01-a729-8cf62e32d802",
+        "left": {
+          "kind": "text",
+          "text": "la Virgen (María)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "The Virgin (Mary)"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

@@ -1,0 +1,50 @@
+{
+  "set": {
+    "id": "139691c9-76de-45da-9cc5-7a43774a3cc5",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish GCSE Module 8: El futuro sin límites",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "73f4f986-f973-4d10-ac84-653609afc6a5",
+        "left": {
+          "kind": "text",
+          "text": "Jóvenes en acción"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Young people in action"
+        }
+      },
+      {
+        "id": "c08357f7-2b7f-46e0-8d43-bac487741621",
+        "left": {
+          "kind": "text",
+          "text": "En la próxima década habrá más/menos ... que hoy."
+        },
+        "right": {
+          "kind": "text",
+          "text": "In the next decade there will be more/less ... than today."
+        }
+      },
+      {
+        "id": "59b2f224-ae7e-42c7-8bf5-8cf25a8dc3da",
+        "left": {
+          "kind": "text",
+          "text": "La gente pasará más/menos tiempo ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "People will spend more/less time ..."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

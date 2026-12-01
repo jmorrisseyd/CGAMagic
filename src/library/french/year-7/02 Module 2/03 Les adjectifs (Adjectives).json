@@ -1,0 +1,215 @@
+{
+  "set": {
+    "id": "49f4f581-f63b-4f1f-abaa-49d37ad7f581",
+    "kind": "match",
+    "template": "text-match",
+    "title": "French Year 7 Module 2: Les adjectifs (Adjectives)",
+    "leftLabel": "French",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "dc18531f-0972-4e3d-b8f1-9b73f40d0011",
+        "left": {
+          "kind": "text",
+          "text": "Je suis ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am ..."
+        }
+      },
+      {
+        "id": "bc25fce8-7933-472b-ae24-a1dd69f0c8ee",
+        "left": {
+          "kind": "text",
+          "text": "Tu es ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "You are ..."
+        }
+      },
+      {
+        "id": "39fbfe23-cb33-4a13-b9b0-c9c8f3951c17",
+        "left": {
+          "kind": "text",
+          "text": "Il est ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "He is ..."
+        }
+      },
+      {
+        "id": "c7dfa624-448b-4d78-b654-5314c3a1d25a",
+        "left": {
+          "kind": "text",
+          "text": "Elle est ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "She is ..."
+        }
+      },
+      {
+        "id": "40cad8bc-106c-4c37-9a81-8db08de065d1",
+        "left": {
+          "kind": "text",
+          "text": "petit (petite)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "small"
+        }
+      },
+      {
+        "id": "87fdcb55-b3cb-4123-8d19-7bf79c11cc1d",
+        "left": {
+          "kind": "text",
+          "text": "grand (grande)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "tall"
+        }
+      },
+      {
+        "id": "948d47c5-a0a1-4bac-b78b-20945247160b",
+        "left": {
+          "kind": "text",
+          "text": "de taille moyenne"
+        },
+        "right": {
+          "kind": "text",
+          "text": "of medium height"
+        }
+      },
+      {
+        "id": "88e57441-ab8b-43a4-8403-d86f8ab3f2f1",
+        "left": {
+          "kind": "text",
+          "text": "actif (active)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "active"
+        }
+      },
+      {
+        "id": "2031d380-a847-45fe-bee3-4d3f5d06c358",
+        "left": {
+          "kind": "text",
+          "text": "bavard(e)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "chatty"
+        }
+      },
+      {
+        "id": "3400870a-6b43-494b-afc4-1df8de2e338c",
+        "left": {
+          "kind": "text",
+          "text": "gourmand(e)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "greedy"
+        }
+      },
+      {
+        "id": "40c39a73-a1d4-4598-a3ea-e190323759eb",
+        "left": {
+          "kind": "text",
+          "text": "marrant(e)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "funny"
+        }
+      },
+      {
+        "id": "f05190f7-3202-4897-9179-f3776fc9e49e",
+        "left": {
+          "kind": "text",
+          "text": "paresseux (paresseuse)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "lazy"
+        }
+      },
+      {
+        "id": "4352d5c4-9bfe-4e06-ba11-a90e375ded31",
+        "left": {
+          "kind": "text",
+          "text": "sportif (sportive)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sporty"
+        }
+      },
+      {
+        "id": "48e108ad-e7d0-45c3-b578-83567fefc4c4",
+        "left": {
+          "kind": "text",
+          "text": "sympa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "nice"
+        }
+      },
+      {
+        "id": "5ceefe21-42bf-4505-a3bc-7fe93117a0b9",
+        "left": {
+          "kind": "text",
+          "text": "timide"
+        },
+        "right": {
+          "kind": "text",
+          "text": "shy"
+        }
+      },
+      {
+        "id": "20833a28-271d-47aa-9bd0-096ad8403e7c",
+        "left": {
+          "kind": "text",
+          "text": "un peu"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a bit"
+        }
+      },
+      {
+        "id": "b15df60f-c337-4099-866d-aa47fae84f28",
+        "left": {
+          "kind": "text",
+          "text": "assez"
+        },
+        "right": {
+          "kind": "text",
+          "text": "quite"
+        }
+      },
+      {
+        "id": "19d9821d-1a73-472c-b1c8-cac8b6b5742a",
+        "left": {
+          "kind": "text",
+          "text": "très"
+        },
+        "right": {
+          "kind": "text",
+          "text": "very"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

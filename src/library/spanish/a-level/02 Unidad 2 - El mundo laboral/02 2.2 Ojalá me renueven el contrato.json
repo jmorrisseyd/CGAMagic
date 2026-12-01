@@ -1,0 +1,1315 @@
+{
+  "set": {
+    "id": "d36b3031-ba14-46fd-b10e-ecd41c7946f4",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish A Level Unidad 2 - El mundo laboral: 2.2 Ojalá me renueven el contrato...",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "3d39188b-3c3b-40fa-a062-2851dd234d09",
+        "left": {
+          "kind": "text",
+          "text": "actualizarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to get up to date"
+        }
+      },
+      {
+        "id": "d06d40bc-7e3c-4081-8627-3a2f2f3bc3c0",
+        "left": {
+          "kind": "text",
+          "text": "ahorrar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to save"
+        }
+      },
+      {
+        "id": "f9dca00b-df94-4921-b4bf-acc22f61129a",
+        "left": {
+          "kind": "text",
+          "text": "ajustarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to adapt"
+        }
+      },
+      {
+        "id": "ab95d426-dc16-49d0-afc3-5ba62737b3cd",
+        "left": {
+          "kind": "text",
+          "text": "la alianza"
+        },
+        "right": {
+          "kind": "text",
+          "text": "partnership"
+        }
+      },
+      {
+        "id": "6b9b67e4-d6e7-41e4-be4c-6513430f10cb",
+        "left": {
+          "kind": "text",
+          "text": "amoldarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to adapt"
+        }
+      },
+      {
+        "id": "3eb1f5a2-c90c-4c36-b049-a4cfc2a3185b",
+        "left": {
+          "kind": "text",
+          "text": "aplicar recortes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to implement cuts"
+        }
+      },
+      {
+        "id": "12cd1561-6bc6-40b1-b8cd-9724413c5afe",
+        "left": {
+          "kind": "text",
+          "text": "aprovechar la oportunidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to take the opportunity"
+        }
+      },
+      {
+        "id": "b447fe0d-ab0c-43ce-b4db-637862a6cf52",
+        "left": {
+          "kind": "text",
+          "text": "la baja por maternidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "maternity leave"
+        }
+      },
+      {
+        "id": "e26a69aa-4e5b-49b9-95b0-8a6d9e421ab9",
+        "left": {
+          "kind": "text",
+          "text": "la burbuja inmobiliaria"
+        },
+        "right": {
+          "kind": "text",
+          "text": "real estate bubble"
+        }
+      },
+      {
+        "id": "72aaa33b-fbc9-4a73-bc6a-9ccc4784a31c",
+        "left": {
+          "kind": "text",
+          "text": "el/la cajero/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "cashier"
+        }
+      },
+      {
+        "id": "18d7057c-971c-48a5-ac50-57404fa6c965",
+        "left": {
+          "kind": "text",
+          "text": "el/la camarero/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "waiter/waitress"
+        }
+      },
+      {
+        "id": "5b0aeaeb-0a25-47a6-8117-83d3573af9f6",
+        "left": {
+          "kind": "text",
+          "text": "la capacidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "capacity"
+        }
+      },
+      {
+        "id": "88e2b174-4569-4cd7-93e9-8a06222a1bd4",
+        "left": {
+          "kind": "text",
+          "text": "el comercio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "trade"
+        }
+      },
+      {
+        "id": "78ec95a4-6441-4fb6-8268-14a286d97d33",
+        "left": {
+          "kind": "text",
+          "text": "la competencia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "capability, skill"
+        }
+      },
+      {
+        "id": "2ef31e88-5e87-4a04-a554-c4dbfc43b155",
+        "left": {
+          "kind": "text",
+          "text": "la competencia desleal"
+        },
+        "right": {
+          "kind": "text",
+          "text": "unfair competition"
+        }
+      },
+      {
+        "id": "cc7f6c15-2a00-496d-b7ef-dff708e58431",
+        "left": {
+          "kind": "text",
+          "text": "la competitividad feroz"
+        },
+        "right": {
+          "kind": "text",
+          "text": "fierce competition"
+        }
+      },
+      {
+        "id": "a36f37e1-abee-477e-983d-a58596e785e1",
+        "left": {
+          "kind": "text",
+          "text": "las condiciones deplorables"
+        },
+        "right": {
+          "kind": "text",
+          "text": "abusive conditions"
+        }
+      },
+      {
+        "id": "c9f83574-c333-4dd6-ba99-12dec430ff41",
+        "left": {
+          "kind": "text",
+          "text": "conseguir (consigo) el primer empleo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to obtain the first job"
+        }
+      },
+      {
+        "id": "94d4fdeb-4c4c-4213-87e6-e91dcee909d4",
+        "left": {
+          "kind": "text",
+          "text": "el contacto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "contact person"
+        }
+      },
+      {
+        "id": "7b247d5c-7ffe-45aa-a36b-9e9c30edd4d9",
+        "left": {
+          "kind": "text",
+          "text": "el contrato a tiempo parcial"
+        },
+        "right": {
+          "kind": "text",
+          "text": "part-time contract"
+        }
+      },
+      {
+        "id": "1ee76ae8-97ac-4eec-8c7f-76b91e3caaa3",
+        "left": {
+          "kind": "text",
+          "text": "el contrato no remunerado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "unpaid contract"
+        }
+      },
+      {
+        "id": "e4c0f937-b0c6-457c-8a33-96609130e4cb",
+        "left": {
+          "kind": "text",
+          "text": "el contrato precario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "contract offering poor conditions"
+        }
+      },
+      {
+        "id": "a1fc17ba-f897-4ab4-a25f-c0b324676131",
+        "left": {
+          "kind": "text",
+          "text": "el contrato de prácticas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "work placement, internship"
+        }
+      },
+      {
+        "id": "547affd7-71f0-4c38-855e-ef88c69504b2",
+        "left": {
+          "kind": "text",
+          "text": "el contrato de prueba/temporal"
+        },
+        "right": {
+          "kind": "text",
+          "text": "temporary contract"
+        }
+      },
+      {
+        "id": "5b9ba167-32aa-4a45-976d-6a58139426a0",
+        "left": {
+          "kind": "text",
+          "text": "el crecimiento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "growth"
+        }
+      },
+      {
+        "id": "030eee87-d285-4bd4-9aee-67333b35066c",
+        "left": {
+          "kind": "text",
+          "text": "cubrir una baja"
+        },
+        "right": {
+          "kind": "text",
+          "text": "cover an absence"
+        }
+      },
+      {
+        "id": "1b47442c-275d-4ed1-8d15-c44cc9da8df4",
+        "left": {
+          "kind": "text",
+          "text": "decepcionarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to feel disappointed"
+        }
+      },
+      {
+        "id": "58c5a204-3726-4db5-b9fe-0bdb049d47b3",
+        "left": {
+          "kind": "text",
+          "text": "las demandas del mercado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "market demands"
+        }
+      },
+      {
+        "id": "86b87d1c-bccc-4009-93d7-b45e55f0e2a7",
+        "left": {
+          "kind": "text",
+          "text": "el/la dependiente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "shop assistant"
+        }
+      },
+      {
+        "id": "051169d8-ff3b-4ea2-aed6-2ff8fdfea356",
+        "left": {
+          "kind": "text",
+          "text": "desanimarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to lose hope"
+        }
+      },
+      {
+        "id": "4a7638be-5354-4816-9eb1-ef8450bed705",
+        "left": {
+          "kind": "text",
+          "text": "desenvolverse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to cope, to handle"
+        }
+      },
+      {
+        "id": "0842ff3b-73f1-4136-a4ea-7d9a594c9c74",
+        "left": {
+          "kind": "text",
+          "text": "desfavorecido"
+        },
+        "right": {
+          "kind": "text",
+          "text": "at a disadvantage"
+        }
+      },
+      {
+        "id": "275a81b4-6fbe-45aa-8355-029ad747fe91",
+        "left": {
+          "kind": "text",
+          "text": "despedir (despido)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to dismiss"
+        }
+      },
+      {
+        "id": "25a82e4d-d60c-40f4-8254-733faeef7c5e",
+        "left": {
+          "kind": "text",
+          "text": "dominar idiomas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to have a good grasp of languages"
+        }
+      },
+      {
+        "id": "14f71754-109c-4932-99b5-ff630778b8ed",
+        "left": {
+          "kind": "text",
+          "text": "emanciparse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to leave home"
+        }
+      },
+      {
+        "id": "5e5af942-01aa-498f-bc73-52edd14a31e8",
+        "left": {
+          "kind": "text",
+          "text": "empezar su propia vida"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to start their own life"
+        }
+      },
+      {
+        "id": "61d7e86c-1ed2-4d53-a3cb-8df035802c16",
+        "left": {
+          "kind": "text",
+          "text": "el empleado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "employee"
+        }
+      },
+      {
+        "id": "1b56daed-5007-4860-a861-ff616f3579aa",
+        "left": {
+          "kind": "text",
+          "text": "la empresa familiar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "family business"
+        }
+      },
+      {
+        "id": "b98cedae-f9a1-408e-8997-848f28e9a4ae",
+        "left": {
+          "kind": "text",
+          "text": "el entorno multicultural"
+        },
+        "right": {
+          "kind": "text",
+          "text": "multicultural environment"
+        }
+      },
+      {
+        "id": "b7aca3f6-3b31-4aa7-861a-35bf3141b71e",
+        "left": {
+          "kind": "text",
+          "text": "entrar al mundo laboral"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to access the work market"
+        }
+      },
+      {
+        "id": "f3bc4a6b-1eda-4d4f-b607-60c8fd031a7f",
+        "left": {
+          "kind": "text",
+          "text": "entregar el CV en mano"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to hand over your CV"
+        }
+      },
+      {
+        "id": "fb65ad08-cd27-4284-b57f-c3935e45312d",
+        "left": {
+          "kind": "text",
+          "text": "estar (estoy) desesperado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be desperate"
+        }
+      },
+      {
+        "id": "06de304a-82c8-4a46-9865-2d54b101b37d",
+        "left": {
+          "kind": "text",
+          "text": "estar (estoy) encantado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be thrilled"
+        }
+      },
+      {
+        "id": "d6b63e86-fff3-44c4-bfc6-5e2f7730745a",
+        "left": {
+          "kind": "text",
+          "text": "estar (estoy) en paro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be unemployed"
+        }
+      },
+      {
+        "id": "6b7e2386-3939-4ef4-b86b-78935ef3d83f",
+        "left": {
+          "kind": "text",
+          "text": "explotar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to exploit"
+        }
+      },
+      {
+        "id": "c4983f48-8e22-4235-af72-7dc2d1f4192d",
+        "left": {
+          "kind": "text",
+          "text": "la falsa promesa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "false promise"
+        }
+      },
+      {
+        "id": "ae03621e-e6c6-4123-8d55-162640f44c77",
+        "left": {
+          "kind": "text",
+          "text": "familiarizarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to familiarise oneself"
+        }
+      },
+      {
+        "id": "25e3e8c6-7931-4bd6-abd7-1e52d8e26623",
+        "left": {
+          "kind": "text",
+          "text": "favorecer (favorezco)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to encourage"
+        }
+      },
+      {
+        "id": "487df413-5589-4cac-9dd3-03571cb0e935",
+        "left": {
+          "kind": "text",
+          "text": "la formación académica"
+        },
+        "right": {
+          "kind": "text",
+          "text": "formal/academic education"
+        }
+      },
+      {
+        "id": "c2ad4ccd-96b0-49df-94d7-a5366cb39ce1",
+        "left": {
+          "kind": "text",
+          "text": "la formación acorde con"
+        },
+        "right": {
+          "kind": "text",
+          "text": "training in tune with"
+        }
+      },
+      {
+        "id": "4bae26d2-3cbe-4800-b944-9475869fecef",
+        "left": {
+          "kind": "text",
+          "text": "formación profesional dual"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sandwich courses (combined course with work and study)"
+        }
+      },
+      {
+        "id": "885e4758-f481-47f2-aec1-e7bb20e94eee",
+        "left": {
+          "kind": "text",
+          "text": "la franja etaria"
+        },
+        "right": {
+          "kind": "text",
+          "text": "age group"
+        }
+      },
+      {
+        "id": "7a7930a0-c8c1-4c4d-bb48-39ee2d5b6010",
+        "left": {
+          "kind": "text",
+          "text": "generar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to create"
+        }
+      },
+      {
+        "id": "9bb561ac-77dd-4732-a32f-a258de6b91f3",
+        "left": {
+          "kind": "text",
+          "text": "el gesto de redes sociales"
+        },
+        "right": {
+          "kind": "text",
+          "text": "community manager"
+        }
+      },
+      {
+        "id": "96542473-e77b-4305-9c28-3980fd162c31",
+        "left": {
+          "kind": "text",
+          "text": "el grado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "degree"
+        }
+      },
+      {
+        "id": "323c00ac-7f45-45d1-97b6-608730e742de",
+        "left": {
+          "kind": "text",
+          "text": "hacer contactos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to network"
+        }
+      },
+      {
+        "id": "abc11a4a-5e83-4d87-b569-cb325c001db2",
+        "left": {
+          "kind": "text",
+          "text": "la herramienta informática"
+        },
+        "right": {
+          "kind": "text",
+          "text": "IT tool"
+        }
+      },
+      {
+        "id": "b926bdee-32ac-4cba-8b1d-2ca630760d47",
+        "left": {
+          "kind": "text",
+          "text": "la hostelería"
+        },
+        "right": {
+          "kind": "text",
+          "text": "catering and hotel management"
+        }
+      },
+      {
+        "id": "0d50aa63-fc53-4768-9fd0-8204bba86f94",
+        "left": {
+          "kind": "text",
+          "text": "incorporarse al mercado laboral"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to enter the world market"
+        }
+      },
+      {
+        "id": "95cc5b83-ffbc-4c25-a09b-5fa52688abd3",
+        "left": {
+          "kind": "text",
+          "text": "independizarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to become independent"
+        }
+      },
+      {
+        "id": "3bb59926-36bc-4204-9273-358c17143092",
+        "left": {
+          "kind": "text",
+          "text": "el ingeniero de caminos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "civil engineer"
+        }
+      },
+      {
+        "id": "556be253-5e75-4ecf-a3b2-8e11f520b150",
+        "left": {
+          "kind": "text",
+          "text": "instalarse fuera de nuestra fronteras"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to establish oneself abroad"
+        }
+      },
+      {
+        "id": "c7bc4daa-8318-4424-b900-c2cdb8e00b15",
+        "left": {
+          "kind": "text",
+          "text": "jubilarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to retire"
+        }
+      },
+      {
+        "id": "b9894e2d-b35f-49e0-9ec0-90a210212d76",
+        "left": {
+          "kind": "text",
+          "text": "mandar el currículum"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to send your CV"
+        }
+      },
+      {
+        "id": "73295937-32d6-4515-8f5b-b5a5dd0cd0d5",
+        "left": {
+          "kind": "text",
+          "text": "la mano de obra"
+        },
+        "right": {
+          "kind": "text",
+          "text": "workforce, labour"
+        }
+      },
+      {
+        "id": "6cce32c6-e235-4b05-9d0b-45bd78fc3d6b",
+        "left": {
+          "kind": "text",
+          "text": "el manejo del inglés"
+        },
+        "right": {
+          "kind": "text",
+          "text": "fluency in English"
+        }
+      },
+      {
+        "id": "6572945a-b94a-4b2d-abe7-4aa6209c67ea",
+        "left": {
+          "kind": "text",
+          "text": "mantenerse informado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to keep oneself informed"
+        }
+      },
+      {
+        "id": "5d24c600-e985-4b38-be1e-25c288abf812",
+        "left": {
+          "kind": "text",
+          "text": "la media"
+        },
+        "right": {
+          "kind": "text",
+          "text": "average"
+        }
+      },
+      {
+        "id": "c61220dc-758a-4638-8f86-8e47b5d49a61",
+        "left": {
+          "kind": "text",
+          "text": "mostrarse (me muestro) abierto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be receptive"
+        }
+      },
+      {
+        "id": "aa74044f-19f5-4ba6-ba3f-8fe955b7458e",
+        "left": {
+          "kind": "text",
+          "text": "necesitar experiencia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to need experience"
+        }
+      },
+      {
+        "id": "791cb8f9-6a6a-42b4-9e8d-ba53d7b089d5",
+        "left": {
+          "kind": "text",
+          "text": "ocupado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "employed"
+        }
+      },
+      {
+        "id": "60b72145-9306-4db1-b416-442d19bc7429",
+        "left": {
+          "kind": "text",
+          "text": "las oportunidades laborales"
+        },
+        "right": {
+          "kind": "text",
+          "text": "work opportunities"
+        }
+      },
+      {
+        "id": "0bbe919c-3d2b-4ec2-ae77-4c3377af4e52",
+        "left": {
+          "kind": "text",
+          "text": "pagar caro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to pay a high price"
+        }
+      },
+      {
+        "id": "5c3426f3-c595-4c77-bf9a-6de802cc2624",
+        "left": {
+          "kind": "text",
+          "text": "pagarse los estudios"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to pay for their education"
+        }
+      },
+      {
+        "id": "f7ebf7ac-792c-4f0e-b812-1729db227a97",
+        "left": {
+          "kind": "text",
+          "text": "pasar de manos de ... a ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "to change hands"
+        }
+      },
+      {
+        "id": "81c98180-9ea3-4619-931b-cdfc7053ce55",
+        "left": {
+          "kind": "text",
+          "text": "la pyme (pequeña y mediana empresa)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "small and medium-sized enterprise (SME)"
+        }
+      },
+      {
+        "id": "97c8e00a-658d-4b6d-ba22-8dbb8c9a07d4",
+        "left": {
+          "kind": "text",
+          "text": "permitirse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to afford"
+        }
+      },
+      {
+        "id": "fdfeeadd-3d44-42be-8638-20d74b62ef85",
+        "left": {
+          "kind": "text",
+          "text": "poner (pongo) a prueba"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to test"
+        }
+      },
+      {
+        "id": "c789f514-371f-44bc-bd06-aad5b5fc89a9",
+        "left": {
+          "kind": "text",
+          "text": "el presupuesto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "budget"
+        }
+      },
+      {
+        "id": "b07759b6-a8ec-43a5-b7fc-717db11c374d",
+        "left": {
+          "kind": "text",
+          "text": "la privatización"
+        },
+        "right": {
+          "kind": "text",
+          "text": "privatisation"
+        }
+      },
+      {
+        "id": "bb479259-5c23-45ee-ade8-d94be827ef04",
+        "left": {
+          "kind": "text",
+          "text": "la productividad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "productivity"
+        }
+      },
+      {
+        "id": "2a299196-bd94-49ed-8ad3-ed439debcb32",
+        "left": {
+          "kind": "text",
+          "text": "la propina"
+        },
+        "right": {
+          "kind": "text",
+          "text": "tip"
+        }
+      },
+      {
+        "id": "5b4b7cec-aade-4593-92ce-41fd34eea7d6",
+        "left": {
+          "kind": "text",
+          "text": "el puesto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "post"
+        }
+      },
+      {
+        "id": "3b99d28e-62ee-4acb-8b7a-f29be1ddd6c2",
+        "left": {
+          "kind": "text",
+          "text": "el predominio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "predominance"
+        }
+      },
+      {
+        "id": "d2e614a0-84c9-4c76-b502-0c20db93ca84",
+        "left": {
+          "kind": "text",
+          "text": "las previsiones"
+        },
+        "right": {
+          "kind": "text",
+          "text": "forecasts"
+        }
+      },
+      {
+        "id": "39f6a7d3-b8ba-4e08-955a-7934a4bd832b",
+        "left": {
+          "kind": "text",
+          "text": "en primera línea"
+        },
+        "right": {
+          "kind": "text",
+          "text": "at the forefront"
+        }
+      },
+      {
+        "id": "661bcc51-f4fe-4416-99db-c3a6be1d9fe5",
+        "left": {
+          "kind": "text",
+          "text": "los productos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "products"
+        }
+      },
+      {
+        "id": "6d35ebec-97d0-4d36-8dfa-88147820473f",
+        "left": {
+          "kind": "text",
+          "text": "realizar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to carry out"
+        }
+      },
+      {
+        "id": "a9cddb5c-e4bf-42e7-9202-2df01ad76fb7",
+        "left": {
+          "kind": "text",
+          "text": "el reconocimiento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "acknowledgement"
+        }
+      },
+      {
+        "id": "80b8ff77-93f4-47db-b613-80afe050152b",
+        "left": {
+          "kind": "text",
+          "text": "el rector"
+        },
+        "right": {
+          "kind": "text",
+          "text": "rector, vice-chancellor"
+        }
+      },
+      {
+        "id": "796025ac-87f9-4c2a-b25d-c4d4ac89bd17",
+        "left": {
+          "kind": "text",
+          "text": "recursos humanos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "human resources"
+        }
+      },
+      {
+        "id": "df63a1d9-8cc1-4474-ae44-2564fdcf5563",
+        "left": {
+          "kind": "text",
+          "text": "las redes sociales"
+        },
+        "right": {
+          "kind": "text",
+          "text": "social networks"
+        }
+      },
+      {
+        "id": "be3d8f99-3370-439c-8ccf-7b21db749a75",
+        "left": {
+          "kind": "text",
+          "text": "reducir (reduzco)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to reduce"
+        }
+      },
+      {
+        "id": "af5cfe47-ccac-40ac-8dc7-3b583dc7f696",
+        "left": {
+          "kind": "text",
+          "text": "reflejarse en"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be reflected in"
+        }
+      },
+      {
+        "id": "7aff8c31-a016-466e-94fe-ed82f12e5bcb",
+        "left": {
+          "kind": "text",
+          "text": "la restauración"
+        },
+        "right": {
+          "kind": "text",
+          "text": "restaurants, restoration"
+        }
+      },
+      {
+        "id": "163e8ada-a7dc-46cb-8043-118f11d59cd1",
+        "left": {
+          "kind": "text",
+          "text": "el salario mínimo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "mínimum wage"
+        }
+      },
+      {
+        "id": "75d4acfc-9e46-4bd5-a701-fb3852f6b5ab",
+        "left": {
+          "kind": "text",
+          "text": "la salida laboral"
+        },
+        "right": {
+          "kind": "text",
+          "text": "work opportunity"
+        }
+      },
+      {
+        "id": "351e4017-f47c-4886-a98b-0e655c447710",
+        "left": {
+          "kind": "text",
+          "text": "la sanidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "health"
+        }
+      },
+      {
+        "id": "21452229-0e39-4762-bdbe-d3d8e3bc8ece",
+        "left": {
+          "kind": "text",
+          "text": "el sector público"
+        },
+        "right": {
+          "kind": "text",
+          "text": "public sector"
+        }
+      },
+      {
+        "id": "1cb15ee1-89aa-4443-84e3-c355c63a17a0",
+        "left": {
+          "kind": "text",
+          "text": "ser puntual"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be punctual"
+        }
+      },
+      {
+        "id": "ee4eb47e-1e57-4863-b0ba-a4faa75bef32",
+        "left": {
+          "kind": "text",
+          "text": "la solicitud de trabajo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "job application"
+        }
+      },
+      {
+        "id": "18db4040-015e-4af8-bd63-db3c0dee31c2",
+        "left": {
+          "kind": "text",
+          "text": "subestimar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to underestimate"
+        }
+      },
+      {
+        "id": "db6c6949-7cca-4c3b-a89b-1e2fe6d29d22",
+        "left": {
+          "kind": "text",
+          "text": "el sueldo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "salary"
+        }
+      },
+      {
+        "id": "0e416486-0a7d-46e0-9872-b3065ef70535",
+        "left": {
+          "kind": "text",
+          "text": "la suplencia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "substitution"
+        }
+      },
+      {
+        "id": "ffdf1686-aaa8-4cff-9419-08eb376b10c3",
+        "left": {
+          "kind": "text",
+          "text": "el tamaño"
+        },
+        "right": {
+          "kind": "text",
+          "text": "size"
+        }
+      },
+      {
+        "id": "8bf2f726-86ac-4df3-b212-dc94e9a71c1c",
+        "left": {
+          "kind": "text",
+          "text": "el/la telefonista"
+        },
+        "right": {
+          "kind": "text",
+          "text": "telephone operator"
+        }
+      },
+      {
+        "id": "3c47f945-d68a-4ba2-a3a9-da0e09037b15",
+        "left": {
+          "kind": "text",
+          "text": "tener (tengo) experiencia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to have experience"
+        }
+      },
+      {
+        "id": "f896c93e-2643-46e7-9cc9-c2df5e41e4e0",
+        "left": {
+          "kind": "text",
+          "text": "tener (tengo) ganas (de)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be willing"
+        }
+      },
+      {
+        "id": "0be91877-a882-4453-bcfa-62b35b086252",
+        "left": {
+          "kind": "text",
+          "text": "tener (tengo) tu propia empresa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to run your own business"
+        }
+      },
+      {
+        "id": "80fd3d13-12de-4565-81b5-d7026152d79a",
+        "left": {
+          "kind": "text",
+          "text": "tener (tengo) vocación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to have a vocation"
+        }
+      },
+      {
+        "id": "f24005f9-0d3f-42f2-bdba-c60ec6a3edf9",
+        "left": {
+          "kind": "text",
+          "text": "el titulado universitario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "person with a university degree"
+        }
+      },
+      {
+        "id": "66a9310b-66f7-4eb6-a62d-8d51e89dd072",
+        "left": {
+          "kind": "text",
+          "text": "el trabajador"
+        },
+        "right": {
+          "kind": "text",
+          "text": "employee, worker"
+        }
+      },
+      {
+        "id": "fd3bac21-66ab-4da9-8bd8-85fe8b099953",
+        "left": {
+          "kind": "text",
+          "text": "el trabajo en equipo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "teamwork"
+        }
+      },
+      {
+        "id": "d278f37a-d938-46e4-bb9c-a92e8c65ca15",
+        "left": {
+          "kind": "text",
+          "text": "el trabajo en negro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "under-the-counter work"
+        }
+      },
+      {
+        "id": "c912166c-1966-481f-9ff4-eeca20f7a048",
+        "left": {
+          "kind": "text",
+          "text": "el trabajo esporádico"
+        },
+        "right": {
+          "kind": "text",
+          "text": "occasional job"
+        }
+      },
+      {
+        "id": "cb474da0-975b-4183-9e56-fedc217f90a8",
+        "left": {
+          "kind": "text",
+          "text": "el trabajo voluntario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "voluntary work"
+        }
+      },
+      {
+        "id": "f7f9a242-3fed-4d78-a6fe-10553e152d21",
+        "left": {
+          "kind": "text",
+          "text": "trasladar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to relocate"
+        }
+      },
+      {
+        "id": "ce1730d8-a1b8-4168-8850-912ed6566e9c",
+        "left": {
+          "kind": "text",
+          "text": "la vacante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "vacancy"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

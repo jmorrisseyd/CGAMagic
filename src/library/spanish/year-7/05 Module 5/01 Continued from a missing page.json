@@ -1,0 +1,39 @@
+{
+  "set": {
+    "id": "e75d91de-4a98-4419-9df4-8a93f5589d51",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 7 Module 5: Continued from a missing page",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "4ffbe194-34bc-4c53-ac12-33a3fc9d5380",
+        "left": {
+          "kind": "text",
+          "text": "Navego por internet."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I surf the net."
+        }
+      },
+      {
+        "id": "c3d1d768-30f3-4b4c-8a87-b1d29349ed2e",
+        "left": {
+          "kind": "text",
+          "text": "Juego con mi ordenador."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I play with my computer."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

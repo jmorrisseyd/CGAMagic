@@ -1,0 +1,193 @@
+{
+  "set": {
+    "id": "3e9616b2-f74b-457f-8a81-f646a9e97bcd",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 9 Module 4: ¡Reciclamos! (Let's recycle!)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "53aee3cd-5c12-4005-a77e-0e2a771cc407",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué se debería hacer para proteger el medio ambiente?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What should you/we do to protect the environment?"
+        }
+      },
+      {
+        "id": "58bb3a44-61e9-4591-8387-7d4968c76fee",
+        "left": {
+          "kind": "text",
+          "text": "Para proteger el medio ambiente, ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "In order to protect the environment, ..."
+        }
+      },
+      {
+        "id": "9c47dced-d5f9-4847-9a65-3b45c3cf80f8",
+        "left": {
+          "kind": "text",
+          "text": "Se debería..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "You/We should..."
+        }
+      },
+      {
+        "id": "d0505c4f-e6ef-47b7-a1b1-6b2915af6f5a",
+        "left": {
+          "kind": "text",
+          "text": "ahorrar energía en casa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "save energy at home"
+        }
+      },
+      {
+        "id": "442fc2ac-b839-4096-ae80-cd7639852855",
+        "left": {
+          "kind": "text",
+          "text": "apagar la luz"
+        },
+        "right": {
+          "kind": "text",
+          "text": "turn off the light"
+        }
+      },
+      {
+        "id": "28ac7800-17b6-42ec-82fe-6fcb09591aae",
+        "left": {
+          "kind": "text",
+          "text": "cerrar el grifo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "turn off the tap"
+        }
+      },
+      {
+        "id": "c99c4963-49c6-4e69-b194-71bf36c6b9b2",
+        "left": {
+          "kind": "text",
+          "text": "conservar el agua"
+        },
+        "right": {
+          "kind": "text",
+          "text": "save water"
+        }
+      },
+      {
+        "id": "98348b10-9d68-4fec-a925-9bfb863370f0",
+        "left": {
+          "kind": "text",
+          "text": "desenchufar los aparatos eléctricos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "unplug electrical devices"
+        }
+      },
+      {
+        "id": "8f34cbfb-9722-4009-9f4f-6a289be54539",
+        "left": {
+          "kind": "text",
+          "text": "ducharse en vez de bañarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "have a shower instead of a bath"
+        }
+      },
+      {
+        "id": "60966808-379f-42fa-9e6a-1f59df5c6e2a",
+        "left": {
+          "kind": "text",
+          "text": "ir en bici(cleta)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go by bike"
+        }
+      },
+      {
+        "id": "7db0e1ec-0475-4221-9b68-663157135090",
+        "left": {
+          "kind": "text",
+          "text": "reciclar el papel / el plástico / el vidrio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "recycle paper / plastic / glass"
+        }
+      },
+      {
+        "id": "b46a6f73-b307-49b6-b00a-f5142660e9a4",
+        "left": {
+          "kind": "text",
+          "text": "usar transporte público"
+        },
+        "right": {
+          "kind": "text",
+          "text": "use public transport"
+        }
+      },
+      {
+        "id": "efd3d171-6537-4c1d-92d1-107122b4d51d",
+        "left": {
+          "kind": "text",
+          "text": "No se debería..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "You/We shouldn't..."
+        }
+      },
+      {
+        "id": "50728ede-7e8e-4ef6-bd9c-2f7eff07587d",
+        "left": {
+          "kind": "text",
+          "text": "malgastar el agua"
+        },
+        "right": {
+          "kind": "text",
+          "text": "waste water"
+        }
+      },
+      {
+        "id": "262e85fb-2817-4c5a-b506-ffcbdb7b50c9",
+        "left": {
+          "kind": "text",
+          "text": "tirar la basura al suelo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "throw rubbish on the ground"
+        }
+      },
+      {
+        "id": "f2413cb4-7d57-44be-a585-20aeaac98cc2",
+        "left": {
+          "kind": "text",
+          "text": "usar bolsas de plástico"
+        },
+        "right": {
+          "kind": "text",
+          "text": "use plastic bags"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

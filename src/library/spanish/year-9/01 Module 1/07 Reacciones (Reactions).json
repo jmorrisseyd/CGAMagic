@@ -1,0 +1,94 @@
+{
+  "set": {
+    "id": "beb4f5d8-c944-4bab-b932-c90bb12c2743",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 9 Module 1: Reacciones (Reactions)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "0562ef4c-37f1-48d5-b7dd-49b715d1f132",
+        "left": {
+          "kind": "text",
+          "text": "Claro que sí."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Of course."
+        }
+      },
+      {
+        "id": "6c9260f2-9eaf-4822-8eba-9fb65a7a317a",
+        "left": {
+          "kind": "text",
+          "text": "De acuerdo."
+        },
+        "right": {
+          "kind": "text",
+          "text": "All right."
+        }
+      },
+      {
+        "id": "ef700e26-cc76-404a-966e-20cf7afa61b7",
+        "left": {
+          "kind": "text",
+          "text": "(No) voy a ir."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am (not) going to go."
+        }
+      },
+      {
+        "id": "92f19795-e7ab-4a74-ac99-03b91530ef22",
+        "left": {
+          "kind": "text",
+          "text": "No, gracias."
+        },
+        "right": {
+          "kind": "text",
+          "text": "No thanks."
+        }
+      },
+      {
+        "id": "d23887e5-92fd-4b72-8c12-a6debed19c96",
+        "left": {
+          "kind": "text",
+          "text": "¿Estás loco/a?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Are you crazy?"
+        }
+      },
+      {
+        "id": "a4ec07f9-b499-4116-b400-b308bfa78269",
+        "left": {
+          "kind": "text",
+          "text": "¡Ni en sueños!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Not a chance!"
+        }
+      },
+      {
+        "id": "52641de3-6b6d-4519-b5f7-9e1cac5f4e08",
+        "left": {
+          "kind": "text",
+          "text": "¡Qué rollo!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How boring!"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

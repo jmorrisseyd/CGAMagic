@@ -1,0 +1,127 @@
+{
+  "set": {
+    "id": "4a3ead06-9cbc-408e-b6e6-08a674182f23",
+    "kind": "match",
+    "template": "text-match",
+    "title": "French Year 7 Module 1: Les couleurs (Colours)",
+    "leftLabel": "French",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "c90baec3-ee76-4797-ad6f-df0c7c2e9be3",
+        "left": {
+          "kind": "text",
+          "text": "blanc(he)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "white"
+        }
+      },
+      {
+        "id": "9175974e-fa17-45d3-bc0d-9388a71fca9e",
+        "left": {
+          "kind": "text",
+          "text": "bleu(e)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "blue"
+        }
+      },
+      {
+        "id": "d939ffe0-5b2f-4366-a95c-179c1c644140",
+        "left": {
+          "kind": "text",
+          "text": "gris(e)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "grey"
+        }
+      },
+      {
+        "id": "f56c2a6c-c447-4ebb-8fb4-66182ddc2741",
+        "left": {
+          "kind": "text",
+          "text": "jaune"
+        },
+        "right": {
+          "kind": "text",
+          "text": "yellow"
+        }
+      },
+      {
+        "id": "227b2019-776f-40da-8530-6a8e0188afaf",
+        "left": {
+          "kind": "text",
+          "text": "marron"
+        },
+        "right": {
+          "kind": "text",
+          "text": "brown"
+        }
+      },
+      {
+        "id": "a654d044-0ec5-4424-b2ad-402681ba948c",
+        "left": {
+          "kind": "text",
+          "text": "noir(e)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "black"
+        }
+      },
+      {
+        "id": "dc208ca8-6ff0-414a-b5b3-38ebbf4158b2",
+        "left": {
+          "kind": "text",
+          "text": "orange"
+        },
+        "right": {
+          "kind": "text",
+          "text": "orange"
+        }
+      },
+      {
+        "id": "90188c7a-f199-423c-ab65-79634893f936",
+        "left": {
+          "kind": "text",
+          "text": "rose"
+        },
+        "right": {
+          "kind": "text",
+          "text": "pink"
+        }
+      },
+      {
+        "id": "bc33b684-b953-4413-93cf-847c42c97766",
+        "left": {
+          "kind": "text",
+          "text": "rouge"
+        },
+        "right": {
+          "kind": "text",
+          "text": "red"
+        }
+      },
+      {
+        "id": "8d0ff0b8-2689-4283-981f-833b9607a6f6",
+        "left": {
+          "kind": "text",
+          "text": "vert(e)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "green"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

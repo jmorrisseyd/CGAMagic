@@ -1,0 +1,127 @@
+{
+  "set": {
+    "id": "6065971b-6223-4732-b83b-c72e0e24b706",
+    "kind": "match",
+    "template": "text-match",
+    "title": "French Year 7 Module 4: Les boissons (Drinks)",
+    "leftLabel": "French",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "7cd3735f-eb54-4394-98f5-76a12edb3566",
+        "left": {
+          "kind": "text",
+          "text": "un café"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a coffee"
+        }
+      },
+      {
+        "id": "e36b314a-e1b6-4e50-9fdd-934a3051ede8",
+        "left": {
+          "kind": "text",
+          "text": "un chocolat chaud"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a hot chocolate"
+        }
+      },
+      {
+        "id": "e4298d05-c6c2-4ff5-85e4-a6415f8ccc80",
+        "left": {
+          "kind": "text",
+          "text": "un coca"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a cola"
+        }
+      },
+      {
+        "id": "9ba3175d-fb74-473d-9dce-60a1f258f800",
+        "left": {
+          "kind": "text",
+          "text": "un coca light"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a diet cola"
+        }
+      },
+      {
+        "id": "1cc9b19c-cf5c-44df-877d-be3600f5561a",
+        "left": {
+          "kind": "text",
+          "text": "un fanta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a fanta"
+        }
+      },
+      {
+        "id": "021310f4-0b03-4441-ac60-e66987ee7acb",
+        "left": {
+          "kind": "text",
+          "text": "un jus d’orange"
+        },
+        "right": {
+          "kind": "text",
+          "text": "an orange juice"
+        }
+      },
+      {
+        "id": "3818f480-a296-4c2d-99d6-405915566881",
+        "left": {
+          "kind": "text",
+          "text": "une limonade"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a lemonade"
+        }
+      },
+      {
+        "id": "9b86cda5-e6bd-4cb2-a47d-c2e739ecd3ee",
+        "left": {
+          "kind": "text",
+          "text": "un milkshake à la fraise"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a strawberry milkshake"
+        }
+      },
+      {
+        "id": "694f91da-8032-448b-a57e-bf56ecc2ce0e",
+        "left": {
+          "kind": "text",
+          "text": "un orangina"
+        },
+        "right": {
+          "kind": "text",
+          "text": "an orangeade"
+        }
+      },
+      {
+        "id": "d1fc55ac-a004-4179-867f-018098ac2af9",
+        "left": {
+          "kind": "text",
+          "text": "un thé"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a tea"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

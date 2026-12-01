@@ -1,0 +1,61 @@
+{
+  "set": {
+    "id": "cf12f35b-8a85-4acf-a3b3-b2629e14fedf",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 7 Module 4: Palabras muy útiles (Very useful words)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "2b0dec8e-a655-4501-88b0-c2387d41fb43",
+        "left": {
+          "kind": "text",
+          "text": "siempre"
+        },
+        "right": {
+          "kind": "text",
+          "text": "always"
+        }
+      },
+      {
+        "id": "f6440cdd-b94f-4b39-b2c7-e9b3fe737930",
+        "left": {
+          "kind": "text",
+          "text": "a veces"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sometimes"
+        }
+      },
+      {
+        "id": "c7dc443f-c7f4-4806-ad16-4235b73e3231",
+        "left": {
+          "kind": "text",
+          "text": "normalmente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "normally"
+        }
+      },
+      {
+        "id": "b051646a-f17f-4049-a6a8-80ac26f6e164",
+        "left": {
+          "kind": "text",
+          "text": "somos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "we are"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

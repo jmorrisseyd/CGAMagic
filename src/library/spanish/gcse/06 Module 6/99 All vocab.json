@@ -1,0 +1,2019 @@
+{
+  "set": {
+    "id": "0df08952-1766-4cdd-8c60-26d0e3ed7c00",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish GCSE Module 6: All vocab",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "38525a1b-3c67-4033-9d41-4c0eaf22c0bc",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué hay en tu país/región?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is there in your country/region?"
+        }
+      },
+      {
+        "id": "3aa79681-9296-4f75-9700-8505b23d2513",
+        "left": {
+          "kind": "text",
+          "text": "En (el norte de) mi país/región ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "In (the north of) my country/region ..."
+        }
+      },
+      {
+        "id": "065e981f-f1a9-4d4d-a9d8-dcc4a4aa8699",
+        "left": {
+          "kind": "text",
+          "text": "(no) hay ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "there are / there aren't ..."
+        }
+      },
+      {
+        "id": "71c6310e-811e-49b6-a776-c9956eb90eb5",
+        "left": {
+          "kind": "text",
+          "text": "(no) tenemos ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "we (don't) have ..."
+        }
+      },
+      {
+        "id": "a8439aad-d4da-40a5-b4dd-56b75b32912b",
+        "left": {
+          "kind": "text",
+          "text": "mucho campo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "lots of countryside"
+        }
+      },
+      {
+        "id": "c6bb0cd2-27a4-40ff-99bb-f6be4a211934",
+        "left": {
+          "kind": "text",
+          "text": "muchos lagos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "lots of lakes"
+        }
+      },
+      {
+        "id": "fac32f1f-16b5-4b0f-9307-298f470484bd",
+        "left": {
+          "kind": "text",
+          "text": "unos bosques / unas playas."
+        },
+        "right": {
+          "kind": "text",
+          "text": "some forests / beaches"
+        }
+      },
+      {
+        "id": "1ede37f7-0b98-4779-9175-39e9d1d6b8fd",
+        "left": {
+          "kind": "text",
+          "text": "un paisaje / río espectacular"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a spectacular landscape/river"
+        }
+      },
+      {
+        "id": "32770ec8-f63e-4d0b-acc3-b5bf0615bb15",
+        "left": {
+          "kind": "text",
+          "text": "comunidades indígenas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "indigenous communities"
+        }
+      },
+      {
+        "id": "c40b6ab6-e363-4b00-9a0f-d87aaee9d56f",
+        "left": {
+          "kind": "text",
+          "text": "mucha diversidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "lots of diversity"
+        }
+      },
+      {
+        "id": "3afc4296-5720-4439-b673-f1b1d8d8dc6e",
+        "left": {
+          "kind": "text",
+          "text": "selva tropical / volcanes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "rainforest/ volcanoes"
+        }
+      },
+      {
+        "id": "626d4897-2be0-4897-94ba-be270f863764",
+        "left": {
+          "kind": "text",
+          "text": "Se encuentra(n) en ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It is / They are found in ..."
+        }
+      },
+      {
+        "id": "bb2af657-f07e-4e6b-8ba3-131afb3d8a2c",
+        "left": {
+          "kind": "text",
+          "text": "Está(n) en ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It is / They are in ..."
+        }
+      },
+      {
+        "id": "dd50fa68-61f0-4b79-bf69-4621038f7310",
+        "left": {
+          "kind": "text",
+          "text": "el norte/sur"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the north/south"
+        }
+      },
+      {
+        "id": "5b03a8d0-b2d2-4b39-91d3-c0df6a22b717",
+        "left": {
+          "kind": "text",
+          "text": "el este/oeste"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the east/west"
+        }
+      },
+      {
+        "id": "6a99279f-fea7-4358-9546-97e1a6b861cf",
+        "left": {
+          "kind": "text",
+          "text": "el centro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the centre"
+        }
+      },
+      {
+        "id": "45ad2ecb-57be-4628-844b-a36cf7f15b35",
+        "left": {
+          "kind": "text",
+          "text": "¿Has visitado ...?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Have you visited ...?"
+        }
+      },
+      {
+        "id": "aecbbfcc-d352-4edc-af9a-7fb854286523",
+        "left": {
+          "kind": "text",
+          "text": "(Ya) He/Has/Hemos ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I/You/We have (already)..."
+        }
+      },
+      {
+        "id": "5a94de33-9d73-4efb-a9ca-ec5644388467",
+        "left": {
+          "kind": "text",
+          "text": "También he/has/hemos ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I/You/We have also ..."
+        }
+      },
+      {
+        "id": "3604662a-672b-4038-823a-efbc63a778f2",
+        "left": {
+          "kind": "text",
+          "text": "Todavía no he/has/hemos ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I/You/We haven't ... yet."
+        }
+      },
+      {
+        "id": "986d35f4-efcb-48fe-b05b-2778e0f261a8",
+        "left": {
+          "kind": "text",
+          "text": "alquilado / probado..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "rented / tried ..."
+        }
+      },
+      {
+        "id": "1156be42-2128-4d7d-904b-a28d5c45abe5",
+        "left": {
+          "kind": "text",
+          "text": "bebido / comido ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "drunk / eaten ..."
+        }
+      },
+      {
+        "id": "563d12ab-c3db-44cd-a4c4-2b21039d4de4",
+        "left": {
+          "kind": "text",
+          "text": "ido (al museo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "been (to the museum)"
+        }
+      },
+      {
+        "id": "b993b471-6d59-4534-836e-1924d4e829b5",
+        "left": {
+          "kind": "text",
+          "text": "subido / visto ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "gone up / seen ..."
+        }
+      },
+      {
+        "id": "4e01d0bb-7da5-4080-8059-b7e38acf2291",
+        "left": {
+          "kind": "text",
+          "text": "descubierto ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "discovered ..."
+        }
+      },
+      {
+        "id": "ca0aa481-8b67-4eb0-abab-76bd397ab6c5",
+        "left": {
+          "kind": "text",
+          "text": "viajado (en metro)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "travelled (by underground)"
+        }
+      },
+      {
+        "id": "c62e3428-5ebc-40b9-bfe8-2d4709c19056",
+        "left": {
+          "kind": "text",
+          "text": "visitado (el parque famoso)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "visited (the famous park)"
+        }
+      },
+      {
+        "id": "c37264a5-d5c9-4369-a163-e3dbec95a692",
+        "left": {
+          "kind": "text",
+          "text": "¿Dónde está el centro comercial más cercano?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Where is the nearest shopping centre?"
+        }
+      },
+      {
+        "id": "766967ae-2af0-4dc9-8d06-0bd4e2ad3d0c",
+        "left": {
+          "kind": "text",
+          "text": "Está ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It is ..."
+        }
+      },
+      {
+        "id": "591cd949-d38e-4969-a87f-3507042a0b28",
+        "left": {
+          "kind": "text",
+          "text": "al lado de ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "next to ..."
+        }
+      },
+      {
+        "id": "8bb86653-984e-4427-b9bd-31dd8ba6596c",
+        "left": {
+          "kind": "text",
+          "text": "delante de / detrás de ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "in front of / behind ..."
+        }
+      },
+      {
+        "id": "f2d565a0-e9c1-49ad-ab47-865e0a92a064",
+        "left": {
+          "kind": "text",
+          "text": "cerca de / lejos de ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "close to / far from ..."
+        }
+      },
+      {
+        "id": "47664969-74d5-4ce2-81c0-53cd50db97ab",
+        "left": {
+          "kind": "text",
+          "text": "la estación (de metro)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the (underground) station"
+        }
+      },
+      {
+        "id": "f86a4255-c66d-4179-8acd-4fd8fe9ff4ae",
+        "left": {
+          "kind": "text",
+          "text": "el banco"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the bank"
+        }
+      },
+      {
+        "id": "596eb313-baf7-48f1-95be-69b943ef952b",
+        "left": {
+          "kind": "text",
+          "text": "Mira el plano."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Look at the map."
+        }
+      },
+      {
+        "id": "69d4a4a9-c63d-441c-b6ff-34d91482646a",
+        "left": {
+          "kind": "text",
+          "text": "Pasa / Cruza ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Go past / Cross ..."
+        }
+      },
+      {
+        "id": "2469d4cf-4e0d-449a-a9db-925bec8f1027",
+        "left": {
+          "kind": "text",
+          "text": "el puente / la plaza."
+        },
+        "right": {
+          "kind": "text",
+          "text": "the bridge/square"
+        }
+      },
+      {
+        "id": "b2c3bc67-9530-4d1e-83f3-409cb561405a",
+        "left": {
+          "kind": "text",
+          "text": "Toma la primera/segunda/tercera calle ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Take the first/second/third street ..."
+        }
+      },
+      {
+        "id": "f5d7fd9d-64b3-4e61-9df2-5fcd8e48f46f",
+        "left": {
+          "kind": "text",
+          "text": "a la derecha/izquierda"
+        },
+        "right": {
+          "kind": "text",
+          "text": "on the right/left"
+        }
+      },
+      {
+        "id": "8aee7bf7-8991-4396-a222-91e9bde71896",
+        "left": {
+          "kind": "text",
+          "text": "Está a la derecha/izquierda."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It is on the right/left."
+        }
+      },
+      {
+        "id": "de31d3be-ceae-4a1e-93b5-cace1b2c69ba",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué hacemos mañana?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What are we doing tomorrow?"
+        }
+      },
+      {
+        "id": "5c948572-c5b9-4f98-a9b2-a51576163410",
+        "left": {
+          "kind": "text",
+          "text": "Me encantaría / Quiero ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I would love to / I want to ..."
+        }
+      },
+      {
+        "id": "61d13a3e-c28d-413e-9c8b-68cb57c3bdbd",
+        "left": {
+          "kind": "text",
+          "text": "Podemos ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We could ..."
+        }
+      },
+      {
+        "id": "2997111d-62bc-49d3-b01a-07e153c9b843",
+        "left": {
+          "kind": "text",
+          "text": "Voy/Vamos a ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am / We are going to ..."
+        }
+      },
+      {
+        "id": "a84621d6-0597-40d1-9832-8d8769cb1f4d",
+        "left": {
+          "kind": "text",
+          "text": "ir de excursion / en autobús"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go on an outing / by bus"
+        }
+      },
+      {
+        "id": "b57636f9-366c-4996-8a75-8923ae95eb96",
+        "left": {
+          "kind": "text",
+          "text": "tomar el metro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "take the underground"
+        }
+      },
+      {
+        "id": "5cee92ba-ff20-4db4-ad4c-0453f8cf41ad",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo es?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is it like?"
+        }
+      },
+      {
+        "id": "4c41bebf-ca14-4f95-b6bb-9f401ae7b39e",
+        "left": {
+          "kind": "text",
+          "text": "este lugar / esta calle"
+        },
+        "right": {
+          "kind": "text",
+          "text": "this place/street"
+        }
+      },
+      {
+        "id": "38a6fdc4-70cd-434b-a8bf-183307a73e99",
+        "left": {
+          "kind": "text",
+          "text": "estos árboles / estas tiendas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "these trees/shops"
+        }
+      },
+      {
+        "id": "6e2e7654-6cbc-4435-8375-33d11c933224",
+        "left": {
+          "kind": "text",
+          "text": "ese espacio (público)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "that (public) space"
+        }
+      },
+      {
+        "id": "15af2b21-5325-4b74-9fc4-6d465f158d13",
+        "left": {
+          "kind": "text",
+          "text": "esa carretera"
+        },
+        "right": {
+          "kind": "text",
+          "text": "that road"
+        }
+      },
+      {
+        "id": "33e90f9d-a54b-45b9-9c6a-f6706cc86587",
+        "left": {
+          "kind": "text",
+          "text": "esos parques / esas zonas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "those parks/areas"
+        }
+      },
+      {
+        "id": "119ad23b-96a4-4c49-ab8c-86a6fc51f982",
+        "left": {
+          "kind": "text",
+          "text": "aquel barrio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "that neighbourhood (over there)"
+        }
+      },
+      {
+        "id": "c13a7845-ea2c-4bf8-b971-57c0db23d69a",
+        "left": {
+          "kind": "text",
+          "text": "aquella bibioteca"
+        },
+        "right": {
+          "kind": "text",
+          "text": "that library (over there)"
+        }
+      },
+      {
+        "id": "d74e1efe-1c8c-4418-a56b-f741d37dba20",
+        "left": {
+          "kind": "text",
+          "text": "aquellos castillos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "those castles (over there)"
+        }
+      },
+      {
+        "id": "61ce21bf-c1d3-4ca9-a4b7-c1de8158be41",
+        "left": {
+          "kind": "text",
+          "text": "aquellas vistas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "those views (over there)"
+        }
+      },
+      {
+        "id": "b3006db9-9783-422c-bbe4-43cb6baef9ed",
+        "left": {
+          "kind": "text",
+          "text": "En aquellos tiempos ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "In those days ..."
+        }
+      },
+      {
+        "id": "0f283acf-4d8d-464a-9172-e12e7ec22262",
+        "left": {
+          "kind": "text",
+          "text": "Ahora, ¿cómo es?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is it like now?"
+        }
+      },
+      {
+        "id": "c2835595-512e-4bcd-ac5e-c93b4af8346d",
+        "left": {
+          "kind": "text",
+          "text": "Ahora ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Now ..."
+        }
+      },
+      {
+        "id": "88fe8c91-8612-4d88-adcf-27b06c001ba6",
+        "left": {
+          "kind": "text",
+          "text": "está limpio/a / sucio/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "it is clean / dirty"
+        }
+      },
+      {
+        "id": "2526c4f9-2a10-4e62-9936-8e2188b32ecf",
+        "left": {
+          "kind": "text",
+          "text": "hay / tiene ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "there is/are / it has ..."
+        }
+      },
+      {
+        "id": "64ec26c4-0041-4c88-a7d7-2472963e1433",
+        "left": {
+          "kind": "text",
+          "text": "más árboles / menos violencia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "more trees / less violence"
+        }
+      },
+      {
+        "id": "6a0401c3-3352-406d-8834-bc84ca36458e",
+        "left": {
+          "kind": "text",
+          "text": "tanto/a cultura/arte"
+        },
+        "right": {
+          "kind": "text",
+          "text": "so much culture/art"
+        }
+      },
+      {
+        "id": "2be7ab8f-e95c-4763-a472-de90f590ab13",
+        "left": {
+          "kind": "text",
+          "text": "tantos problemas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "so many problems"
+        }
+      },
+      {
+        "id": "8f3b6037-2fe1-4fcc-9e09-8b62af43a9ef",
+        "left": {
+          "kind": "text",
+          "text": "es ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "it is ..."
+        }
+      },
+      {
+        "id": "9f48bdc4-0796-4708-b518-f085017b4d15",
+        "left": {
+          "kind": "text",
+          "text": "más sostenible / seguro/a."
+        },
+        "right": {
+          "kind": "text",
+          "text": "more sustainable / safer"
+        }
+      },
+      {
+        "id": "959808ae-c111-4c71-9059-272187d52815",
+        "left": {
+          "kind": "text",
+          "text": "completamente diferente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "completely different"
+        }
+      },
+      {
+        "id": "0cc7b6a3-7c63-40b8-8637-e51399e5120b",
+        "left": {
+          "kind": "text",
+          "text": "tan cara/o"
+        },
+        "right": {
+          "kind": "text",
+          "text": "so expensive"
+        }
+      },
+      {
+        "id": "d74cb7a7-fa0b-42c0-b490-7290420f3042",
+        "left": {
+          "kind": "text",
+          "text": "Antes, ¿cómo era?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What was it like before?"
+        }
+      },
+      {
+        "id": "a715e950-591a-4de7-9c5a-a0ffbcb4b8ee",
+        "left": {
+          "kind": "text",
+          "text": "Antes había ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Before there was/were ..."
+        }
+      },
+      {
+        "id": "616611eb-437b-44e6-89c9-7499a2bed0a2",
+        "left": {
+          "kind": "text",
+          "text": "muchos delitos."
+        },
+        "right": {
+          "kind": "text",
+          "text": "lots of criminal offences"
+        }
+      },
+      {
+        "id": "1b623927-95a3-4031-983b-7b0cfdd97594",
+        "left": {
+          "kind": "text",
+          "text": "menos edificios modernos."
+        },
+        "right": {
+          "kind": "text",
+          "text": "fewer modern buildings"
+        }
+      },
+      {
+        "id": "29acf097-de1b-441e-acee-0bd595fcbf8d",
+        "left": {
+          "kind": "text",
+          "text": "mucha/tanta basura."
+        },
+        "right": {
+          "kind": "text",
+          "text": "lots of/so much rubbish"
+        }
+      },
+      {
+        "id": "695aba64-ebcb-4362-b978-183d111ba458",
+        "left": {
+          "kind": "text",
+          "text": "Antes era ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "it was ..."
+        }
+      },
+      {
+        "id": "f6a73581-c9f8-414c-ab84-9980d7a7ceb9",
+        "left": {
+          "kind": "text",
+          "text": "más pequeño/a / tranquilo/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "smaller / quieter"
+        }
+      },
+      {
+        "id": "2dd44b9c-a18b-43ea-987a-3a79cd7f0a59",
+        "left": {
+          "kind": "text",
+          "text": "menos moderno/a."
+        },
+        "right": {
+          "kind": "text",
+          "text": "less modern"
+        }
+      },
+      {
+        "id": "a42ba2ec-7413-47ae-b4bd-514bfa25f5a8",
+        "left": {
+          "kind": "text",
+          "text": "más industrial / peligroso/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "more industrial/dangerous"
+        }
+      },
+      {
+        "id": "87dad599-211c-4fef-96a6-ce597987e915",
+        "left": {
+          "kind": "text",
+          "text": "Ha cambiado mucho porque..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It has changed a lot because ..."
+        }
+      },
+      {
+        "id": "67d03e72-a7c3-4a8d-8b10-453a1539a1e9",
+        "left": {
+          "kind": "text",
+          "text": "han abierto/creado ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "they have opened/created ..."
+        }
+      },
+      {
+        "id": "7dc1be60-de2c-4d91-b495-ba1087433b06",
+        "left": {
+          "kind": "text",
+          "text": "han limpiado/mejorado ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "they have cleaned/improved ..."
+        }
+      },
+      {
+        "id": "8ca869ee-4bc0-4890-837d-0ea02bfb0280",
+        "left": {
+          "kind": "text",
+          "text": "han construido ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "they have built ..."
+        }
+      },
+      {
+        "id": "70953a96-877e-4ae4-97e1-bfd95a057345",
+        "left": {
+          "kind": "text",
+          "text": "han plantado ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "they have planted ..."
+        }
+      },
+      {
+        "id": "5accd17c-bf3d-4ed4-9b2d-2f4dcc171d03",
+        "left": {
+          "kind": "text",
+          "text": "han renovado ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "they have renovated ..."
+        }
+      },
+      {
+        "id": "b8bc9b7f-1c68-4dd5-87d5-a63cf1dcf9e0",
+        "left": {
+          "kind": "text",
+          "text": "¿Dónde prefieres ir de compras?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Where do you prefer to go shopping?"
+        }
+      },
+      {
+        "id": "03178565-5892-4af5-8f96-c4a026a63f3d",
+        "left": {
+          "kind": "text",
+          "text": "Por un lado, ... / Por otro lado, ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "On one hand, ... / On the other hand, ..."
+        }
+      },
+      {
+        "id": "63c4db88-eff9-4f9d-9f7a-f6bdf782c4a0",
+        "left": {
+          "kind": "text",
+          "text": "(No) Me gusta / Me encanta ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I (don't) like / I love ..."
+        }
+      },
+      {
+        "id": "9f4c1aeb-d374-4301-b9f7-84f3f647b861",
+        "left": {
+          "kind": "text",
+          "text": "Prefiero / Odio ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I prefer / I hate ..."
+        }
+      },
+      {
+        "id": "75cfddab-7966-4a97-9af2-80a0a7523499",
+        "left": {
+          "kind": "text",
+          "text": "Suelo/Solemos ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I/We usually ..."
+        }
+      },
+      {
+        "id": "771c8e1e-4e46-4f97-9438-c5a5392b8a1c",
+        "left": {
+          "kind": "text",
+          "text": "ir a las tiendas de mi barrio."
+        },
+        "right": {
+          "kind": "text",
+          "text": "go to the shops in my neighbourhood"
+        }
+      },
+      {
+        "id": "fbc17cb6-d58f-4975-b167-319114ebb569",
+        "left": {
+          "kind": "text",
+          "text": "comprar ropa de segunda mano"
+        },
+        "right": {
+          "kind": "text",
+          "text": "buy secondhand clothes"
+        }
+      },
+      {
+        "id": "63a7de89-6cb5-47a6-8342-ef671547f6a4",
+        "left": {
+          "kind": "text",
+          "text": "comprar por Internet / en línea"
+        },
+        "right": {
+          "kind": "text",
+          "text": "buy on the internet / online"
+        }
+      },
+      {
+        "id": "24056f5a-4205-41fa-b854-acb0243bdf6c",
+        "left": {
+          "kind": "text",
+          "text": "ir al centro comercial."
+        },
+        "right": {
+          "kind": "text",
+          "text": "go to shopping centre."
+        }
+      },
+      {
+        "id": "c7510c4f-ebe8-422f-b115-0b922201493c",
+        "left": {
+          "kind": "text",
+          "text": "Es/Son ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It is / They are ..."
+        }
+      },
+      {
+        "id": "668a50da-40a8-4829-9006-8a1d672ed214",
+        "left": {
+          "kind": "text",
+          "text": "menos/tan ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "less/so ..."
+        }
+      },
+      {
+        "id": "495c67f9-119c-4da2-8990-e6f504ca78ef",
+        "left": {
+          "kind": "text",
+          "text": "barato/a(s)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "cheap"
+        }
+      },
+      {
+        "id": "8e918a88-c786-48fc-a8d4-41265979e173",
+        "left": {
+          "kind": "text",
+          "text": "económico/a(s)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "cheap"
+        }
+      },
+      {
+        "id": "b3a5faa4-a9d2-44ca-83cb-314a4ccaeec5",
+        "left": {
+          "kind": "text",
+          "text": "caro/a(s) / fácil(es)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "expensive / easy"
+        }
+      },
+      {
+        "id": "a5185ddb-f824-400a-84d7-adc5d46f99a0",
+        "left": {
+          "kind": "text",
+          "text": "práctico/a(s)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "practical"
+        }
+      },
+      {
+        "id": "79ba09e7-b8a6-44dd-8d84-36c2c05c4ef2",
+        "left": {
+          "kind": "text",
+          "text": "sostenible(s)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sustainable"
+        }
+      },
+      {
+        "id": "46cda308-cf11-4676-86de-cb8e5c3de0e3",
+        "left": {
+          "kind": "text",
+          "text": "más barato/a(s) / caros"
+        },
+        "right": {
+          "kind": "text",
+          "text": "cheaper / more expensive"
+        }
+      },
+      {
+        "id": "4b5e38ef-a339-4659-b86c-5b9311df06cb",
+        "left": {
+          "kind": "text",
+          "text": "Hay tanta/demasiada gente."
+        },
+        "right": {
+          "kind": "text",
+          "text": "There are so/too many people."
+        }
+      },
+      {
+        "id": "1f27ea0e-6503-45c4-9368-325f56de2367",
+        "left": {
+          "kind": "text",
+          "text": "(No) Se puede probar la ropa."
+        },
+        "right": {
+          "kind": "text",
+          "text": "You can/can't try on the clothes."
+        }
+      },
+      {
+        "id": "36395369-c374-4d40-898d-705788662a0e",
+        "left": {
+          "kind": "text",
+          "text": "Los precios son más bajos."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Prices are lower."
+        }
+      },
+      {
+        "id": "30fbd80a-731d-41b3-9067-e365e46a0b8a",
+        "left": {
+          "kind": "text",
+          "text": "Las tiendas son muy pequeñas."
+        },
+        "right": {
+          "kind": "text",
+          "text": "The shops are very small."
+        }
+      },
+      {
+        "id": "a2e58a9c-e3b9-448b-94b9-43676eeb01fd",
+        "left": {
+          "kind": "text",
+          "text": "(No) tengo que hacer cola."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I (don't) have to queue."
+        }
+      },
+      {
+        "id": "5e47a775-c48f-436b-b8cb-963f68d60bb4",
+        "left": {
+          "kind": "text",
+          "text": "¿En qué puedo servirle?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How may I help you?"
+        }
+      },
+      {
+        "id": "af4d29aa-d7d1-479d-899d-1f5a90d365fb",
+        "left": {
+          "kind": "text",
+          "text": "Ayer / Hace una semana compré ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Yesterday / A week ago I bought ..."
+        }
+      },
+      {
+        "id": "2ea52e29-de61-47b8-867f-70c7e4737b6b",
+        "left": {
+          "kind": "text",
+          "text": "Quiero devolver/cambiar ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I want to return/exchange ..."
+        }
+      },
+      {
+        "id": "292e5aa7-0fbc-4add-bcc0-1fac68bc565b",
+        "left": {
+          "kind": "text",
+          "text": "este jersey/vestido/traje"
+        },
+        "right": {
+          "kind": "text",
+          "text": "this jumper/dress/suit"
+        }
+      },
+      {
+        "id": "740a8c07-817d-4738-bcb2-793b1a50b5ed",
+        "left": {
+          "kind": "text",
+          "text": "esta camisa/camiseta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "this shirt/T-shirt"
+        }
+      },
+      {
+        "id": "6f264016-42bf-437c-8832-984d285d7431",
+        "left": {
+          "kind": "text",
+          "text": "esta corbata/falda"
+        },
+        "right": {
+          "kind": "text",
+          "text": "this tie/skirt"
+        }
+      },
+      {
+        "id": "62131193-73ad-4136-a3bf-4e2d2becc8a2",
+        "left": {
+          "kind": "text",
+          "text": "estos pantalones"
+        },
+        "right": {
+          "kind": "text",
+          "text": "these trousers"
+        }
+      },
+      {
+        "id": "dd9dee2c-fb02-495c-a87a-35758f6b6788",
+        "left": {
+          "kind": "text",
+          "text": "estos calcetines/zapatos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "these socks/shoes"
+        }
+      },
+      {
+        "id": "88acb7fe-1ae8-4a7e-b8a6-3910523bc420",
+        "left": {
+          "kind": "text",
+          "text": "estas zapatillas de deporte"
+        },
+        "right": {
+          "kind": "text",
+          "text": "these trainers"
+        }
+      },
+      {
+        "id": "a91f48e9-9dda-40cb-a325-23a6b1a8a6de",
+        "left": {
+          "kind": "text",
+          "text": "porque es/son demasiado ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "because it is/they are too ..."
+        }
+      },
+      {
+        "id": "9b37a303-b93f-47d4-9a4b-cae5e3d96300",
+        "left": {
+          "kind": "text",
+          "text": "pequeño/a(s)."
+        },
+        "right": {
+          "kind": "text",
+          "text": "small"
+        }
+      },
+      {
+        "id": "b527695b-fa10-4cc9-882c-3112e655e68a",
+        "left": {
+          "kind": "text",
+          "text": "largo/a(s)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "long"
+        }
+      },
+      {
+        "id": "fdc26b14-b008-4137-a029-675ef5bccea9",
+        "left": {
+          "kind": "text",
+          "text": "grande(s)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "big"
+        }
+      },
+      {
+        "id": "ddd53b88-b3a3-4b30-b57d-4929a5743250",
+        "left": {
+          "kind": "text",
+          "text": "ajustado/a(s)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "tight"
+        }
+      },
+      {
+        "id": "238947d9-65d7-40ea-908f-527a1cb3a60d",
+        "left": {
+          "kind": "text",
+          "text": "porque es/son de mala calidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "because it is / they are poor quality"
+        }
+      },
+      {
+        "id": "2e50ed5c-a884-4bde-9944-c131109a2eec",
+        "left": {
+          "kind": "text",
+          "text": "porque no me gusta el color"
+        },
+        "right": {
+          "kind": "text",
+          "text": "because I don't like the colour"
+        }
+      },
+      {
+        "id": "e575d754-784d-44db-a2e4-421e11f6f028",
+        "left": {
+          "kind": "text",
+          "text": "¿Prefieres vivir en el campo o en la ciudad?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Do you prefer to live in the country or in the city?"
+        }
+      },
+      {
+        "id": "046a89ca-2dc9-4f72-ad48-eee6b7678645",
+        "left": {
+          "kind": "text",
+          "text": "Prefiero vivir en la ciudad/el campo porque ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I prefer to live in the city/countryside because ..."
+        }
+      },
+      {
+        "id": "18f0d494-1194-4c00-9c4c-5f47856a0087",
+        "left": {
+          "kind": "text",
+          "text": "es más/menos ... que ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "it is more/less ... than ..."
+        }
+      },
+      {
+        "id": "beb7a9c2-bd89-47f4-83ae-ee8858f1a8d7",
+        "left": {
+          "kind": "text",
+          "text": "hay más/menos ... que ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "there is more/less ... than ..."
+        }
+      },
+      {
+        "id": "a2bea0c8-4a8b-41a9-b17c-14ea89d24631",
+        "left": {
+          "kind": "text",
+          "text": "es imposible aburrirse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "it is imposible to be bored"
+        }
+      },
+      {
+        "id": "703ee478-922a-453f-a25e-6f1fcd63a3a3",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué es lo bueno/malo de vivir en ...?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is the good/bad thing about living in ...?"
+        }
+      },
+      {
+        "id": "020be356-626c-44bf-96d4-7f0ae5d7372c",
+        "left": {
+          "kind": "text",
+          "text": "Lo bueno/malo de mi pueblo..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "The good/bad thing about my town..."
+        }
+      },
+      {
+        "id": "70d3c6fb-92d0-472f-84b4-e0fb9ceedd82",
+        "left": {
+          "kind": "text",
+          "text": "Lo positivo/negativo de mi ciudad ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "The positive/negative thing about my city ..."
+        }
+      },
+      {
+        "id": "207e23e8-8444-447b-a110-c490112aee2c",
+        "left": {
+          "kind": "text",
+          "text": "es que ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "is that ..."
+        }
+      },
+      {
+        "id": "059208ac-d6f6-465b-937f-a61e313ecd5c",
+        "left": {
+          "kind": "text",
+          "text": "tiene mucha polución/gente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "it has a lot of pollution/people"
+        }
+      },
+      {
+        "id": "90d2d7f1-1d23-4bc6-83a9-93e11082c69c",
+        "left": {
+          "kind": "text",
+          "text": "(no) es ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "it is (not) ..."
+        }
+      },
+      {
+        "id": "c5d15ede-19cf-4b1f-9b9e-9d1024f2fafb",
+        "left": {
+          "kind": "text",
+          "text": "divertido/a / tranquilo/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "fun / quiet"
+        }
+      },
+      {
+        "id": "76b0cbb1-0bf8-49c3-a619-c6e9c5ef6bbd",
+        "left": {
+          "kind": "text",
+          "text": "está en la costa / las montañas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "it is on the coast / in the mountains"
+        }
+      },
+      {
+        "id": "706eb223-cec9-4406-9e24-170885f9d476",
+        "left": {
+          "kind": "text",
+          "text": "no hay más posibilidades de trabajo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "there aren't more job prospects"
+        }
+      },
+      {
+        "id": "dbddb892-f992-407c-90c1-58112ead52da",
+        "left": {
+          "kind": "text",
+          "text": "hay tanto tráfico"
+        },
+        "right": {
+          "kind": "text",
+          "text": "there is so much traffic"
+        }
+      },
+      {
+        "id": "aefe5773-00eb-4df2-b9b9-e998aaf0adfc",
+        "left": {
+          "kind": "text",
+          "text": "hay tanta gente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "there are so many people"
+        }
+      },
+      {
+        "id": "7e98bc0e-191b-4694-87a5-8df468eb6f8b",
+        "left": {
+          "kind": "text",
+          "text": "la gente (no) se conoce"
+        },
+        "right": {
+          "kind": "text",
+          "text": "people (don't) know each other"
+        }
+      },
+      {
+        "id": "e26b1bbc-cf4c-40b8-ac97-13a1b7237ff3",
+        "left": {
+          "kind": "text",
+          "text": "conozco a todos mis vecinos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I know all my neighbours"
+        }
+      },
+      {
+        "id": "5ded17a5-4de8-4115-9ea3-950ea4a5da24",
+        "left": {
+          "kind": "text",
+          "text": "hay una gran variedad de tiendas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "there is a large variety of shops"
+        }
+      },
+      {
+        "id": "7c4907eb-791a-4a9f-b8a6-55b9d8b4276f",
+        "left": {
+          "kind": "text",
+          "text": "siempre hay algo que hacer"
+        },
+        "right": {
+          "kind": "text",
+          "text": "there is always something to do"
+        }
+      },
+      {
+        "id": "96c074f0-8413-41fe-971c-7fbb49691906",
+        "left": {
+          "kind": "text",
+          "text": "Cuando tenga más dinero, ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "When I have more money, ..."
+        }
+      },
+      {
+        "id": "3ca8662d-c4d8-4744-93c7-49cce7c8fd1d",
+        "left": {
+          "kind": "text",
+          "text": "Cuando sea mayor, ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "When I am older, ..."
+        }
+      },
+      {
+        "id": "cb86c7c6-2842-4be7-bf0d-249dfbef83d4",
+        "left": {
+          "kind": "text",
+          "text": "Cuando tenga dieciocho años, ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "When I am eighteen, ..."
+        }
+      },
+      {
+        "id": "1fecc8f3-751b-4efe-be42-f142a9651b73",
+        "left": {
+          "kind": "text",
+          "text": "compraré una casa pequeña"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will buy a small house."
+        }
+      },
+      {
+        "id": "4ffbb66d-8d3c-40c8-94f5-6f0cdaf7aba0",
+        "left": {
+          "kind": "text",
+          "text": "viviré con mi novio/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will live with my boyfriend/girlfriend"
+        }
+      },
+      {
+        "id": "eaed34ac-f590-449e-85cd-4738b253c86a",
+        "left": {
+          "kind": "text",
+          "text": "compartiremos un piso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "we will share a flat"
+        }
+      },
+      {
+        "id": "b948982d-55f7-49b6-bdd4-e2dde7c79c77",
+        "left": {
+          "kind": "text",
+          "text": "¿Cambiarías algo de tu zona?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Would you change anything about your area?"
+        }
+      },
+      {
+        "id": "045d4520-3494-43f2-a25c-5bf95c7c6684",
+        "left": {
+          "kind": "text",
+          "text": "Cambiaría/Mejoraría ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I would change/improve ..."
+        }
+      },
+      {
+        "id": "f070b7ec-0a2b-4a19-a476-bf8974ffee27",
+        "left": {
+          "kind": "text",
+          "text": "Me encantaría/gustaría ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I would love/like ..."
+        }
+      },
+      {
+        "id": "2af36914-0ae8-4a3c-a670-fde8a214222b",
+        "left": {
+          "kind": "text",
+          "text": "Preferiría / Construiría ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I would prefer/build ..."
+        }
+      },
+      {
+        "id": "b7f7b233-eedf-41b8-8037-d18e5f9edcf4",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué es lo mejor de tu pueblo/ciudad?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is the best thing about your town/city?"
+        }
+      },
+      {
+        "id": "d2aa9150-b52f-4339-8ff7-c53f5833ef9a",
+        "left": {
+          "kind": "text",
+          "text": "Mi pueblo/ciudad es ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My town/city is ..."
+        }
+      },
+      {
+        "id": "5d3a17c3-8eea-483d-b807-31a4a5d0b27d",
+        "left": {
+          "kind": "text",
+          "text": "divertido/a / moderno/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "fun / modern."
+        }
+      },
+      {
+        "id": "d1559700-1ed8-493d-92e7-9c217b23f0b5",
+        "left": {
+          "kind": "text",
+          "text": "preciosa / muy dinámico/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a beautiful city / very dynamic."
+        }
+      },
+      {
+        "id": "45ca638d-d84c-49f9-a546-980de20bc29e",
+        "left": {
+          "kind": "text",
+          "text": "Lo bueno/mejor es ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "The good/best thing is ..."
+        }
+      },
+      {
+        "id": "314ed116-50eb-454b-a495-5fc0ba4c9ff9",
+        "left": {
+          "kind": "text",
+          "text": "la gente/comida"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the people/food"
+        }
+      },
+      {
+        "id": "c36d2aff-853c-4666-9b3c-780e97efef32",
+        "left": {
+          "kind": "text",
+          "text": "¿Cuál es tu lugar favorito de tu pueblo/ciudad/zona?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is your favourite place in your town/city/area?"
+        }
+      },
+      {
+        "id": "20ce57b5-5b0f-42ae-bcfd-2a9aa81a8774",
+        "left": {
+          "kind": "text",
+          "text": "Mi lugar favorito es el mercado/parque."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My favourite place is the market/park."
+        }
+      },
+      {
+        "id": "5e1bcb2d-825c-4eaf-9bd9-f5d27f6f94cf",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué hiciste ayer / la semana pasada?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What did you do yesterday / last week?"
+        }
+      },
+      {
+        "id": "a71b90e1-a7f4-4ac3-b236-bbc710bf7d62",
+        "left": {
+          "kind": "text",
+          "text": "Ayer / La semana pasada ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Yesterday / Last week ..."
+        }
+      },
+      {
+        "id": "3f2b5b17-d11c-4cc1-9209-6bb07689e2a9",
+        "left": {
+          "kind": "text",
+          "text": "alquilamos unas bicicletas."
+        },
+        "right": {
+          "kind": "text",
+          "text": "we rented some bicycles."
+        }
+      },
+      {
+        "id": "339e818d-e2f5-49d4-a370-2d7df62ca3d4",
+        "left": {
+          "kind": "text",
+          "text": "compré ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I bought ..."
+        }
+      },
+      {
+        "id": "27c3f8cd-3764-4040-b100-c56f2a3a79f7",
+        "left": {
+          "kind": "text",
+          "text": "mucha fruta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "lots of fruit"
+        }
+      },
+      {
+        "id": "d4d1be83-66bf-4186-b477-610ec7884fdb",
+        "left": {
+          "kind": "text",
+          "text": "unos zapatos nuevos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "some new shoes"
+        }
+      },
+      {
+        "id": "a6b8fa0e-b3d2-40b7-bc44-5286cdfe36dd",
+        "left": {
+          "kind": "text",
+          "text": "fui ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I went ..."
+        }
+      },
+      {
+        "id": "ff8c4739-3447-45d6-a6ed-0931ff27edf5",
+        "left": {
+          "kind": "text",
+          "text": "a la playa / al estadio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to the beach/stadium"
+        }
+      },
+      {
+        "id": "c4104fd0-77f1-4460-a5c9-a1ea68dc9f51",
+        "left": {
+          "kind": "text",
+          "text": "a un concierto/restaurante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to a concert/restaurant"
+        }
+      },
+      {
+        "id": "48242550-9b94-4c44-8c01-fa758dfe4a60",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué vas a hacer este fin de semana?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What are you going to go this weekend?"
+        }
+      },
+      {
+        "id": "b5e7b8f5-dc3f-4711-88e9-c0a4062b10f0",
+        "left": {
+          "kind": "text",
+          "text": "Primero / Luego ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "First / Later/Afterwards ..."
+        }
+      },
+      {
+        "id": "8a029ed1-4a88-4204-b7c7-cd536c28d6e9",
+        "left": {
+          "kind": "text",
+          "text": "Me/Nos gustaría ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I/We would like to ..."
+        }
+      },
+      {
+        "id": "eb173c00-2e85-40fc-bbd2-0243db7ffb83",
+        "left": {
+          "kind": "text",
+          "text": "Podremos ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We could/will be able to ..."
+        }
+      },
+      {
+        "id": "dcc187c8-36ae-46f3-8d1d-fa965de5c149",
+        "left": {
+          "kind": "text",
+          "text": "Quiero/Queremos ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I/We want to ..."
+        }
+      },
+      {
+        "id": "df4a9a17-4ab6-48aa-a4b4-820212c264c0",
+        "left": {
+          "kind": "text",
+          "text": "salir a comer / ir de compras"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go out to eat / go shopping"
+        }
+      },
+      {
+        "id": "f8ae3ab8-7c89-48bd-a8c0-f3795c321b1d",
+        "left": {
+          "kind": "text",
+          "text": "ir a la playa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go to the beach"
+        }
+      },
+      {
+        "id": "b74ae779-ea37-4c3c-8cca-6d96578b6001",
+        "left": {
+          "kind": "text",
+          "text": "visitar el castillo / sitios históricos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "visit the castle / historic places"
+        }
+      },
+      {
+        "id": "ea25c3a3-a4c8-4d57-b614-8bd19464616b",
+        "left": {
+          "kind": "text",
+          "text": "comprar helados"
+        },
+        "right": {
+          "kind": "text",
+          "text": "buy ice creams"
+        }
+      },
+      {
+        "id": "3706465b-0628-407e-acac-1a8c17407301",
+        "left": {
+          "kind": "text",
+          "text": "participar en muchos eventos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "participate in lots of events"
+        }
+      },
+      {
+        "id": "0e581516-248f-4325-a818-365ed53f909a",
+        "left": {
+          "kind": "text",
+          "text": "Jugaré a ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will play ..."
+        }
+      },
+      {
+        "id": "7b75af8b-6a3d-4806-a86c-e1bd12ecf167",
+        "left": {
+          "kind": "text",
+          "text": "Iré (a la playa) para ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will go (to the beach) (in order) ..."
+        }
+      },
+      {
+        "id": "45ed1fe2-9f5b-4630-8570-ad7e44ce8fb4",
+        "left": {
+          "kind": "text",
+          "text": "celebrar / disfrutar de ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "to celebrate / enjoy ..."
+        }
+      },
+      {
+        "id": "18f447e5-73fd-475c-ab05-4de987d76702",
+        "left": {
+          "kind": "text",
+          "text": "tomar el sol"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to sunbathe"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

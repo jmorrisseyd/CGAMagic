@@ -1,0 +1,919 @@
+{
+  "set": {
+    "id": "e17e51f4-9bc4-4844-b1a5-1330660e897c",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 8 Module 5: All vocab",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "12146557-480e-4335-856a-cecadbb7653b",
+        "left": {
+          "kind": "text",
+          "text": "Esta casa es..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "This house is..."
+        }
+      },
+      {
+        "id": "6a6ae004-f6ce-440f-95c8-0cd8fdb06f65",
+        "left": {
+          "kind": "text",
+          "text": "Este piso es..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "This flat is..."
+        }
+      },
+      {
+        "id": "65f9b6ff-badf-4195-9873-60001bb0e5b7",
+        "left": {
+          "kind": "text",
+          "text": "amplio/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "spacious"
+        }
+      },
+      {
+        "id": "9008c5b2-b089-40f2-b381-937864d805eb",
+        "left": {
+          "kind": "text",
+          "text": "antiguo/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "old"
+        }
+      },
+      {
+        "id": "5e2722d3-e041-4346-acec-2215ddd262d7",
+        "left": {
+          "kind": "text",
+          "text": "bonito/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "nice, pretty"
+        }
+      },
+      {
+        "id": "9416510a-7900-4a6d-bc66-bae480e00068",
+        "left": {
+          "kind": "text",
+          "text": "cómodo/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "comfortable"
+        }
+      },
+      {
+        "id": "06abb304-f881-459f-9b8d-d911149d0972",
+        "left": {
+          "kind": "text",
+          "text": "enorme"
+        },
+        "right": {
+          "kind": "text",
+          "text": "enormous"
+        }
+      },
+      {
+        "id": "c9c2232b-355b-474a-9d67-d8b2519e9530",
+        "left": {
+          "kind": "text",
+          "text": "feo/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "ugly"
+        }
+      },
+      {
+        "id": "a1a14b34-329d-4f6c-86a5-ecd6aaacd7d9",
+        "left": {
+          "kind": "text",
+          "text": "grande"
+        },
+        "right": {
+          "kind": "text",
+          "text": "big"
+        }
+      },
+      {
+        "id": "22500d6d-1401-4b6f-bab4-cb3bfbceff62",
+        "left": {
+          "kind": "text",
+          "text": "maravilloso/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "marvellous"
+        }
+      },
+      {
+        "id": "5d9549ab-c184-49a9-bdaf-ac734c95a020",
+        "left": {
+          "kind": "text",
+          "text": "moderno/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "modern"
+        }
+      },
+      {
+        "id": "02c96f9d-87f3-4b95-b86a-2abf3066f57a",
+        "left": {
+          "kind": "text",
+          "text": "pequeño/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "small"
+        }
+      },
+      {
+        "id": "2a64a010-275a-408d-b19d-29fc40105459",
+        "left": {
+          "kind": "text",
+          "text": "La casa/El piso está"
+        },
+        "right": {
+          "kind": "text",
+          "text": "The house/The flat is..."
+        }
+      },
+      {
+        "id": "66ab8de5-7fce-498f-b287-8bc18e4fa4e9",
+        "left": {
+          "kind": "text",
+          "text": "cerca de la playa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "near the beach"
+        }
+      },
+      {
+        "id": "6bde9b7b-1d01-4774-9562-155a9564eceb",
+        "left": {
+          "kind": "text",
+          "text": "en el centro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the centre"
+        }
+      },
+      {
+        "id": "554da216-06f2-4137-ad97-93620c473e36",
+        "left": {
+          "kind": "text",
+          "text": "en la montaña"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the mountains"
+        }
+      },
+      {
+        "id": "bd724684-842d-4f7c-81dc-589d7ddc85bf",
+        "left": {
+          "kind": "text",
+          "text": "más... que..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "more... than..."
+        }
+      },
+      {
+        "id": "ca44d2ae-5557-4fe9-a79a-7b895c9c3c61",
+        "left": {
+          "kind": "text",
+          "text": "menos... que..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "less... than..."
+        }
+      },
+      {
+        "id": "bcc4b756-9264-4e77-b0f0-074fd8d910e0",
+        "left": {
+          "kind": "text",
+          "text": "Prefiero..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I prefer..."
+        }
+      },
+      {
+        "id": "9d032adc-1839-4da5-8255-6fe128dea078",
+        "left": {
+          "kind": "text",
+          "text": "porque"
+        },
+        "right": {
+          "kind": "text",
+          "text": "because"
+        }
+      },
+      {
+        "id": "9922eca1-4050-4cfd-b96e-bf30e4f6c1a8",
+        "left": {
+          "kind": "text",
+          "text": "Tiene..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It has..."
+        }
+      },
+      {
+        "id": "c6907e1d-5554-438f-9015-2365db9ed348",
+        "left": {
+          "kind": "text",
+          "text": "una cocina"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a kitchen"
+        }
+      },
+      {
+        "id": "d357d1b4-d539-4215-bb1f-29834076beea",
+        "left": {
+          "kind": "text",
+          "text": "un comedor"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a dining room"
+        }
+      },
+      {
+        "id": "7834750c-a3b7-4af9-960a-4abbb7b15b29",
+        "left": {
+          "kind": "text",
+          "text": "un cuarto de baño"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a bathroom"
+        }
+      },
+      {
+        "id": "8b484582-6a53-477a-ae6e-b71cc4a17461",
+        "left": {
+          "kind": "text",
+          "text": "un dormitorio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a bedroom"
+        }
+      },
+      {
+        "id": "c6d091be-8196-4bfd-8d20-436e02f3a685",
+        "left": {
+          "kind": "text",
+          "text": "un salón"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a living room"
+        }
+      },
+      {
+        "id": "1543dc8e-5f10-416d-b01b-f498dd392bef",
+        "left": {
+          "kind": "text",
+          "text": "una chimenea"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a fireplace"
+        }
+      },
+      {
+        "id": "ddf9e788-7519-4eb4-9122-77b6132b9cf5",
+        "left": {
+          "kind": "text",
+          "text": "un jacuzzi"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a hot tub"
+        }
+      },
+      {
+        "id": "668b573f-8211-4444-94df-c91e004a20d9",
+        "left": {
+          "kind": "text",
+          "text": "un jardín"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a garden"
+        }
+      },
+      {
+        "id": "c6dd5671-c2de-4c90-b4c8-2a991b633e0c",
+        "left": {
+          "kind": "text",
+          "text": "una piscina"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a swimming pool"
+        }
+      },
+      {
+        "id": "a0f0eeaa-4695-4109-a84d-023d65986199",
+        "left": {
+          "kind": "text",
+          "text": "una terraza"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a balcony, a terrace"
+        }
+      },
+      {
+        "id": "d28e157f-5e44-4ac3-9d8d-75d470d0ec75",
+        "left": {
+          "kind": "text",
+          "text": "vistas al mar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "views of the sea"
+        }
+      },
+      {
+        "id": "37854392-c5b9-4cd5-99af-90516603f8cd",
+        "left": {
+          "kind": "text",
+          "text": "Se puede(n)..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "You can..."
+        }
+      },
+      {
+        "id": "dce48381-45a2-4909-80ab-7c56e8842ddc",
+        "left": {
+          "kind": "text",
+          "text": "hacer actividades náuticas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "do water sports"
+        }
+      },
+      {
+        "id": "42041f45-a685-42db-8b6a-85259e710570",
+        "left": {
+          "kind": "text",
+          "text": "hacer artes marciales"
+        },
+        "right": {
+          "kind": "text",
+          "text": "do martial arts"
+        }
+      },
+      {
+        "id": "b5b93d6c-994d-416e-bede-9866f505c315",
+        "left": {
+          "kind": "text",
+          "text": "hacer senderismo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go hiking"
+        }
+      },
+      {
+        "id": "a772096e-60c7-4d15-a0b5-1318543a5a59",
+        "left": {
+          "kind": "text",
+          "text": "ir a la bolera"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go bowling"
+        }
+      },
+      {
+        "id": "c503a047-27ed-45c4-8a80-5a999a8de086",
+        "left": {
+          "kind": "text",
+          "text": "ir al cine"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go to the cinema"
+        }
+      },
+      {
+        "id": "af80a845-9c7b-4a9c-bc6d-5e1ce339b5f0",
+        "left": {
+          "kind": "text",
+          "text": "ir de compras"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go shopping"
+        }
+      },
+      {
+        "id": "3f183cc9-f908-4956-a26b-aa045b00f9a4",
+        "left": {
+          "kind": "text",
+          "text": "ir de paseo en bicicleta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go on a bike ride"
+        }
+      },
+      {
+        "id": "1a6c861b-fd4b-4df9-ae85-b81352fdb5b4",
+        "left": {
+          "kind": "text",
+          "text": "ir a la playa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go to the beach"
+        }
+      },
+      {
+        "id": "d2fe3a00-79ec-4d2b-b46f-bc0c8f3de47a",
+        "left": {
+          "kind": "text",
+          "text": "ir al restaurante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go to the restaurant"
+        }
+      },
+      {
+        "id": "8e893ada-df35-4407-8c70-7b7540e6617c",
+        "left": {
+          "kind": "text",
+          "text": "jugar al golf"
+        },
+        "right": {
+          "kind": "text",
+          "text": "play golf"
+        }
+      },
+      {
+        "id": "8a0cb76e-01d4-4d26-a866-f7d874228c38",
+        "left": {
+          "kind": "text",
+          "text": "jugar al voleibol"
+        },
+        "right": {
+          "kind": "text",
+          "text": "play volleyball"
+        }
+      },
+      {
+        "id": "baf13232-3a5f-409b-b99d-c361de08884c",
+        "left": {
+          "kind": "text",
+          "text": "jugar al tenis"
+        },
+        "right": {
+          "kind": "text",
+          "text": "play tennis"
+        }
+      },
+      {
+        "id": "b184c5aa-2a83-474a-a187-b11c708aab40",
+        "left": {
+          "kind": "text",
+          "text": "ver la catedral"
+        },
+        "right": {
+          "kind": "text",
+          "text": "see the cathedral"
+        }
+      },
+      {
+        "id": "5315a8aa-dac2-437e-906d-760ce3094d16",
+        "left": {
+          "kind": "text",
+          "text": "visitar un castillo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "visit a castle"
+        }
+      },
+      {
+        "id": "44db189f-a6e3-4118-b908-358bd759e20e",
+        "left": {
+          "kind": "text",
+          "text": "la catedral"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the cathedral"
+        }
+      },
+      {
+        "id": "19235a14-963a-4991-9f60-f8ccd2a8f11e",
+        "left": {
+          "kind": "text",
+          "text": "la estación de tren"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the railway station"
+        }
+      },
+      {
+        "id": "42662c7c-4c81-47ef-91f2-3d4a4b3554fe",
+        "left": {
+          "kind": "text",
+          "text": "el minigolf"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the minigolf"
+        }
+      },
+      {
+        "id": "6b92f19e-d0b9-4281-b357-a92f728a51c2",
+        "left": {
+          "kind": "text",
+          "text": "el parque de atracciones"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the theme park"
+        }
+      },
+      {
+        "id": "5cbf1639-2af5-47b4-8fc5-8200a37a5606",
+        "left": {
+          "kind": "text",
+          "text": "el parque acuático"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the water park"
+        }
+      },
+      {
+        "id": "d567436b-e7fc-4cb4-b4f5-6469e9bfa8ea",
+        "left": {
+          "kind": "text",
+          "text": "la pista de karting"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the go-kart track"
+        }
+      },
+      {
+        "id": "2030baec-e904-49ad-8e8d-654561706d40",
+        "left": {
+          "kind": "text",
+          "text": "el zoo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the zoo"
+        }
+      },
+      {
+        "id": "341e7406-3f0c-4ff3-8a5e-b5681fbc137e",
+        "left": {
+          "kind": "text",
+          "text": "Sigue todo recto."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Keep straight on."
+        }
+      },
+      {
+        "id": "19568d9b-95d1-4ea8-9e96-d51890f39020",
+        "left": {
+          "kind": "text",
+          "text": "Dobla a la derecha."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Turn right."
+        }
+      },
+      {
+        "id": "93807c5a-3369-4961-81d3-b4b7a9cd7c23",
+        "left": {
+          "kind": "text",
+          "text": "Dobla a la izquierda."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Turn left."
+        }
+      },
+      {
+        "id": "3594bf63-f9c5-4f86-bbd2-8c32811a9ce7",
+        "left": {
+          "kind": "text",
+          "text": "Toma la primera a la derecha."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Take the first on the right."
+        }
+      },
+      {
+        "id": "ede5d5d9-9d00-4df5-a80d-12cecaf29375",
+        "left": {
+          "kind": "text",
+          "text": "Toma la segunda a la izquierda."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Take the second on the left."
+        }
+      },
+      {
+        "id": "d95847fb-eb74-4409-b110-4ab5abf4b480",
+        "left": {
+          "kind": "text",
+          "text": "Cruza la plaza"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Cross the square."
+        }
+      },
+      {
+        "id": "e17381f3-ea11-4db4-9f77-4672157d3b8f",
+        "left": {
+          "kind": "text",
+          "text": "Está a la derecha."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's on the right."
+        }
+      },
+      {
+        "id": "db7d1c67-6f09-4118-bf65-b3b6fcfcbcde",
+        "left": {
+          "kind": "text",
+          "text": "Está a la izquierda."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's on the left."
+        }
+      },
+      {
+        "id": "f45e3b0d-7c98-4a70-b25a-344d4749d4f2",
+        "left": {
+          "kind": "text",
+          "text": "Me gusta..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I like..."
+        }
+      },
+      {
+        "id": "47fd8c05-e10d-4e6b-bd0c-58610d1a0762",
+        "left": {
+          "kind": "text",
+          "text": "Me encanta..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I love..."
+        }
+      },
+      {
+        "id": "7f99d86d-f8e2-47b8-8053-b1743c2bd5b7",
+        "left": {
+          "kind": "text",
+          "text": "Me gustaría mucho..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I would really like..."
+        }
+      },
+      {
+        "id": "6290472f-7ead-4a41-a2f8-d6f1df7ced32",
+        "left": {
+          "kind": "text",
+          "text": "Me encantaría..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I would love..."
+        }
+      },
+      {
+        "id": "86b1e9e9-df8d-4f3b-91b4-3fe9985b8a38",
+        "left": {
+          "kind": "text",
+          "text": "ayer"
+        },
+        "right": {
+          "kind": "text",
+          "text": "yesterday"
+        }
+      },
+      {
+        "id": "1ef3a407-7eaa-497b-b5dd-d65619719eec",
+        "left": {
+          "kind": "text",
+          "text": "el fin de semana pasado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "last weekend"
+        }
+      },
+      {
+        "id": "b499ca9c-e6e5-48b8-8e43-1b86912c95e9",
+        "left": {
+          "kind": "text",
+          "text": "el verano pasado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "last summer"
+        }
+      },
+      {
+        "id": "7a3a70ad-5b48-4e91-859f-af1a2d80e374",
+        "left": {
+          "kind": "text",
+          "text": "el año pasado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "last year"
+        }
+      },
+      {
+        "id": "3665bc60-472d-4f6e-926d-4be6379d4dc9",
+        "left": {
+          "kind": "text",
+          "text": "hace dos años"
+        },
+        "right": {
+          "kind": "text",
+          "text": "two years ago"
+        }
+      },
+      {
+        "id": "25b339a5-d557-45d1-861f-f223cdd6a321",
+        "left": {
+          "kind": "text",
+          "text": "hoy"
+        },
+        "right": {
+          "kind": "text",
+          "text": "today"
+        }
+      },
+      {
+        "id": "1c33700d-1d0a-48ca-ad4b-7f34874cb0a1",
+        "left": {
+          "kind": "text",
+          "text": "mañana"
+        },
+        "right": {
+          "kind": "text",
+          "text": "tomorrow"
+        }
+      },
+      {
+        "id": "f2f005a7-ce97-4c75-9c11-56281507308b",
+        "left": {
+          "kind": "text",
+          "text": "este fin de semana"
+        },
+        "right": {
+          "kind": "text",
+          "text": "this weekend"
+        }
+      },
+      {
+        "id": "7df1316a-d453-4044-bf9d-dcdef85e16f4",
+        "left": {
+          "kind": "text",
+          "text": "el verano que viene"
+        },
+        "right": {
+          "kind": "text",
+          "text": "next summer"
+        }
+      },
+      {
+        "id": "9560efe2-d459-4d82-8ca0-0a4267e1f5dc",
+        "left": {
+          "kind": "text",
+          "text": "el año que viene"
+        },
+        "right": {
+          "kind": "text",
+          "text": "next year"
+        }
+      },
+      {
+        "id": "d9c612ca-bad1-4bb9-9b5e-29084eeda7cf",
+        "left": {
+          "kind": "text",
+          "text": "bastante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "quite"
+        }
+      },
+      {
+        "id": "b12a0f65-6acb-480e-8008-8dfb8da9efd8",
+        "left": {
+          "kind": "text",
+          "text": "donde"
+        },
+        "right": {
+          "kind": "text",
+          "text": "where"
+        }
+      },
+      {
+        "id": "8ce418b6-9f1f-44b0-a872-4a28e109a71d",
+        "left": {
+          "kind": "text",
+          "text": "esta/este"
+        },
+        "right": {
+          "kind": "text",
+          "text": "this"
+        }
+      },
+      {
+        "id": "089d9818-ba04-4ba9-8fd5-5d7c8d1d1571",
+        "left": {
+          "kind": "text",
+          "text": "está"
+        },
+        "right": {
+          "kind": "text",
+          "text": "it is"
+        }
+      },
+      {
+        "id": "38c64e73-d4f8-4cdd-8b14-03422547a6b5",
+        "left": {
+          "kind": "text",
+          "text": "muy"
+        },
+        "right": {
+          "kind": "text",
+          "text": "very"
+        }
+      },
+      {
+        "id": "f75d6715-75fb-4bcd-9b56-d3f912c30c82",
+        "left": {
+          "kind": "text",
+          "text": "también"
+        },
+        "right": {
+          "kind": "text",
+          "text": "also, too"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

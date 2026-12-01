@@ -1,0 +1,347 @@
+{
+  "set": {
+    "id": "5848c86a-6a07-4e88-958d-cb2da82554a0",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish GCSE Module 6: ¿Dónde prefieres vivir?",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "c35c06d5-03cc-44b8-a295-0a6011a6d60c",
+        "left": {
+          "kind": "text",
+          "text": "¿Prefieres vivir en el campo o en la ciudad?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Do you prefer to live in the country or in the city?"
+        }
+      },
+      {
+        "id": "c3d26382-7712-4920-a764-d44c97c4133b",
+        "left": {
+          "kind": "text",
+          "text": "Prefiero vivir en la ciudad/el campo porque ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I prefer to live in the city/countryside because ..."
+        }
+      },
+      {
+        "id": "747f44d3-d029-4728-be2b-646cc2b4dfd5",
+        "left": {
+          "kind": "text",
+          "text": "es más/menos ... que ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "it is more/less ... than ..."
+        }
+      },
+      {
+        "id": "6407b911-20da-4ef7-919a-42d2da5c7901",
+        "left": {
+          "kind": "text",
+          "text": "hay más/menos ... que ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "there is more/less ... than ..."
+        }
+      },
+      {
+        "id": "6b923160-e1ee-4406-aece-d5477c14e5ea",
+        "left": {
+          "kind": "text",
+          "text": "es imposible aburrirse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "it is imposible to be bored"
+        }
+      },
+      {
+        "id": "c9da5ca2-79ba-49fd-ad58-5f75c9a06e7c",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué es lo bueno/malo de vivir en ...?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is the good/bad thing about living in ...?"
+        }
+      },
+      {
+        "id": "91777f8a-d25c-4103-a550-6dc1cb17414d",
+        "left": {
+          "kind": "text",
+          "text": "Lo bueno/malo de mi pueblo..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "The good/bad thing about my town..."
+        }
+      },
+      {
+        "id": "13b6f80e-cc38-46f7-a068-8db88de7f932",
+        "left": {
+          "kind": "text",
+          "text": "Lo positivo/negativo de mi ciudad ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "The positive/negative thing about my city ..."
+        }
+      },
+      {
+        "id": "a5b82d60-63d8-4e2d-8736-10e4a44b0b03",
+        "left": {
+          "kind": "text",
+          "text": "es que ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "is that ..."
+        }
+      },
+      {
+        "id": "b1147ce8-d7c0-4e53-a4ec-3df2519bc362",
+        "left": {
+          "kind": "text",
+          "text": "tiene mucha polución/gente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "it has a lot of pollution/people"
+        }
+      },
+      {
+        "id": "b74bf442-80fd-4da3-8d7d-cc93faff4364",
+        "left": {
+          "kind": "text",
+          "text": "(no) es ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "it is (not) ..."
+        }
+      },
+      {
+        "id": "e86e9157-7dd3-4e43-98ee-4ab23ed2c355",
+        "left": {
+          "kind": "text",
+          "text": "divertido/a / tranquilo/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "fun / quiet"
+        }
+      },
+      {
+        "id": "bd1b00e8-a91d-46ae-b7e8-18586811fdd1",
+        "left": {
+          "kind": "text",
+          "text": "está en la costa / las montañas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "it is on the coast / in the mountains"
+        }
+      },
+      {
+        "id": "4717ba9e-f3f7-4868-ab8b-8076873a9690",
+        "left": {
+          "kind": "text",
+          "text": "no hay más posibilidades de trabajo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "there aren't more job prospects"
+        }
+      },
+      {
+        "id": "24fe5195-5644-469e-835a-9c65efc4f890",
+        "left": {
+          "kind": "text",
+          "text": "hay tanto tráfico"
+        },
+        "right": {
+          "kind": "text",
+          "text": "there is so much traffic"
+        }
+      },
+      {
+        "id": "0b202524-659d-4cae-b2ce-3725cbbb9fff",
+        "left": {
+          "kind": "text",
+          "text": "hay tanta gente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "there are so many people"
+        }
+      },
+      {
+        "id": "ba2d6a76-a541-42a3-9cbe-a5c3e274c7b0",
+        "left": {
+          "kind": "text",
+          "text": "la gente (no) se conoce"
+        },
+        "right": {
+          "kind": "text",
+          "text": "people (don't) know each other"
+        }
+      },
+      {
+        "id": "d7159a67-008f-4f63-b35c-2fdddc979767",
+        "left": {
+          "kind": "text",
+          "text": "conozco a todos mis vecinos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I know all my neighbours"
+        }
+      },
+      {
+        "id": "00d0f265-5a05-4d44-ae0e-61723d15d9bb",
+        "left": {
+          "kind": "text",
+          "text": "hay una gran variedad de tiendas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "there is a large variety of shops"
+        }
+      },
+      {
+        "id": "298efab4-559f-4c9f-b2f1-f17e7398bd1d",
+        "left": {
+          "kind": "text",
+          "text": "siempre hay algo que hacer"
+        },
+        "right": {
+          "kind": "text",
+          "text": "there is always something to do"
+        }
+      },
+      {
+        "id": "bffa92a3-8246-4685-9041-82be1b197454",
+        "left": {
+          "kind": "text",
+          "text": "Cuando tenga más dinero, ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "When I have more money, ..."
+        }
+      },
+      {
+        "id": "943aa017-bd30-48a5-8676-bb86038b58fd",
+        "left": {
+          "kind": "text",
+          "text": "Cuando sea mayor, ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "When I am older, ..."
+        }
+      },
+      {
+        "id": "cca0c579-8e5f-46ca-886f-1bcabdd51390",
+        "left": {
+          "kind": "text",
+          "text": "Cuando tenga dieciocho años, ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "When I am eighteen, ..."
+        }
+      },
+      {
+        "id": "908d84a0-1c34-49cb-8917-ee5a749f28d6",
+        "left": {
+          "kind": "text",
+          "text": "compraré una casa pequeña"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will buy a small house."
+        }
+      },
+      {
+        "id": "1371d4de-4653-4ba0-91ba-cc09dd454f43",
+        "left": {
+          "kind": "text",
+          "text": "viviré con mi novio/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will live with my boyfriend/girlfriend"
+        }
+      },
+      {
+        "id": "ae698c87-ae25-4af3-87f4-c2e66c0bceae",
+        "left": {
+          "kind": "text",
+          "text": "compartiremos un piso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "we will share a flat"
+        }
+      },
+      {
+        "id": "ad5fe5b8-e116-4c69-988f-3bd73aeefbec",
+        "left": {
+          "kind": "text",
+          "text": "¿Cambiarías algo de tu zona?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Would you change anything about your area?"
+        }
+      },
+      {
+        "id": "40999ec7-35d5-469a-b37f-7c8323d27f18",
+        "left": {
+          "kind": "text",
+          "text": "Cambiaría/Mejoraría ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I would change/improve ..."
+        }
+      },
+      {
+        "id": "8b55aad9-72d8-4d23-8752-9e188aa70aa7",
+        "left": {
+          "kind": "text",
+          "text": "Me encantaría/gustaría ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I would love/like ..."
+        }
+      },
+      {
+        "id": "3cef6b46-4f88-4d28-8b13-e8beac8b0e64",
+        "left": {
+          "kind": "text",
+          "text": "Preferiría / Construiría ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I would prefer/build ..."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

@@ -1,0 +1,380 @@
+{
+  "set": {
+    "id": "fdc1470a-e067-45af-a553-3ede9a3aa3c6",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish GCSE Module 3: ¡Amigos para siempre!",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "45505107-c1d0-4bb0-b4af-d4468681261a",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo es tu relación con tus amigos?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is your relationship with your friends like?"
+        }
+      },
+      {
+        "id": "5f14f567-521c-42e1-8e17-ecaeb6da25aa",
+        "left": {
+          "kind": "text",
+          "text": "¿Te llevas bien con tus amigos?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Do you get on well with your friends?"
+        }
+      },
+      {
+        "id": "42647c28-cc4c-4628-a3af-6987f22131d0",
+        "left": {
+          "kind": "text",
+          "text": "(No) Me llevo bien con ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I (don't) get on well with ..."
+        }
+      },
+      {
+        "id": "e6b459c4-785a-443e-a5c8-ca1c5e6cfbaa",
+        "left": {
+          "kind": "text",
+          "text": "Me divierto mucho con ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I have lots of fun with ..."
+        }
+      },
+      {
+        "id": "8b8c1f36-71a6-48a2-8ca4-f94a04117517",
+        "left": {
+          "kind": "text",
+          "text": "Mi mejor amigo/a y yo ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My best friend and I ..."
+        }
+      },
+      {
+        "id": "6a80d9d5-69ad-4658-8e6a-5b2246a181f2",
+        "left": {
+          "kind": "text",
+          "text": "Mis amigos/as y yo ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My friends and I ..."
+        }
+      },
+      {
+        "id": "b43db235-74ba-4528-bc24-b0fdf5c79ddb",
+        "left": {
+          "kind": "text",
+          "text": "nos llevamos genial"
+        },
+        "right": {
+          "kind": "text",
+          "text": "get on really well/great"
+        }
+      },
+      {
+        "id": "44f76487-18cd-4a0d-a7db-323f5519aff9",
+        "left": {
+          "kind": "text",
+          "text": "nos divertimos mucho juntos/as"
+        },
+        "right": {
+          "kind": "text",
+          "text": "have lots of fun together"
+        }
+      },
+      {
+        "id": "f5142876-ef69-4818-9bd5-229618cdb077",
+        "left": {
+          "kind": "text",
+          "text": "porque ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "because ..."
+        }
+      },
+      {
+        "id": "ed38efcc-8f29-4523-879f-c98e2e3e2545",
+        "left": {
+          "kind": "text",
+          "text": "hacemos muchas cosas juntos/as"
+        },
+        "right": {
+          "kind": "text",
+          "text": "we do lots of things together"
+        }
+      },
+      {
+        "id": "3e345586-9163-4ad6-9747-5eea1466f500",
+        "left": {
+          "kind": "text",
+          "text": "me hace(n) reír"
+        },
+        "right": {
+          "kind": "text",
+          "text": "he/she/they make(s) me laugh"
+        }
+      },
+      {
+        "id": "5e2087c8-7113-4bd6-9937-67c24b9ad215",
+        "left": {
+          "kind": "text",
+          "text": "me conoce(n) bien"
+        },
+        "right": {
+          "kind": "text",
+          "text": "he/she/they know(s) me well"
+        }
+      },
+      {
+        "id": "9da795a2-8bf3-48b0-bab7-486c0985304a",
+        "left": {
+          "kind": "text",
+          "text": "puedo confiar en él/ella totalmente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I can trust him/her totally"
+        }
+      },
+      {
+        "id": "8bf67326-e398-4f23-8b76-bdf49e1e5820",
+        "left": {
+          "kind": "text",
+          "text": "siempre estamos juntos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "we are always together"
+        }
+      },
+      {
+        "id": "52903e2f-4ec9-41fc-befe-90b56429bd47",
+        "left": {
+          "kind": "text",
+          "text": "casi nunca nos peleamos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "we hardly ever fight"
+        }
+      },
+      {
+        "id": "3aa6bfaa-7973-4126-b69c-de1e34d13f53",
+        "left": {
+          "kind": "text",
+          "text": "puedo contar con él/ella/ellos/ellas (para todo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I can count on him/her/them (for everything)"
+        }
+      },
+      {
+        "id": "29f74c67-193b-432f-9098-3fb067c825e8",
+        "left": {
+          "kind": "text",
+          "text": "tenemos los mismos intereses"
+        },
+        "right": {
+          "kind": "text",
+          "text": "we have the same interests"
+        }
+      },
+      {
+        "id": "637deb00-8b9c-4d33-bf3a-9d79a555664a",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo es un buen amigo?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is a good friend like?"
+        }
+      },
+      {
+        "id": "2ef20d1e-33fb-4216-b55e-7ce6073af71f",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo te ayuda tu mejor amigo/a?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How does your best friend help you?"
+        }
+      },
+      {
+        "id": "8eed90d2-7b78-472e-bc0f-d0a22efbfd9e",
+        "left": {
+          "kind": "text",
+          "text": "Mi mejor amigo/a ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My best friend ..."
+        }
+      },
+      {
+        "id": "d467b25f-a222-4723-9e23-139f0cb61a34",
+        "left": {
+          "kind": "text",
+          "text": "Un buen amigo / Una buena amiga ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "A good friend ..."
+        }
+      },
+      {
+        "id": "76598852-a5b3-4925-8a80-741c2c142394",
+        "left": {
+          "kind": "text",
+          "text": "te comprende"
+        },
+        "right": {
+          "kind": "text",
+          "text": "understands you"
+        }
+      },
+      {
+        "id": "b197fbd9-fc36-48b6-9255-988561953815",
+        "left": {
+          "kind": "text",
+          "text": "te conoce bien"
+        },
+        "right": {
+          "kind": "text",
+          "text": "knows you well"
+        }
+      },
+      {
+        "id": "8afbc3a2-dd5f-40a6-bde5-315a501afda4",
+        "left": {
+          "kind": "text",
+          "text": "te hace reír"
+        },
+        "right": {
+          "kind": "text",
+          "text": "makes you laugh"
+        }
+      },
+      {
+        "id": "c6b1bf3d-e1dc-4602-8ed8-16ce052eb0f8",
+        "left": {
+          "kind": "text",
+          "text": "te respeta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "respects you"
+        }
+      },
+      {
+        "id": "c088ea3b-2750-48c6-98ce-0e66c9f9ec58",
+        "left": {
+          "kind": "text",
+          "text": "me acepta como soy"
+        },
+        "right": {
+          "kind": "text",
+          "text": "accepts me as I am"
+        }
+      },
+      {
+        "id": "245d7328-79bc-4996-98f8-beb6670d3bc8",
+        "left": {
+          "kind": "text",
+          "text": "te acepta como eres"
+        },
+        "right": {
+          "kind": "text",
+          "text": "accepts you as you are"
+        }
+      },
+      {
+        "id": "ead26e9f-64a2-4905-ba0f-a669947eafd8",
+        "left": {
+          "kind": "text",
+          "text": "te ayuda cuando tienes problemas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "helps you when you have problems"
+        }
+      },
+      {
+        "id": "f3ee2abd-e09c-44a6-b533-a9e54d52dc28",
+        "left": {
+          "kind": "text",
+          "text": "te apoya en lo bueno y en lo malo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "supports you in the good and the bad"
+        }
+      },
+      {
+        "id": "ea4fc284-c5e2-4885-b72a-c24736dea7c9",
+        "left": {
+          "kind": "text",
+          "text": "te da buenos consejos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "gives you good advice"
+        }
+      },
+      {
+        "id": "7ac010db-9de2-4072-a161-70d5f59d2883",
+        "left": {
+          "kind": "text",
+          "text": "no te critica"
+        },
+        "right": {
+          "kind": "text",
+          "text": "does not criticise you"
+        }
+      },
+      {
+        "id": "7fa68985-d17d-49f8-829b-08c097169f8a",
+        "left": {
+          "kind": "text",
+          "text": "es fiel"
+        },
+        "right": {
+          "kind": "text",
+          "text": "is loyal"
+        }
+      },
+      {
+        "id": "e09f581b-a518-4d8a-abb5-0362ae481f0a",
+        "left": {
+          "kind": "text",
+          "text": "puede guardar un secreto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "can keep a secret"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

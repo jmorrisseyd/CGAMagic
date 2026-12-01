@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { isLibraryId } from "../library";
 import { wordCount } from "../lib/mixgap";
 import type { MixGapSet } from "../types";
 import { MIXGAP_ACTIVITIES, unavailableReason } from "./registry";
@@ -15,12 +16,14 @@ export function MixGapMenu({ set }: { set: MixGapSet }) {
           <h1 className="text-xl font-bold truncate">{set.title}</h1>
         </div>
         <div className="flex gap-2 shrink-0">
-          <Link
-            to={`/edit/${set.id}`}
-            className="rounded bg-slate-600 hover:bg-slate-500 px-3 py-2 text-sm font-medium"
-          >
-            Edit
-          </Link>
+          {!isLibraryId(set.id) && (
+            <Link
+              to={`/edit/${set.id}`}
+              className="rounded bg-slate-600 hover:bg-slate-500 px-3 py-2 text-sm font-medium"
+            >
+              Edit
+            </Link>
+          )}
           <Link
             to="/"
             className="rounded bg-slate-600 hover:bg-slate-500 px-3 py-2 text-sm font-medium"

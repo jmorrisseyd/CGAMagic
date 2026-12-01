@@ -1,0 +1,886 @@
+{
+  "set": {
+    "id": "d981403c-e264-4de1-9026-1d5cecb55be0",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish A Level Unidad 7 - El impacto positivo de la inmigración en la sociedad española: 7.1 España como destino migratorio",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "72032fa0-e0c1-4046-af40-d75f290f2400",
+        "left": {
+          "kind": "text",
+          "text": "acabársele a alguien el dinero"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to run out of money"
+        }
+      },
+      {
+        "id": "fe80fffe-8dc2-47d3-aa20-fe2f94465bfc",
+        "left": {
+          "kind": "text",
+          "text": "la amenaza"
+        },
+        "right": {
+          "kind": "text",
+          "text": "threat"
+        }
+      },
+      {
+        "id": "1f89750b-4dc5-4fce-a76d-4f519ef389d9",
+        "left": {
+          "kind": "text",
+          "text": "agredir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to assault"
+        }
+      },
+      {
+        "id": "c6860c42-3208-47ca-95ac-c26afb3b1ef9",
+        "left": {
+          "kind": "text",
+          "text": "ahorrar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to save"
+        }
+      },
+      {
+        "id": "b1ad0ea0-7f04-4cdf-9208-f9963fc07333",
+        "left": {
+          "kind": "text",
+          "text": "albergar esperanza"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to maintain hope"
+        }
+      },
+      {
+        "id": "3e45df39-8583-44ad-81d1-08f280d05d8e",
+        "left": {
+          "kind": "text",
+          "text": "el arma blanca"
+        },
+        "right": {
+          "kind": "text",
+          "text": "knife"
+        }
+      },
+      {
+        "id": "8044cf97-84be-4f6e-b047-7da5f2a8a0ef",
+        "left": {
+          "kind": "text",
+          "text": "la atención sanitaria"
+        },
+        "right": {
+          "kind": "text",
+          "text": "health care"
+        }
+      },
+      {
+        "id": "ef89314d-e5f7-42b7-b92d-1cd65a811987",
+        "left": {
+          "kind": "text",
+          "text": "la banda de delincuentes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "criminal group"
+        }
+      },
+      {
+        "id": "ad9beb8a-714a-406c-bc61-d3b676862060",
+        "left": {
+          "kind": "text",
+          "text": "buscarse la vida"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to seek a way to survive"
+        }
+      },
+      {
+        "id": "931c3e18-3936-48c5-a948-6e4e98076063",
+        "left": {
+          "kind": "text",
+          "text": "‘camas calientes’"
+        },
+        "right": {
+          "kind": "text",
+          "text": "shared beds according to working hours"
+        }
+      },
+      {
+        "id": "902808fb-1b21-4f78-a155-5bdca2157e03",
+        "left": {
+          "kind": "text",
+          "text": "la capacidad de acogida"
+        },
+        "right": {
+          "kind": "text",
+          "text": "reception capacity"
+        }
+      },
+      {
+        "id": "f11d4b99-46d1-42f5-9c88-1ff425276513",
+        "left": {
+          "kind": "text",
+          "text": "compatibilizar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to juggle"
+        }
+      },
+      {
+        "id": "b0e95cfc-b961-4d98-a164-7b36c528cb11",
+        "left": {
+          "kind": "text",
+          "text": "el convenio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "agreement"
+        }
+      },
+      {
+        "id": "74071044-6db6-4421-845d-831005835abc",
+        "left": {
+          "kind": "text",
+          "text": "convertirse en víctima (me convierto)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to become a victim"
+        }
+      },
+      {
+        "id": "4685ac53-c263-42b0-ba73-c6625aa6e566",
+        "left": {
+          "kind": "text",
+          "text": "la convivencia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "coexistence"
+        }
+      },
+      {
+        "id": "471898e3-c88d-471d-9f75-b4c6835cf8c5",
+        "left": {
+          "kind": "text",
+          "text": "crecer (crezco)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to grow up"
+        }
+      },
+      {
+        "id": "efa1d6b5-078f-415e-8ba5-9e894d9514fd",
+        "left": {
+          "kind": "text",
+          "text": "cumplir sus sueños"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to make dreams come true"
+        }
+      },
+      {
+        "id": "e411e753-299e-45a7-94a9-eeb22f743c2b",
+        "left": {
+          "kind": "text",
+          "text": "dedicarse a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to devote oneself to"
+        }
+      },
+      {
+        "id": "c8f9a85a-363e-44b1-8609-b487f8fb407a",
+        "left": {
+          "kind": "text",
+          "text": "denegar la entrada (deniego)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to deny entry"
+        }
+      },
+      {
+        "id": "eb6ce394-dd37-4df2-bcb9-018930ae40ef",
+        "left": {
+          "kind": "text",
+          "text": "el desamparo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "lack of protection"
+        }
+      },
+      {
+        "id": "2e26dbc5-42b2-4639-88f7-be6cb3cb6feb",
+        "left": {
+          "kind": "text",
+          "text": "desembarcar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to disembark"
+        }
+      },
+      {
+        "id": "86bdf412-9fc0-4663-83fa-01b7ef9440d4",
+        "left": {
+          "kind": "text",
+          "text": "el desequilibrio social"
+        },
+        "right": {
+          "kind": "text",
+          "text": "social imbalance"
+        }
+      },
+      {
+        "id": "6e68d01e-f448-45bc-ac21-c81a922afd69",
+        "left": {
+          "kind": "text",
+          "text": "desplazarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to go, travel, change abode"
+        }
+      },
+      {
+        "id": "0942d2f0-1798-463b-89d1-fc496f3440dc",
+        "left": {
+          "kind": "text",
+          "text": "la discriminación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "discrimination"
+        }
+      },
+      {
+        "id": "54d6dc8d-c53e-41a3-8442-191295a54785",
+        "left": {
+          "kind": "text",
+          "text": "la economía sumergida"
+        },
+        "right": {
+          "kind": "text",
+          "text": "black economy"
+        }
+      },
+      {
+        "id": "ebca603c-dc9d-46a4-8f66-7a2953242347",
+        "left": {
+          "kind": "text",
+          "text": "el empadronamiento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "registration of residency in a town"
+        }
+      },
+      {
+        "id": "7986258e-57bd-42f1-8796-f3933a667793",
+        "left": {
+          "kind": "text",
+          "text": "estar dispuesto (a) (estoy)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be prepared to"
+        }
+      },
+      {
+        "id": "5bb376e8-68dd-4f25-b17a-d15ac37fbf3b",
+        "left": {
+          "kind": "text",
+          "text": "estigmatizar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to stigmatise"
+        }
+      },
+      {
+        "id": "c529218b-d0d0-4f5c-8a83-6d2da0b30281",
+        "left": {
+          "kind": "text",
+          "text": "la explotación laboral"
+        },
+        "right": {
+          "kind": "text",
+          "text": "exploitation at work"
+        }
+      },
+      {
+        "id": "950723d9-97ed-4700-921c-c3095d5277dd",
+        "left": {
+          "kind": "text",
+          "text": "el flujo migratorio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "migratory flow"
+        }
+      },
+      {
+        "id": "7bdb6e20-fc57-4e13-9def-050b8ef8e131",
+        "left": {
+          "kind": "text",
+          "text": "la frontera"
+        },
+        "right": {
+          "kind": "text",
+          "text": "border"
+        }
+      },
+      {
+        "id": "1d2a8480-262d-4940-bcac-f97d3fab7216",
+        "left": {
+          "kind": "text",
+          "text": "la fuente de ingresos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "source of income"
+        }
+      },
+      {
+        "id": "02e2545e-55d3-44e8-9dc4-ef6c74f0a911",
+        "left": {
+          "kind": "text",
+          "text": "huir (huyo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to flee"
+        }
+      },
+      {
+        "id": "4f135f1b-d376-4f1c-b508-9d02ab013fb6",
+        "left": {
+          "kind": "text",
+          "text": "hacer trámites (hago)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to do bureaucratic formalities"
+        }
+      },
+      {
+        "id": "a47ecc3e-98ea-461c-af18-84f03ab85522",
+        "left": {
+          "kind": "text",
+          "text": "hacinado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "crammed"
+        }
+      },
+      {
+        "id": "04330a23-61e1-4365-8707-010b27a2b94c",
+        "left": {
+          "kind": "text",
+          "text": "la hipoteca"
+        },
+        "right": {
+          "kind": "text",
+          "text": "mortgage"
+        }
+      },
+      {
+        "id": "dbcb03ef-1f44-4c8d-91aa-b367036fecb8",
+        "left": {
+          "kind": "text",
+          "text": "inscribirse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to register"
+        }
+      },
+      {
+        "id": "252437dd-4d6c-49df-af73-60fe5365b885",
+        "left": {
+          "kind": "text",
+          "text": "el/la indocumentado/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "undocumented immigrant"
+        }
+      },
+      {
+        "id": "8db479c5-d376-4acc-835f-247e0a18f354",
+        "left": {
+          "kind": "text",
+          "text": "la inmigración clandestina"
+        },
+        "right": {
+          "kind": "text",
+          "text": "clandestine immigration"
+        }
+      },
+      {
+        "id": "afcc494c-dbc1-4d93-9620-f51203ef351b",
+        "left": {
+          "kind": "text",
+          "text": "interceptar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to intercept"
+        }
+      },
+      {
+        "id": "9fbb6e73-c560-4962-a47f-10ea4fe9c2db",
+        "left": {
+          "kind": "text",
+          "text": "ir al extranjero (voy)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to go abroad"
+        }
+      },
+      {
+        "id": "f2e378df-7314-415f-b5eb-f7538538012c",
+        "left": {
+          "kind": "text",
+          "text": "el/la irregular"
+        },
+        "right": {
+          "kind": "text",
+          "text": "illegal immigrant"
+        }
+      },
+      {
+        "id": "4b05b53a-4123-4a7c-820d-8b953f1c97c8",
+        "left": {
+          "kind": "text",
+          "text": "el lazo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "link"
+        }
+      },
+      {
+        "id": "65c550bf-1449-40ac-a4d7-19f0d466e793",
+        "left": {
+          "kind": "text",
+          "text": "la ley de extranjería"
+        },
+        "right": {
+          "kind": "text",
+          "text": "immigration law"
+        }
+      },
+      {
+        "id": "e1ea1e08-f372-4afb-bd41-43c6bf351cf8",
+        "left": {
+          "kind": "text",
+          "text": "la llegada masiva"
+        },
+        "right": {
+          "kind": "text",
+          "text": "massive influx"
+        }
+      },
+      {
+        "id": "d049b699-3725-42da-9fa0-c830d00205c8",
+        "left": {
+          "kind": "text",
+          "text": "el locutorio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "telephone booth"
+        }
+      },
+      {
+        "id": "0dbeb254-19b1-4499-99a0-6067416215ff",
+        "left": {
+          "kind": "text",
+          "text": "madrugar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to get up early"
+        }
+      },
+      {
+        "id": "5a01b581-164f-419e-90cf-9626c369f1cc",
+        "left": {
+          "kind": "text",
+          "text": "el miedo a lo desconocido"
+        },
+        "right": {
+          "kind": "text",
+          "text": "fear of the unknown"
+        }
+      },
+      {
+        "id": "dc36a885-6b6b-4454-8b13-be631280f06f",
+        "left": {
+          "kind": "text",
+          "text": "el movimiento migratorio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "migration movement"
+        }
+      },
+      {
+        "id": "3062368e-c83e-4efe-ae2c-ebdf55d62327",
+        "left": {
+          "kind": "text",
+          "text": "naufragar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be shipwrecked"
+        }
+      },
+      {
+        "id": "4e8f090e-e600-4055-9b34-ecb0f03b1165",
+        "left": {
+          "kind": "text",
+          "text": "la oleada"
+        },
+        "right": {
+          "kind": "text",
+          "text": "large wave"
+        }
+      },
+      {
+        "id": "1ccf986b-b384-418f-8e60-746a9038a748",
+        "left": {
+          "kind": "text",
+          "text": "el país fronterizo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "neighbouring country"
+        }
+      },
+      {
+        "id": "9da387ff-ce3c-44d4-8326-1a391e19c9f8",
+        "left": {
+          "kind": "text",
+          "text": "la patera"
+        },
+        "right": {
+          "kind": "text",
+          "text": "dinghy"
+        }
+      },
+      {
+        "id": "6bbaa658-e028-4a71-b81b-d5feef917815",
+        "left": {
+          "kind": "text",
+          "text": "perder el empleo (pierdo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to lose one’s job"
+        }
+      },
+      {
+        "id": "45acdb35-58b5-4002-afdc-3bf9651cc53d",
+        "left": {
+          "kind": "text",
+          "text": "el permiso de residencia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "residency permit"
+        }
+      },
+      {
+        "id": "94ec3784-7cbb-47c6-9429-a4eede116776",
+        "left": {
+          "kind": "text",
+          "text": "el plan de retorno voluntario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "voluntary repatriation scheme"
+        }
+      },
+      {
+        "id": "064ecbf8-362f-4653-ad3a-50a988b9b0c9",
+        "left": {
+          "kind": "text",
+          "text": "plantearse volver"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to think about going back"
+        }
+      },
+      {
+        "id": "5904ee50-a231-4e9d-8379-28ac3c8cbbf4",
+        "left": {
+          "kind": "text",
+          "text": "el prejuicio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "prejudice"
+        }
+      },
+      {
+        "id": "ea33879a-7a4b-417a-a6be-dfe6582f60a1",
+        "left": {
+          "kind": "text",
+          "text": "el proceso de integración"
+        },
+        "right": {
+          "kind": "text",
+          "text": "integration process"
+        }
+      },
+      {
+        "id": "9ec59bc8-237a-46dd-b426-a42c9bb1d6f4",
+        "left": {
+          "kind": "text",
+          "text": "regularizar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to legalise"
+        }
+      },
+      {
+        "id": "fc17b1cd-76b0-4592-ba97-d7c7b7636a78",
+        "left": {
+          "kind": "text",
+          "text": "rellenar un formulario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to fill in a form"
+        }
+      },
+      {
+        "id": "95049712-c62e-4e45-9b04-a552e637a911",
+        "left": {
+          "kind": "text",
+          "text": "rendirse (me rindo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to give up"
+        }
+      },
+      {
+        "id": "9ab85b86-ca39-41ee-b57f-827e8a8d023f",
+        "left": {
+          "kind": "text",
+          "text": "repatriar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to deport"
+        }
+      },
+      {
+        "id": "bf1eac60-5291-423c-af43-d84f2c021443",
+        "left": {
+          "kind": "text",
+          "text": "regresar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to go back"
+        }
+      },
+      {
+        "id": "42612d4a-4c60-4a82-8931-330420a07011",
+        "left": {
+          "kind": "text",
+          "text": "la reunificación familiar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "family regrouping"
+        }
+      },
+      {
+        "id": "25c92558-f4da-42e3-88df-b21cd9d141b0",
+        "left": {
+          "kind": "text",
+          "text": "seguir adelante (sigo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to go forwards, to carry on"
+        }
+      },
+      {
+        "id": "b3a789c8-94fa-4f96-81f4-7d66187fe902",
+        "left": {
+          "kind": "text",
+          "text": "la seguridad social"
+        },
+        "right": {
+          "kind": "text",
+          "text": "health cover"
+        }
+      },
+      {
+        "id": "e5490047-00c8-4f20-91f6-b6befeb63157",
+        "left": {
+          "kind": "text",
+          "text": "sentirse vencido (me siento)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to feel defeated"
+        }
+      },
+      {
+        "id": "c9f37e9a-6b7e-4e6f-b3ac-79e9a4df2d6a",
+        "left": {
+          "kind": "text",
+          "text": "los seres queridos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "loved ones"
+        }
+      },
+      {
+        "id": "2663ada2-daca-4d10-88c4-8b25cd7f2208",
+        "left": {
+          "kind": "text",
+          "text": "el servicio doméstico"
+        },
+        "right": {
+          "kind": "text",
+          "text": "domestic service"
+        }
+      },
+      {
+        "id": "050b52d4-e6e9-411f-8c82-55738cb5b4f8",
+        "left": {
+          "kind": "text",
+          "text": "el/la ‘sin papeles’"
+        },
+        "right": {
+          "kind": "text",
+          "text": "illegal immigrant"
+        }
+      },
+      {
+        "id": "ac519b74-8b7b-4a58-a70a-2628e297e2f0",
+        "left": {
+          "kind": "text",
+          "text": "tener (tengo) un techo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to have a roof over one’s head"
+        }
+      },
+      {
+        "id": "4f3411c4-06e0-45a5-85cd-53a3810513cb",
+        "left": {
+          "kind": "text",
+          "text": "tocar fondo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to hit rock bottom"
+        }
+      },
+      {
+        "id": "30665d10-49d1-4bd1-ac87-6bc8be8d2079",
+        "left": {
+          "kind": "text",
+          "text": "la tolerancia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "tolerance"
+        }
+      },
+      {
+        "id": "cfea7675-310c-4336-852e-f49caa1bce5f",
+        "left": {
+          "kind": "text",
+          "text": "tramitar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to process"
+        }
+      },
+      {
+        "id": "dc55c5eb-572e-47d3-a2c8-8ed2b7e7242c",
+        "left": {
+          "kind": "text",
+          "text": "valorar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to value"
+        }
+      },
+      {
+        "id": "c0fe4a65-dbe9-48ed-9b21-fa81480e7c76",
+        "left": {
+          "kind": "text",
+          "text": "el/la vecino/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "neighbour"
+        }
+      },
+      {
+        "id": "6555e891-3ca6-4680-bab9-8ec0b65677b0",
+        "left": {
+          "kind": "text",
+          "text": "ver reconocido su éxito"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to acknowledge their success"
+        }
+      },
+      {
+        "id": "5f16904b-2d75-40b0-ac0c-a6a2d245d34e",
+        "left": {
+          "kind": "text",
+          "text": "el visado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "visa"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

@@ -1,0 +1,237 @@
+{
+  "set": {
+    "id": "8195e2ef-2e46-49af-9921-6b072cccd2a4",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 8 Module 5: ¿Qué casa prefieres? (Which house do you prefer?)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "cb4b49af-5e96-48ab-8f52-ffccc26327c6",
+        "left": {
+          "kind": "text",
+          "text": "Esta casa es..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "This house is..."
+        }
+      },
+      {
+        "id": "52738266-de9f-44be-bbf5-1aaf47f11842",
+        "left": {
+          "kind": "text",
+          "text": "Este piso es..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "This flat is..."
+        }
+      },
+      {
+        "id": "4260df1a-4037-498e-806b-fc67447608a0",
+        "left": {
+          "kind": "text",
+          "text": "amplio/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "spacious"
+        }
+      },
+      {
+        "id": "b31cb403-0479-4efa-a6f1-fb9a253c4325",
+        "left": {
+          "kind": "text",
+          "text": "antiguo/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "old"
+        }
+      },
+      {
+        "id": "ca4092fc-e541-492d-a6af-db89b969c91c",
+        "left": {
+          "kind": "text",
+          "text": "bonito/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "nice, pretty"
+        }
+      },
+      {
+        "id": "f02f1f61-dfbb-48f6-90de-750fe59da526",
+        "left": {
+          "kind": "text",
+          "text": "cómodo/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "comfortable"
+        }
+      },
+      {
+        "id": "fbfb777d-268a-4464-8555-e34a3f49128b",
+        "left": {
+          "kind": "text",
+          "text": "enorme"
+        },
+        "right": {
+          "kind": "text",
+          "text": "enormous"
+        }
+      },
+      {
+        "id": "a76654e3-25ce-4f22-bf43-279140ee8281",
+        "left": {
+          "kind": "text",
+          "text": "feo/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "ugly"
+        }
+      },
+      {
+        "id": "44bbf27e-e980-46d5-ad39-9cc5530e441e",
+        "left": {
+          "kind": "text",
+          "text": "grande"
+        },
+        "right": {
+          "kind": "text",
+          "text": "big"
+        }
+      },
+      {
+        "id": "e5f63305-8380-447b-b5b9-0f1710d3d028",
+        "left": {
+          "kind": "text",
+          "text": "maravilloso/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "marvellous"
+        }
+      },
+      {
+        "id": "ce071393-d584-451b-85ce-96adf8908116",
+        "left": {
+          "kind": "text",
+          "text": "moderno/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "modern"
+        }
+      },
+      {
+        "id": "e5580058-6b77-484d-81ac-b34accb495ee",
+        "left": {
+          "kind": "text",
+          "text": "pequeño/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "small"
+        }
+      },
+      {
+        "id": "1e01c7d1-ac46-488b-b45f-e0d95683ef76",
+        "left": {
+          "kind": "text",
+          "text": "La casa/El piso está"
+        },
+        "right": {
+          "kind": "text",
+          "text": "The house/The flat is..."
+        }
+      },
+      {
+        "id": "32bbaa44-2498-4973-8f2f-ea3629c852c1",
+        "left": {
+          "kind": "text",
+          "text": "cerca de la playa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "near the beach"
+        }
+      },
+      {
+        "id": "5c7fee00-173e-4c3d-b501-9f17cc4c55a2",
+        "left": {
+          "kind": "text",
+          "text": "en el centro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the centre"
+        }
+      },
+      {
+        "id": "6917738e-bad7-457a-a02f-27fc0a5b9361",
+        "left": {
+          "kind": "text",
+          "text": "en la montaña"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the mountains"
+        }
+      },
+      {
+        "id": "adc6caab-21eb-4bf5-86d3-d4cd107f4395",
+        "left": {
+          "kind": "text",
+          "text": "más... que..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "more... than..."
+        }
+      },
+      {
+        "id": "e5c8d719-e0ec-4b1d-b5dc-94ebfe403352",
+        "left": {
+          "kind": "text",
+          "text": "menos... que..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "less... than..."
+        }
+      },
+      {
+        "id": "2fb533e1-c9b8-4ac4-a83a-dd20f8987548",
+        "left": {
+          "kind": "text",
+          "text": "Prefiero..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I prefer..."
+        }
+      },
+      {
+        "id": "41d9b1f2-0d5c-44b8-bee7-429a4c09f75e",
+        "left": {
+          "kind": "text",
+          "text": "porque"
+        },
+        "right": {
+          "kind": "text",
+          "text": "because"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

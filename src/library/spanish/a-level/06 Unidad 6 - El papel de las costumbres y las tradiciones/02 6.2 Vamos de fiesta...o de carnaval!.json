@@ -1,0 +1,1183 @@
+{
+  "set": {
+    "id": "49be2e64-5d44-4758-a28e-77d4218addf9",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish A Level Unidad 6 - El papel de las costumbres y las tradiciones: 6.2 ¡Vamos de fiesta...o de carnaval!",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "0a9b6eb8-a51b-483a-9f42-fa63a63bbaba",
+        "left": {
+          "kind": "text",
+          "text": "a comienzos de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "at the beginning of"
+        }
+      },
+      {
+        "id": "e52c970f-763c-47f1-ad56-f14113456bee",
+        "left": {
+          "kind": "text",
+          "text": "a finales de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "at the end of"
+        }
+      },
+      {
+        "id": "50ce4815-a95e-4848-8e2c-a4958f0cbf5f",
+        "left": {
+          "kind": "text",
+          "text": "a la vez"
+        },
+        "right": {
+          "kind": "text",
+          "text": "at the same time"
+        }
+      },
+      {
+        "id": "13045bf5-b4f6-4512-92d2-3a73c5b91124",
+        "left": {
+          "kind": "text",
+          "text": "a mediados de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the middle of"
+        }
+      },
+      {
+        "id": "222f4047-1eb8-4b63-962e-81aa42210b88",
+        "left": {
+          "kind": "text",
+          "text": "acoger (acojo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to welcome"
+        }
+      },
+      {
+        "id": "133060b1-b57d-4a37-8f86-cc14d14aa0d3",
+        "left": {
+          "kind": "text",
+          "text": "la acogida"
+        },
+        "right": {
+          "kind": "text",
+          "text": "welcome"
+        }
+      },
+      {
+        "id": "72d9584b-971a-4e6a-8b22-40d43569a394",
+        "left": {
+          "kind": "text",
+          "text": "animado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "lively"
+        }
+      },
+      {
+        "id": "b2059672-c162-4b5a-abb8-2aed81e34595",
+        "left": {
+          "kind": "text",
+          "text": "aplaudir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to applaud, clap"
+        }
+      },
+      {
+        "id": "320ca7d0-e4e5-4a4f-b9a5-231db9e704cc",
+        "left": {
+          "kind": "text",
+          "text": "el aporte"
+        },
+        "right": {
+          "kind": "text",
+          "text": "contribution"
+        }
+      },
+      {
+        "id": "6e6a75a5-3e39-4da2-b2fe-dbd1c070daf8",
+        "left": {
+          "kind": "text",
+          "text": "aprovecharse de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to make use of; take advantage of"
+        }
+      },
+      {
+        "id": "a5c767cc-6a35-4a20-843c-cfb9c94a0332",
+        "left": {
+          "kind": "text",
+          "text": "arrojar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to throw"
+        }
+      },
+      {
+        "id": "e2e030b9-8197-4015-a44e-70a1299b37b8",
+        "left": {
+          "kind": "text",
+          "text": "la batalla"
+        },
+        "right": {
+          "kind": "text",
+          "text": "battle"
+        }
+      },
+      {
+        "id": "77e4fcb4-90a6-49ec-93b3-9a126803a16e",
+        "left": {
+          "kind": "text",
+          "text": "el/la cantante callejero/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "street singer"
+        }
+      },
+      {
+        "id": "f9530e07-2792-4225-980d-d8d12d747341",
+        "left": {
+          "kind": "text",
+          "text": "la característica"
+        },
+        "right": {
+          "kind": "text",
+          "text": "characteristic"
+        }
+      },
+      {
+        "id": "ee0677a3-d7e3-4569-bc1e-dd5f23b37a7c",
+        "left": {
+          "kind": "text",
+          "text": "caracterizarse por"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be characterised by"
+        }
+      },
+      {
+        "id": "0b4309a3-ba96-40cc-8cb9-9171aa09b939",
+        "left": {
+          "kind": "text",
+          "text": "el carnaval"
+        },
+        "right": {
+          "kind": "text",
+          "text": "carnival"
+        }
+      },
+      {
+        "id": "0978cd34-0634-46ab-8365-8ff5100ac87e",
+        "left": {
+          "kind": "text",
+          "text": "celebrarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be celebrated, to take place"
+        }
+      },
+      {
+        "id": "6ebaec8f-cce4-4a33-b786-fa33794467c6",
+        "left": {
+          "kind": "text",
+          "text": "la comunidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "community"
+        }
+      },
+      {
+        "id": "9112930e-93cb-4367-8e73-d2d2ad727589",
+        "left": {
+          "kind": "text",
+          "text": "el concierto en vivo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "live concert"
+        }
+      },
+      {
+        "id": "ceb72e51-1e00-458d-9267-cbdcb0154d46",
+        "left": {
+          "kind": "text",
+          "text": "confluir (confluyo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to come together"
+        }
+      },
+      {
+        "id": "76cf690c-6ed4-4f1c-bed9-f8756f76fe3a",
+        "left": {
+          "kind": "text",
+          "text": "conocido por"
+        },
+        "right": {
+          "kind": "text",
+          "text": "known for, famous for"
+        }
+      },
+      {
+        "id": "d005aab9-2644-4905-97d0-963e97196114",
+        "left": {
+          "kind": "text",
+          "text": "convertirse (me convierto) en"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to change into"
+        }
+      },
+      {
+        "id": "8f5ea2fd-c3dd-41ce-ba90-e4a72fa46b6e",
+        "left": {
+          "kind": "text",
+          "text": "la costumbre"
+        },
+        "right": {
+          "kind": "text",
+          "text": "custom"
+        }
+      },
+      {
+        "id": "d4c138f1-1be6-4055-8c49-06ffa7a0981a",
+        "left": {
+          "kind": "text",
+          "text": "crecer (crezco) en popularidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to grow in popularity"
+        }
+      },
+      {
+        "id": "1044c01e-2c62-4596-8f55-1380fa238d26",
+        "left": {
+          "kind": "text",
+          "text": "la creencia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "belief"
+        }
+      },
+      {
+        "id": "a0dde669-2c94-4efc-b869-aeaf9cd31af1",
+        "left": {
+          "kind": "text",
+          "text": "de madrugada"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the early hours"
+        }
+      },
+      {
+        "id": "e2f1c4b3-4800-43a6-b823-873d1417bf6d",
+        "left": {
+          "kind": "text",
+          "text": "desempeñar un papel"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to play a part"
+        }
+      },
+      {
+        "id": "9e0fd8ca-d16f-4c99-97ea-9e60e589e65a",
+        "left": {
+          "kind": "text",
+          "text": "desfilar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to parade"
+        }
+      },
+      {
+        "id": "68f1fdac-9e71-4487-8844-3b2477f4a160",
+        "left": {
+          "kind": "text",
+          "text": "el desfile"
+        },
+        "right": {
+          "kind": "text",
+          "text": "procession"
+        }
+      },
+      {
+        "id": "43223794-4987-4b79-b96f-f6518e224294",
+        "left": {
+          "kind": "text",
+          "text": "destacar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to stand out"
+        }
+      },
+      {
+        "id": "e9cad58a-ff43-4b63-b94f-20a20cc282c9",
+        "left": {
+          "kind": "text",
+          "text": "diseñar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to design"
+        }
+      },
+      {
+        "id": "26917fc8-4012-4388-af0d-3e3aa29e5780",
+        "left": {
+          "kind": "text",
+          "text": "el disfraz"
+        },
+        "right": {
+          "kind": "text",
+          "text": "costume; disguise"
+        }
+      },
+      {
+        "id": "1a4bd957-ceb1-427b-ad03-48369b178a2a",
+        "left": {
+          "kind": "text",
+          "text": "disfrazar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to dress up"
+        }
+      },
+      {
+        "id": "2de14703-a38d-4e55-9788-0e09c31078ff",
+        "left": {
+          "kind": "text",
+          "text": "disfrutar (de)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to enjoy"
+        }
+      },
+      {
+        "id": "20acbe02-0d9a-430f-a9e8-411a19d24628",
+        "left": {
+          "kind": "text",
+          "text": "divertirse (me divierto)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to enjoy oneself"
+        }
+      },
+      {
+        "id": "de77e816-08b2-4571-bf92-3d69b1f6322e",
+        "left": {
+          "kind": "text",
+          "text": "emborracharse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to get drunk"
+        }
+      },
+      {
+        "id": "ce04b13d-4ff2-463d-9501-1e4f2b85f32c",
+        "left": {
+          "kind": "text",
+          "text": "el/la emigrante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "emigrant"
+        }
+      },
+      {
+        "id": "5ecd7e3b-84f6-4292-bb76-e54caef4fd63",
+        "left": {
+          "kind": "text",
+          "text": "empalmar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to go out for the whole night"
+        }
+      },
+      {
+        "id": "367a4121-8bef-4aa0-af08-7fdf9cedbb14",
+        "left": {
+          "kind": "text",
+          "text": "enriquecerse (me enriquezco)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to enrich oneself"
+        }
+      },
+      {
+        "id": "ccd9aaf0-eeba-4a9b-b15d-cffa05ed61d5",
+        "left": {
+          "kind": "text",
+          "text": "el ensayo general"
+        },
+        "right": {
+          "kind": "text",
+          "text": "final (dress) rehearsal"
+        }
+      },
+      {
+        "id": "a3dddc30-feba-4086-a003-23f580159f68",
+        "left": {
+          "kind": "text",
+          "text": "la entrada gratuita"
+        },
+        "right": {
+          "kind": "text",
+          "text": "free entry"
+        }
+      },
+      {
+        "id": "32396f8d-c8b9-4af6-b83b-b365ddbd9ef5",
+        "left": {
+          "kind": "text",
+          "text": "entrar en escena"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to go on stage"
+        }
+      },
+      {
+        "id": "967ee1d9-8846-4a7d-a074-ad67ef4facd9",
+        "left": {
+          "kind": "text",
+          "text": "el escenario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "scene"
+        }
+      },
+      {
+        "id": "f33b18be-a550-488a-bd8c-ba0f657a5187",
+        "left": {
+          "kind": "text",
+          "text": "el espectáculo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "spectacle, show"
+        }
+      },
+      {
+        "id": "e68fb474-2b72-40c9-b71b-740949931b29",
+        "left": {
+          "kind": "text",
+          "text": "espontáneo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "spontaneous"
+        }
+      },
+      {
+        "id": "ea14cf2d-decc-44ce-8256-1543cff66549",
+        "left": {
+          "kind": "text",
+          "text": "estar abarrotado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be crowded"
+        }
+      },
+      {
+        "id": "caeebd84-c32c-42ae-a76c-23b4144dfb37",
+        "left": {
+          "kind": "text",
+          "text": "el éxito rotundo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "roaring success"
+        }
+      },
+      {
+        "id": "2d9908f3-8f96-4eee-b827-a9a44c7a4336",
+        "left": {
+          "kind": "text",
+          "text": "la exposición"
+        },
+        "right": {
+          "kind": "text",
+          "text": "exhibition"
+        }
+      },
+      {
+        "id": "67a476b2-3fe2-4537-8da9-2280aab8c251",
+        "left": {
+          "kind": "text",
+          "text": "la feria"
+        },
+        "right": {
+          "kind": "text",
+          "text": "festival; fair"
+        }
+      },
+      {
+        "id": "0ec0d684-594d-43ea-9309-f2612a1ddcaa",
+        "left": {
+          "kind": "text",
+          "text": "festejar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to celebrate"
+        }
+      },
+      {
+        "id": "52fff5ca-a65b-4c0f-b664-22aa00b568d2",
+        "left": {
+          "kind": "text",
+          "text": "el festejo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "festivity, celebration"
+        }
+      },
+      {
+        "id": "a63da3de-ef01-4a21-934a-da6113a110ed",
+        "left": {
+          "kind": "text",
+          "text": "la fiesta agrícola"
+        },
+        "right": {
+          "kind": "text",
+          "text": "agricultural fiesta"
+        }
+      },
+      {
+        "id": "6c2203be-ce67-4c5c-af28-bfeba46f7d80",
+        "left": {
+          "kind": "text",
+          "text": "la fiesta folclórica"
+        },
+        "right": {
+          "kind": "text",
+          "text": "popular festival"
+        }
+      },
+      {
+        "id": "80853b64-4a19-49da-89ee-7be23bd4bb9c",
+        "left": {
+          "kind": "text",
+          "text": "la fiesta marinera"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sea-related fiesta"
+        }
+      },
+      {
+        "id": "ad45e950-b2d9-4100-8113-9fddd408d8cf",
+        "left": {
+          "kind": "text",
+          "text": "el flamenco"
+        },
+        "right": {
+          "kind": "text",
+          "text": "flamenco"
+        }
+      },
+      {
+        "id": "da715226-b8e2-49cd-80cd-770dc96707ff",
+        "left": {
+          "kind": "text",
+          "text": "los fuegos artificiales"
+        },
+        "right": {
+          "kind": "text",
+          "text": "fireworks"
+        }
+      },
+      {
+        "id": "c0e1a688-a9fd-4183-be77-7cb59f646996",
+        "left": {
+          "kind": "text",
+          "text": "fusionarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to blend, merge"
+        }
+      },
+      {
+        "id": "cb8b1a5a-93a8-43fe-9e1f-be1e26f81e71",
+        "left": {
+          "kind": "text",
+          "text": "el/la habitante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "inhabitant"
+        }
+      },
+      {
+        "id": "8caaa4fe-4603-4746-b2bd-9f0af1f37b26",
+        "left": {
+          "kind": "text",
+          "text": "la hoguera"
+        },
+        "right": {
+          "kind": "text",
+          "text": "bonfire"
+        }
+      },
+      {
+        "id": "77d6e1d8-7c7f-4892-a806-ecc313a13bee",
+        "left": {
+          "kind": "text",
+          "text": "honrar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to honour"
+        }
+      },
+      {
+        "id": "b6b93077-c3aa-4d8b-b5cc-9c0cf48afbb4",
+        "left": {
+          "kind": "text",
+          "text": "la identidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "identity"
+        }
+      },
+      {
+        "id": "46c82de0-9ced-46e6-99ac-401c1a6b512b",
+        "left": {
+          "kind": "text",
+          "text": "influir (influyo) en"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to influence"
+        }
+      },
+      {
+        "id": "5f7ee674-6b7d-47a0-9307-c9ea623fe0b1",
+        "left": {
+          "kind": "text",
+          "text": "el/la inmigrante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "immigrant"
+        }
+      },
+      {
+        "id": "32dd4868-dcb2-43ff-8224-ae2a3f01492c",
+        "left": {
+          "kind": "text",
+          "text": "la integración"
+        },
+        "right": {
+          "kind": "text",
+          "text": "integration"
+        }
+      },
+      {
+        "id": "3827f3d7-e575-4416-8fee-3499f4269a43",
+        "left": {
+          "kind": "text",
+          "text": "ir de juerga"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to go partying"
+        }
+      },
+      {
+        "id": "bf87d7a3-963d-43b7-91b3-e65c0cfa8d84",
+        "left": {
+          "kind": "text",
+          "text": "ir de marcha"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to go out on the town"
+        }
+      },
+      {
+        "id": "774a757f-cf6d-4e2f-ba91-1dfca9eb2d1a",
+        "left": {
+          "kind": "text",
+          "text": "ir de tapeo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to go out to eat tapas"
+        }
+      },
+      {
+        "id": "24a60bcc-5416-40ca-8ab2-52d27748483d",
+        "left": {
+          "kind": "text",
+          "text": "el jolgorio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "fun, revelry"
+        }
+      },
+      {
+        "id": "caa86cf2-a48a-4bfa-8fe5-7db29b5bb700",
+        "left": {
+          "kind": "text",
+          "text": "la letra (de una canción)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "lyrics"
+        }
+      },
+      {
+        "id": "d7468e49-5896-46b4-a621-588960d6d9a1",
+        "left": {
+          "kind": "text",
+          "text": "la libertad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "freedom"
+        }
+      },
+      {
+        "id": "7cf96c2a-c839-4bfe-bf7a-cd909c2e0fd1",
+        "left": {
+          "kind": "text",
+          "text": "la localidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "local area"
+        }
+      },
+      {
+        "id": "c75ca5f6-8baa-4836-9449-a83ed6e41ca5",
+        "left": {
+          "kind": "text",
+          "text": "el mestizaje"
+        },
+        "right": {
+          "kind": "text",
+          "text": "people of mixed race"
+        }
+      },
+      {
+        "id": "cbc60163-cd18-4077-9e73-500fbc5fbe49",
+        "left": {
+          "kind": "text",
+          "text": "mestizo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "of mixed race"
+        }
+      },
+      {
+        "id": "4f700d66-aa99-4cfe-8f35-deac07419570",
+        "left": {
+          "kind": "text",
+          "text": "multirracial"
+        },
+        "right": {
+          "kind": "text",
+          "text": "multiracial"
+        }
+      },
+      {
+        "id": "d7f9aa17-4497-4fb2-b270-8984e52bce8c",
+        "left": {
+          "kind": "text",
+          "text": "ocurrir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to happen"
+        }
+      },
+      {
+        "id": "1df0962a-138b-466c-8d07-47dc85ca8fa3",
+        "left": {
+          "kind": "text",
+          "text": "opinar que ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be of the opinion that..."
+        }
+      },
+      {
+        "id": "a90cbf06-0a98-4e63-8b98-9447b9c32c4a",
+        "left": {
+          "kind": "text",
+          "text": "la oportunidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "opportunity"
+        }
+      },
+      {
+        "id": "8e82f9c2-eb5d-4b92-aca9-72d5608c3c39",
+        "left": {
+          "kind": "text",
+          "text": "el origen"
+        },
+        "right": {
+          "kind": "text",
+          "text": "origin"
+        }
+      },
+      {
+        "id": "3100fc71-da45-435c-9b53-4ec626019326",
+        "left": {
+          "kind": "text",
+          "text": "originarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to originate"
+        }
+      },
+      {
+        "id": "c84a3d3a-9b76-4112-9fe4-0e848d80172b",
+        "left": {
+          "kind": "text",
+          "text": "el país de origen"
+        },
+        "right": {
+          "kind": "text",
+          "text": "country of origin"
+        }
+      },
+      {
+        "id": "8a777376-a71d-43fa-bf86-d03b2fe7f6ec",
+        "left": {
+          "kind": "text",
+          "text": "el papel principal"
+        },
+        "right": {
+          "kind": "text",
+          "text": "leading role"
+        }
+      },
+      {
+        "id": "ea178477-01b4-46be-86ea-70741dbfd490",
+        "left": {
+          "kind": "text",
+          "text": "el/la participante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "participant"
+        }
+      },
+      {
+        "id": "7247e20a-cb41-4133-93ca-84abcd8aba99",
+        "left": {
+          "kind": "text",
+          "text": "participar en"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to take part in"
+        }
+      },
+      {
+        "id": "5a976521-9327-4449-a0cb-d44283f9848f",
+        "left": {
+          "kind": "text",
+          "text": "la patria"
+        },
+        "right": {
+          "kind": "text",
+          "text": "homeland"
+        }
+      },
+      {
+        "id": "3a047eb5-7bbf-4b5e-86f7-90d1760af3f4",
+        "left": {
+          "kind": "text",
+          "text": "patriótico"
+        },
+        "right": {
+          "kind": "text",
+          "text": "patriotic"
+        }
+      },
+      {
+        "id": "78f365f9-44e1-4e41-bf33-9c40524e3dd8",
+        "left": {
+          "kind": "text",
+          "text": "el patriotismo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "patriotism"
+        }
+      },
+      {
+        "id": "fbfb4c55-dc44-4e55-8d61-32d1fd2baed2",
+        "left": {
+          "kind": "text",
+          "text": "la población"
+        },
+        "right": {
+          "kind": "text",
+          "text": "population; town"
+        }
+      },
+      {
+        "id": "6a66f326-22a2-4e58-9acf-74f3b5dd8993",
+        "left": {
+          "kind": "text",
+          "text": "presenciar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be present at"
+        }
+      },
+      {
+        "id": "e1f12f64-f67b-4f84-adf5-95e3092dcedc",
+        "left": {
+          "kind": "text",
+          "text": "la puesta en escena"
+        },
+        "right": {
+          "kind": "text",
+          "text": "performance"
+        }
+      },
+      {
+        "id": "1a7a507c-a517-485e-b4d7-248fe923c69a",
+        "left": {
+          "kind": "text",
+          "text": "la pulpa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "pulp; flesh"
+        }
+      },
+      {
+        "id": "fc50e90b-4062-4c9b-aa91-c7a4ea3b893c",
+        "left": {
+          "kind": "text",
+          "text": "la raíz"
+        },
+        "right": {
+          "kind": "text",
+          "text": "root"
+        }
+      },
+      {
+        "id": "bd956131-e5b2-40db-b40d-adfd49c4a1f7",
+        "left": {
+          "kind": "text",
+          "text": "la raza"
+        },
+        "right": {
+          "kind": "text",
+          "text": "race"
+        }
+      },
+      {
+        "id": "0ac352a9-ede3-4218-9fbc-8fbdf6332805",
+        "left": {
+          "kind": "text",
+          "text": "reflejar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to reflect"
+        }
+      },
+      {
+        "id": "e9e64b22-1930-494c-bbd7-09b31ded2ecf",
+        "left": {
+          "kind": "text",
+          "text": "reírse de (me río)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to laugh at"
+        }
+      },
+      {
+        "id": "73714bb0-8f53-44bc-b6cf-6150717abb6f",
+        "left": {
+          "kind": "text",
+          "text": "salir a tomar unas copas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to go out for a few drinks"
+        }
+      },
+      {
+        "id": "1b87cfdc-17e0-42b7-b2f1-97ab11631778",
+        "left": {
+          "kind": "text",
+          "text": "sentirse (me siento)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to feel"
+        }
+      },
+      {
+        "id": "9a2d5106-0499-4a53-aab4-3910b4dd284d",
+        "left": {
+          "kind": "text",
+          "text": "el significado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "meaning; significance"
+        }
+      },
+      {
+        "id": "90d8e02e-43f0-4061-a14e-ee32c28361de",
+        "left": {
+          "kind": "text",
+          "text": "simbolizar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to symbolise"
+        }
+      },
+      {
+        "id": "f536944a-2b23-4d23-b564-b3295980b5ed",
+        "left": {
+          "kind": "text",
+          "text": "la tonelada"
+        },
+        "right": {
+          "kind": "text",
+          "text": "ton"
+        }
+      },
+      {
+        "id": "c423ee0c-0748-410d-9569-f4e533e2aca9",
+        "left": {
+          "kind": "text",
+          "text": "la tradición"
+        },
+        "right": {
+          "kind": "text",
+          "text": "tradition"
+        }
+      },
+      {
+        "id": "2c8587ae-f259-4a40-bc6e-6f7e79fd0400",
+        "left": {
+          "kind": "text",
+          "text": "tradicional"
+        },
+        "right": {
+          "kind": "text",
+          "text": "traditional"
+        }
+      },
+      {
+        "id": "27a09117-b2a7-45e7-bdbb-9ba3a748db58",
+        "left": {
+          "kind": "text",
+          "text": "el traje de flamenca"
+        },
+        "right": {
+          "kind": "text",
+          "text": "(woman’s) flamenco costume"
+        }
+      },
+      {
+        "id": "6c1500bd-a5c4-4d4b-af1f-aefe48cfb3ff",
+        "left": {
+          "kind": "text",
+          "text": "el traje de corto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "(man’s) flamenco costume"
+        }
+      },
+      {
+        "id": "83dee9af-e134-472a-be0c-2b032fbe59f2",
+        "left": {
+          "kind": "text",
+          "text": "variado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "varied"
+        }
+      },
+      {
+        "id": "f1e07f34-3730-40cf-8eab-1cd8bc4834ce",
+        "left": {
+          "kind": "text",
+          "text": "el vínculo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "link"
+        }
+      },
+      {
+        "id": "bae7f088-d8a4-4c89-9f2b-5119ce273834",
+        "left": {
+          "kind": "text",
+          "text": "el/la visitante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "visitor"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

@@ -1,0 +1,369 @@
+{
+  "set": {
+    "id": "f5fae47d-5da5-4455-a97a-f73cff0dc394",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish GCSE Module 6: Un intercambio cultural",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "3c0fbc63-177b-4215-a0d5-88cfc6df2b9c",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué es lo mejor de tu pueblo/ciudad?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is the best thing about your town/city?"
+        }
+      },
+      {
+        "id": "4a854689-d2a1-492d-9389-32d8aff552a9",
+        "left": {
+          "kind": "text",
+          "text": "Mi pueblo/ciudad es ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My town/city is ..."
+        }
+      },
+      {
+        "id": "cf72270d-aa2b-42c9-ad21-560a66d26e39",
+        "left": {
+          "kind": "text",
+          "text": "divertido/a / moderno/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "fun / modern."
+        }
+      },
+      {
+        "id": "2e61375f-d6a6-418b-801b-23e672a9787e",
+        "left": {
+          "kind": "text",
+          "text": "preciosa / muy dinámico/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a beautiful city / very dynamic."
+        }
+      },
+      {
+        "id": "1f465891-b471-4681-b4d9-5d69ffafbc1b",
+        "left": {
+          "kind": "text",
+          "text": "Lo bueno/mejor es ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "The good/best thing is ..."
+        }
+      },
+      {
+        "id": "7bbba81a-5e7a-4b2a-b96e-360b0230e239",
+        "left": {
+          "kind": "text",
+          "text": "la gente/comida"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the people/food"
+        }
+      },
+      {
+        "id": "63c43982-f711-4859-ab68-a4325f2a3cc4",
+        "left": {
+          "kind": "text",
+          "text": "¿Cuál es tu lugar favorito de tu pueblo/ciudad/zona?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is your favourite place in your town/city/area?"
+        }
+      },
+      {
+        "id": "c2415361-fa8d-4068-b7b7-7dba10ae5883",
+        "left": {
+          "kind": "text",
+          "text": "Mi lugar favorito es el mercado/parque."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My favourite place is the market/park."
+        }
+      },
+      {
+        "id": "5b12f819-25e9-4bdd-ba67-ac0872f01f49",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué hiciste ayer / la semana pasada?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What did you do yesterday / last week?"
+        }
+      },
+      {
+        "id": "9c52bcd3-5b5b-463b-8bce-acd28d37d623",
+        "left": {
+          "kind": "text",
+          "text": "Ayer / La semana pasada ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Yesterday / Last week ..."
+        }
+      },
+      {
+        "id": "45255177-f6e4-45cc-ad4e-4c655e63a456",
+        "left": {
+          "kind": "text",
+          "text": "alquilamos unas bicicletas."
+        },
+        "right": {
+          "kind": "text",
+          "text": "we rented some bicycles."
+        }
+      },
+      {
+        "id": "b9024537-9c7a-4505-ad2e-35e85f02d6c6",
+        "left": {
+          "kind": "text",
+          "text": "compré ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I bought ..."
+        }
+      },
+      {
+        "id": "a70fc1b3-eaec-4264-954e-16f7f6675529",
+        "left": {
+          "kind": "text",
+          "text": "mucha fruta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "lots of fruit"
+        }
+      },
+      {
+        "id": "f49a9838-de8b-4b50-8490-b0175f82deaa",
+        "left": {
+          "kind": "text",
+          "text": "unos zapatos nuevos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "some new shoes"
+        }
+      },
+      {
+        "id": "2b9950a2-e364-44ad-9044-634668878bb8",
+        "left": {
+          "kind": "text",
+          "text": "fui ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I went ..."
+        }
+      },
+      {
+        "id": "16567f3c-43cd-4e44-9d83-a30f03727190",
+        "left": {
+          "kind": "text",
+          "text": "a la playa / al estadio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to the beach/stadium"
+        }
+      },
+      {
+        "id": "0d027976-33b6-4fdd-9371-969440641404",
+        "left": {
+          "kind": "text",
+          "text": "a un concierto/restaurante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to a concert/restaurant"
+        }
+      },
+      {
+        "id": "606697f9-771f-4515-9f1a-4aba1a039151",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué vas a hacer este fin de semana?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What are you going to go this weekend?"
+        }
+      },
+      {
+        "id": "0ea948aa-6cc9-4499-bc8a-c4f50bfcc3a5",
+        "left": {
+          "kind": "text",
+          "text": "Primero / Luego ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "First / Later/Afterwards ..."
+        }
+      },
+      {
+        "id": "2ce3be7b-a50a-4471-87b6-4fa3542d9858",
+        "left": {
+          "kind": "text",
+          "text": "Me/Nos gustaría ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I/We would like to ..."
+        }
+      },
+      {
+        "id": "a74c0aa1-f549-43f8-99ca-c9093021c288",
+        "left": {
+          "kind": "text",
+          "text": "Podremos ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We could/will be able to ..."
+        }
+      },
+      {
+        "id": "37ccebb5-fdd5-4087-83bc-ed189e5206fd",
+        "left": {
+          "kind": "text",
+          "text": "Quiero/Queremos ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I/We want to ..."
+        }
+      },
+      {
+        "id": "1c9bcb28-1f07-4628-a2f3-a44c0182658d",
+        "left": {
+          "kind": "text",
+          "text": "Voy/Vamos a ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am / We are going to ..."
+        }
+      },
+      {
+        "id": "3bedc83d-af13-4d6a-8076-046aa08aa9fa",
+        "left": {
+          "kind": "text",
+          "text": "salir a comer / ir de compras"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go out to eat / go shopping"
+        }
+      },
+      {
+        "id": "90adc7f3-b23c-4de0-ac95-0bb22a899a64",
+        "left": {
+          "kind": "text",
+          "text": "ir a la playa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go to the beach"
+        }
+      },
+      {
+        "id": "54782b1e-9149-44e1-ba36-0b4d258281d0",
+        "left": {
+          "kind": "text",
+          "text": "visitar el castillo / sitios históricos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "visit the castle / historic places"
+        }
+      },
+      {
+        "id": "50f922f9-221c-480c-9540-7f798c7a84f3",
+        "left": {
+          "kind": "text",
+          "text": "comprar helados"
+        },
+        "right": {
+          "kind": "text",
+          "text": "buy ice creams"
+        }
+      },
+      {
+        "id": "08491b2c-761c-4c01-b8eb-de95df9b1639",
+        "left": {
+          "kind": "text",
+          "text": "participar en muchos eventos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "participate in lots of events"
+        }
+      },
+      {
+        "id": "a0ad59c0-6f3e-4909-bacc-4b2ed7227bc8",
+        "left": {
+          "kind": "text",
+          "text": "Jugaré a ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will play ..."
+        }
+      },
+      {
+        "id": "5dcc7481-f658-4de4-be83-98fe2de35cce",
+        "left": {
+          "kind": "text",
+          "text": "Iré (a la playa) para ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will go (to the beach) (in order) ..."
+        }
+      },
+      {
+        "id": "8b1af942-f919-4730-96ea-6e6e44c568c4",
+        "left": {
+          "kind": "text",
+          "text": "celebrar / disfrutar de ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "to celebrate / enjoy ..."
+        }
+      },
+      {
+        "id": "5adb7f4e-c54c-4eb4-8821-4049f331d0e6",
+        "left": {
+          "kind": "text",
+          "text": "tomar el sol"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to sunbathe"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

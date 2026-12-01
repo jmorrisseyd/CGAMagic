@@ -1,0 +1,1942 @@
+{
+  "set": {
+    "id": "341e2172-64c1-4aa1-a654-06184e57b154",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish GCSE Module 5: All vocab",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "65e5b014-a05b-4825-ac1e-c1642c8020cb",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo es tu instituto?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What's your high school like?"
+        }
+      },
+      {
+        "id": "3a7e8467-822a-4d87-9e63-77328e6473b6",
+        "left": {
+          "kind": "text",
+          "text": "el curso/día escolar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "school year/day"
+        }
+      },
+      {
+        "id": "6cdbfa81-6101-475b-b56e-a47345291bc2",
+        "left": {
+          "kind": "text",
+          "text": "el instituto / la escuela primaria"
+        },
+        "right": {
+          "kind": "text",
+          "text": "secondary school / primary school"
+        }
+      },
+      {
+        "id": "70d7cab0-aee5-4e81-bdb2-92596933d65c",
+        "left": {
+          "kind": "text",
+          "text": "la escuela pública/privada"
+        },
+        "right": {
+          "kind": "text",
+          "text": "state/private school"
+        }
+      },
+      {
+        "id": "65be9209-6e83-4ea9-872c-6981721448de",
+        "left": {
+          "kind": "text",
+          "text": "los alumnos/estudios"
+        },
+        "right": {
+          "kind": "text",
+          "text": "students/studies"
+        }
+      },
+      {
+        "id": "ff8f8d51-1a77-4460-829d-b0fbd760136d",
+        "left": {
+          "kind": "text",
+          "text": "la formación profesional / el bachillerato"
+        },
+        "right": {
+          "kind": "text",
+          "text": "vocational training / baccalaureate (equivalent to A Levels)"
+        }
+      },
+      {
+        "id": "9ce25567-39cd-4845-b17f-c5318440680c",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué ropa llevas en el insti?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What clothes do you wear at school?"
+        }
+      },
+      {
+        "id": "150d2b2a-ae77-4dc4-9c19-328ca80df87e",
+        "left": {
+          "kind": "text",
+          "text": "Llevo ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I wear ..."
+        }
+      },
+      {
+        "id": "c2354318-3ec6-4c21-8db5-16571d430c56",
+        "left": {
+          "kind": "text",
+          "text": "ropa deportiva / un jersey"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sports clothes / a jumper"
+        }
+      },
+      {
+        "id": "65a0d534-af88-48fd-8892-b9f17f3cd9dc",
+        "left": {
+          "kind": "text",
+          "text": "un pantalón/uniforme"
+        },
+        "right": {
+          "kind": "text",
+          "text": "trousers / a uniform"
+        }
+      },
+      {
+        "id": "6a968e6a-dfe0-439b-8a22-4ed20094325d",
+        "left": {
+          "kind": "text",
+          "text": "una camisa/camiseta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a shirt/T-shirt"
+        }
+      },
+      {
+        "id": "e4b168a3-7be5-4139-90f3-c31bdfef13fa",
+        "left": {
+          "kind": "text",
+          "text": "un vestido / una falda"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a dress/shirt"
+        }
+      },
+      {
+        "id": "26188a1e-f2ae-4296-b6f6-21d91c7c1a03",
+        "left": {
+          "kind": "text",
+          "text": "una chaqueta/corbata"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a jacket/tie"
+        }
+      },
+      {
+        "id": "546aa735-09e5-4ecd-b717-b01034bd2669",
+        "left": {
+          "kind": "text",
+          "text": "unos zapatos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "some shoes"
+        }
+      },
+      {
+        "id": "eb621589-0969-4458-9935-ce6bee3fc93e",
+        "left": {
+          "kind": "text",
+          "text": "unas zapatillas de deporte"
+        },
+        "right": {
+          "kind": "text",
+          "text": "some trainers"
+        }
+      },
+      {
+        "id": "b07d8f7a-2599-49d4-ba6e-74c5a89496fd",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo son las instalaciones?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What are the facilities like?"
+        }
+      },
+      {
+        "id": "ac2fa391-a48e-419c-b0a9-b9bf237197e1",
+        "left": {
+          "kind": "text",
+          "text": "el edificio / la biblioteca"
+        },
+        "right": {
+          "kind": "text",
+          "text": "building / library"
+        }
+      },
+      {
+        "id": "56871634-bd40-4f07-98e3-afaba5c1428d",
+        "left": {
+          "kind": "text",
+          "text": "los campos deportivos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sports grounds"
+        }
+      },
+      {
+        "id": "dbd78c52-4e02-43a3-b19c-ed2d3ed8a32c",
+        "left": {
+          "kind": "text",
+          "text": "el gimnasio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "gym"
+        }
+      },
+      {
+        "id": "a81e237c-a980-482d-96e9-40d9b60bc846",
+        "left": {
+          "kind": "text",
+          "text": "los laboratorios / las aulas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "laboratories / classrooms"
+        }
+      },
+      {
+        "id": "264a68f4-ec45-4087-ad08-2a3295e03b2d",
+        "left": {
+          "kind": "text",
+          "text": "caro/a(s) / barato/a(s)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "expensive / cheap"
+        }
+      },
+      {
+        "id": "7e81afc3-939f-497f-95da-980871ee39c5",
+        "left": {
+          "kind": "text",
+          "text": "cómodo/a(s) / incómodo/a(s)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "comfortable / uncomfortable"
+        }
+      },
+      {
+        "id": "2b33b453-4d42-4c0c-abd0-1fc8ac5025ea",
+        "left": {
+          "kind": "text",
+          "text": "bonito/a(s) / feo/a(s)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "beautiful, nice / ugly"
+        }
+      },
+      {
+        "id": "816c50cb-d134-41de-9281-09531657e657",
+        "left": {
+          "kind": "text",
+          "text": "divertido/a(s) / excelente(s)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "funny, amusing / excellent"
+        }
+      },
+      {
+        "id": "39c5ca24-f84f-4753-9ccb-121204e76dd0",
+        "left": {
+          "kind": "text",
+          "text": "viejo/a(s) / decepcionante(s)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "old / disappointing"
+        }
+      },
+      {
+        "id": "25737a94-127c-4449-a9f8-b3857041d5ae",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo es el director / la directora?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is the headteacher like?"
+        }
+      },
+      {
+        "id": "ee4d47df-415a-4c04-94b6-8c9b2243b7cc",
+        "left": {
+          "kind": "text",
+          "text": "En mi opinión, el director / la directora ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "In my opinion, the headteacher ..."
+        }
+      },
+      {
+        "id": "5b3940c5-9bab-4a62-8871-b5b8482cc69e",
+        "left": {
+          "kind": "text",
+          "text": "es alegre / buenísimo/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "is happy/cheerful / very good"
+        }
+      },
+      {
+        "id": "8fe0c7ea-5d48-4ac8-8883-bb855ecd54ce",
+        "left": {
+          "kind": "text",
+          "text": "tiene buen sentido del humor"
+        },
+        "right": {
+          "kind": "text",
+          "text": "has a good sense of humour"
+        }
+      },
+      {
+        "id": "a48d0d0c-c8eb-42a1-b8aa-6784182ca832",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo vas al instituto?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How do you go to school?"
+        }
+      },
+      {
+        "id": "e0250092-fb0e-4d8d-932f-f614e7342895",
+        "left": {
+          "kind": "text",
+          "text": "Voy (al insti) ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I go (to school) ..."
+        }
+      },
+      {
+        "id": "f4bfb83b-93cd-4546-bfb3-d752b6da6b45",
+        "left": {
+          "kind": "text",
+          "text": "a pie / en coche/tren"
+        },
+        "right": {
+          "kind": "text",
+          "text": "on foot / by car/train"
+        }
+      },
+      {
+        "id": "abe9e0a9-f822-47e6-a4ea-6c993c681461",
+        "left": {
+          "kind": "text",
+          "text": "en autobús/bici"
+        },
+        "right": {
+          "kind": "text",
+          "text": "by bus/bike"
+        }
+      },
+      {
+        "id": "b298ebab-0c82-43ab-a1e1-843d3a040913",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo es tu día escolar?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is your school day like?"
+        }
+      },
+      {
+        "id": "e82cb36b-77b6-4b87-a128-a02874d0f48a",
+        "left": {
+          "kind": "text",
+          "text": "Las clases empiezan/terminan a las ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Classes start/end at ..."
+        }
+      },
+      {
+        "id": "48232f11-228e-46ba-a7b3-c61ce2bb0a45",
+        "left": {
+          "kind": "text",
+          "text": "Cada clase dura una hora."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Each class lasts an hour."
+        }
+      },
+      {
+        "id": "ee10cdcd-2cae-44cd-ba49-24714ed349e3",
+        "left": {
+          "kind": "text",
+          "text": "Hay un descanso a las ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "There is a break at ..."
+        }
+      },
+      {
+        "id": "86f609bf-2cdf-41cb-9e74-fc5b51375450",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué sueles hacer a la hora de comer?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What do you usually do at lunchtime?"
+        }
+      },
+      {
+        "id": "ce79e5b3-71a8-4e81-8b11-fda927cfa229",
+        "left": {
+          "kind": "text",
+          "text": "Salgo al patio."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I go out to the playground."
+        }
+      },
+      {
+        "id": "5c727deb-0134-4ce9-a5e6-175aa27e4c73",
+        "left": {
+          "kind": "text",
+          "text": "Traigo un bocadillo."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I bring a sandwich."
+        }
+      },
+      {
+        "id": "72c97eec-0338-4aa5-86f1-c940bb6e9127",
+        "left": {
+          "kind": "text",
+          "text": "Voy a la biblioteca/cantina."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I go to the library/canteen."
+        }
+      },
+      {
+        "id": "3c4146e5-d444-4d5f-a065-76be9c7dd177",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué día de la semana prefieres?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Which day of the week do you prefer?"
+        }
+      },
+      {
+        "id": "8e060997-bad5-45dc-bec0-329dda21f1f5",
+        "left": {
+          "kind": "text",
+          "text": "Prefiero los martes cuando tengo/tenemos ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I prefer Tuesdays when I/we have ..."
+        }
+      },
+      {
+        "id": "c2c58d4c-48bd-4912-b788-39c0a6ad41bb",
+        "left": {
+          "kind": "text",
+          "text": "actividades extraescolares."
+        },
+        "right": {
+          "kind": "text",
+          "text": "extracurricular activities."
+        }
+      },
+      {
+        "id": "ae1bbe4a-98d6-48a6-8107-bf76cdc8a35f",
+        "left": {
+          "kind": "text",
+          "text": "todas mis asignaturas favoritas."
+        },
+        "right": {
+          "kind": "text",
+          "text": "all my favourite subjects."
+        }
+      },
+      {
+        "id": "95f94fed-0fa7-4c30-8d31-51675426fab6",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué haces después del insti?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What do you do after school?"
+        }
+      },
+      {
+        "id": "1fffd7ea-5cad-43c5-b494-38c383169868",
+        "left": {
+          "kind": "text",
+          "text": "Soy miembro de un club."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am a member of a club."
+        }
+      },
+      {
+        "id": "8b180c9d-d75a-488c-b500-4469f5cbc20b",
+        "left": {
+          "kind": "text",
+          "text": "Soy capitán/capitana del equipo."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am captain of the team."
+        }
+      },
+      {
+        "id": "01e40565-e94b-44bf-b1e4-56b164ccd919",
+        "left": {
+          "kind": "text",
+          "text": "Ayudo con la radio escolar."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I help with the school radio."
+        }
+      },
+      {
+        "id": "eedb041a-a04c-4665-954f-7f582a61fd62",
+        "left": {
+          "kind": "text",
+          "text": "Toco en la orquesta."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I play in the orchestra."
+        }
+      },
+      {
+        "id": "bad04fed-b49f-4b69-b494-6c2ad0611807",
+        "left": {
+          "kind": "text",
+          "text": "¿Cuánto tiempo llevas ...?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How long have you been ...?"
+        }
+      },
+      {
+        "id": "43b39646-ca31-4543-a4e2-057491505ab8",
+        "left": {
+          "kind": "text",
+          "text": "Llevo/Llevamos dos años ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I/We have been ... for two years."
+        }
+      },
+      {
+        "id": "a4742a5a-dbbe-41cf-8604-5bc81c5c75b9",
+        "left": {
+          "kind": "text",
+          "text": "participando en el proyecto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "participating in the project"
+        }
+      },
+      {
+        "id": "1202c701-085e-47bf-b705-b3ca7b409096",
+        "left": {
+          "kind": "text",
+          "text": "asistiendo a clases de baile"
+        },
+        "right": {
+          "kind": "text",
+          "text": "attending dance classes"
+        }
+      },
+      {
+        "id": "08513e13-d5c8-4028-ac8c-731d340db293",
+        "left": {
+          "kind": "text",
+          "text": "jugando al voleibol"
+        },
+        "right": {
+          "kind": "text",
+          "text": "playing volleyball"
+        }
+      },
+      {
+        "id": "c69a7358-6d20-490f-956b-32b5c24c0f1d",
+        "left": {
+          "kind": "text",
+          "text": "¿Por qué te gusta esta actividad?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Why do you like this activity?"
+        }
+      },
+      {
+        "id": "0ce1b9bc-ad95-4abc-80be-c4a458fa09c7",
+        "left": {
+          "kind": "text",
+          "text": "Me encanta porque ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I love it because it..."
+        }
+      },
+      {
+        "id": "984f1cbe-0bc7-4797-8839-085245ba5276",
+        "left": {
+          "kind": "text",
+          "text": "te ayuda a ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "helps you to ..."
+        }
+      },
+      {
+        "id": "178ced69-d7d3-47ca-8338-987e7f4a8974",
+        "left": {
+          "kind": "text",
+          "text": "te da la oportunidad de ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "gives you the opportunity to ..."
+        }
+      },
+      {
+        "id": "bbec8459-0c89-4318-9554-145c741209c9",
+        "left": {
+          "kind": "text",
+          "text": "te anima a ... / te permite ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "encourages/allows you to ..."
+        }
+      },
+      {
+        "id": "9a8047da-0b72-4604-82c7-efcef0d04326",
+        "left": {
+          "kind": "text",
+          "text": "aprender cosas nuevas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "learn new things"
+        }
+      },
+      {
+        "id": "01a09bbc-cf07-45aa-864d-19288f1fe6f1",
+        "left": {
+          "kind": "text",
+          "text": "desarrollar tus talentos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "develop your talents"
+        }
+      },
+      {
+        "id": "4717328a-1713-49e8-a8dc-31effefa88b8",
+        "left": {
+          "kind": "text",
+          "text": "hacer nuevos amigos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "make new friends"
+        }
+      },
+      {
+        "id": "016aa12c-7883-4129-a106-d31f4707fb31",
+        "left": {
+          "kind": "text",
+          "text": "ser creativo/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "be creative"
+        }
+      },
+      {
+        "id": "2cac7546-c38d-4db1-8876-470a853e7979",
+        "left": {
+          "kind": "text",
+          "text": "te da ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "gives you ..."
+        }
+      },
+      {
+        "id": "743ebd84-8551-4951-9207-869a14a8dc79",
+        "left": {
+          "kind": "text",
+          "text": "más confianza"
+        },
+        "right": {
+          "kind": "text",
+          "text": "more confidence"
+        }
+      },
+      {
+        "id": "60b4d665-ccda-4199-9577-b5176f26cc0b",
+        "left": {
+          "kind": "text",
+          "text": "un sentimiento de éxito"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a sense of accomplishment"
+        }
+      },
+      {
+        "id": "2077b1b2-b142-48ab-a5ea-c7ccaba2c5f2",
+        "left": {
+          "kind": "text",
+          "text": "te hace sentir orgulloso/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "makes you feel proud"
+        }
+      },
+      {
+        "id": "cda94421-28d8-43c1-bf14-c0fc7edc5955",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué hiciste recientemente con el club/equipo?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What did you do recently with the club/team?"
+        }
+      },
+      {
+        "id": "0e2ba408-6209-4465-be2a-8fbfbbad280a",
+        "left": {
+          "kind": "text",
+          "text": "Organizamos una competición ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We organised a competition ..."
+        }
+      },
+      {
+        "id": "0d4b2661-3a6c-4da4-8d67-9030e515d842",
+        "left": {
+          "kind": "text",
+          "text": "Hicimos un espectáculo de ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We did a ... show"
+        }
+      },
+      {
+        "id": "669cd76f-21ab-48fa-be77-4eca342ca8c7",
+        "left": {
+          "kind": "text",
+          "text": "Acabo de ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I have just ..."
+        }
+      },
+      {
+        "id": "e832deba-291b-4ac4-be7c-bb28ebab468f",
+        "left": {
+          "kind": "text",
+          "text": "¿Cuál es tu asignatura favorita?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is your favourite subject?"
+        }
+      },
+      {
+        "id": "0740d001-a358-431d-96e5-0710c15a22f1",
+        "left": {
+          "kind": "text",
+          "text": "Mi asignatura favorita es ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My favourite subject is ..."
+        }
+      },
+      {
+        "id": "e7a42976-272d-4dfc-94b1-a2698627fe96",
+        "left": {
+          "kind": "text",
+          "text": "Lo que más/menos me gusta es ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "What I like the most/least is ..."
+        }
+      },
+      {
+        "id": "c66c073e-752d-4554-9ce8-518d28927b35",
+        "left": {
+          "kind": "text",
+          "text": "Se me da(n) bien/mal ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am good/bad at ..."
+        }
+      },
+      {
+        "id": "b6eff134-75e8-464b-ad54-02fc6cfcee69",
+        "left": {
+          "kind": "text",
+          "text": "el dibujo/teatro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Art/ Drama"
+        }
+      },
+      {
+        "id": "d39e93dc-22f1-48dd-977b-b1522be039e6",
+        "left": {
+          "kind": "text",
+          "text": "el español/inglés"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Spanish/English"
+        }
+      },
+      {
+        "id": "4549f9ab-0aaf-42a6-a946-8102b67b26fb",
+        "left": {
+          "kind": "text",
+          "text": "la geografía/historia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Geography/ History"
+        }
+      },
+      {
+        "id": "0befb87c-9e4d-4a5f-9dbb-494600dd0e8b",
+        "left": {
+          "kind": "text",
+          "text": "la literatura/música"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Literature/Music"
+        }
+      },
+      {
+        "id": "882a5bf4-47d4-4566-aab5-124c226e3066",
+        "left": {
+          "kind": "text",
+          "text": "la religión/educación física"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Religión/PE"
+        }
+      },
+      {
+        "id": "4a6a2ce6-7b59-4b5c-8dd8-091179d4e4a2",
+        "left": {
+          "kind": "text",
+          "text": "la tecnología/informática"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Technology/IT"
+        }
+      },
+      {
+        "id": "89a98e7a-e346-46f9-9f41-0d03ad744d99",
+        "left": {
+          "kind": "text",
+          "text": "las ciencias/matemáticas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Science(s)/Maths"
+        }
+      },
+      {
+        "id": "c9c52b54-7849-426c-91e8-e387fcdcec98",
+        "left": {
+          "kind": "text",
+          "text": "los idiomas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "languages"
+        }
+      },
+      {
+        "id": "b309606c-51da-422f-a827-c7f1cec5e7df",
+        "left": {
+          "kind": "text",
+          "text": "porque / ya que es/son ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "because it is / they are ..."
+        }
+      },
+      {
+        "id": "c2f4097f-b901-4189-9eae-bcb0770b0419",
+        "left": {
+          "kind": "text",
+          "text": "aburrido/a(s) / difícil(es)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "boring / difficult"
+        }
+      },
+      {
+        "id": "01885778-88c1-4718-bd02-d6c541b23ec7",
+        "left": {
+          "kind": "text",
+          "text": "divertido/a(s) / duro/a(s)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "fun/amusing / hard"
+        }
+      },
+      {
+        "id": "fbb16fd5-2b15-4ccb-9122-f7d9b486b6f4",
+        "left": {
+          "kind": "text",
+          "text": "fácil(es) / importante(s)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "easy / important"
+        }
+      },
+      {
+        "id": "6081e2ee-af17-4c57-80ad-b71bff85e75f",
+        "left": {
+          "kind": "text",
+          "text": "imposible(s) / interesante(s)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "impossible / interesting"
+        }
+      },
+      {
+        "id": "46e2cddc-2f44-4faa-961f-05258496f198",
+        "left": {
+          "kind": "text",
+          "text": "útil(es) / práctico/a(s)."
+        },
+        "right": {
+          "kind": "text",
+          "text": "useful / practical"
+        }
+      },
+      {
+        "id": "a3798551-5c56-4278-baa4-dd01f3da3a37",
+        "left": {
+          "kind": "text",
+          "text": "complejo/a(s)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "complex"
+        }
+      },
+      {
+        "id": "aa64ed8a-d0d0-4bca-856e-3feaa92258a9",
+        "left": {
+          "kind": "text",
+          "text": "pesado/a(s)."
+        },
+        "right": {
+          "kind": "text",
+          "text": "annoying/boring"
+        }
+      },
+      {
+        "id": "1bdcba5e-c419-49e7-a774-cece10866b8c",
+        "left": {
+          "kind": "text",
+          "text": "Me cuesta (mucho) ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I find it very difficult to ..."
+        }
+      },
+      {
+        "id": "6bfd2972-16c0-414c-a55f-078bf6723022",
+        "left": {
+          "kind": "text",
+          "text": "Es difícil ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It is difficult ..."
+        }
+      },
+      {
+        "id": "b9d1c765-1b01-431a-89b1-6c00a70a72aa",
+        "left": {
+          "kind": "text",
+          "text": "recordar todas las fechas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to remember all the dates"
+        }
+      },
+      {
+        "id": "90306af2-f613-4541-aacf-3517459b76e3",
+        "left": {
+          "kind": "text",
+          "text": "resolver los problemas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to resolve problems"
+        }
+      },
+      {
+        "id": "06d75f6a-9908-41e3-9a1f-7d7e204eafd5",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué vas a hacer para tener éxito?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What are you going to do to be successful?"
+        }
+      },
+      {
+        "id": "b2ebaa3f-2dca-4631-b853-b343450fd3b7",
+        "left": {
+          "kind": "text",
+          "text": "Para aprobar mis exámenes, ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "To pass my exams, ..."
+        }
+      },
+      {
+        "id": "9fe6379b-58f6-4ffc-98fa-b246666035e0",
+        "left": {
+          "kind": "text",
+          "text": "Para mejorar mi nivel, ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "To improve my level, ..."
+        }
+      },
+      {
+        "id": "e855ce2e-bd28-4163-949d-90a6eee1b0ac",
+        "left": {
+          "kind": "text",
+          "text": "Para sacar buenas/mejores notas, ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "To get good/better marks, ..."
+        }
+      },
+      {
+        "id": "b8d19ab7-af9b-4dd9-a654-5294c924f3e8",
+        "left": {
+          "kind": "text",
+          "text": "Para tener éxito en la prueba, ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "To be successful in the test, ..."
+        }
+      },
+      {
+        "id": "28715827-ad84-4caf-bd29-63105dfb2962",
+        "left": {
+          "kind": "text",
+          "text": "aprenderé de mis errores"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will learn from my mistakes"
+        }
+      },
+      {
+        "id": "e79defa5-efa4-45ca-a83d-22f9db2fbcee",
+        "left": {
+          "kind": "text",
+          "text": "participaré más en clase"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will participate more in class"
+        }
+      },
+      {
+        "id": "e9ad512a-620b-4059-908d-ae5659a569cd",
+        "left": {
+          "kind": "text",
+          "text": "preguntaré al profesor si no entiendo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will ask the teacher if I don't understand"
+        }
+      },
+      {
+        "id": "708466f8-e626-4213-9685-b95c4d9cd337",
+        "left": {
+          "kind": "text",
+          "text": "pasaré más tiempo repasando"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will spend more time revising"
+        }
+      },
+      {
+        "id": "9faea025-9837-4a4d-a22b-504dfaefd36f",
+        "left": {
+          "kind": "text",
+          "text": "asistiré a clases de repaso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I will attend revision classes"
+        }
+      },
+      {
+        "id": "5dc71610-2801-4186-9ae1-d0f005e59440",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué harías para mejorar tu instituto?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What would you do to improve your school?"
+        }
+      },
+      {
+        "id": "bdb6d3f7-7134-4aba-8a16-1d4b94836526",
+        "left": {
+          "kind": "text",
+          "text": "Mejoraría la calidad de la comida."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I would improve the quality of the food."
+        }
+      },
+      {
+        "id": "e433ff27-bd8a-4d0c-a5a8-905add5c827f",
+        "left": {
+          "kind": "text",
+          "text": "Reduciría el precio del uniforme."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I would reduce the price of the uniform."
+        }
+      },
+      {
+        "id": "7e858227-decd-4c9d-989b-033637e62281",
+        "left": {
+          "kind": "text",
+          "text": "Permitiría el uso de los móviles en clase."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I would allow the use of mobiles in class."
+        }
+      },
+      {
+        "id": "cf3149b5-55d1-43a5-805c-5f49c0c7cb0b",
+        "left": {
+          "kind": "text",
+          "text": "Construiría un nuevo gimnasio."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I would build a new gym."
+        }
+      },
+      {
+        "id": "9d0f2120-4481-45d6-828d-67ba55833b9c",
+        "left": {
+          "kind": "text",
+          "text": "Ofrecería más actividades extraescolares."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I would offer more extracurricular activities."
+        }
+      },
+      {
+        "id": "578eb6e9-8165-4f50-bb2a-a8e096598992",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué es lo malo de tu instituto?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is the bad thing about your school?"
+        }
+      },
+      {
+        "id": "8a176255-441c-4751-8510-dec98f5d8e36",
+        "left": {
+          "kind": "text",
+          "text": "Lo malo de mi instituto es que ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "The bad thing about my school is that ..."
+        }
+      },
+      {
+        "id": "e1cd7a02-fab9-4a07-a621-4921d49785b6",
+        "left": {
+          "kind": "text",
+          "text": "las instalaciones deportivas son viejas / están en mal estado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the sports facilities are old / are in a bad state"
+        }
+      },
+      {
+        "id": "9a03f065-5074-47e3-bc87-8d794ab829fb",
+        "left": {
+          "kind": "text",
+          "text": "las reglas son demasiado estrictas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the rules are too strict"
+        }
+      },
+      {
+        "id": "fd7098cd-ea76-4340-bc36-93ec8b7cee40",
+        "left": {
+          "kind": "text",
+          "text": "los teléfonos están prohibidos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "telephones are prohibited"
+        }
+      },
+      {
+        "id": "8a5205b7-6d65-4229-a830-171d2adef81b",
+        "left": {
+          "kind": "text",
+          "text": "tenemos que gastar dinero en ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "we have to spend money on ..."
+        }
+      },
+      {
+        "id": "76a271d1-59f4-4f94-afca-aecc217bc149",
+        "left": {
+          "kind": "text",
+          "text": "muchos alumnos ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "many students ..."
+        }
+      },
+      {
+        "id": "7dd6d2c8-e97b-4c6c-87c6-8e8af99f2f75",
+        "left": {
+          "kind": "text",
+          "text": "tienen miedo / sufren amenazas."
+        },
+        "right": {
+          "kind": "text",
+          "text": "are scared / suffer threats."
+        }
+      },
+      {
+        "id": "899af287-940a-41ca-ba84-81c21c81fcc7",
+        "left": {
+          "kind": "text",
+          "text": "Hay que ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "You have to ..."
+        }
+      },
+      {
+        "id": "0a22a46d-50b2-4e6f-9ff9-04581c2da0a3",
+        "left": {
+          "kind": "text",
+          "text": "llegar a tiempo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "arrive on time"
+        }
+      },
+      {
+        "id": "b9efc6e9-f9a5-47fa-bc79-c18d9dc8f5f4",
+        "left": {
+          "kind": "text",
+          "text": "respetar a los alumnos/profesores"
+        },
+        "right": {
+          "kind": "text",
+          "text": "respect students/teachers"
+        }
+      },
+      {
+        "id": "5659e195-b058-4dcf-9cfc-f16d1aff01e0",
+        "left": {
+          "kind": "text",
+          "text": "mantener limpio el patio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "keep the playground clean"
+        }
+      },
+      {
+        "id": "26b6cc30-2531-4546-a3e8-6971e01984d2",
+        "left": {
+          "kind": "text",
+          "text": "quedarse sentado durante la clase"
+        },
+        "right": {
+          "kind": "text",
+          "text": "stay seated during class"
+        }
+      },
+      {
+        "id": "49cac865-5877-4328-b505-ae840238580e",
+        "left": {
+          "kind": "text",
+          "text": "No se debe ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "You must (not) ..."
+        }
+      },
+      {
+        "id": "9eac3246-82c1-4878-90a9-1d665cf3bae3",
+        "left": {
+          "kind": "text",
+          "text": "No se permite / Está prohibido ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "You are (not) allowed to ..."
+        }
+      },
+      {
+        "id": "1d4824dd-a3aa-42d0-8830-a53ebf7fe5d2",
+        "left": {
+          "kind": "text",
+          "text": "traer aparatos electrónicos personales"
+        },
+        "right": {
+          "kind": "text",
+          "text": "bring personal electronic devices"
+        }
+      },
+      {
+        "id": "ae863036-9c5e-46df-bbcc-c84728c14e73",
+        "left": {
+          "kind": "text",
+          "text": "tirar basura al suelo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "throw rubbish on the floor"
+        }
+      },
+      {
+        "id": "ccb4f8f8-17b5-43ba-8869-78af35f721df",
+        "left": {
+          "kind": "text",
+          "text": "comer/beber en las aulas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "eat/drink in classrooms"
+        }
+      },
+      {
+        "id": "3f25eee9-db1f-4698-a58d-174552208903",
+        "left": {
+          "kind": "text",
+          "text": "ir al servicio sin el permiso del profesor"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go to the toilet without the teacher's permission"
+        }
+      },
+      {
+        "id": "9e0bf48a-fff3-4758-a228-0af0625154ca",
+        "left": {
+          "kind": "text",
+          "text": "(No) Estoy de acuerdo con esta norma porque ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I (don't) agree with this rule because ..."
+        }
+      },
+      {
+        "id": "f1772ad3-c8ef-4cbd-9eac-7747f5339680",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué tipo de alumno eres?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What type of student are you?"
+        }
+      },
+      {
+        "id": "5d9d591b-ab82-47d1-89a7-5a80722039a8",
+        "left": {
+          "kind": "text",
+          "text": "Soy muy/bastante/demasiado ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am very/quite/too ..."
+        }
+      },
+      {
+        "id": "c503d613-ad42-4bf1-921e-128a6e0c8414",
+        "left": {
+          "kind": "text",
+          "text": "responsable / trabajador(a)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "responsible / hard-working"
+        }
+      },
+      {
+        "id": "461db7a1-d9cb-4036-ad44-7676552c8058",
+        "left": {
+          "kind": "text",
+          "text": "independiente / perezoso/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "independent / lazy"
+        }
+      },
+      {
+        "id": "225b4679-2b9f-4550-9466-f05401a1b3c7",
+        "left": {
+          "kind": "text",
+          "text": "Tengo ganas de tener éxito."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am keen to be successful."
+        }
+      },
+      {
+        "id": "58878f80-9eab-4e64-8ade-4910ecca7e27",
+        "left": {
+          "kind": "text",
+          "text": "(No) Quiero / (No) Me gusta ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I (don't) want / I (don't) like ..."
+        }
+      },
+      {
+        "id": "bebe01b3-3fa0-4440-964e-6d6057d2ea21",
+        "left": {
+          "kind": "text",
+          "text": "aprender / aprobar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to learn / to pass"
+        }
+      },
+      {
+        "id": "62598fb1-d7cd-4001-8156-1e11fe02e4bf",
+        "left": {
+          "kind": "text",
+          "text": "estudiar / repasar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to study / to revise"
+        }
+      },
+      {
+        "id": "76fe3734-2ca7-4c6a-9d12-1addc30af693",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo te preparas para el día escolar?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How do you prepare for a school day?"
+        }
+      },
+      {
+        "id": "eafcd3db-bf1f-4f6a-8199-e5255a85400a",
+        "left": {
+          "kind": "text",
+          "text": "(No/Nunca) Llego temprano / a tiempo."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I (don't/never) arrive early / on time."
+        }
+      },
+      {
+        "id": "c0f77b2b-731f-4aee-bcc3-f6e12a915e1a",
+        "left": {
+          "kind": "text",
+          "text": "¿Dónde sueles hacer los deberes?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Where do you usually do your homework?"
+        }
+      },
+      {
+        "id": "89dbd14d-c9d2-4d7b-bea8-6d6c0a0b185c",
+        "left": {
+          "kind": "text",
+          "text": "Los hago en casa o en la biblioteca."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I do it at home or in the library."
+        }
+      },
+      {
+        "id": "2b499def-02a7-4edd-9d68-98205a49b9a8",
+        "left": {
+          "kind": "text",
+          "text": "No los hago jamás."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I never do it."
+        }
+      },
+      {
+        "id": "860cc5e7-46cf-4f54-bac2-721a89c42019",
+        "left": {
+          "kind": "text",
+          "text": "¿Aprendes mucho en clase?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Do you learn a lot in class?"
+        }
+      },
+      {
+        "id": "dcf50226-2977-4ec1-a2d1-328c1f92aedd",
+        "left": {
+          "kind": "text",
+          "text": "(No) Escucho al profe / a nadie."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I (don't) listen to the teacher / to anyone."
+        }
+      },
+      {
+        "id": "d17c688e-bbb3-473d-a343-894fcd5643a2",
+        "left": {
+          "kind": "text",
+          "text": "(No) Hago todas las tareas."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I (don't) do all the homework."
+        }
+      },
+      {
+        "id": "65203384-7a2c-49ef-a8fe-f3d3669d275d",
+        "left": {
+          "kind": "text",
+          "text": "Suelo ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I usually ..."
+        }
+      },
+      {
+        "id": "aa5a4bc8-1608-4095-8fa6-af63174e5760",
+        "left": {
+          "kind": "text",
+          "text": "sacar buenas notas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "get good marks"
+        }
+      },
+      {
+        "id": "4c92b0be-2c16-4c2c-98dd-94574ea1ce16",
+        "left": {
+          "kind": "text",
+          "text": "recordar lo que necesito"
+        },
+        "right": {
+          "kind": "text",
+          "text": "remember what I need"
+        }
+      },
+      {
+        "id": "4f0a289f-2088-4ad8-aef2-3a0ffb474544",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo sería tu profesor(a) ideal?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What would your ideal teacher be like?"
+        }
+      },
+      {
+        "id": "82dfda3f-6296-43fe-b140-99ccc488378a",
+        "left": {
+          "kind": "text",
+          "text": "Mi profesor(a) ideal ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My ideal teacher ..."
+        }
+      },
+      {
+        "id": "f21b5644-55fc-47f2-8507-517c5904d6b2",
+        "left": {
+          "kind": "text",
+          "text": "haría mucho esfuerzo para ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "would make a lot of effort to ..."
+        }
+      },
+      {
+        "id": "504468a2-86f3-41e8-8fc0-bc2b69e3a4e3",
+        "left": {
+          "kind": "text",
+          "text": "no gritaría nada"
+        },
+        "right": {
+          "kind": "text",
+          "text": "wouldn't shout at all"
+        }
+      },
+      {
+        "id": "af88bfaa-7f18-444b-bf1f-abbe1650b6c0",
+        "left": {
+          "kind": "text",
+          "text": "no nos pondría demasiados deberes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "wouldn't give us too much homework"
+        }
+      },
+      {
+        "id": "80aef18b-f888-4cdb-b6c6-7a239c5a31c3",
+        "left": {
+          "kind": "text",
+          "text": "no sería demasiado estricto/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "wouldn't be too strict"
+        }
+      },
+      {
+        "id": "a4db463a-2a86-4bf2-b3a6-333d5fb6d060",
+        "left": {
+          "kind": "text",
+          "text": "nos dejaría usar el móvil"
+        },
+        "right": {
+          "kind": "text",
+          "text": "would let up use our mobile"
+        }
+      },
+      {
+        "id": "293e4a33-ef58-4f0f-8709-a3728c7b20a8",
+        "left": {
+          "kind": "text",
+          "text": "nunca llegaría tarde a clase"
+        },
+        "right": {
+          "kind": "text",
+          "text": "would never arrive late to class"
+        }
+      },
+      {
+        "id": "2237a3c6-a81d-4ebd-9029-401875882297",
+        "left": {
+          "kind": "text",
+          "text": "tendría un buen sentido del humor"
+        },
+        "right": {
+          "kind": "text",
+          "text": "would have a good sense of humour"
+        }
+      },
+      {
+        "id": "84f86855-a8b1-43e1-9a0c-f0b1febb063f",
+        "left": {
+          "kind": "text",
+          "text": "sería comprensivo/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "would be understanding"
+        }
+      },
+      {
+        "id": "eaaf31bc-e9e1-4aec-a48d-1327002adace",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo fue el viaje?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How was the trip?"
+        }
+      },
+      {
+        "id": "ae7449d1-f978-4265-8250-effa549b66ad",
+        "left": {
+          "kind": "text",
+          "text": "(des)afortunadamente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "(un)fortunately"
+        }
+      },
+      {
+        "id": "80a54ba1-8bf7-4591-8f86-9905fe43a9b9",
+        "left": {
+          "kind": "text",
+          "text": "especialmente / generalmente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "especially / generally"
+        }
+      },
+      {
+        "id": "92cc0c9b-54ce-4715-a627-62fdd543c725",
+        "left": {
+          "kind": "text",
+          "text": "inmediatamente / rápidamente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "immediately / quickly"
+        }
+      },
+      {
+        "id": "cc05c2ff-64a3-4784-b3cb-07476ad87043",
+        "left": {
+          "kind": "text",
+          "text": "recientemente / actualmente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "recently / currently"
+        }
+      },
+      {
+        "id": "d9bf22da-c5ac-4edf-b8fc-4f4e5e3b2a71",
+        "left": {
+          "kind": "text",
+          "text": "seguramente / verdaderamente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "surely / truly"
+        }
+      },
+      {
+        "id": "756e2d2c-0c70-45f5-960d-8dede5a222bd",
+        "left": {
+          "kind": "text",
+          "text": "Hicimos un viaje de fin de curso."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We went on an end-of-year trip."
+        }
+      },
+      {
+        "id": "a37184f6-c2f8-4c1f-89e7-b62f0d2e9713",
+        "left": {
+          "kind": "text",
+          "text": "El primer/segundo/tercer día ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "The first/second/third day ..."
+        }
+      },
+      {
+        "id": "0814fbff-fc2a-4e97-a99e-516f67de286f",
+        "left": {
+          "kind": "text",
+          "text": "¿Visitaste algún lugar de interés?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Did you visit any place of interest?"
+        }
+      },
+      {
+        "id": "49f964e7-4829-45e6-ae4b-0033a6a4879e",
+        "left": {
+          "kind": "text",
+          "text": "Visitamos el parque nacional ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We visited the ... national park."
+        }
+      },
+      {
+        "id": "dec7e9b2-dc07-4caa-b85f-1f90fe485a12",
+        "left": {
+          "kind": "text",
+          "text": "Fuimos al parque temático ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We went to the ... theme park."
+        }
+      },
+      {
+        "id": "c7f2103c-fb54-4dad-9dfb-d6d9d54a3629",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué otras actividades hiciste?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What other activities did you do?"
+        }
+      },
+      {
+        "id": "f946f4b1-ebe8-4c31-9283-89da2abd9a3d",
+        "left": {
+          "kind": "text",
+          "text": "Cada día hicimos actividades distintas."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We did different activities each day."
+        }
+      },
+      {
+        "id": "eb774340-3631-499b-8b10-c6488b4156bd",
+        "left": {
+          "kind": "text",
+          "text": "Asistimos a una clase de cocina."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We attended a cookery class."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

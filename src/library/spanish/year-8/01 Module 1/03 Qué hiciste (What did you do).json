@@ -1,0 +1,215 @@
+{
+  "set": {
+    "id": "c956268c-c63c-4e4e-988d-09b642d9061c",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 8 Module 1: ¿Qué hiciste? (What did you do?)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "725797fc-598e-4893-8def-087e9a78c3e7",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué hiciste en tus vacaciones"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What did you do on your summer de verano? holiday?"
+        }
+      },
+      {
+        "id": "a0b42174-57e8-44d4-a029-231a0847bb9f",
+        "left": {
+          "kind": "text",
+          "text": "Bailé."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I danced."
+        }
+      },
+      {
+        "id": "ef665362-c2c9-4d2a-a383-6d7943924752",
+        "left": {
+          "kind": "text",
+          "text": "Compré una camiseta."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I bought a T-shirt."
+        }
+      },
+      {
+        "id": "c019ae60-e5c3-4969-83d9-c9df67d1a4f9",
+        "left": {
+          "kind": "text",
+          "text": "Descansé en la playa."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I relaxed on the beach."
+        }
+      },
+      {
+        "id": "74e11f7b-acb2-47b4-a059-3b0fa793871b",
+        "left": {
+          "kind": "text",
+          "text": "Mandé SMS."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I sent texts."
+        }
+      },
+      {
+        "id": "6254ac9f-700e-4453-8b50-bc86a2150837",
+        "left": {
+          "kind": "text",
+          "text": "Monté en bicicleta."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I rode my bike."
+        }
+      },
+      {
+        "id": "2a708d83-7474-4731-87d8-c939e36275fa",
+        "left": {
+          "kind": "text",
+          "text": "Nadé en el mar."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I swam in the sea."
+        }
+      },
+      {
+        "id": "a289a771-08db-49a3-b945-823ae26f93ac",
+        "left": {
+          "kind": "text",
+          "text": "Saqué fotos."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I took photos."
+        }
+      },
+      {
+        "id": "643759d5-5efb-4bc0-b92b-d96c0535a23b",
+        "left": {
+          "kind": "text",
+          "text": "Tomé el sol."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I sunbathed."
+        }
+      },
+      {
+        "id": "6fba49ae-9c02-46f7-b7fa-d6c3f87cc4fb",
+        "left": {
+          "kind": "text",
+          "text": "Visité monumentos."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I visited monuments."
+        }
+      },
+      {
+        "id": "bdaf25fa-bf74-4ac5-b255-a4cc6018d296",
+        "left": {
+          "kind": "text",
+          "text": "No nadé en el mar."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I didn't swim in the sea."
+        }
+      },
+      {
+        "id": "a97ed295-8b49-44eb-9646-c1a0c504ca03",
+        "left": {
+          "kind": "text",
+          "text": "El último día de tus vacaciones,"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What did you do on the last day of your ¿qué hiciste? holiday?"
+        }
+      },
+      {
+        "id": "a554aebf-3938-413f-afe1-cb9aea6a4da6",
+        "left": {
+          "kind": "text",
+          "text": "Bebí una limonada."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I drank a lemonade."
+        }
+      },
+      {
+        "id": "d62e3227-56a5-45d6-9c32-6ae9361f8a61",
+        "left": {
+          "kind": "text",
+          "text": "Comí paella."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I ate paella."
+        }
+      },
+      {
+        "id": "4465bffd-e1a9-41ab-9989-e0fbf768708a",
+        "left": {
+          "kind": "text",
+          "text": "Conocí a un chico/a guapo/a."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I met a good-looking/attractive boy/girl."
+        }
+      },
+      {
+        "id": "798b6137-d355-407c-8a71-e159090552e8",
+        "left": {
+          "kind": "text",
+          "text": "Escribí SMS."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I wrote texts."
+        }
+      },
+      {
+        "id": "66889425-8517-4865-9226-c62cbacfb01c",
+        "left": {
+          "kind": "text",
+          "text": "Salí con mi hermano/a."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I went out with my brother/sister."
+        }
+      },
+      {
+        "id": "25124529-e81f-4531-984b-08aea8d8ac57",
+        "left": {
+          "kind": "text",
+          "text": "Vi un castillo interesante."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I saw an interesting castle."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

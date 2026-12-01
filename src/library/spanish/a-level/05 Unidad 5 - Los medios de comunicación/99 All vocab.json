@@ -1,0 +1,2789 @@
+{
+  "set": {
+    "id": "540e72d6-99d8-465d-a66f-6a209d4091e0",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish A Level Unidad 5 - Los medios de comunicación: All vocab",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "56339d80-85d7-4afd-a786-a1ed19d1a7ea",
+        "left": {
+          "kind": "text",
+          "text": "aislado de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "cut off from"
+        }
+      },
+      {
+        "id": "d47c88e0-7c11-4ade-85ea-0443b108b3e2",
+        "left": {
+          "kind": "text",
+          "text": "el anuncio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "advertisement"
+        }
+      },
+      {
+        "id": "baef1c43-dc12-4b61-9711-e6c573fa9b81",
+        "left": {
+          "kind": "text",
+          "text": "apagar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to switch off"
+        }
+      },
+      {
+        "id": "d8010d1c-d1af-4dff-b767-9b1e95e35f34",
+        "left": {
+          "kind": "text",
+          "text": "el aparato"
+        },
+        "right": {
+          "kind": "text",
+          "text": "machine; piece of equipment"
+        }
+      },
+      {
+        "id": "903caa14-2f7e-4b55-baf5-14f18fa49674",
+        "left": {
+          "kind": "text",
+          "text": "aplaudir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to applaud, clap"
+        }
+      },
+      {
+        "id": "df6be7e5-64fd-4716-ab2d-ee81c1272909",
+        "left": {
+          "kind": "text",
+          "text": "apropiado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "suitable"
+        }
+      },
+      {
+        "id": "49a70122-2553-4f4f-94ad-26b6a9b9a60a",
+        "left": {
+          "kind": "text",
+          "text": "la bazofia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "pigswill, rubbish"
+        }
+      },
+      {
+        "id": "a5ece4f3-42bb-4474-bacc-f2f1291f53c9",
+        "left": {
+          "kind": "text",
+          "text": "el boletín informativo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "news bulletin"
+        }
+      },
+      {
+        "id": "0d8c8e6a-ec21-411e-bee9-6641a3ceebb7",
+        "left": {
+          "kind": "text",
+          "text": "la brecha generacional"
+        },
+        "right": {
+          "kind": "text",
+          "text": "generation gap"
+        }
+      },
+      {
+        "id": "6de0e3fe-772d-4fbb-9a2c-4f6b728dac83",
+        "left": {
+          "kind": "text",
+          "text": "la caja tonta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "“the box”"
+        }
+      },
+      {
+        "id": "74a1c643-8b51-42bc-a2db-07a78014d53a",
+        "left": {
+          "kind": "text",
+          "text": "la cámara"
+        },
+        "right": {
+          "kind": "text",
+          "text": "camera"
+        }
+      },
+      {
+        "id": "4a61f4c3-4566-43f6-8fad-b2ad1dbe1016",
+        "left": {
+          "kind": "text",
+          "text": "el canal"
+        },
+        "right": {
+          "kind": "text",
+          "text": "channel"
+        }
+      },
+      {
+        "id": "c609c154-cfba-4bb5-a50c-5823d59f9040",
+        "left": {
+          "kind": "text",
+          "text": "la celebridad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "celebrity"
+        }
+      },
+      {
+        "id": "20e97e1a-90ed-4ed4-a693-6773b20c2c5e",
+        "left": {
+          "kind": "text",
+          "text": "el comentario social"
+        },
+        "right": {
+          "kind": "text",
+          "text": "social comment"
+        }
+      },
+      {
+        "id": "68d7cb3e-8425-440c-9df1-70a3d01efc3f",
+        "left": {
+          "kind": "text",
+          "text": "el concursante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "competitor"
+        }
+      },
+      {
+        "id": "166cbd88-10ec-4b3e-a13a-bbda88f975bc",
+        "left": {
+          "kind": "text",
+          "text": "el concurso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "quiz"
+        }
+      },
+      {
+        "id": "b9bdb3f3-065a-4952-9d31-7370ec80d122",
+        "left": {
+          "kind": "text",
+          "text": "el contenido"
+        },
+        "right": {
+          "kind": "text",
+          "text": "contents"
+        }
+      },
+      {
+        "id": "cac42208-aba2-4243-b86c-da79e5a27f4a",
+        "left": {
+          "kind": "text",
+          "text": "controlar los medios de comunicación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to control the media"
+        }
+      },
+      {
+        "id": "b6ccab96-a722-4397-9e8d-cfeffa4af674",
+        "left": {
+          "kind": "text",
+          "text": "el/la corresponsal"
+        },
+        "right": {
+          "kind": "text",
+          "text": "correspondent"
+        }
+      },
+      {
+        "id": "84278ffc-6926-47dc-8f89-ba538eb58e00",
+        "left": {
+          "kind": "text",
+          "text": "cotillear"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to gossip"
+        }
+      },
+      {
+        "id": "95831ad5-101b-4961-8d88-1a1670a7cccd",
+        "left": {
+          "kind": "text",
+          "text": "el cotilleo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "gossip"
+        }
+      },
+      {
+        "id": "92eb02ee-8ce1-41e3-a942-557466a69ca0",
+        "left": {
+          "kind": "text",
+          "text": "la crítica"
+        },
+        "right": {
+          "kind": "text",
+          "text": "review, criticism"
+        }
+      },
+      {
+        "id": "dfd2d222-be2b-452a-97ec-964db30d3041",
+        "left": {
+          "kind": "text",
+          "text": "el culebrón"
+        },
+        "right": {
+          "kind": "text",
+          "text": "soap opera"
+        }
+      },
+      {
+        "id": "3c37dd28-cb1d-4224-adc9-87b8256d7e07",
+        "left": {
+          "kind": "text",
+          "text": "de saldo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "cheap"
+        }
+      },
+      {
+        "id": "1130dd08-816f-41b8-a4a6-2013bf10fece",
+        "left": {
+          "kind": "text",
+          "text": "demostrar (demuestro)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to show"
+        }
+      },
+      {
+        "id": "fa0c413e-419b-42ce-b36a-2f59adbaa95e",
+        "left": {
+          "kind": "text",
+          "text": "el desastre"
+        },
+        "right": {
+          "kind": "text",
+          "text": "disaster"
+        }
+      },
+      {
+        "id": "11c7b8ab-9a5e-4138-b406-16851c3f8416",
+        "left": {
+          "kind": "text",
+          "text": "desempeñar un papel"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to play a part"
+        }
+      },
+      {
+        "id": "50ef416d-7eb9-4478-91a4-2b15c25e79f6",
+        "left": {
+          "kind": "text",
+          "text": "desolador"
+        },
+        "right": {
+          "kind": "text",
+          "text": "bleak, devastating"
+        }
+      },
+      {
+        "id": "d3ee2cc6-4e3e-4bc7-8cd6-2c9f93179cc2",
+        "left": {
+          "kind": "text",
+          "text": "difundir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to broadcast, disseminate"
+        }
+      },
+      {
+        "id": "9c588ccb-cda8-41cb-8aa6-6e95cecd6e1b",
+        "left": {
+          "kind": "text",
+          "text": "la dosis"
+        },
+        "right": {
+          "kind": "text",
+          "text": "dose, measure"
+        }
+      },
+      {
+        "id": "b66ea5b6-c8c5-4ffa-90cc-5952bcff7a53",
+        "left": {
+          "kind": "text",
+          "text": "durante el rodaje"
+        },
+        "right": {
+          "kind": "text",
+          "text": "during (the) shooting"
+        }
+      },
+      {
+        "id": "675a060f-cc8c-4878-a189-b0cfbcc229cc",
+        "left": {
+          "kind": "text",
+          "text": "embrutecerse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to become moronic"
+        }
+      },
+      {
+        "id": "0506757b-ca53-4e9e-80d7-dff0a41963a0",
+        "left": {
+          "kind": "text",
+          "text": "emitir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to broadcast"
+        }
+      },
+      {
+        "id": "4a3fd804-b442-4e94-89a7-4f7e778df78c",
+        "left": {
+          "kind": "text",
+          "text": "encender (enciendo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to switch on"
+        }
+      },
+      {
+        "id": "7b0dc71d-5934-4b47-a7eb-4065a58a3867",
+        "left": {
+          "kind": "text",
+          "text": "la encuesta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "survey"
+        }
+      },
+      {
+        "id": "efaf7796-07f8-4a14-b562-1210add23220",
+        "left": {
+          "kind": "text",
+          "text": "enloquecer (enloquezco)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to infuriate, drive crazy"
+        }
+      },
+      {
+        "id": "b1c19cc9-8450-4ab9-a4a2-c3ba23e73be8",
+        "left": {
+          "kind": "text",
+          "text": "entrar en escena"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to go on stage"
+        }
+      },
+      {
+        "id": "0544cfc7-802c-4438-af09-eb1e9872d18a",
+        "left": {
+          "kind": "text",
+          "text": "entretener (ie) (entretengo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to entertain"
+        }
+      },
+      {
+        "id": "b5b779b8-14ec-4b6a-bdb2-d8596f3ac86a",
+        "left": {
+          "kind": "text",
+          "text": "la entrevista"
+        },
+        "right": {
+          "kind": "text",
+          "text": "interview"
+        }
+      },
+      {
+        "id": "c5284513-5445-400e-a8d1-e3a102e81e5c",
+        "left": {
+          "kind": "text",
+          "text": "entrevistar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to interview"
+        }
+      },
+      {
+        "id": "a143fdc7-e324-4b33-8375-898e1b00d5bd",
+        "left": {
+          "kind": "text",
+          "text": "erradicar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to erase, get rid of"
+        }
+      },
+      {
+        "id": "c82b12ea-21e5-4888-8179-a590920b3c9d",
+        "left": {
+          "kind": "text",
+          "text": "el escenario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "stage"
+        }
+      },
+      {
+        "id": "46d771bc-d417-4ad0-9eff-2a7fc39ca52b",
+        "left": {
+          "kind": "text",
+          "text": "el espectáculo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "show"
+        }
+      },
+      {
+        "id": "9eb12031-053d-44ba-8bab-de514cabfbf1",
+        "left": {
+          "kind": "text",
+          "text": "el/la espectador/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "spectator, viewer"
+        }
+      },
+      {
+        "id": "6d9eb258-e7a5-4a9e-a5f1-07584b84c87b",
+        "left": {
+          "kind": "text",
+          "text": "el esperpento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "nonsense"
+        }
+      },
+      {
+        "id": "75b74140-06d1-4c38-a313-195e295b8ae5",
+        "left": {
+          "kind": "text",
+          "text": "el estado de ánimo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "state of mind"
+        }
+      },
+      {
+        "id": "43bc11ff-b3bc-476e-b55f-9116dd1eb2b8",
+        "left": {
+          "kind": "text",
+          "text": "estar (estoy) a la moda"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be trendy"
+        }
+      },
+      {
+        "id": "a1e3985f-6f93-441b-8577-02e67366ff08",
+        "left": {
+          "kind": "text",
+          "text": "la estrella"
+        },
+        "right": {
+          "kind": "text",
+          "text": "star"
+        }
+      },
+      {
+        "id": "0f66843c-6288-4d27-b9af-a24e3852a3cf",
+        "left": {
+          "kind": "text",
+          "text": "el estreno"
+        },
+        "right": {
+          "kind": "text",
+          "text": "first appearance; premiere"
+        }
+      },
+      {
+        "id": "765465d9-a6dd-4b22-81ac-f3cc99387970",
+        "left": {
+          "kind": "text",
+          "text": "el éxito rotundo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "roaring success"
+        }
+      },
+      {
+        "id": "a75116f0-b293-4ecc-a67e-ee5acb6fb963",
+        "left": {
+          "kind": "text",
+          "text": "el género"
+        },
+        "right": {
+          "kind": "text",
+          "text": "genre (of music, literature etc)"
+        }
+      },
+      {
+        "id": "55634de5-1c39-45f7-b1a8-129bd545d476",
+        "left": {
+          "kind": "text",
+          "text": "el guión"
+        },
+        "right": {
+          "kind": "text",
+          "text": "script"
+        }
+      },
+      {
+        "id": "7217ade0-714d-43af-b705-29b1c997b7c3",
+        "left": {
+          "kind": "text",
+          "text": "hacer zapping"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to change channels, to zap"
+        }
+      },
+      {
+        "id": "c5077412-aa0f-404a-b4de-ae842e0f8ae1",
+        "left": {
+          "kind": "text",
+          "text": "identificarse con"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to identify, be identified with"
+        }
+      },
+      {
+        "id": "a66060ab-d823-41e3-9cfe-130dd01e5cf4",
+        "left": {
+          "kind": "text",
+          "text": "el ídolo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "idol"
+        }
+      },
+      {
+        "id": "be82483b-db1e-4b33-9da4-4e5b2632f3d6",
+        "left": {
+          "kind": "text",
+          "text": "la imagen"
+        },
+        "right": {
+          "kind": "text",
+          "text": "image"
+        }
+      },
+      {
+        "id": "4e5c3aea-c1bc-4c57-b4d3-ac2194608c40",
+        "left": {
+          "kind": "text",
+          "text": "(no) te importa un bledo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "you couldn’t give a damn"
+        }
+      },
+      {
+        "id": "f71b4f16-ecb3-42ad-9e44-0ff115e63a55",
+        "left": {
+          "kind": "text",
+          "text": "índice de audiencia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "ratings"
+        }
+      },
+      {
+        "id": "fe171179-e56d-4709-bb87-0c4ec2f7556f",
+        "left": {
+          "kind": "text",
+          "text": "influir (influyo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to influence"
+        }
+      },
+      {
+        "id": "8b71aafc-6024-4acb-9860-41a0aafbf835",
+        "left": {
+          "kind": "text",
+          "text": "la interpretación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "performance"
+        }
+      },
+      {
+        "id": "a9d84128-4a44-470a-a447-9879faedf7f7",
+        "left": {
+          "kind": "text",
+          "text": "interpretar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to interpret; to perform"
+        }
+      },
+      {
+        "id": "225d8de2-4dbe-4c1a-acfa-f9f92df56ff9",
+        "left": {
+          "kind": "text",
+          "text": "el intérprete"
+        },
+        "right": {
+          "kind": "text",
+          "text": "performer"
+        }
+      },
+      {
+        "id": "a55ddb66-2f0e-4253-9be8-d793eacda1d0",
+        "left": {
+          "kind": "text",
+          "text": "la intimidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "privacy"
+        }
+      },
+      {
+        "id": "3e193844-8a34-4b3b-b07b-8f5e8ac14235",
+        "left": {
+          "kind": "text",
+          "text": "el mando a distancia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "remote control"
+        }
+      },
+      {
+        "id": "4e51ae4f-815b-4583-9631-986f9185584c",
+        "left": {
+          "kind": "text",
+          "text": "mediático"
+        },
+        "right": {
+          "kind": "text",
+          "text": "(of the) media"
+        }
+      },
+      {
+        "id": "195e7cf7-be74-4703-8488-12b68b6b17ab",
+        "left": {
+          "kind": "text",
+          "text": "la pantalla"
+        },
+        "right": {
+          "kind": "text",
+          "text": "screen"
+        }
+      },
+      {
+        "id": "ff067a74-f899-4ff5-a120-ded6fe7211be",
+        "left": {
+          "kind": "text",
+          "text": "el papel principal"
+        },
+        "right": {
+          "kind": "text",
+          "text": "leading role"
+        }
+      },
+      {
+        "id": "71da25b3-8bc1-4e8d-8e9b-b68c6f5882f1",
+        "left": {
+          "kind": "text",
+          "text": "pasar de moda"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to go out of fashion"
+        }
+      },
+      {
+        "id": "929cd365-008e-4978-b3c6-9a43d5044a4a",
+        "left": {
+          "kind": "text",
+          "text": "la película de amor"
+        },
+        "right": {
+          "kind": "text",
+          "text": "romantic film"
+        }
+      },
+      {
+        "id": "97ffb639-564a-40c8-acb4-26b321215e6a",
+        "left": {
+          "kind": "text",
+          "text": "la película de dibujos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "cartoon"
+        }
+      },
+      {
+        "id": "18cc74ca-f438-4f8d-8ee3-4ae94e761d7e",
+        "left": {
+          "kind": "text",
+          "text": "el plató"
+        },
+        "right": {
+          "kind": "text",
+          "text": "set (cinema,TV)"
+        }
+      },
+      {
+        "id": "fe409512-c13c-45fb-aa79-3670feeaa582",
+        "left": {
+          "kind": "text",
+          "text": "polémico"
+        },
+        "right": {
+          "kind": "text",
+          "text": "controversial"
+        }
+      },
+      {
+        "id": "9be1f0b0-a3b9-4cc9-b977-c5198fb5c002",
+        "left": {
+          "kind": "text",
+          "text": "poner (pongo) (un programa)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to put on/show (a programme)"
+        }
+      },
+      {
+        "id": "1ee974d2-ec6a-49bd-b5e0-421227cdb988",
+        "left": {
+          "kind": "text",
+          "text": "poner (pongo) verde a alguien"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to run somebody down, “slag” somebody off"
+        }
+      },
+      {
+        "id": "1cde5f4e-0e4d-4668-949e-67a2b87b92bb",
+        "left": {
+          "kind": "text",
+          "text": "el programa concurso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "quiz show"
+        }
+      },
+      {
+        "id": "4580c99f-6128-4fc3-b138-8e854d9e8176",
+        "left": {
+          "kind": "text",
+          "text": "el programa de citas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "dating show"
+        }
+      },
+      {
+        "id": "d072a28f-1ac3-4e34-9e69-bb0eff207790",
+        "left": {
+          "kind": "text",
+          "text": "el programa de corazón"
+        },
+        "right": {
+          "kind": "text",
+          "text": "gossip programme"
+        }
+      },
+      {
+        "id": "30fca43b-34e7-4820-b304-0e71c617872d",
+        "left": {
+          "kind": "text",
+          "text": "la puesta en escena"
+        },
+        "right": {
+          "kind": "text",
+          "text": "performance"
+        }
+      },
+      {
+        "id": "2dab6429-7318-4afd-b840-0e346638c0d5",
+        "left": {
+          "kind": "text",
+          "text": "el reconocimiento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "recognition, acceptance"
+        }
+      },
+      {
+        "id": "a0f6f57a-759b-464e-aaee-b201a51fc55d",
+        "left": {
+          "kind": "text",
+          "text": "relajante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "relaxing"
+        }
+      },
+      {
+        "id": "e9a8f611-fd2c-4383-a946-7f811336669d",
+        "left": {
+          "kind": "text",
+          "text": "el remordimiento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "regret"
+        }
+      },
+      {
+        "id": "95b8e5c2-69b5-4039-8783-441bcf6b85c1",
+        "left": {
+          "kind": "text",
+          "text": "la reseña"
+        },
+        "right": {
+          "kind": "text",
+          "text": "review"
+        }
+      },
+      {
+        "id": "a2396fb8-4802-45a9-967d-770f71f0932f",
+        "left": {
+          "kind": "text",
+          "text": "sacar provecho de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to benefit from, profit by"
+        }
+      },
+      {
+        "id": "558d0e98-3ffc-4b5a-baf8-94626d39cf0b",
+        "left": {
+          "kind": "text",
+          "text": "la sensibilidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sensitivity"
+        }
+      },
+      {
+        "id": "f90e551b-0e98-4a85-aa1f-ce764e623c35",
+        "left": {
+          "kind": "text",
+          "text": "ser (soy) aficionado a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be keen on"
+        }
+      },
+      {
+        "id": "ed48561f-b7d2-4c36-a5a8-07232fdecbbe",
+        "left": {
+          "kind": "text",
+          "text": "sumergirse (me sumerjo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to immerse, bury oneself"
+        }
+      },
+      {
+        "id": "dcb5342d-9cd1-40f0-b87a-0c267b73cf58",
+        "left": {
+          "kind": "text",
+          "text": "la telebasura"
+        },
+        "right": {
+          "kind": "text",
+          "text": "trashy TV"
+        }
+      },
+      {
+        "id": "6a9c14bf-d852-47dc-b0e1-531288ea47bd",
+        "left": {
+          "kind": "text",
+          "text": "la telenovela"
+        },
+        "right": {
+          "kind": "text",
+          "text": "TV soap"
+        }
+      },
+      {
+        "id": "101cc012-cacc-4bfb-90dc-93754944de89",
+        "left": {
+          "kind": "text",
+          "text": "el/la telespectador/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "(TV) viewer"
+        }
+      },
+      {
+        "id": "b292511b-f21e-4f48-ab6d-e6d228ac5bce",
+        "left": {
+          "kind": "text",
+          "text": "las tonterías"
+        },
+        "right": {
+          "kind": "text",
+          "text": "nonsense"
+        }
+      },
+      {
+        "id": "36923c6c-cd26-4e5e-96ef-a2db9364a20f",
+        "left": {
+          "kind": "text",
+          "text": "transmitir en diferido"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to record and show later"
+        }
+      },
+      {
+        "id": "c659afc9-0cd9-4f6b-845e-b47cb42484ca",
+        "left": {
+          "kind": "text",
+          "text": "transmitir en directo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to broadcast live"
+        }
+      },
+      {
+        "id": "dbee29ba-724b-424a-b91f-d4b1f0926378",
+        "left": {
+          "kind": "text",
+          "text": "tratar un tema"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to tackle a theme"
+        }
+      },
+      {
+        "id": "caeb1bc7-a9ad-4827-810e-1f672bd76329",
+        "left": {
+          "kind": "text",
+          "text": "la venganza"
+        },
+        "right": {
+          "kind": "text",
+          "text": "revenge"
+        }
+      },
+      {
+        "id": "29bf2b64-7f21-40dd-94cb-0bf33965b4cc",
+        "left": {
+          "kind": "text",
+          "text": "a través de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "by means of, via"
+        }
+      },
+      {
+        "id": "bf7e6be5-a346-462f-9176-bc54bb6bfef2",
+        "left": {
+          "kind": "text",
+          "text": "accesible"
+        },
+        "right": {
+          "kind": "text",
+          "text": "accessible"
+        }
+      },
+      {
+        "id": "b9a87b67-2aac-477b-8387-ca1c5b0dedf4",
+        "left": {
+          "kind": "text",
+          "text": "la agencia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "agency"
+        }
+      },
+      {
+        "id": "f6098092-1097-435c-94b9-9ea26e59b557",
+        "left": {
+          "kind": "text",
+          "text": "ampliar (amplío)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to extend, widen"
+        }
+      },
+      {
+        "id": "b4165de5-ee11-43d0-9968-7a28887ee65d",
+        "left": {
+          "kind": "text",
+          "text": "analfabeto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "illiterate"
+        }
+      },
+      {
+        "id": "2e9a1368-355d-4037-8fbe-a80997cef70c",
+        "left": {
+          "kind": "text",
+          "text": "anunciar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to advertise"
+        }
+      },
+      {
+        "id": "7e6762e7-177e-4fe5-ac02-4649313366bf",
+        "left": {
+          "kind": "text",
+          "text": "la aplicación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "application, “app”"
+        }
+      },
+      {
+        "id": "a4ee2e1a-2f31-4a52-aa20-95ea2fb11af9",
+        "left": {
+          "kind": "text",
+          "text": "el buscador"
+        },
+        "right": {
+          "kind": "text",
+          "text": "search engine"
+        }
+      },
+      {
+        "id": "cbb727dd-9d5d-4aba-8ba1-54425d26ef39",
+        "left": {
+          "kind": "text",
+          "text": "la calidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "quality"
+        }
+      },
+      {
+        "id": "4363ff38-7ed7-46f1-85b8-c9fb4b09ff85",
+        "left": {
+          "kind": "text",
+          "text": "la censura"
+        },
+        "right": {
+          "kind": "text",
+          "text": "censorship"
+        }
+      },
+      {
+        "id": "d382d009-b663-4333-a2e4-2551043fcb0b",
+        "left": {
+          "kind": "text",
+          "text": "censurar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to censor"
+        }
+      },
+      {
+        "id": "45049ff1-0f1a-4d44-96f0-977da7441bde",
+        "left": {
+          "kind": "text",
+          "text": "conectarse a la red"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to connect to the web"
+        }
+      },
+      {
+        "id": "f4bfcf62-85c1-4704-a3a2-8597a8918bc5",
+        "left": {
+          "kind": "text",
+          "text": "el diario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "newspaper"
+        }
+      },
+      {
+        "id": "c12d1b12-2ad2-443e-b982-561f9500b82c",
+        "left": {
+          "kind": "text",
+          "text": "la difusión"
+        },
+        "right": {
+          "kind": "text",
+          "text": "dissemination"
+        }
+      },
+      {
+        "id": "ce18b19a-7f1d-4deb-8570-e915fec7190b",
+        "left": {
+          "kind": "text",
+          "text": "disponible"
+        },
+        "right": {
+          "kind": "text",
+          "text": "available"
+        }
+      },
+      {
+        "id": "e6deb3ab-3727-4620-973d-7f2750fc46ec",
+        "left": {
+          "kind": "text",
+          "text": "el dispositivo (móvil)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "(mobile) device"
+        }
+      },
+      {
+        "id": "b1b0fde1-4a92-4ba0-8205-0b45c8c2c4cc",
+        "left": {
+          "kind": "text",
+          "text": "el/la editor/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "editor"
+        }
+      },
+      {
+        "id": "c3e09a67-f395-4d30-856c-2659d1f3f373",
+        "left": {
+          "kind": "text",
+          "text": "la editorial"
+        },
+        "right": {
+          "kind": "text",
+          "text": "publishing-house"
+        }
+      },
+      {
+        "id": "aaf925fa-991c-413c-85f4-2e04314c686c",
+        "left": {
+          "kind": "text",
+          "text": "el ejemplar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "copy"
+        }
+      },
+      {
+        "id": "a838f83e-b649-4b0c-a1ec-e6319827a009",
+        "left": {
+          "kind": "text",
+          "text": "enriquecer (enriquezco)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to enrich, improve"
+        }
+      },
+      {
+        "id": "5fc344f5-d919-4650-b5d4-69846f8adecc",
+        "left": {
+          "kind": "text",
+          "text": "el entretenimiento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "entertainment"
+        }
+      },
+      {
+        "id": "4e9ee4f3-c444-4022-9aa2-788947f056f3",
+        "left": {
+          "kind": "text",
+          "text": "estar (estoy) al día"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to keep up with the news"
+        }
+      },
+      {
+        "id": "7d66177a-fda4-4d8c-9fc8-5a43c64c5a48",
+        "left": {
+          "kind": "text",
+          "text": "el estreno"
+        },
+        "right": {
+          "kind": "text",
+          "text": "premiere"
+        }
+      },
+      {
+        "id": "05cb6b81-b5bd-48f8-8380-2065d8528ff4",
+        "left": {
+          "kind": "text",
+          "text": "fiable"
+        },
+        "right": {
+          "kind": "text",
+          "text": "reliable"
+        }
+      },
+      {
+        "id": "c71dc66a-b53d-43dd-b488-64b74a7d3103",
+        "left": {
+          "kind": "text",
+          "text": "financiero"
+        },
+        "right": {
+          "kind": "text",
+          "text": "financial"
+        }
+      },
+      {
+        "id": "4cb0a8f0-a62b-48a7-93f4-dbca0427c9df",
+        "left": {
+          "kind": "text",
+          "text": "el/la fotoperiodista"
+        },
+        "right": {
+          "kind": "text",
+          "text": "photojournalist"
+        }
+      },
+      {
+        "id": "789fe476-b47d-43da-bd7b-9a98611308ef",
+        "left": {
+          "kind": "text",
+          "text": "la fuente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "source"
+        }
+      },
+      {
+        "id": "b8387e43-6c95-4c5b-908d-c066343d5484",
+        "left": {
+          "kind": "text",
+          "text": "las horas de oficina"
+        },
+        "right": {
+          "kind": "text",
+          "text": "office hours"
+        }
+      },
+      {
+        "id": "56c01dac-ba7e-46d9-909e-7b5b6df16b01",
+        "left": {
+          "kind": "text",
+          "text": "la impresión"
+        },
+        "right": {
+          "kind": "text",
+          "text": "printing"
+        }
+      },
+      {
+        "id": "cedce2b5-b471-42a2-9ccd-e06d15c328cc",
+        "left": {
+          "kind": "text",
+          "text": "imprimir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to print"
+        }
+      },
+      {
+        "id": "1a36da80-c700-4448-9bf0-ceddcd030601",
+        "left": {
+          "kind": "text",
+          "text": "el informe"
+        },
+        "right": {
+          "kind": "text",
+          "text": "report"
+        }
+      },
+      {
+        "id": "25e6a514-372c-40ca-b094-628252eea601",
+        "left": {
+          "kind": "text",
+          "text": "los ingresos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "income"
+        }
+      },
+      {
+        "id": "b53b1ee3-ea88-4360-bd6b-0491b1435389",
+        "left": {
+          "kind": "text",
+          "text": "el/la internauta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "surfer"
+        }
+      },
+      {
+        "id": "ae699a18-16d4-4fbd-b0c2-35bab777a481",
+        "left": {
+          "kind": "text",
+          "text": "la irrupción"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sudden appearance"
+        }
+      },
+      {
+        "id": "c6052d57-831d-4a47-86db-39aba3430482",
+        "left": {
+          "kind": "text",
+          "text": "jubilado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "retired"
+        }
+      },
+      {
+        "id": "6ec31cd2-1622-4448-81d1-0092dbdfb76e",
+        "left": {
+          "kind": "text",
+          "text": "la laptop"
+        },
+        "right": {
+          "kind": "text",
+          "text": "laptop"
+        }
+      },
+      {
+        "id": "c494218c-00fd-4018-90ed-89a7832f8461",
+        "left": {
+          "kind": "text",
+          "text": "el/la lector/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "reader"
+        }
+      },
+      {
+        "id": "17d85c6d-bed0-45c1-a477-5c7db1c092fe",
+        "left": {
+          "kind": "text",
+          "text": "el lenguaje periodístico"
+        },
+        "right": {
+          "kind": "text",
+          "text": "journalese"
+        }
+      },
+      {
+        "id": "be605194-1099-4781-8406-ce2598d626c3",
+        "left": {
+          "kind": "text",
+          "text": "la libertad de expresión"
+        },
+        "right": {
+          "kind": "text",
+          "text": "freedom of expression"
+        }
+      },
+      {
+        "id": "0d16cc2d-fa00-480c-9ae7-945dbaf9c146",
+        "left": {
+          "kind": "text",
+          "text": "la llegada"
+        },
+        "right": {
+          "kind": "text",
+          "text": "arrival"
+        }
+      },
+      {
+        "id": "8af4d60e-9907-4554-94e3-faf4593fa63b",
+        "left": {
+          "kind": "text",
+          "text": "el montón de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "pile of, lots of"
+        }
+      },
+      {
+        "id": "648f76e7-e8df-449d-bd6e-365a805d85a2",
+        "left": {
+          "kind": "text",
+          "text": "navegar por la Web"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to browse"
+        }
+      },
+      {
+        "id": "bee6146c-39b4-4290-8bd8-da2cea205cad",
+        "left": {
+          "kind": "text",
+          "text": "la noticia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "news item"
+        }
+      },
+      {
+        "id": "7ce9d9c2-1a24-4375-808d-8ecbb46c0865",
+        "left": {
+          "kind": "text",
+          "text": "las noticias"
+        },
+        "right": {
+          "kind": "text",
+          "text": "news"
+        }
+      },
+      {
+        "id": "106ae131-fc50-4355-ab0b-ed13cd19e3c0",
+        "left": {
+          "kind": "text",
+          "text": "la oferta informativa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "news offer"
+        }
+      },
+      {
+        "id": "b817910a-3242-4e28-85fd-e9a7ed1caec6",
+        "left": {
+          "kind": "text",
+          "text": "la página"
+        },
+        "right": {
+          "kind": "text",
+          "text": "page"
+        }
+      },
+      {
+        "id": "3bd626fa-6270-406b-8605-ada943019c53",
+        "left": {
+          "kind": "text",
+          "text": "par"
+        },
+        "right": {
+          "kind": "text",
+          "text": "even (number)"
+        }
+      },
+      {
+        "id": "67e28f10-275e-48a8-b211-0128f6aea094",
+        "left": {
+          "kind": "text",
+          "text": "el periódico digital"
+        },
+        "right": {
+          "kind": "text",
+          "text": "digital, on-line newspaper"
+        }
+      },
+      {
+        "id": "1e097127-09c5-4c9c-b6c1-911a684ca620",
+        "left": {
+          "kind": "text",
+          "text": "el periódico impreso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "printed newspaper"
+        }
+      },
+      {
+        "id": "6369113e-6a37-465a-963d-3ff28ff2ef0c",
+        "left": {
+          "kind": "text",
+          "text": "el periodismo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "journalism"
+        }
+      },
+      {
+        "id": "8265f0b7-5195-48d1-8671-79b484e85721",
+        "left": {
+          "kind": "text",
+          "text": "el/la periodista"
+        },
+        "right": {
+          "kind": "text",
+          "text": "journalist"
+        }
+      },
+      {
+        "id": "41675d63-ba51-4b9c-bfb8-9060703203dd",
+        "left": {
+          "kind": "text",
+          "text": "la política"
+        },
+        "right": {
+          "kind": "text",
+          "text": "politics"
+        }
+      },
+      {
+        "id": "926e6a96-ce71-4bd3-81c8-1377ecf7b2bc",
+        "left": {
+          "kind": "text",
+          "text": "el/la político/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "politician"
+        }
+      },
+      {
+        "id": "8f4eedda-d84f-4b7c-8555-299b75bf7925",
+        "left": {
+          "kind": "text",
+          "text": "la portada"
+        },
+        "right": {
+          "kind": "text",
+          "text": "front page"
+        }
+      },
+      {
+        "id": "b76f5338-6a03-44b4-b60d-d3677fca303e",
+        "left": {
+          "kind": "text",
+          "text": "el portátil"
+        },
+        "right": {
+          "kind": "text",
+          "text": "laptop"
+        }
+      },
+      {
+        "id": "ed4e6b00-240d-4993-9b01-f52a60358453",
+        "left": {
+          "kind": "text",
+          "text": "la prensa amarilla / sensacionalista"
+        },
+        "right": {
+          "kind": "text",
+          "text": "gutter press"
+        }
+      },
+      {
+        "id": "367d7dfc-833c-4dbd-a1a7-52c65ab4bf4e",
+        "left": {
+          "kind": "text",
+          "text": "la prensa rosa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "celebrity and gossip magazines"
+        }
+      },
+      {
+        "id": "1746a5aa-cc54-4438-adf9-5d3eb2376b32",
+        "left": {
+          "kind": "text",
+          "text": "la prensa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the press"
+        }
+      },
+      {
+        "id": "85413006-1bd2-436f-b052-6f9bc77bdd69",
+        "left": {
+          "kind": "text",
+          "text": "el producto de pago"
+        },
+        "right": {
+          "kind": "text",
+          "text": "product to be paid for"
+        }
+      },
+      {
+        "id": "32e8cffe-b9ff-44a5-b251-44f31a59248e",
+        "left": {
+          "kind": "text",
+          "text": "promocional"
+        },
+        "right": {
+          "kind": "text",
+          "text": "promotional"
+        }
+      },
+      {
+        "id": "bc0d0b32-1229-4ba0-9242-f9a52c8cf0f9",
+        "left": {
+          "kind": "text",
+          "text": "el proveedor de servicios"
+        },
+        "right": {
+          "kind": "text",
+          "text": "service provider"
+        }
+      },
+      {
+        "id": "d448a149-4f85-4742-b807-a668c919ce76",
+        "left": {
+          "kind": "text",
+          "text": "publicar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to publish, print"
+        }
+      },
+      {
+        "id": "9dc1d303-e688-4153-83ed-bf61f15a78d3",
+        "left": {
+          "kind": "text",
+          "text": "la publicidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "publicity; advertising; advert"
+        }
+      },
+      {
+        "id": "0475dac1-3a5c-4c99-82c0-bddaa7004435",
+        "left": {
+          "kind": "text",
+          "text": "el quiosco"
+        },
+        "right": {
+          "kind": "text",
+          "text": "kiosk"
+        }
+      },
+      {
+        "id": "cf63159f-bfd7-4a18-ae18-9b2736aa8c23",
+        "left": {
+          "kind": "text",
+          "text": "la red social"
+        },
+        "right": {
+          "kind": "text",
+          "text": "social network"
+        }
+      },
+      {
+        "id": "971b9748-86c8-49b6-ab69-3e5d946cfe3a",
+        "left": {
+          "kind": "text",
+          "text": "la redacción"
+        },
+        "right": {
+          "kind": "text",
+          "text": "drafting; editorial staff"
+        }
+      },
+      {
+        "id": "a674e9ca-2dfd-4a7c-84ac-8b07119d91d8",
+        "left": {
+          "kind": "text",
+          "text": "redactar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to edit, draft"
+        }
+      },
+      {
+        "id": "9b3526ad-b788-4754-bc43-bdb4b04c8d33",
+        "left": {
+          "kind": "text",
+          "text": "el/la redactor/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "editor"
+        }
+      },
+      {
+        "id": "79052243-132d-4967-a6f9-6b4f6e447aca",
+        "left": {
+          "kind": "text",
+          "text": "regalar algo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to give something as a present"
+        }
+      },
+      {
+        "id": "f36532b5-1ef7-4ced-a062-ada6be5bbbfa",
+        "left": {
+          "kind": "text",
+          "text": "relacionado con"
+        },
+        "right": {
+          "kind": "text",
+          "text": "linked with"
+        }
+      },
+      {
+        "id": "957a35ea-1b68-4d44-b712-7e9cdc60248c",
+        "left": {
+          "kind": "text",
+          "text": "el/la reportero/a de noticias"
+        },
+        "right": {
+          "kind": "text",
+          "text": "news reporter"
+        }
+      },
+      {
+        "id": "49315eab-c665-49eb-80e9-8a1d90b2d48b",
+        "left": {
+          "kind": "text",
+          "text": "la retransmisión en directo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "live transmission, broadcast"
+        }
+      },
+      {
+        "id": "a9b2f346-3fa9-4ca6-9ed9-4eda137f3d37",
+        "left": {
+          "kind": "text",
+          "text": "la revista de corazón"
+        },
+        "right": {
+          "kind": "text",
+          "text": "celebrity and gossip magazine"
+        }
+      },
+      {
+        "id": "88b9d7e0-0eab-4780-a681-ca70055b3875",
+        "left": {
+          "kind": "text",
+          "text": "la rueda de prensa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "press conference"
+        }
+      },
+      {
+        "id": "26cec9a2-b529-43de-b92c-cf8e8e55a567",
+        "left": {
+          "kind": "text",
+          "text": "el satélite"
+        },
+        "right": {
+          "kind": "text",
+          "text": "satellite"
+        }
+      },
+      {
+        "id": "c2bbd9ad-92d2-4b48-bde5-fed393217cdc",
+        "left": {
+          "kind": "text",
+          "text": "semanal"
+        },
+        "right": {
+          "kind": "text",
+          "text": "weekly"
+        }
+      },
+      {
+        "id": "66b62d9f-4a83-4597-96af-0241b8968e61",
+        "left": {
+          "kind": "text",
+          "text": "el servidor"
+        },
+        "right": {
+          "kind": "text",
+          "text": "server"
+        }
+      },
+      {
+        "id": "a9296b87-90dd-4667-ab2b-949681681d0c",
+        "left": {
+          "kind": "text",
+          "text": "el sitio web"
+        },
+        "right": {
+          "kind": "text",
+          "text": "website"
+        }
+      },
+      {
+        "id": "7df730f5-94f0-4777-9203-281af9211ae5",
+        "left": {
+          "kind": "text",
+          "text": "subtitulado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "subtitled"
+        }
+      },
+      {
+        "id": "461b1bce-6ad9-4cdb-b920-5ef53034a4c9",
+        "left": {
+          "kind": "text",
+          "text": "la tableta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "tablet"
+        }
+      },
+      {
+        "id": "3dc93262-a987-4004-908e-9862cd3fd02f",
+        "left": {
+          "kind": "text",
+          "text": "el teclado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "keyboard"
+        }
+      },
+      {
+        "id": "27310d2b-f3b9-4487-9fb8-9e60accab8e9",
+        "left": {
+          "kind": "text",
+          "text": "el telediario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "TV news"
+        }
+      },
+      {
+        "id": "be41326f-e1cf-4062-9193-ef0514d2f40c",
+        "left": {
+          "kind": "text",
+          "text": "el valor"
+        },
+        "right": {
+          "kind": "text",
+          "text": "value"
+        }
+      },
+      {
+        "id": "856b3d63-3268-4901-915e-7f47a4977cd7",
+        "left": {
+          "kind": "text",
+          "text": "la vía de escape"
+        },
+        "right": {
+          "kind": "text",
+          "text": "escape route"
+        }
+      },
+      {
+        "id": "aff861d9-a722-47cd-9663-7439d316be87",
+        "left": {
+          "kind": "text",
+          "text": "el videojuego"
+        },
+        "right": {
+          "kind": "text",
+          "text": "video-game"
+        }
+      },
+      {
+        "id": "0d966d36-39cc-4927-a3ef-f5adb4390584",
+        "left": {
+          "kind": "text",
+          "text": "el/la activista"
+        },
+        "right": {
+          "kind": "text",
+          "text": "activist"
+        }
+      },
+      {
+        "id": "463f0470-bd93-47bf-a4f6-8d1a1dc26389",
+        "left": {
+          "kind": "text",
+          "text": "a cuentagotas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "by dribs and drabs"
+        }
+      },
+      {
+        "id": "bfb4cec2-e9dc-4680-bd22-6e8e64e714ff",
+        "left": {
+          "kind": "text",
+          "text": "actualizar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to update"
+        }
+      },
+      {
+        "id": "607ec825-4586-481f-bfd5-99b439e0a983",
+        "left": {
+          "kind": "text",
+          "text": "adicto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "addicted, hooked"
+        }
+      },
+      {
+        "id": "98b9c9b1-f457-47e7-bf32-e4f5379c0bfa",
+        "left": {
+          "kind": "text",
+          "text": "adjuntar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to attach"
+        }
+      },
+      {
+        "id": "14ba228c-fa3f-4abc-b210-3234a4368a55",
+        "left": {
+          "kind": "text",
+          "text": "alimentar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to feed"
+        }
+      },
+      {
+        "id": "e37ee444-a3eb-4438-89a2-9f3cc6fb6e9a",
+        "left": {
+          "kind": "text",
+          "text": "la almohadilla (#)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "hash (#)"
+        }
+      },
+      {
+        "id": "ac267869-e75d-493a-8db3-67255ee245da",
+        "left": {
+          "kind": "text",
+          "text": "aportar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to bring in"
+        }
+      },
+      {
+        "id": "f488a636-10f8-4c72-8c58-33435eef39b0",
+        "left": {
+          "kind": "text",
+          "text": "arrasar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to triumph"
+        }
+      },
+      {
+        "id": "ce417b37-e960-4d38-8142-85fca3b5e1f6",
+        "left": {
+          "kind": "text",
+          "text": "bajar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to download"
+        }
+      },
+      {
+        "id": "9857bec7-62aa-4238-8cb6-17f380adb7ea",
+        "left": {
+          "kind": "text",
+          "text": "borrar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to erase"
+        }
+      },
+      {
+        "id": "1d365c91-bae7-49b0-bdeb-d601a13b4062",
+        "left": {
+          "kind": "text",
+          "text": "captar talento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to head hunt"
+        }
+      },
+      {
+        "id": "8f8fe443-a54f-4033-b3c6-588fe797d795",
+        "left": {
+          "kind": "text",
+          "text": "el carácter"
+        },
+        "right": {
+          "kind": "text",
+          "text": "character, digit"
+        }
+      },
+      {
+        "id": "a37388f0-a6f1-4418-b8f3-5a8555f5c37a",
+        "left": {
+          "kind": "text",
+          "text": "categorizar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to classify, to categorise"
+        }
+      },
+      {
+        "id": "d33d116e-5a8b-4a34-8e9a-773e2d995926",
+        "left": {
+          "kind": "text",
+          "text": "chatear"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to chat"
+        }
+      },
+      {
+        "id": "3159d53d-79d3-4654-9189-14f26a206ae9",
+        "left": {
+          "kind": "text",
+          "text": "colgar (cuelgo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to upload, to post"
+        }
+      },
+      {
+        "id": "aef9281c-30f9-4915-8a3e-d89e6b82d3c4",
+        "left": {
+          "kind": "text",
+          "text": "compartir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to share"
+        }
+      },
+      {
+        "id": "754fdb3c-70a3-44ec-b2c7-849cef91e76b",
+        "left": {
+          "kind": "text",
+          "text": "contar nuestra vida (cuento)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to reveal your life"
+        }
+      },
+      {
+        "id": "87621704-6847-4c2d-9a07-3b8054410ae1",
+        "left": {
+          "kind": "text",
+          "text": "conversar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to have a conversation"
+        }
+      },
+      {
+        "id": "885eec1c-46b7-412f-8627-446c07404310",
+        "left": {
+          "kind": "text",
+          "text": "crear eventos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to create events"
+        }
+      },
+      {
+        "id": "e93f7322-5bc4-4b53-9b0d-757324277630",
+        "left": {
+          "kind": "text",
+          "text": "la crítica"
+        },
+        "right": {
+          "kind": "text",
+          "text": "criticism"
+        }
+      },
+      {
+        "id": "99326c49-cc04-4f6f-9178-cfa21669ec4d",
+        "left": {
+          "kind": "text",
+          "text": "darse (doy) de alta/baja"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to join, to sign up/to unsubscribe"
+        }
+      },
+      {
+        "id": "ce4e8a70-afd1-40ba-9b8d-cd2f9f8b0bbc",
+        "left": {
+          "kind": "text",
+          "text": "dejarse influir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be influenced"
+        }
+      },
+      {
+        "id": "88e8bff7-770b-4b32-a514-21917e56df78",
+        "left": {
+          "kind": "text",
+          "text": "descargar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to download"
+        }
+      },
+      {
+        "id": "d0c3164b-8908-422f-9954-b7dee1dba9ca",
+        "left": {
+          "kind": "text",
+          "text": "destacar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to stand out"
+        }
+      },
+      {
+        "id": "9d7c1aa2-3b5d-449d-b292-3df4ba2d10d3",
+        "left": {
+          "kind": "text",
+          "text": "detectar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to detect"
+        }
+      },
+      {
+        "id": "67893539-89a2-42c0-b052-7f80bcc0d944",
+        "left": {
+          "kind": "text",
+          "text": "el emoticón"
+        },
+        "right": {
+          "kind": "text",
+          "text": "emoticon"
+        }
+      },
+      {
+        "id": "8f77ee6d-bad5-4f27-8b41-47686dd9df32",
+        "left": {
+          "kind": "text",
+          "text": "el enfoque comercial"
+        },
+        "right": {
+          "kind": "text",
+          "text": "commercial approach"
+        }
+      },
+      {
+        "id": "754517ee-12f5-43ea-9947-4236e34e9037",
+        "left": {
+          "kind": "text",
+          "text": "enviar (envío)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to send"
+        }
+      },
+      {
+        "id": "f9fe2042-1274-4d7b-992b-0513caeb0f66",
+        "left": {
+          "kind": "text",
+          "text": "espaciar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to space out"
+        }
+      },
+      {
+        "id": "6f35217d-1390-4b95-8461-1d003110fdc1",
+        "left": {
+          "kind": "text",
+          "text": "el estudio de mercado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "market research"
+        }
+      },
+      {
+        "id": "c5d13299-0636-4550-bc3a-7aa4ae4c72df",
+        "left": {
+          "kind": "text",
+          "text": "etiquetar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to label"
+        }
+      },
+      {
+        "id": "e4286cfa-f2bb-4581-9292-2c301ba26021",
+        "left": {
+          "kind": "text",
+          "text": "generar tráfico"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to generate traffic"
+        }
+      },
+      {
+        "id": "7c422036-fa2d-4e89-9ae8-87b1cd37f5b6",
+        "left": {
+          "kind": "text",
+          "text": "la geolocalización"
+        },
+        "right": {
+          "kind": "text",
+          "text": "geopositioning"
+        }
+      },
+      {
+        "id": "e7643a1c-2db7-4c3f-8b8e-8e2fba283bd0",
+        "left": {
+          "kind": "text",
+          "text": "gestionar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to manage"
+        }
+      },
+      {
+        "id": "03f31af2-a398-4132-8cec-5553dfa73afa",
+        "left": {
+          "kind": "text",
+          "text": "guardar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to save"
+        }
+      },
+      {
+        "id": "38bd02f7-bfb9-4552-b50b-d3c10341eaef",
+        "left": {
+          "kind": "text",
+          "text": "hablar de productos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to talk about products"
+        }
+      },
+      {
+        "id": "0eaa6136-cb68-4322-aad0-b0cf75de56cc",
+        "left": {
+          "kind": "text",
+          "text": "hacer contactos (hago)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to network, to make contacts"
+        }
+      },
+      {
+        "id": "7d418a1d-b0b5-447d-938f-a2db0fb22844",
+        "left": {
+          "kind": "text",
+          "text": "la herramienta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "tool"
+        }
+      },
+      {
+        "id": "4f1ee539-724d-4238-8cc2-6fcb94e37ea0",
+        "left": {
+          "kind": "text",
+          "text": "el icono"
+        },
+        "right": {
+          "kind": "text",
+          "text": "icon"
+        }
+      },
+      {
+        "id": "deee7f72-54fe-4608-8b35-0b992badfd58",
+        "left": {
+          "kind": "text",
+          "text": "la interactividad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "interactivity"
+        }
+      },
+      {
+        "id": "944127d8-3b13-45b9-8d55-3d5d72359929",
+        "left": {
+          "kind": "text",
+          "text": "interactuar (interactúo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to interact"
+        }
+      },
+      {
+        "id": "fe0f7060-2661-4ff9-b616-b8c4c834549c",
+        "left": {
+          "kind": "text",
+          "text": "intercambiar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to exchange"
+        }
+      },
+      {
+        "id": "76164184-7214-41ad-a22f-749a62e787d5",
+        "left": {
+          "kind": "text",
+          "text": "el lanzamiento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a launch"
+        }
+      },
+      {
+        "id": "c0f945b0-6295-4712-bacb-39bfdcee202a",
+        "left": {
+          "kind": "text",
+          "text": "la limitación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "limitation"
+        }
+      },
+      {
+        "id": "0f560340-e649-4a67-a551-4d4b8fe2fc54",
+        "left": {
+          "kind": "text",
+          "text": "mantenerse en contacto con (mantengo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to keep in touch"
+        }
+      },
+      {
+        "id": "a5a93dd0-a399-43ca-99e6-879cb6af38f2",
+        "left": {
+          "kind": "text",
+          "text": "moderar una comunidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to moderate a community"
+        }
+      },
+      {
+        "id": "f0905aa5-c0e9-4eab-bd98-171c94052324",
+        "left": {
+          "kind": "text",
+          "text": "monitorizar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to monitor"
+        }
+      },
+      {
+        "id": "0536d959-738c-4cee-a8a1-bfc6c0e3f655",
+        "left": {
+          "kind": "text",
+          "text": "mostrar (muestro)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to show, to share"
+        }
+      },
+      {
+        "id": "8d683991-18c6-4834-90bf-776172994e63",
+        "left": {
+          "kind": "text",
+          "text": "el motor de búsqueda"
+        },
+        "right": {
+          "kind": "text",
+          "text": "search engine"
+        }
+      },
+      {
+        "id": "c5d7b662-a9e8-4822-aea4-230538d3b62f",
+        "left": {
+          "kind": "text",
+          "text": "el navegador"
+        },
+        "right": {
+          "kind": "text",
+          "text": "browser"
+        }
+      },
+      {
+        "id": "fbb8b900-5288-43e1-bcb6-cf38f46d80f2",
+        "left": {
+          "kind": "text",
+          "text": "participar en concursos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to take part in a competition"
+        }
+      },
+      {
+        "id": "68f3c9da-44d9-4ce4-b49c-a516648bc11d",
+        "left": {
+          "kind": "text",
+          "text": "patrocinar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to sponsor"
+        }
+      },
+      {
+        "id": "1f32e34b-fae3-491a-85fb-af6417043973",
+        "left": {
+          "kind": "text",
+          "text": "pedir opinión (pido)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to ask for an opinion"
+        }
+      },
+      {
+        "id": "7e6bfc2e-eab1-48ce-ac7f-e8188479eb68",
+        "left": {
+          "kind": "text",
+          "text": "el perfil"
+        },
+        "right": {
+          "kind": "text",
+          "text": "profile"
+        }
+      },
+      {
+        "id": "cd687c27-2bc5-4e8b-b8ac-4190c759bd4f",
+        "left": {
+          "kind": "text",
+          "text": "ponerse al día (pongo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to get up to date"
+        }
+      },
+      {
+        "id": "d9010156-977c-4410-94a7-13632b4d4741",
+        "left": {
+          "kind": "text",
+          "text": "postear"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to post"
+        }
+      },
+      {
+        "id": "6a74712f-176f-4adf-94f1-d0600bc38d7b",
+        "left": {
+          "kind": "text",
+          "text": "potente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "powerful"
+        }
+      },
+      {
+        "id": "af8e16b1-4245-4055-87e9-9d5cf7a40350",
+        "left": {
+          "kind": "text",
+          "text": "promocionar una marca"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to promote a brand"
+        }
+      },
+      {
+        "id": "7a3ce0d9-4a97-4d8d-aa02-4c565821fb88",
+        "left": {
+          "kind": "text",
+          "text": "la puntuación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "score"
+        }
+      },
+      {
+        "id": "d8161a62-44c6-4696-9586-6495e20338f6",
+        "left": {
+          "kind": "text",
+          "text": "la queja"
+        },
+        "right": {
+          "kind": "text",
+          "text": "complaint"
+        }
+      },
+      {
+        "id": "26e08d22-a2eb-4cb4-a720-3f23bf472363",
+        "left": {
+          "kind": "text",
+          "text": "registrarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to register"
+        }
+      },
+      {
+        "id": "e1be3168-5f58-45eb-9cfd-f1b0b4f3f54b",
+        "left": {
+          "kind": "text",
+          "text": "la saturación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "overload"
+        }
+      },
+      {
+        "id": "5e1be360-4912-432a-a863-8029d75b18d1",
+        "left": {
+          "kind": "text",
+          "text": "el/la seguidor/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "follower"
+        }
+      },
+      {
+        "id": "9c6ad624-09e9-4b6f-b8e3-24bf17312cf4",
+        "left": {
+          "kind": "text",
+          "text": "seguir (sigo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to follow"
+        }
+      },
+      {
+        "id": "fbbfbb7c-70a7-40d6-aba4-90540c302899",
+        "left": {
+          "kind": "text",
+          "text": "el servicio al cliente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "customer service"
+        }
+      },
+      {
+        "id": "8bec0ab7-805c-4e5a-bae1-dbe464f02f4f",
+        "left": {
+          "kind": "text",
+          "text": "sobrepasar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to go over"
+        }
+      },
+      {
+        "id": "2b26c1eb-eb45-4632-937c-7dbd94df8c26",
+        "left": {
+          "kind": "text",
+          "text": "la solicitud de amistad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "friend request"
+        }
+      },
+      {
+        "id": "165e9de8-81ab-455b-a15b-f6b4522b842f",
+        "left": {
+          "kind": "text",
+          "text": "subir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to upload"
+        }
+      },
+      {
+        "id": "2fbc5e57-c4fc-4f00-bc6c-49cd6ff088a0",
+        "left": {
+          "kind": "text",
+          "text": "unir fuerzas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to join forces"
+        }
+      },
+      {
+        "id": "61c52a53-6d23-4709-82c1-af9e3c0fee57",
+        "left": {
+          "kind": "text",
+          "text": "el/la usuario/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "user"
+        }
+      },
+      {
+        "id": "7ce6397c-02df-4ead-aa8a-71b106172b0c",
+        "left": {
+          "kind": "text",
+          "text": "viral"
+        },
+        "right": {
+          "kind": "text",
+          "text": "viral"
+        }
+      },
+      {
+        "id": "747fb959-9cbc-439e-861f-04cc35c861ba",
+        "left": {
+          "kind": "text",
+          "text": "la visibilidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "visibility"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

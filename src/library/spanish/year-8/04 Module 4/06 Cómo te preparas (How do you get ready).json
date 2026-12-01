@@ -1,0 +1,127 @@
+{
+  "set": {
+    "id": "262fea8a-2670-44ed-af6a-337e4a5ce26d",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 8 Module 4: ¿Cómo te preparas? (How do you get ready?)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "5c614089-22a6-4594-bb0b-550197e5a8d6",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo te preparas cuando sales"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How do you get ready when you go to a de fiesta? party?"
+        }
+      },
+      {
+        "id": "fd2f115b-1a0a-4fee-b96d-ee05f805dd91",
+        "left": {
+          "kind": "text",
+          "text": "Me baño."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I have a bath."
+        }
+      },
+      {
+        "id": "0caf68a0-3421-4e17-8b45-d904c09961d6",
+        "left": {
+          "kind": "text",
+          "text": "Me ducho."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I have a shower."
+        }
+      },
+      {
+        "id": "22f32124-e588-4c31-b271-afe167e48b93",
+        "left": {
+          "kind": "text",
+          "text": "Me lavo la cara."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I wash my face."
+        }
+      },
+      {
+        "id": "943c96dc-d02f-4724-824e-33f39c4fa5cc",
+        "left": {
+          "kind": "text",
+          "text": "Me lavo los dientes."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I brush my teeth."
+        }
+      },
+      {
+        "id": "07c5edcd-d06c-42f7-b830-1364d681495c",
+        "left": {
+          "kind": "text",
+          "text": "Me visto."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I get dressed."
+        }
+      },
+      {
+        "id": "be590037-a418-4785-903c-2ac826fde2a7",
+        "left": {
+          "kind": "text",
+          "text": "Me maquillo."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I put on make-up."
+        }
+      },
+      {
+        "id": "14744f94-ef41-499c-8d0c-e644afae63b9",
+        "left": {
+          "kind": "text",
+          "text": "Me peino."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I comb my hair."
+        }
+      },
+      {
+        "id": "1ad29cfb-c516-47a4-9243-ddd7fe86916a",
+        "left": {
+          "kind": "text",
+          "text": "Me aliso el pelo."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I straighten my hair."
+        }
+      },
+      {
+        "id": "06bdb057-93b1-4aa6-bd7c-3f8838cd3ff8",
+        "left": {
+          "kind": "text",
+          "text": "Me pongo gomina."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I put gel on my hair."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

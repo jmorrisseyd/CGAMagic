@@ -1,0 +1,127 @@
+{
+  "set": {
+    "id": "191ab506-738f-44a3-9bfe-066fefc2ab2f",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 9 Module 4: Palabras muy frecuentes (High-frequency words)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "326c29c7-702d-4b97-b6ca-304a2c48753e",
+        "left": {
+          "kind": "text",
+          "text": "mi/mis"
+        },
+        "right": {
+          "kind": "text",
+          "text": "my"
+        }
+      },
+      {
+        "id": "977bba78-779b-49ef-be36-368c82f11121",
+        "left": {
+          "kind": "text",
+          "text": "su/sus"
+        },
+        "right": {
+          "kind": "text",
+          "text": "his/her"
+        }
+      },
+      {
+        "id": "bd97aa93-c11d-4ce9-a512-5e118a442c2c",
+        "left": {
+          "kind": "text",
+          "text": "nuestro/a/os/as"
+        },
+        "right": {
+          "kind": "text",
+          "text": "our"
+        }
+      },
+      {
+        "id": "4de4004e-8ff3-4f1b-ad1a-8263b5d4eb78",
+        "left": {
+          "kind": "text",
+          "text": "más... (que)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "more... (than)"
+        }
+      },
+      {
+        "id": "671b4855-c505-4b52-a067-21caba0f9471",
+        "left": {
+          "kind": "text",
+          "text": "menos... (que)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "less... (than)"
+        }
+      },
+      {
+        "id": "98a26261-17c4-4700-adb4-e9e1e0294bf1",
+        "left": {
+          "kind": "text",
+          "text": "para"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in order to / for"
+        }
+      },
+      {
+        "id": "b1f5da64-da31-4a14-b711-fe53fd70bd6a",
+        "left": {
+          "kind": "text",
+          "text": "hay"
+        },
+        "right": {
+          "kind": "text",
+          "text": "there is/are"
+        }
+      },
+      {
+        "id": "1b2f4af1-8a27-47fb-b4c9-23d836170d34",
+        "left": {
+          "kind": "text",
+          "text": "había"
+        },
+        "right": {
+          "kind": "text",
+          "text": "there was/were/used to be"
+        }
+      },
+      {
+        "id": "3d468a4a-c843-4a27-8dbe-107a0cf4fab8",
+        "left": {
+          "kind": "text",
+          "text": "a partir de ahora"
+        },
+        "right": {
+          "kind": "text",
+          "text": "from now on"
+        }
+      },
+      {
+        "id": "bcb60ec3-d719-410e-a314-fdb859c489a7",
+        "left": {
+          "kind": "text",
+          "text": "además"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in addition, what's more"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

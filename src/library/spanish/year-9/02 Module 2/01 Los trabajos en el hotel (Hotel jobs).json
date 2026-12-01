@@ -1,0 +1,116 @@
+{
+  "set": {
+    "id": "84cc8b22-a280-4de9-827b-1c7b6662807c",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 9 Module 2: Los trabajos en el hotel (Hotel jobs)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "0dfcb1f0-9bd3-4c89-91f1-702061b90710",
+        "left": {
+          "kind": "text",
+          "text": "Soy..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am..."
+        }
+      },
+      {
+        "id": "a1eb293e-51df-412e-8fe1-6f475c45d519",
+        "left": {
+          "kind": "text",
+          "text": "camarero/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a waiter"
+        }
+      },
+      {
+        "id": "bd5cd3b4-fcd5-47ae-b24a-1c90a9fc8fb5",
+        "left": {
+          "kind": "text",
+          "text": "cocinero/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a cook"
+        }
+      },
+      {
+        "id": "24556907-776c-491e-83f0-bf5008bfbb35",
+        "left": {
+          "kind": "text",
+          "text": "dependiente/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a shop assistant"
+        }
+      },
+      {
+        "id": "6669fb5e-af1e-4eaf-bda6-9786dc582038",
+        "left": {
+          "kind": "text",
+          "text": "esteticista"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a beautician"
+        }
+      },
+      {
+        "id": "ad0d936f-4a7c-4848-8782-9adef852269c",
+        "left": {
+          "kind": "text",
+          "text": "jardinero/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a gardener"
+        }
+      },
+      {
+        "id": "782af256-b479-48ba-a5fe-ffc502ad03a6",
+        "left": {
+          "kind": "text",
+          "text": "limpiador(a)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a cleaner"
+        }
+      },
+      {
+        "id": "231c9aed-bf08-457c-8a6a-54ee9d8c5bd9",
+        "left": {
+          "kind": "text",
+          "text": "peluquero/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a hairdresser"
+        }
+      },
+      {
+        "id": "c54179b0-6df1-4794-b948-797b28b3c9c4",
+        "left": {
+          "kind": "text",
+          "text": "recepcionista"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a receptionist"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

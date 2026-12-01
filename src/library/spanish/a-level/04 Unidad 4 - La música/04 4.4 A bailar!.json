@@ -1,0 +1,644 @@
+{
+  "set": {
+    "id": "869e4dd4-010e-4e7f-aa25-4fd0fcf040e3",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish A Level Unidad 4 - La música: 4.4 ¡A bailar!",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "4704ab54-bc4f-47b8-bf7c-be532a663e28",
+        "left": {
+          "kind": "text",
+          "text": "La alta sociedad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "high society"
+        }
+      },
+      {
+        "id": "375d048d-fae1-4c89-8d3e-e6e63bcaf184",
+        "left": {
+          "kind": "text",
+          "text": "el ambiente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "atmosphere"
+        }
+      },
+      {
+        "id": "b2926cac-a7ef-44ae-9185-b38a003acd41",
+        "left": {
+          "kind": "text",
+          "text": "apasionado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "passionate"
+        }
+      },
+      {
+        "id": "5e3dde66-443f-4ea6-985e-c7996104ec94",
+        "left": {
+          "kind": "text",
+          "text": "aragonés"
+        },
+        "right": {
+          "kind": "text",
+          "text": "from Aragon, Aragonese"
+        }
+      },
+      {
+        "id": "7fed580f-c449-494f-816e-08e161d626b1",
+        "left": {
+          "kind": "text",
+          "text": "aún más"
+        },
+        "right": {
+          "kind": "text",
+          "text": "even more"
+        }
+      },
+      {
+        "id": "8a581048-1a3c-4bee-a5e2-c3646fdff409",
+        "left": {
+          "kind": "text",
+          "text": "el/la bailador/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "dancer"
+        }
+      },
+      {
+        "id": "797a86a5-4806-4e92-b8d6-09b79b4a086a",
+        "left": {
+          "kind": "text",
+          "text": "la banda de música"
+        },
+        "right": {
+          "kind": "text",
+          "text": "brass band"
+        }
+      },
+      {
+        "id": "7a7197a6-16c6-413b-bc6e-d55e8053c315",
+        "left": {
+          "kind": "text",
+          "text": "las caderas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "hips"
+        }
+      },
+      {
+        "id": "440e7632-2194-4a54-9704-8c94dd9ee598",
+        "left": {
+          "kind": "text",
+          "text": "cántabro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "from Cantabria, Cantabrian"
+        }
+      },
+      {
+        "id": "76e839f4-5332-496b-a0a2-0df15128702c",
+        "left": {
+          "kind": "text",
+          "text": "el carácter"
+        },
+        "right": {
+          "kind": "text",
+          "text": "character"
+        }
+      },
+      {
+        "id": "f9444666-6c11-46e7-af9c-bf8209bde219",
+        "left": {
+          "kind": "text",
+          "text": "caribeño"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Caribbean"
+        }
+      },
+      {
+        "id": "2265d403-fed3-4342-916f-e2fae6756046",
+        "left": {
+          "kind": "text",
+          "text": "las castañuelas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "castanets"
+        }
+      },
+      {
+        "id": "9c945452-38bc-428b-bff7-74579d52561a",
+        "left": {
+          "kind": "text",
+          "text": "castellana"
+        },
+        "right": {
+          "kind": "text",
+          "text": "from Castile, Castillian"
+        }
+      },
+      {
+        "id": "2f46f3ac-631f-42b2-8180-c2f78d996b86",
+        "left": {
+          "kind": "text",
+          "text": "la celebración"
+        },
+        "right": {
+          "kind": "text",
+          "text": "celebration"
+        }
+      },
+      {
+        "id": "bd37fa15-4b46-41f7-a324-7b96dcfeec43",
+        "left": {
+          "kind": "text",
+          "text": "el círculo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "circle"
+        }
+      },
+      {
+        "id": "dc518559-d1a9-4998-a7ec-9ed1587980ed",
+        "left": {
+          "kind": "text",
+          "text": "cogerse (cojo) de la mano"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to hold hands"
+        }
+      },
+      {
+        "id": "993a9228-342a-44b6-b33b-9a2a1e8db713",
+        "left": {
+          "kind": "text",
+          "text": "la comunidad autónoma"
+        },
+        "right": {
+          "kind": "text",
+          "text": "autonomous region (of Spain)"
+        }
+      },
+      {
+        "id": "88fb8247-dca5-4bf0-998b-adef7b420dd8",
+        "left": {
+          "kind": "text",
+          "text": "el contexto histórico"
+        },
+        "right": {
+          "kind": "text",
+          "text": "historical context"
+        }
+      },
+      {
+        "id": "e462a274-3c49-4f63-a25a-79525c7ff340",
+        "left": {
+          "kind": "text",
+          "text": "la danza"
+        },
+        "right": {
+          "kind": "text",
+          "text": "dance"
+        }
+      },
+      {
+        "id": "4e385793-2ab6-4567-bc5d-efa8de31c28e",
+        "left": {
+          "kind": "text",
+          "text": "dar vueltas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to turn (round)"
+        }
+      },
+      {
+        "id": "c12da0dd-0a81-4117-a76e-e3f821acf9de",
+        "left": {
+          "kind": "text",
+          "text": "la dictadura"
+        },
+        "right": {
+          "kind": "text",
+          "text": "dictatorship"
+        }
+      },
+      {
+        "id": "2a731289-d833-4ed2-b24d-24b73937b5c7",
+        "left": {
+          "kind": "text",
+          "text": "diversos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "several; diverse"
+        }
+      },
+      {
+        "id": "f71e835b-6800-4186-bdc8-858986521199",
+        "left": {
+          "kind": "text",
+          "text": "divertido"
+        },
+        "right": {
+          "kind": "text",
+          "text": "entertaining, funny"
+        }
+      },
+      {
+        "id": "4a83dcf2-065d-4cbc-a005-ef2e61034fbc",
+        "left": {
+          "kind": "text",
+          "text": "en alto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "held high"
+        }
+      },
+      {
+        "id": "6b59ed5e-ae59-40a1-bfd1-2aff1e177995",
+        "left": {
+          "kind": "text",
+          "text": "enlazarse con"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be linked, connected with"
+        }
+      },
+      {
+        "id": "6705d0d9-a1dd-42dc-9c72-f619038e6427",
+        "left": {
+          "kind": "text",
+          "text": "entretenido"
+        },
+        "right": {
+          "kind": "text",
+          "text": "entertaining"
+        }
+      },
+      {
+        "id": "ac91e825-c774-48e2-a746-f25b8e5b6abb",
+        "left": {
+          "kind": "text",
+          "text": "el espíritu"
+        },
+        "right": {
+          "kind": "text",
+          "text": "spirit"
+        }
+      },
+      {
+        "id": "964a2ef5-f1d3-46f5-93ac-f1f9b02f3eb3",
+        "left": {
+          "kind": "text",
+          "text": "la falda"
+        },
+        "right": {
+          "kind": "text",
+          "text": "skirt"
+        }
+      },
+      {
+        "id": "342b5f2c-e3f7-4fea-8a3e-44de2cedac1f",
+        "left": {
+          "kind": "text",
+          "text": "la fusión"
+        },
+        "right": {
+          "kind": "text",
+          "text": "fusion, combination"
+        }
+      },
+      {
+        "id": "bb94f4c5-77d0-4dee-933d-bb57d21ab2b7",
+        "left": {
+          "kind": "text",
+          "text": "la gaita"
+        },
+        "right": {
+          "kind": "text",
+          "text": "bagpipes"
+        }
+      },
+      {
+        "id": "975bea2c-8d15-43d2-bc98-d4d4a2c9df9e",
+        "left": {
+          "kind": "text",
+          "text": "gallego"
+        },
+        "right": {
+          "kind": "text",
+          "text": "from Galicia, Galician"
+        }
+      },
+      {
+        "id": "90a86834-5495-4be2-9684-0db8a771fa76",
+        "left": {
+          "kind": "text",
+          "text": "incorporar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to include"
+        }
+      },
+      {
+        "id": "6b0a956a-4fa0-46c8-b7f2-3ee16f757a39",
+        "left": {
+          "kind": "text",
+          "text": "independizarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to become independent"
+        }
+      },
+      {
+        "id": "218b86e9-399f-4648-b1df-66caae3e8c94",
+        "left": {
+          "kind": "text",
+          "text": "intensificarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to get stronger"
+        }
+      },
+      {
+        "id": "7d47ece2-bc5a-4b06-968a-4d6a1f24b219",
+        "left": {
+          "kind": "text",
+          "text": "la máscara"
+        },
+        "right": {
+          "kind": "text",
+          "text": "mask"
+        }
+      },
+      {
+        "id": "94a8fdb3-a3b2-4726-be51-36ec6d0c6e3e",
+        "left": {
+          "kind": "text",
+          "text": "el mestizaje"
+        },
+        "right": {
+          "kind": "text",
+          "text": "people of mixed race"
+        }
+      },
+      {
+        "id": "d3e1429c-b2d4-4a80-8a9a-bd5bb6cb7741",
+        "left": {
+          "kind": "text",
+          "text": "orgulloso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "proud"
+        }
+      },
+      {
+        "id": "41e0d5b9-6e4f-45f0-8caf-aeac7b9c0a0a",
+        "left": {
+          "kind": "text",
+          "text": "el origen"
+        },
+        "right": {
+          "kind": "text",
+          "text": "origin"
+        }
+      },
+      {
+        "id": "1af1441c-86a6-4aca-8cdd-c7f543dbdb0e",
+        "left": {
+          "kind": "text",
+          "text": "el país de origen"
+        },
+        "right": {
+          "kind": "text",
+          "text": "country of origin"
+        }
+      },
+      {
+        "id": "cadfb92d-5005-4dcf-95f7-0984da89361c",
+        "left": {
+          "kind": "text",
+          "text": "la pandereta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "tambourine"
+        }
+      },
+      {
+        "id": "e9e96c25-5189-406b-b9cf-ed3fdd34b895",
+        "left": {
+          "kind": "text",
+          "text": "el/la participante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "participant"
+        }
+      },
+      {
+        "id": "26c9ae07-4ab0-492b-915a-333db92f3c97",
+        "left": {
+          "kind": "text",
+          "text": "patriótico"
+        },
+        "right": {
+          "kind": "text",
+          "text": "patriotic"
+        }
+      },
+      {
+        "id": "6f1bf816-5a32-4899-bf5f-6bfd8cd7b5c9",
+        "left": {
+          "kind": "text",
+          "text": "el patriotismo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "patriotism"
+        }
+      },
+      {
+        "id": "67890a3a-0d97-4b75-85ca-078f7688a144",
+        "left": {
+          "kind": "text",
+          "text": "poderoso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "powerful"
+        }
+      },
+      {
+        "id": "d5d59467-3828-4268-8c49-e5c711454e1a",
+        "left": {
+          "kind": "text",
+          "text": "la raíz"
+        },
+        "right": {
+          "kind": "text",
+          "text": "root"
+        }
+      },
+      {
+        "id": "ef7fe623-ce1f-4245-89a6-feddd3e94c4e",
+        "left": {
+          "kind": "text",
+          "text": "reflejar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to reflect"
+        }
+      },
+      {
+        "id": "1dadef47-1a87-423d-bc40-d44371346e58",
+        "left": {
+          "kind": "text",
+          "text": "el reflejo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "reflection"
+        }
+      },
+      {
+        "id": "5c59c5cd-226c-4b2c-8b9e-d5495161ff8f",
+        "left": {
+          "kind": "text",
+          "text": "remontarse a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to date from, go back to"
+        }
+      },
+      {
+        "id": "b2dd5fe3-1035-44a2-914c-452b63c3e880",
+        "left": {
+          "kind": "text",
+          "text": "representativo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "representative"
+        }
+      },
+      {
+        "id": "d9f97580-60f2-4cec-b659-fc5373ad294e",
+        "left": {
+          "kind": "text",
+          "text": "ruidoso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "noisy"
+        }
+      },
+      {
+        "id": "5e8da024-f725-4be1-92da-e4a2ccecd98d",
+        "left": {
+          "kind": "text",
+          "text": "el salón de baile"
+        },
+        "right": {
+          "kind": "text",
+          "text": "dance hall"
+        }
+      },
+      {
+        "id": "847ea51b-0ecc-4a97-bd0f-4bb295224229",
+        "left": {
+          "kind": "text",
+          "text": "según"
+        },
+        "right": {
+          "kind": "text",
+          "text": "according to"
+        }
+      },
+      {
+        "id": "78ce53e3-3d2d-42b7-8ffa-0a2b38ab1356",
+        "left": {
+          "kind": "text",
+          "text": "la sociedad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "society"
+        }
+      },
+      {
+        "id": "0588a53f-189d-4391-bad1-277da6dd45e9",
+        "left": {
+          "kind": "text",
+          "text": "tradicional"
+        },
+        "right": {
+          "kind": "text",
+          "text": "traditional"
+        }
+      },
+      {
+        "id": "ae50d9c5-2af8-4c5f-9009-aa6438fe6b27",
+        "left": {
+          "kind": "text",
+          "text": "el trombón"
+        },
+        "right": {
+          "kind": "text",
+          "text": "trombone"
+        }
+      },
+      {
+        "id": "706beaf0-6b89-4a48-9412-bc2ea393709c",
+        "left": {
+          "kind": "text",
+          "text": "la trompeta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "trumpet"
+        }
+      },
+      {
+        "id": "c023a305-d5bb-4d72-bf16-cf70da8abf89",
+        "left": {
+          "kind": "text",
+          "text": "variar (varío)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to vary"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

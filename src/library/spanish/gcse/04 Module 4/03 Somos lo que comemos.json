@@ -1,0 +1,292 @@
+{
+  "set": {
+    "id": "106b7310-d627-40df-8d44-92c4d5ebd1c9",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish GCSE Module 4: ¿Somos lo que comemos?",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "b7b899da-98c1-47d6-9a85-60bc154d46a6",
+        "left": {
+          "kind": "text",
+          "text": "¿A qué hora tomas ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "What time do you have ..."
+        }
+      },
+      {
+        "id": "13a0534b-b6d6-4d61-a838-d90cf14563e2",
+        "left": {
+          "kind": "text",
+          "text": "el desayuno/almuerzo?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "breakfast/lunch?"
+        }
+      },
+      {
+        "id": "2273d470-2a1c-4012-82a9-e88aec5d1099",
+        "left": {
+          "kind": "text",
+          "text": "la merienda/cena?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "afternoon snack/dinner?"
+        }
+      },
+      {
+        "id": "22ea56ae-7bac-4b2a-bf9e-728c7a126a4a",
+        "left": {
+          "kind": "text",
+          "text": "Normalmente/Generalmente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Normally/Generally"
+        }
+      },
+      {
+        "id": "0cc088e2-b355-4d78-84a2-7a46d6aee0b0",
+        "left": {
+          "kind": "text",
+          "text": "lo/la tomo ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I have it ..."
+        }
+      },
+      {
+        "id": "59964691-acff-4e14-abde-208727f00d8f",
+        "left": {
+          "kind": "text",
+          "text": "entre las ... y las ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "between ... and ..."
+        }
+      },
+      {
+        "id": "5d51f97f-f189-45d8-9677-d9f97c8aac10",
+        "left": {
+          "kind": "text",
+          "text": "A veces como a las ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Sometimes I eat at ..."
+        }
+      },
+      {
+        "id": "66d0d107-571f-4ab9-8176-fd660dc7cc3f",
+        "left": {
+          "kind": "text",
+          "text": "¿Te gustaría probarlos/las?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Would you like to try them?"
+        }
+      },
+      {
+        "id": "e2aaa927-25fe-4010-85f1-9eaec35d17fb",
+        "left": {
+          "kind": "text",
+          "text": "Te recomiendo ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I recommend ..."
+        }
+      },
+      {
+        "id": "ecb59f60-d95d-4e65-8ceb-6cd85c8cd745",
+        "left": {
+          "kind": "text",
+          "text": "Hay que probar ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "You have to try ..."
+        }
+      },
+      {
+        "id": "81d72764-7217-4faa-8c93-8e0ff0aae70e",
+        "left": {
+          "kind": "text",
+          "text": "Es un postre / una bebida ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It is a ... dessert/drink."
+        }
+      },
+      {
+        "id": "e33fc61e-78cb-4196-b0e2-6c19504e36a2",
+        "left": {
+          "kind": "text",
+          "text": "rico/a / típico/a."
+        },
+        "right": {
+          "kind": "text",
+          "text": "tasty/typical"
+        }
+      },
+      {
+        "id": "9be42ad9-113a-4c90-ad56-bc628443dd88",
+        "left": {
+          "kind": "text",
+          "text": "Me gustaría probarlo/la/probarlos/las ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I would like to try it/them ..."
+        }
+      },
+      {
+        "id": "fd336d29-e313-4d44-a24b-4b4b518ad786",
+        "left": {
+          "kind": "text",
+          "text": "porque parece/suena ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "because it looks/sounds ..."
+        }
+      },
+      {
+        "id": "b70bd4b1-5f7a-451d-96ca-b03855180558",
+        "left": {
+          "kind": "text",
+          "text": "porque parecen/suenan ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "because they look/sound ..."
+        }
+      },
+      {
+        "id": "6a024381-4aad-4b13-9459-3f75dadc2fc9",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo es tu dieta?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is your diet like?"
+        }
+      },
+      {
+        "id": "ca746d57-07a5-42ce-a611-f55129d94579",
+        "left": {
+          "kind": "text",
+          "text": "(No) Tengo una dieta sana porque ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I (don't) have a healthy diet because ..."
+        }
+      },
+      {
+        "id": "b861893e-4823-422b-973a-bd735be62b18",
+        "left": {
+          "kind": "text",
+          "text": "soy vegano/a / vegetariano/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am vegan / vegetarian"
+        }
+      },
+      {
+        "id": "aae5c531-14a7-4801-a476-9edf384e8741",
+        "left": {
+          "kind": "text",
+          "text": "como comida sana/malsana"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I eat healthy/unhealthy food"
+        }
+      },
+      {
+        "id": "dc2a4a7e-ca4a-4569-9e53-bf86dc41e7b5",
+        "left": {
+          "kind": "text",
+          "text": "como demasiados dulces/pasteles"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I eat too many sweets/cakes"
+        }
+      },
+      {
+        "id": "7f72fe00-84db-4b86-9522-2df3ad0acf77",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué hay que hacer para tener una dieta sana?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What do you have to do to have a healthy diet?"
+        }
+      },
+      {
+        "id": "059a0bd4-1545-4c7a-a34f-20ce84f731b4",
+        "left": {
+          "kind": "text",
+          "text": "Hay que / Se necesita ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "You have to / need to ..."
+        }
+      },
+      {
+        "id": "72ce6b4b-113d-4038-bad1-bd0819e66451",
+        "left": {
+          "kind": "text",
+          "text": "Hace falta ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It is necessary to ..."
+        }
+      },
+      {
+        "id": "65d34597-b7d3-4596-b74a-ea315fefa2e7",
+        "left": {
+          "kind": "text",
+          "text": "comer una dieta equilibrada"
+        },
+        "right": {
+          "kind": "text",
+          "text": "eat a balanced diet"
+        }
+      },
+      {
+        "id": "9d161004-a0c9-4b47-aca0-8d0c18aeba05",
+        "left": {
+          "kind": "text",
+          "text": "tener cuidado con la cantidad de azúcar que tomas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "be careful with the amount of sugar you have"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

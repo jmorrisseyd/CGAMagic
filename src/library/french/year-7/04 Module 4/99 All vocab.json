@@ -1,0 +1,1018 @@
+{
+  "set": {
+    "id": "2ead33b7-8c72-4a97-bc03-825eb57628a6",
+    "kind": "match",
+    "template": "text-match",
+    "title": "French Year 7 Module 4: All vocab",
+    "leftLabel": "French",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "68ca9249-ad1f-488c-b2bb-8685aa9432c9",
+        "left": {
+          "kind": "text",
+          "text": "Il y a ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "There is/are ..."
+        }
+      },
+      {
+        "id": "c3636b7e-dc18-46f0-bd45-0f7fad64973f",
+        "left": {
+          "kind": "text",
+          "text": "Il n’y a pas de ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "There isn’t/aren’t ..."
+        }
+      },
+      {
+        "id": "b13aaee4-7c9d-474a-be27-e9c6ccf797b7",
+        "left": {
+          "kind": "text",
+          "text": "Est-ce qu’il y a ...?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Is there .../ Are there ...?"
+        }
+      },
+      {
+        "id": "21b0e135-f4fd-4489-a5d6-ed8acb643b26",
+        "left": {
+          "kind": "text",
+          "text": "Où est ...?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Where is ...?"
+        }
+      },
+      {
+        "id": "5748ee53-7f30-4be3-abc2-0cc01ec8f657",
+        "left": {
+          "kind": "text",
+          "text": "Où sont ...?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Where are ...?"
+        }
+      },
+      {
+        "id": "da57ce9c-9ba9-4921-baca-44f177f30c64",
+        "left": {
+          "kind": "text",
+          "text": "aussi"
+        },
+        "right": {
+          "kind": "text",
+          "text": "also"
+        }
+      },
+      {
+        "id": "4d980a19-3ce7-4a44-9dc7-7864d0f474aa",
+        "left": {
+          "kind": "text",
+          "text": "beaucoup de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "lots of"
+        }
+      },
+      {
+        "id": "2961cc92-384d-4dc1-9df9-694be14b9d43",
+        "left": {
+          "kind": "text",
+          "text": "on a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "we have"
+        }
+      },
+      {
+        "id": "8db32248-afba-491e-bd55-8bb75c4a2f33",
+        "left": {
+          "kind": "text",
+          "text": "ici"
+        },
+        "right": {
+          "kind": "text",
+          "text": "here"
+        }
+      },
+      {
+        "id": "deb4ba74-bea3-4943-9cd6-b51e63e3f6fb",
+        "left": {
+          "kind": "text",
+          "text": "la banque"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the bank"
+        }
+      },
+      {
+        "id": "523ba9f0-00c9-4930-9387-3784901a57f8",
+        "left": {
+          "kind": "text",
+          "text": "la bibliothèque"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the library"
+        }
+      },
+      {
+        "id": "4262ab24-39cd-4363-ab26-71387bd6a39e",
+        "left": {
+          "kind": "text",
+          "text": "le bowling"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the bowling alley"
+        }
+      },
+      {
+        "id": "28427caf-61fb-42f5-aa96-1897f60f2716",
+        "left": {
+          "kind": "text",
+          "text": "le café"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the café"
+        }
+      },
+      {
+        "id": "96775661-a5f6-4f2b-9d62-9b2d381a89db",
+        "left": {
+          "kind": "text",
+          "text": "le camping"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the campsite"
+        }
+      },
+      {
+        "id": "a041461f-440e-4c9d-99bb-a76f84c7f243",
+        "left": {
+          "kind": "text",
+          "text": "le centre commercial"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the shopping centre"
+        }
+      },
+      {
+        "id": "944cfd17-042f-4bb3-a587-1f8fd7dcefa9",
+        "left": {
+          "kind": "text",
+          "text": "le cinéma"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the cinema"
+        }
+      },
+      {
+        "id": "e26032ec-26fb-4324-b643-5fa0fc604215",
+        "left": {
+          "kind": "text",
+          "text": "le collège"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the school"
+        }
+      },
+      {
+        "id": "4c3047e0-3f6e-4fb8-b4e7-3e10d4309421",
+        "left": {
+          "kind": "text",
+          "text": "le commissariat"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the police station"
+        }
+      },
+      {
+        "id": "9646a9f1-7bc5-42ff-8789-87e96db93a0a",
+        "left": {
+          "kind": "text",
+          "text": "l’église (f)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the church"
+        }
+      },
+      {
+        "id": "b9dd33c2-5979-4d88-9282-3137c815fab5",
+        "left": {
+          "kind": "text",
+          "text": "la fête foraine"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the funfair"
+        }
+      },
+      {
+        "id": "6a273c9c-e251-4705-9742-ef2e7f18695c",
+        "left": {
+          "kind": "text",
+          "text": "la gare (SNCF)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the station"
+        }
+      },
+      {
+        "id": "046510f7-bff9-4df9-9dc3-c7ca0718a7c9",
+        "left": {
+          "kind": "text",
+          "text": "l’hôpital (m)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the hospital"
+        }
+      },
+      {
+        "id": "87c50dc7-8844-4547-85c5-71ab3833863c",
+        "left": {
+          "kind": "text",
+          "text": "l’hôtel (m)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the hotel"
+        }
+      },
+      {
+        "id": "c9566df4-2b23-4057-9c4d-d87c92b87b7b",
+        "left": {
+          "kind": "text",
+          "text": "le magasin de vélos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the bike shop"
+        }
+      },
+      {
+        "id": "9fa299ae-fb70-4ae7-bfec-6a2b68911d42",
+        "left": {
+          "kind": "text",
+          "text": "les magasins"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the shops"
+        }
+      },
+      {
+        "id": "435283e0-20ea-4c8b-83e5-70a1a481199e",
+        "left": {
+          "kind": "text",
+          "text": "le marché"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the market"
+        }
+      },
+      {
+        "id": "f4fac5a5-f07e-4e74-8efb-b43f1e07077f",
+        "left": {
+          "kind": "text",
+          "text": "le musée"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the museum"
+        }
+      },
+      {
+        "id": "97115b8e-5b67-49e5-bc33-1b183844a8ce",
+        "left": {
+          "kind": "text",
+          "text": "le parc"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the park"
+        }
+      },
+      {
+        "id": "80b45f31-9668-4fcd-a49a-e7414ca2b0cb",
+        "left": {
+          "kind": "text",
+          "text": "le parking"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the car park"
+        }
+      },
+      {
+        "id": "cd4e0b68-af65-4265-8aa6-71e7b03c41e3",
+        "left": {
+          "kind": "text",
+          "text": "la patinoire"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the ice-rink"
+        }
+      },
+      {
+        "id": "3a9edac7-49e1-4750-9cc4-53b4c8bcde83",
+        "left": {
+          "kind": "text",
+          "text": "la piscine"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the swimming pool"
+        }
+      },
+      {
+        "id": "93f7005d-2c08-433f-880c-0001c3800523",
+        "left": {
+          "kind": "text",
+          "text": "la poste"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the post office"
+        }
+      },
+      {
+        "id": "06c1b532-ca72-4ee6-ae23-10336c277ce0",
+        "left": {
+          "kind": "text",
+          "text": "le stade"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the stadium"
+        }
+      },
+      {
+        "id": "187c9e45-bdba-4ec1-ae54-075e60b6695f",
+        "left": {
+          "kind": "text",
+          "text": "le supermarché"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the supermarket"
+        }
+      },
+      {
+        "id": "7aa660bf-d768-4e42-99e2-79e600b1a7c0",
+        "left": {
+          "kind": "text",
+          "text": "le tabac"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the newsagents"
+        }
+      },
+      {
+        "id": "44326f5a-eb36-46e1-8cfc-3be898e7591f",
+        "left": {
+          "kind": "text",
+          "text": "les toilettes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the toilets"
+        }
+      },
+      {
+        "id": "bd21d8a9-f36b-4c7b-a97b-06efd1310bc2",
+        "left": {
+          "kind": "text",
+          "text": "Tu vas ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "You go ... (informal)"
+        }
+      },
+      {
+        "id": "26797c19-6a03-446c-9079-49e206bf1de4",
+        "left": {
+          "kind": "text",
+          "text": "Vous allez ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "You go ... (polite)"
+        }
+      },
+      {
+        "id": "5aa3fc29-f335-43ba-b010-40b3b87a501d",
+        "left": {
+          "kind": "text",
+          "text": "Tu tournes ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "You turn ... (informal)"
+        }
+      },
+      {
+        "id": "fd0d7742-f952-462a-8106-e41d7974abd7",
+        "left": {
+          "kind": "text",
+          "text": "Vous tournez ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "You turn ... (polite)"
+        }
+      },
+      {
+        "id": "77cbe8a4-8d27-4db5-9ad8-1c22d65e800d",
+        "left": {
+          "kind": "text",
+          "text": "à droite"
+        },
+        "right": {
+          "kind": "text",
+          "text": "right (on the right)"
+        }
+      },
+      {
+        "id": "cdf46afa-75b9-457d-9a33-0275de07e777",
+        "left": {
+          "kind": "text",
+          "text": "à gauche"
+        },
+        "right": {
+          "kind": "text",
+          "text": "left (on the left)"
+        }
+      },
+      {
+        "id": "42917b8d-ebcb-43b4-b535-de6fcfb9e229",
+        "left": {
+          "kind": "text",
+          "text": "tout droit"
+        },
+        "right": {
+          "kind": "text",
+          "text": "straight on"
+        }
+      },
+      {
+        "id": "18fd636b-aa45-42f1-a306-f743d941cdb6",
+        "left": {
+          "kind": "text",
+          "text": "puis"
+        },
+        "right": {
+          "kind": "text",
+          "text": "then"
+        }
+      },
+      {
+        "id": "031eb650-c468-4899-8a33-64c9bf2e768c",
+        "left": {
+          "kind": "text",
+          "text": "Je vais"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I go (I am going)"
+        }
+      },
+      {
+        "id": "ce4f325a-5a93-40a9-babc-d1d920e12201",
+        "left": {
+          "kind": "text",
+          "text": "Tu vas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "You go (You are going)"
+        }
+      },
+      {
+        "id": "63190d3f-2763-4ce7-95ee-bf5e44260bce",
+        "left": {
+          "kind": "text",
+          "text": "Il va"
+        },
+        "right": {
+          "kind": "text",
+          "text": "He goes (He is going)"
+        }
+      },
+      {
+        "id": "f431f972-6b2d-4d03-ba86-3f3950769147",
+        "left": {
+          "kind": "text",
+          "text": "Elle va"
+        },
+        "right": {
+          "kind": "text",
+          "text": "She goes (She is going)"
+        }
+      },
+      {
+        "id": "9d881d51-7e5d-4abe-846a-3d63659a0acc",
+        "left": {
+          "kind": "text",
+          "text": "On va"
+        },
+        "right": {
+          "kind": "text",
+          "text": "We go (We are going)"
+        }
+      },
+      {
+        "id": "9a55fba5-8ea6-4c7a-8368-1975a507eefa",
+        "left": {
+          "kind": "text",
+          "text": "Vous allez"
+        },
+        "right": {
+          "kind": "text",
+          "text": "You go (You are going)"
+        }
+      },
+      {
+        "id": "1eda56e8-1e1b-4e36-bb85-a46759cdaa5d",
+        "left": {
+          "kind": "text",
+          "text": "Je suis au café."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I’m at the café."
+        }
+      },
+      {
+        "id": "3f52ebe0-ea3e-49e4-9e9f-2e96d6a86029",
+        "left": {
+          "kind": "text",
+          "text": "Je suis à la banque."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I’m at the bank."
+        }
+      },
+      {
+        "id": "a60c96fe-505d-4589-a328-56a925925765",
+        "left": {
+          "kind": "text",
+          "text": "Je suis à l’église."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I’m at church."
+        }
+      },
+      {
+        "id": "d9a9e6d8-ec64-4a7d-b334-c2e2850c16ad",
+        "left": {
+          "kind": "text",
+          "text": "Je suis aux magasins."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I’m at the shops."
+        }
+      },
+      {
+        "id": "2f61f2cf-c1dd-45e5-ac93-3bea177de4d6",
+        "left": {
+          "kind": "text",
+          "text": "Je vais au café."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I’m going to the café."
+        }
+      },
+      {
+        "id": "8e5aba9e-2ca1-43d8-b501-4da006cbf8d7",
+        "left": {
+          "kind": "text",
+          "text": "Je vais à la bibliothèque."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I’m going to the library."
+        }
+      },
+      {
+        "id": "80163fcc-6f02-47ac-ad99-328e30b29133",
+        "left": {
+          "kind": "text",
+          "text": "Je vais à l’hôpital."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I’m going to hospital."
+        }
+      },
+      {
+        "id": "67db4cf8-4ccd-4eb3-98ed-89065a821da5",
+        "left": {
+          "kind": "text",
+          "text": "Je vais aux magasins."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I’m going to the shops."
+        }
+      },
+      {
+        "id": "b2354eef-c885-4fb4-82e7-eafc3942ecb3",
+        "left": {
+          "kind": "text",
+          "text": "Tu viens?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Are you coming?/ Do you want to come?"
+        }
+      },
+      {
+        "id": "caa479db-6131-463d-9787-1db90a6ece97",
+        "left": {
+          "kind": "text",
+          "text": "super!/fantastique!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "great!"
+        }
+      },
+      {
+        "id": "b5edea9e-b53f-4202-bc5c-d3ef9a53cc65",
+        "left": {
+          "kind": "text",
+          "text": "d’accord"
+        },
+        "right": {
+          "kind": "text",
+          "text": "agreed/OK"
+        }
+      },
+      {
+        "id": "56550097-c12a-4ecd-a479-d4442a77f55c",
+        "left": {
+          "kind": "text",
+          "text": "pas de problème"
+        },
+        "right": {
+          "kind": "text",
+          "text": "no problem"
+        }
+      },
+      {
+        "id": "ab972809-5f3c-463d-befa-5d35e9956b0a",
+        "left": {
+          "kind": "text",
+          "text": "J’aime bien ça."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I like that."
+        }
+      },
+      {
+        "id": "a589db35-38e8-44b1-b39e-44d551a2fc25",
+        "left": {
+          "kind": "text",
+          "text": "J’adore ça."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I love that."
+        }
+      },
+      {
+        "id": "15d60a56-1def-4308-9cc4-be98f08837e5",
+        "left": {
+          "kind": "text",
+          "text": "Ça va."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It’s OK."
+        }
+      },
+      {
+        "id": "62a4f178-31fb-493b-90fd-3033aaff8340",
+        "left": {
+          "kind": "text",
+          "text": "Ça m’est égal."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I don’t mind."
+        }
+      },
+      {
+        "id": "2f12d248-3a05-4796-8929-ef20af0e88a4",
+        "left": {
+          "kind": "text",
+          "text": "Si tu veux."
+        },
+        "right": {
+          "kind": "text",
+          "text": "If you want."
+        }
+      },
+      {
+        "id": "293107e5-39d5-4001-a1f1-b899aae55456",
+        "left": {
+          "kind": "text",
+          "text": "Je ne sais pas."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I don’t know."
+        }
+      },
+      {
+        "id": "2a7461cd-5b92-4ae0-afbc-b5609ffa2b3c",
+        "left": {
+          "kind": "text",
+          "text": "Je n’aime pas ça."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I don’t like that."
+        }
+      },
+      {
+        "id": "73051624-a002-4bbd-b286-962edf684e9f",
+        "left": {
+          "kind": "text",
+          "text": "C’est (vraiment) nul."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It’s (really) rubbish."
+        }
+      },
+      {
+        "id": "901aac4e-adfb-4558-a2b9-31971df42d8a",
+        "left": {
+          "kind": "text",
+          "text": "C’est ennuyeux."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It’s boring."
+        }
+      },
+      {
+        "id": "ac6cb529-b667-45e2-bb62-81802dc9c448",
+        "left": {
+          "kind": "text",
+          "text": "C’est affreux."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It’s terrible."
+        }
+      },
+      {
+        "id": "453e7675-44e5-487c-80c2-e86a8625b864",
+        "left": {
+          "kind": "text",
+          "text": "Je déteste ça."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I hate that."
+        }
+      },
+      {
+        "id": "2c72ffd2-029d-41ae-bbad-e9faeedcb992",
+        "left": {
+          "kind": "text",
+          "text": "Je voudrais ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I would like ..."
+        }
+      },
+      {
+        "id": "ecf7359d-acee-4a4b-9d9d-7eeb84e81f65",
+        "left": {
+          "kind": "text",
+          "text": "C’est combien?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How much is it?"
+        }
+      },
+      {
+        "id": "364be7d7-f490-44f4-b67f-3255a923f9e7",
+        "left": {
+          "kind": "text",
+          "text": "un café"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a coffee"
+        }
+      },
+      {
+        "id": "0f2159c0-1c85-4f71-b204-38177bb2074d",
+        "left": {
+          "kind": "text",
+          "text": "un chocolat chaud"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a hot chocolate"
+        }
+      },
+      {
+        "id": "83f3c76f-e21a-41ac-a9b3-8648affcdbfa",
+        "left": {
+          "kind": "text",
+          "text": "un coca"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a cola"
+        }
+      },
+      {
+        "id": "d00d608e-1c7b-4770-8a49-57d4f7a2a542",
+        "left": {
+          "kind": "text",
+          "text": "un coca light"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a diet cola"
+        }
+      },
+      {
+        "id": "6011321a-3e63-46ae-8ff1-c2b7cb1932bb",
+        "left": {
+          "kind": "text",
+          "text": "un fanta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a fanta"
+        }
+      },
+      {
+        "id": "7ba6e2dd-bb8f-493b-943b-085c0076d41f",
+        "left": {
+          "kind": "text",
+          "text": "un jus d’orange"
+        },
+        "right": {
+          "kind": "text",
+          "text": "an orange juice"
+        }
+      },
+      {
+        "id": "77c3fa1b-b453-43cb-bcc6-113904ea63cb",
+        "left": {
+          "kind": "text",
+          "text": "une limonade"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a lemonade"
+        }
+      },
+      {
+        "id": "dc3a8c08-07c6-4f84-a670-1227d215c054",
+        "left": {
+          "kind": "text",
+          "text": "un milkshake à la fraise"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a strawberry milkshake"
+        }
+      },
+      {
+        "id": "0c8c509e-d3d5-4fe9-b96a-a50148211b57",
+        "left": {
+          "kind": "text",
+          "text": "un orangina"
+        },
+        "right": {
+          "kind": "text",
+          "text": "an orangeade"
+        }
+      },
+      {
+        "id": "9a6efcac-41bb-4869-acd6-fdb271db9fb3",
+        "left": {
+          "kind": "text",
+          "text": "un thé"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a tea"
+        }
+      },
+      {
+        "id": "4bbeabda-a2a0-45ff-bbdc-b916b409d8e0",
+        "left": {
+          "kind": "text",
+          "text": "une glace à la fraise"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a strawberry ice-cream"
+        }
+      },
+      {
+        "id": "cc272727-4429-4c0d-843c-14b3889a80b6",
+        "left": {
+          "kind": "text",
+          "text": "un hamburger"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a hamburger"
+        }
+      },
+      {
+        "id": "9862e80a-66a2-436d-9b20-69cde8f53700",
+        "left": {
+          "kind": "text",
+          "text": "un hot-dog"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a hot-dog"
+        }
+      },
+      {
+        "id": "d0336a43-2621-4341-afb1-e26d19c7aed9",
+        "left": {
+          "kind": "text",
+          "text": "une portion de frites"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a portion of chips"
+        }
+      },
+      {
+        "id": "362ca3e6-a070-4d2a-909c-a8bccbd6cad3",
+        "left": {
+          "kind": "text",
+          "text": "un sandwich au jambon/ au fromage"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a ham/cheese sandwich"
+        }
+      },
+      {
+        "id": "4464c51f-12ac-408b-a8f1-866157ca552a",
+        "left": {
+          "kind": "text",
+          "text": "une tranche de pizza"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a slice of pizza"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

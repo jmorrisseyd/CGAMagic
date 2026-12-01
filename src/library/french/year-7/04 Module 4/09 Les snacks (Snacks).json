@@ -1,0 +1,83 @@
+{
+  "set": {
+    "id": "e9dc0db9-e3aa-4686-b20d-a20966d691e2",
+    "kind": "match",
+    "template": "text-match",
+    "title": "French Year 7 Module 4: Les snacks (Snacks)",
+    "leftLabel": "French",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "0bc78001-4b65-4f38-be09-ed692cdd7e0b",
+        "left": {
+          "kind": "text",
+          "text": "une glace à la fraise"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a strawberry ice-cream"
+        }
+      },
+      {
+        "id": "68ee8c68-77e2-48ee-b833-dc98779cb1ec",
+        "left": {
+          "kind": "text",
+          "text": "un hamburger"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a hamburger"
+        }
+      },
+      {
+        "id": "97c4ece7-5d41-4272-8889-e26d36edf752",
+        "left": {
+          "kind": "text",
+          "text": "un hot-dog"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a hot-dog"
+        }
+      },
+      {
+        "id": "79ecc8ec-e7c7-4776-a84f-009d09897b35",
+        "left": {
+          "kind": "text",
+          "text": "une portion de frites"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a portion of chips"
+        }
+      },
+      {
+        "id": "49469884-6030-4c27-a9df-36419b5636e6",
+        "left": {
+          "kind": "text",
+          "text": "un sandwich au jambon/ au fromage"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a ham/cheese sandwich"
+        }
+      },
+      {
+        "id": "e7135173-fd18-404e-850e-27bb0b3aee92",
+        "left": {
+          "kind": "text",
+          "text": "une tranche de pizza"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a slice of pizza"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

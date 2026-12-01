@@ -1,0 +1,127 @@
+{
+  "set": {
+    "id": "6338f5d8-f99a-4b84-9ff3-d09532565911",
+    "kind": "match",
+    "template": "text-match",
+    "title": "French Year 7 Module 3: Le soir (In the evening)",
+    "leftLabel": "French",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "4d5be8c3-8de7-4600-897d-e2374ba315d0",
+        "left": {
+          "kind": "text",
+          "text": "on"
+        },
+        "right": {
+          "kind": "text",
+          "text": "we"
+        }
+      },
+      {
+        "id": "1676abcf-cc29-4ea1-a952-8b1fef40d809",
+        "left": {
+          "kind": "text",
+          "text": "On écoute de la musique."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We listen to music/We're listening to music."
+        }
+      },
+      {
+        "id": "3088fb60-b81a-4485-897d-346be4391e59",
+        "left": {
+          "kind": "text",
+          "text": "On n'écoute pas de musique."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We don't listen to music/We aren't listening to music."
+        }
+      },
+      {
+        "id": "441fdcc4-202c-4b8c-b834-72c60ec850ed",
+        "left": {
+          "kind": "text",
+          "text": "On joue au foot."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We play football/We're playing football."
+        }
+      },
+      {
+        "id": "c09449d9-1466-44cd-aeec-c2285138b15a",
+        "left": {
+          "kind": "text",
+          "text": "On mange."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We eat/We're eating."
+        }
+      },
+      {
+        "id": "d1105fdc-be0e-4fa2-86b8-249e4cf6005f",
+        "left": {
+          "kind": "text",
+          "text": "On prépare le dîner."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We prepare the dinner/We're preparing the dinner."
+        }
+      },
+      {
+        "id": "ec9c640e-332a-479c-96e3-4aa1ab47e2c3",
+        "left": {
+          "kind": "text",
+          "text": "On range."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We tidy/We're tidying."
+        }
+      },
+      {
+        "id": "b9a911c0-78df-4a5a-bc4e-fbc5f4157f2f",
+        "left": {
+          "kind": "text",
+          "text": "On regarde la télé."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We watch TV/We're watching TV."
+        }
+      },
+      {
+        "id": "d8be45da-b240-47b7-b23f-f6eef2da0092",
+        "left": {
+          "kind": "text",
+          "text": "On téléphone à des copains."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We phone friends/We're phoning friends."
+        }
+      },
+      {
+        "id": "75de03e2-c00f-48b1-9111-740b324ddf6d",
+        "left": {
+          "kind": "text",
+          "text": "On travaille."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We work/We're working."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

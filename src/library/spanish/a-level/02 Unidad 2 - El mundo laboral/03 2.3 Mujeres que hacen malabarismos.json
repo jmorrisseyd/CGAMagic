@@ -1,0 +1,1337 @@
+{
+  "set": {
+    "id": "c8699b36-5c77-4108-a798-f4f13484aea3",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish A Level Unidad 2 - El mundo laboral: 2.3 Mujeres que hacen malabarismos",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "60b4ace7-cd79-4c2e-9b1d-9538601f8a2b",
+        "left": {
+          "kind": "text",
+          "text": "el absentismo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "absenteeism"
+        }
+      },
+      {
+        "id": "f834d692-624e-4c0a-b32b-124a3047f1ab",
+        "left": {
+          "kind": "text",
+          "text": "acabar de trabajar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to finish/have (just) finished work"
+        }
+      },
+      {
+        "id": "6a74aae9-77dd-441a-a908-3450468167a5",
+        "left": {
+          "kind": "text",
+          "text": "acceder a un mando alto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to obtain a high position"
+        }
+      },
+      {
+        "id": "f1f5a71d-2b81-4e93-bbd6-4eed91a49c8d",
+        "left": {
+          "kind": "text",
+          "text": "adelantar trabajo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to make progress with work"
+        }
+      },
+      {
+        "id": "a165fe6b-ec2c-4955-a2d1-2f95801d6be7",
+        "left": {
+          "kind": "text",
+          "text": "agotado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "exhausted"
+        }
+      },
+      {
+        "id": "311e8cf4-87cf-4d08-9aa3-6ccb5cdb7f13",
+        "left": {
+          "kind": "text",
+          "text": "a la larga"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the long run"
+        }
+      },
+      {
+        "id": "69abaf21-24a2-4879-8ca3-6a714939626b",
+        "left": {
+          "kind": "text",
+          "text": "el ama de casa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "housewife"
+        }
+      },
+      {
+        "id": "f4d57837-c221-4c23-ad00-f2a7fd4e9863",
+        "left": {
+          "kind": "text",
+          "text": "la amenaza"
+        },
+        "right": {
+          "kind": "text",
+          "text": "threat"
+        }
+      },
+      {
+        "id": "b6827ef0-583d-4e89-8c56-8bddb3b38c0a",
+        "left": {
+          "kind": "text",
+          "text": "anhelar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to hope for"
+        }
+      },
+      {
+        "id": "99b70869-88d3-4a1b-a787-d4845db68a5c",
+        "left": {
+          "kind": "text",
+          "text": "aparentar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to pretend"
+        }
+      },
+      {
+        "id": "3a01de5f-1d8e-4da9-b112-53af03885f93",
+        "left": {
+          "kind": "text",
+          "text": "apechugar (fam)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to face up to"
+        }
+      },
+      {
+        "id": "118935f8-47b4-44cb-b101-9ec2f9b268b3",
+        "left": {
+          "kind": "text",
+          "text": "ascender"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be promoted"
+        }
+      },
+      {
+        "id": "95956fca-77e7-4848-9753-1d675676d687",
+        "left": {
+          "kind": "text",
+          "text": "asignar tareas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to allocate tasks"
+        }
+      },
+      {
+        "id": "b1d79745-e32b-41d4-a380-f7151c37fe71",
+        "left": {
+          "kind": "text",
+          "text": "ausente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "absent"
+        }
+      },
+      {
+        "id": "843b2003-6756-4f90-9085-6474abd4b1ef",
+        "left": {
+          "kind": "text",
+          "text": "el autónomo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "self-employed person"
+        }
+      },
+      {
+        "id": "d5c3e529-5bd4-4e38-aa18-b9a3441cd827",
+        "left": {
+          "kind": "text",
+          "text": "avanzar en el reconocimiento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to make progress in being recognised"
+        }
+      },
+      {
+        "id": "c97e3063-9942-4c13-b6d2-7c94dc100f9c",
+        "left": {
+          "kind": "text",
+          "text": "ayudar en casa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to help out with household chores"
+        }
+      },
+      {
+        "id": "d5257681-2837-4d8d-a8c7-1bcdae14d5a6",
+        "left": {
+          "kind": "text",
+          "text": "la baja por maternidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "maternity leave"
+        }
+      },
+      {
+        "id": "3e49eaa4-f685-4b70-b23f-dbd999e94e86",
+        "left": {
+          "kind": "text",
+          "text": "las barreras laborales"
+        },
+        "right": {
+          "kind": "text",
+          "text": "glass ceiling"
+        }
+      },
+      {
+        "id": "5ec297cb-01ee-4e10-a492-00a7099525d0",
+        "left": {
+          "kind": "text",
+          "text": "la brecha salarial"
+        },
+        "right": {
+          "kind": "text",
+          "text": "income gap"
+        }
+      },
+      {
+        "id": "11d1cab4-29eb-4226-85df-032a59b4a8c5",
+        "left": {
+          "kind": "text",
+          "text": "cansarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to get tired"
+        }
+      },
+      {
+        "id": "976f72fc-e85f-42b2-b557-96991fd310ef",
+        "left": {
+          "kind": "text",
+          "text": "cobrar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to get paid"
+        }
+      },
+      {
+        "id": "f9e0ca98-afa5-4229-b5a1-87064488fc26",
+        "left": {
+          "kind": "text",
+          "text": "cogerte (cojo) tiempo libre"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to get time off"
+        }
+      },
+      {
+        "id": "0bf2f83e-0b60-416a-8cc3-4550bec74be2",
+        "left": {
+          "kind": "text",
+          "text": "cogerse (cojo) una excedencia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to take unpaid leave"
+        }
+      },
+      {
+        "id": "2a2f3a37-e5a9-49e1-a63a-f7c430335588",
+        "left": {
+          "kind": "text",
+          "text": "la comida ligera"
+        },
+        "right": {
+          "kind": "text",
+          "text": "light meal"
+        }
+      },
+      {
+        "id": "cc98f1bd-3d94-402d-afb5-490e951c36d9",
+        "left": {
+          "kind": "text",
+          "text": "compaginar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to juggle, to combine"
+        }
+      },
+      {
+        "id": "9e385d70-1bd1-4408-96d3-19ae0c5a6c1c",
+        "left": {
+          "kind": "text",
+          "text": "compartir responsabilidades"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to share responsibilities"
+        }
+      },
+      {
+        "id": "022b2edf-15eb-418c-aa10-71674057c1fa",
+        "left": {
+          "kind": "text",
+          "text": "compensar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to make up for"
+        }
+      },
+      {
+        "id": "2cf45ba9-3a02-4609-a5d8-cf2ac8077774",
+        "left": {
+          "kind": "text",
+          "text": "comprometido"
+        },
+        "right": {
+          "kind": "text",
+          "text": "committed"
+        }
+      },
+      {
+        "id": "db9fc30f-1265-4581-9e77-85bc1a0e98cf",
+        "left": {
+          "kind": "text",
+          "text": "comprometerse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to commit"
+        }
+      },
+      {
+        "id": "19b0f11d-8d8d-4ee4-94c1-4350e69b2da8",
+        "left": {
+          "kind": "text",
+          "text": "conciliar vida personal y profesional"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to reconcile work and family life"
+        }
+      },
+      {
+        "id": "ef89d5af-e6fe-4162-a9b0-8f83483def5b",
+        "left": {
+          "kind": "text",
+          "text": "las condiciones de trabajo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "working conditions"
+        }
+      },
+      {
+        "id": "41be1729-391e-454d-ab39-bc99e4ace16b",
+        "left": {
+          "kind": "text",
+          "text": "contraproducente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "counterproductive"
+        }
+      },
+      {
+        "id": "bf956ddc-fa1d-46b8-9178-2040b4ad6ff7",
+        "left": {
+          "kind": "text",
+          "text": "cuidar de los hijos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to take care of the children"
+        }
+      },
+      {
+        "id": "e875be96-def1-4a35-8d03-51740fe2c0d9",
+        "left": {
+          "kind": "text",
+          "text": "no dar (doy) crédito"
+        },
+        "right": {
+          "kind": "text",
+          "text": "not to believe"
+        }
+      },
+      {
+        "id": "9f414ed6-5ff2-4e84-b899-1bb00ddb8d8c",
+        "left": {
+          "kind": "text",
+          "text": "el delegado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "representative"
+        }
+      },
+      {
+        "id": "abc3bd3c-b6f4-4768-b588-d01c3c513f37",
+        "left": {
+          "kind": "text",
+          "text": "descansado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "rested"
+        }
+      },
+      {
+        "id": "714130a2-d618-40da-8890-306a2e544bd2",
+        "left": {
+          "kind": "text",
+          "text": "desconfiar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be suspicious of, to mistrust"
+        }
+      },
+      {
+        "id": "632ecf56-b11e-4d8f-a052-0c6a5867286d",
+        "left": {
+          "kind": "text",
+          "text": "desempeñar un puesto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to hold a post"
+        }
+      },
+      {
+        "id": "8a6cf8c9-4fd2-4060-904c-5b51c07126dd",
+        "left": {
+          "kind": "text",
+          "text": "desencantado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "disillusioned"
+        }
+      },
+      {
+        "id": "7d6f0478-949e-44a8-a0b8-d9541f0b7ba4",
+        "left": {
+          "kind": "text",
+          "text": "la desigualdad persistente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "persistent inequality"
+        }
+      },
+      {
+        "id": "2ec0949a-5044-48d8-bcaf-e7c65bf7a07e",
+        "left": {
+          "kind": "text",
+          "text": "desmoralizarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to become disheartened"
+        }
+      },
+      {
+        "id": "71a59b55-1970-41ba-83aa-c156eff12e80",
+        "left": {
+          "kind": "text",
+          "text": "el deterioro de la relación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "worsening of the relationship"
+        }
+      },
+      {
+        "id": "6954852b-94b9-4a71-a69c-3f5c10e136c8",
+        "left": {
+          "kind": "text",
+          "text": "la discriminación por edad/sexo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "ageism/sexism"
+        }
+      },
+      {
+        "id": "b60bcea8-ffa9-414c-aa66-ecdf8cc61f08",
+        "left": {
+          "kind": "text",
+          "text": "la dotación tecnológica"
+        },
+        "right": {
+          "kind": "text",
+          "text": "IT resources"
+        }
+      },
+      {
+        "id": "e9075dfa-fe96-4d25-8da1-9c9aacde75b7",
+        "left": {
+          "kind": "text",
+          "text": "la ejecutiva"
+        },
+        "right": {
+          "kind": "text",
+          "text": "businesswoman"
+        }
+      },
+      {
+        "id": "bc467970-1469-4cfc-a241-214234de61cc",
+        "left": {
+          "kind": "text",
+          "text": "el empresario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "businessman"
+        }
+      },
+      {
+        "id": "c529b686-0b97-4b78-9763-dd0018fb2151",
+        "left": {
+          "kind": "text",
+          "text": "entrar pronto/tarde/a la hora a trabajar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to get into work early/late/on time"
+        }
+      },
+      {
+        "id": "b02264a3-65af-4a87-8902-ecc1c39d8bf0",
+        "left": {
+          "kind": "text",
+          "text": "la escolaridad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "schooling"
+        }
+      },
+      {
+        "id": "60df7950-0e76-4c10-b7f0-947f62e0dd96",
+        "left": {
+          "kind": "text",
+          "text": "estar (estoy) a años luz de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be light years away from"
+        }
+      },
+      {
+        "id": "d1a0ba25-d0ca-49a9-a881-41c5bfff93d1",
+        "left": {
+          "kind": "text",
+          "text": "estar (estoy) disponible"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be available"
+        }
+      },
+      {
+        "id": "1c6f0dad-5a54-40a7-a045-6c73108ae1b2",
+        "left": {
+          "kind": "text",
+          "text": "estar (estoy) motivado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be motivated"
+        }
+      },
+      {
+        "id": "8201b5c4-43d4-4255-a7f5-8171ecc5c2fb",
+        "left": {
+          "kind": "text",
+          "text": "exigir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to demand"
+        }
+      },
+      {
+        "id": "9142530f-e1b5-414e-8615-913890ace889",
+        "left": {
+          "kind": "text",
+          "text": "faltar al trabajo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be absent from work"
+        }
+      },
+      {
+        "id": "15d00294-8272-4680-a7f3-d47f93fcf0aa",
+        "left": {
+          "kind": "text",
+          "text": "fomentar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to encourage"
+        }
+      },
+      {
+        "id": "be8b6098-ecc8-4116-a5fa-16f99b314155",
+        "left": {
+          "kind": "text",
+          "text": "la formación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "training"
+        }
+      },
+      {
+        "id": "819f6e46-afc1-45db-a27d-4eaa30b7e238",
+        "left": {
+          "kind": "text",
+          "text": "hacer (hago) horas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be in the office"
+        }
+      },
+      {
+        "id": "16eb0fea-e56a-421a-b70a-2754bc08bbb3",
+        "left": {
+          "kind": "text",
+          "text": "hacer (hago) malabarismos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to juggle"
+        }
+      },
+      {
+        "id": "f311adfb-ca42-402f-b2ce-8429ae04ad5f",
+        "left": {
+          "kind": "text",
+          "text": "hacer (hago) una pausa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to have a break"
+        }
+      },
+      {
+        "id": "00ac1adf-1c40-4998-af1c-7e0956423250",
+        "left": {
+          "kind": "text",
+          "text": "hartarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to get fed up"
+        }
+      },
+      {
+        "id": "7ee452ec-888a-4c6d-b858-ef4f294daf2d",
+        "left": {
+          "kind": "text",
+          "text": "el horario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "working hours, timetable"
+        }
+      },
+      {
+        "id": "b67c7d2e-66e3-4d91-9f60-85c0eac6e59b",
+        "left": {
+          "kind": "text",
+          "text": "hay quien ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "there are those who..."
+        }
+      },
+      {
+        "id": "00c16ee9-7617-4783-9c34-a6f8686752ef",
+        "left": {
+          "kind": "text",
+          "text": "a la hora de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "when it comes to"
+        }
+      },
+      {
+        "id": "e4768637-004b-43f1-9b38-2865000a25fc",
+        "left": {
+          "kind": "text",
+          "text": "la igualdad de género"
+        },
+        "right": {
+          "kind": "text",
+          "text": "gender equality"
+        }
+      },
+      {
+        "id": "96bb0f38-f0d7-4e0d-9024-8c08e961cdb6",
+        "left": {
+          "kind": "text",
+          "text": "imponer (impongo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to impose, force"
+        }
+      },
+      {
+        "id": "21dc078b-1a21-401a-88e3-b58669952652",
+        "left": {
+          "kind": "text",
+          "text": "infravalorar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to undervalue"
+        }
+      },
+      {
+        "id": "48445613-800f-4976-81be-cebc8a567c31",
+        "left": {
+          "kind": "text",
+          "text": "la inserción de las mujeres"
+        },
+        "right": {
+          "kind": "text",
+          "text": "inclusion of women"
+        }
+      },
+      {
+        "id": "e792a1a2-b1dd-4375-bdf5-7b081be5ea7e",
+        "left": {
+          "kind": "text",
+          "text": "involucrarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to get involved"
+        }
+      },
+      {
+        "id": "292c314a-0408-4489-9aeb-ba603a57272e",
+        "left": {
+          "kind": "text",
+          "text": "el/la jefe/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "boss"
+        }
+      },
+      {
+        "id": "8de80391-9c64-490d-bb12-7dac137c682d",
+        "left": {
+          "kind": "text",
+          "text": "la jornada completa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "full working day"
+        }
+      },
+      {
+        "id": "99fe4de5-e732-4af8-813f-b84240c29ab1",
+        "left": {
+          "kind": "text",
+          "text": "la jornada laboral"
+        },
+        "right": {
+          "kind": "text",
+          "text": "working day"
+        }
+      },
+      {
+        "id": "314a6683-c05d-42cf-b8a7-9e7616648ef1",
+        "left": {
+          "kind": "text",
+          "text": "la jornada reducida"
+        },
+        "right": {
+          "kind": "text",
+          "text": "shorter working day"
+        }
+      },
+      {
+        "id": "8d304acd-cd2a-4f4e-a4e0-5e866e5f21f9",
+        "left": {
+          "kind": "text",
+          "text": "un largo camino por recorrer"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a long way to go"
+        }
+      },
+      {
+        "id": "ee49b6b3-9882-4ef9-be14-a0a89f26850c",
+        "left": {
+          "kind": "text",
+          "text": "el liderazgo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "leadership"
+        }
+      },
+      {
+        "id": "8bd6dfa4-1716-4f71-b8e4-617213da9c90",
+        "left": {
+          "kind": "text",
+          "text": "llevar la batuta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to take the lead"
+        }
+      },
+      {
+        "id": "2cc84d1b-0caa-40ce-93b3-9db2ceb7374f",
+        "left": {
+          "kind": "text",
+          "text": "lo antes posible"
+        },
+        "right": {
+          "kind": "text",
+          "text": "as early as possible"
+        }
+      },
+      {
+        "id": "5b8b3c09-ee37-4532-922b-000ed8f63cc9",
+        "left": {
+          "kind": "text",
+          "text": "la mano de obra"
+        },
+        "right": {
+          "kind": "text",
+          "text": "workforce"
+        }
+      },
+      {
+        "id": "eeca2b69-9a2e-437b-8fd4-cf181544026d",
+        "left": {
+          "kind": "text",
+          "text": "mediar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to mediate"
+        }
+      },
+      {
+        "id": "675eb008-b6b2-4d10-8c0a-cf3e1a9a0497",
+        "left": {
+          "kind": "text",
+          "text": "merecer"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to deserve"
+        }
+      },
+      {
+        "id": "d769a591-61cf-46b5-aa4b-a40c8c4346a9",
+        "left": {
+          "kind": "text",
+          "text": "un motivo de estrés"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a reason to be stressed"
+        }
+      },
+      {
+        "id": "8e348074-4163-465f-a6ce-535836063490",
+        "left": {
+          "kind": "text",
+          "text": "organizarse el propio horario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to choose your own working hours"
+        }
+      },
+      {
+        "id": "633b3aaf-c7fa-4acf-ad2d-2b1c956173f5",
+        "left": {
+          "kind": "text",
+          "text": "pactar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to agree"
+        }
+      },
+      {
+        "id": "8942f295-bd77-40f8-b3b9-fb8795d7ba31",
+        "left": {
+          "kind": "text",
+          "text": "pasar tiempo en la oficina"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to spend time in the office"
+        }
+      },
+      {
+        "id": "b4d3ed40-ad88-4f23-ac97-cbacdcbbc51c",
+        "left": {
+          "kind": "text",
+          "text": "permitirse el lujo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to afford oneself the luxury"
+        }
+      },
+      {
+        "id": "556ef68b-e160-41dd-8881-a70a35f7789c",
+        "left": {
+          "kind": "text",
+          "text": "la plantilla"
+        },
+        "right": {
+          "kind": "text",
+          "text": "personnel"
+        }
+      },
+      {
+        "id": "0daf1455-cde4-4155-8d04-b524bdc5a843",
+        "left": {
+          "kind": "text",
+          "text": "potenciar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to encourage"
+        }
+      },
+      {
+        "id": "044873f5-3eb4-44d4-96ce-66d055cba5bd",
+        "left": {
+          "kind": "text",
+          "text": "el prejuicio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "prejudice"
+        }
+      },
+      {
+        "id": "94ba4101-d4a5-4513-b3f4-c1ce24cf712c",
+        "left": {
+          "kind": "text",
+          "text": "la prestación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "benefit"
+        }
+      },
+      {
+        "id": "18c6388e-09e6-4fa9-8a98-6bfef5afb1b3",
+        "left": {
+          "kind": "text",
+          "text": "prorrogarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to extend"
+        }
+      },
+      {
+        "id": "0abfc264-8a78-49a9-adb6-67b705b58ae0",
+        "left": {
+          "kind": "text",
+          "text": "provechoso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "profitable"
+        }
+      },
+      {
+        "id": "dbabe7e2-55c0-49b2-ac6a-516cd9ecc565",
+        "left": {
+          "kind": "text",
+          "text": "quedarse embarazada"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to get pregnant"
+        }
+      },
+      {
+        "id": "3e8a34f4-47d6-4e47-8326-d252b649189f",
+        "left": {
+          "kind": "text",
+          "text": "los quehaceres domésticos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "household chores"
+        }
+      },
+      {
+        "id": "d32e0a3b-0c45-48be-8a8a-3a56c132e126",
+        "left": {
+          "kind": "text",
+          "text": "quejarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to complain"
+        }
+      },
+      {
+        "id": "dbc0886f-a37c-4dfb-b68e-82d5574f5ee8",
+        "left": {
+          "kind": "text",
+          "text": "quemarse (fam)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to get burnt out"
+        }
+      },
+      {
+        "id": "03e19f81-3e54-4b8b-909e-1241997d8451",
+        "left": {
+          "kind": "text",
+          "text": "recaer (en)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to fall on"
+        }
+      },
+      {
+        "id": "edd646e0-fe59-4abd-a97b-a7950a5e037c",
+        "left": {
+          "kind": "text",
+          "text": "reclamar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to claim"
+        }
+      },
+      {
+        "id": "d71244f3-04e1-4e4b-8563-725312e7df0e",
+        "left": {
+          "kind": "text",
+          "text": "la reducción de jornada"
+        },
+        "right": {
+          "kind": "text",
+          "text": "reduction of working hours"
+        }
+      },
+      {
+        "id": "4221081c-3afa-4cda-8c4b-120049eaa5cd",
+        "left": {
+          "kind": "text",
+          "text": "relegar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to push into the background"
+        }
+      },
+      {
+        "id": "74a9ea72-9d62-4abd-bef3-9010b77ef303",
+        "left": {
+          "kind": "text",
+          "text": "el reloj biológico"
+        },
+        "right": {
+          "kind": "text",
+          "text": "biological clock"
+        }
+      },
+      {
+        "id": "e30e26b1-836f-4787-81bf-307500861d89",
+        "left": {
+          "kind": "text",
+          "text": "rendir (rindo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to perform well"
+        }
+      },
+      {
+        "id": "d92f2f90-0c8a-481f-9978-0d41dc37b598",
+        "left": {
+          "kind": "text",
+          "text": "resistir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to last, to hold out"
+        }
+      },
+      {
+        "id": "70564f40-d149-46d7-9187-a88bb0e812b6",
+        "left": {
+          "kind": "text",
+          "text": "el ritmo agitado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "hectic pace"
+        }
+      },
+      {
+        "id": "c9ad6fc6-c326-4736-b997-62ff68945081",
+        "left": {
+          "kind": "text",
+          "text": "sacar adelante a la familia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to provide for the family"
+        }
+      },
+      {
+        "id": "e6202188-cae3-4a71-94aa-7b1b626c84f3",
+        "left": {
+          "kind": "text",
+          "text": "salir (salgo) pitando"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to rush off"
+        }
+      },
+      {
+        "id": "2c58d29b-c4c3-49a8-82e8-884aff226ee1",
+        "left": {
+          "kind": "text",
+          "text": "sentir (siento) la carga de los hijos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to feel the responsibility of the children"
+        }
+      },
+      {
+        "id": "5ff11452-c6bb-41f9-b82e-9330dce3de83",
+        "left": {
+          "kind": "text",
+          "text": "sentirse (me siento) frustrado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to feel frustrated"
+        }
+      },
+      {
+        "id": "4bff888d-2702-4e3e-8e69-96889fd6d117",
+        "left": {
+          "kind": "text",
+          "text": "sentirse (me siento) respetado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to feel respected"
+        }
+      },
+      {
+        "id": "1199cda1-0329-436d-a68c-e08c54f7ef79",
+        "left": {
+          "kind": "text",
+          "text": "sentirse (me siento) satisfecho"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to feel satisfied"
+        }
+      },
+      {
+        "id": "1b7f4659-a948-49cf-a993-f295ddaea174",
+        "left": {
+          "kind": "text",
+          "text": "ser luchador(a)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be a fighter"
+        }
+      },
+      {
+        "id": "f83e0865-2e37-4129-8158-7a5de0c3e01a",
+        "left": {
+          "kind": "text",
+          "text": "simular"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to pretend"
+        }
+      },
+      {
+        "id": "b519f89f-70f7-4670-a3fa-81b64efcfead",
+        "left": {
+          "kind": "text",
+          "text": "la soltura"
+        },
+        "right": {
+          "kind": "text",
+          "text": "confidence, fluency"
+        }
+      },
+      {
+        "id": "a4d599aa-2f09-49dd-8687-c989fe34c1eb",
+        "left": {
+          "kind": "text",
+          "text": "el sueldo promedio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "average salary"
+        }
+      },
+      {
+        "id": "72430176-5915-42a8-bfd4-9e928f41f8b0",
+        "left": {
+          "kind": "text",
+          "text": "la tarea"
+        },
+        "right": {
+          "kind": "text",
+          "text": "task"
+        }
+      },
+      {
+        "id": "9c5282a2-e6eb-451c-9534-b255569f9746",
+        "left": {
+          "kind": "text",
+          "text": "tener libertad de horario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to have flexitime"
+        }
+      },
+      {
+        "id": "b639e2bd-954f-4afa-b112-424fd437be18",
+        "left": {
+          "kind": "text",
+          "text": "tener (tengo) vocación (por)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to feel a vocation/calling (for)"
+        }
+      },
+      {
+        "id": "5a94e22f-b642-4bc3-90cd-b4acecd93b63",
+        "left": {
+          "kind": "text",
+          "text": "trabajar desde casa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to telework"
+        }
+      },
+      {
+        "id": "82e0c804-d2e0-4eb4-b0ae-54c95e3267a2",
+        "left": {
+          "kind": "text",
+          "text": "trabajar en negro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to work illegally"
+        }
+      },
+      {
+        "id": "2ead1a26-3fff-46e1-ad73-52f6c6008830",
+        "left": {
+          "kind": "text",
+          "text": "el trabajo por objetivos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "work based on results"
+        }
+      },
+      {
+        "id": "6a86ab72-e135-4e03-a828-2d618f672347",
+        "left": {
+          "kind": "text",
+          "text": "el trabajo remunerado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "paid work"
+        }
+      },
+      {
+        "id": "d897f625-3636-446e-ab28-49025cb11050",
+        "left": {
+          "kind": "text",
+          "text": "el traje"
+        },
+        "right": {
+          "kind": "text",
+          "text": "suit"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

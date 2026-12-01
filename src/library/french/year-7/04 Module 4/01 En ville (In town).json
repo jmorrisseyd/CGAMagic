@@ -1,0 +1,116 @@
+{
+  "set": {
+    "id": "00d75d7f-5619-4dca-b52e-1d520c137db2",
+    "kind": "match",
+    "template": "text-match",
+    "title": "French Year 7 Module 4: En ville (In town)",
+    "leftLabel": "French",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "ebea2859-bc46-4ec3-b7dd-0ba72ef18825",
+        "left": {
+          "kind": "text",
+          "text": "Il y a ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "There is/are ..."
+        }
+      },
+      {
+        "id": "0b18d603-2ffc-4d11-9a43-e7564dc259a9",
+        "left": {
+          "kind": "text",
+          "text": "Il n’y a pas de ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "There isn’t/aren’t ..."
+        }
+      },
+      {
+        "id": "6595b543-b640-47f9-bd91-4ddb45cddd58",
+        "left": {
+          "kind": "text",
+          "text": "Est-ce qu’il y a ...?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Is there .../ Are there ...?"
+        }
+      },
+      {
+        "id": "e10ef11d-4368-4bcb-bf94-b65343fb8c14",
+        "left": {
+          "kind": "text",
+          "text": "Où est ...?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Where is ...?"
+        }
+      },
+      {
+        "id": "54e33417-d8dc-4a3a-92a9-e7553cbd9a53",
+        "left": {
+          "kind": "text",
+          "text": "Où sont ...?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Where are ...?"
+        }
+      },
+      {
+        "id": "0f5cb631-549b-4783-9e0d-0a446fb213cb",
+        "left": {
+          "kind": "text",
+          "text": "aussi"
+        },
+        "right": {
+          "kind": "text",
+          "text": "also"
+        }
+      },
+      {
+        "id": "ca1d07f9-402c-41d1-a825-60599dea41d3",
+        "left": {
+          "kind": "text",
+          "text": "beaucoup de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "lots of"
+        }
+      },
+      {
+        "id": "1d5057e6-5318-4486-b5ce-a2cf7d3ac285",
+        "left": {
+          "kind": "text",
+          "text": "on a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "we have"
+        }
+      },
+      {
+        "id": "bcc73c82-4cf8-448e-99ab-7912db774f48",
+        "left": {
+          "kind": "text",
+          "text": "ici"
+        },
+        "right": {
+          "kind": "text",
+          "text": "here"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

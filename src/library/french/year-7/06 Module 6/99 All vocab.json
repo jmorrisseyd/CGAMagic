@@ -1,0 +1,1062 @@
+{
+  "set": {
+    "id": "b903df8e-6aeb-4cdf-9a7e-4a4e540b199c",
+    "kind": "match",
+    "template": "text-match",
+    "title": "French Year 7 Module 6: All vocab",
+    "leftLabel": "French",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "7c9834d1-7569-4aaf-9306-2579ca4d1bb0",
+        "left": {
+          "kind": "text",
+          "text": "le basket"
+        },
+        "right": {
+          "kind": "text",
+          "text": "basketball"
+        }
+      },
+      {
+        "id": "e7ed6ebb-9cc1-4afa-83d4-e61261c534dd",
+        "left": {
+          "kind": "text",
+          "text": "le billard"
+        },
+        "right": {
+          "kind": "text",
+          "text": "snooker"
+        }
+      },
+      {
+        "id": "bbe9a074-6657-4898-9f0b-21cd1e1e13e3",
+        "left": {
+          "kind": "text",
+          "text": "les cartes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "cards"
+        }
+      },
+      {
+        "id": "962c6506-9490-4414-93c2-2b55f3c428e6",
+        "left": {
+          "kind": "text",
+          "text": "les échecs"
+        },
+        "right": {
+          "kind": "text",
+          "text": "chess"
+        }
+      },
+      {
+        "id": "94502f31-020c-4394-b58e-88759917c893",
+        "left": {
+          "kind": "text",
+          "text": "le football"
+        },
+        "right": {
+          "kind": "text",
+          "text": "football"
+        }
+      },
+      {
+        "id": "af6055a8-2950-4ec1-98da-ab3fb306e275",
+        "left": {
+          "kind": "text",
+          "text": "le hockey sur glace"
+        },
+        "right": {
+          "kind": "text",
+          "text": "ice-hockey"
+        }
+      },
+      {
+        "id": "a69d3402-0f2d-428b-8b43-0c0916cca7f2",
+        "left": {
+          "kind": "text",
+          "text": "le rugby"
+        },
+        "right": {
+          "kind": "text",
+          "text": "rugby"
+        }
+      },
+      {
+        "id": "4a5e7b93-3f5a-4290-befd-64dc2989cc2f",
+        "left": {
+          "kind": "text",
+          "text": "le tennis"
+        },
+        "right": {
+          "kind": "text",
+          "text": "tennis"
+        }
+      },
+      {
+        "id": "eedc810f-5ec0-4cbf-9815-e16ef0126225",
+        "left": {
+          "kind": "text",
+          "text": "le tennis de table/ le ping-pong"
+        },
+        "right": {
+          "kind": "text",
+          "text": "table-tennis"
+        }
+      },
+      {
+        "id": "b9721a33-9a6e-487b-b1dd-5d89677b7144",
+        "left": {
+          "kind": "text",
+          "text": "le volley-ball"
+        },
+        "right": {
+          "kind": "text",
+          "text": "volleyball"
+        }
+      },
+      {
+        "id": "46ce3b53-3a0b-4c68-bc2f-f073e820e93b",
+        "left": {
+          "kind": "text",
+          "text": "Tu aimes ...?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Do you like ...?"
+        }
+      },
+      {
+        "id": "506445a8-1f78-4fad-98c7-ed63f1b32322",
+        "left": {
+          "kind": "text",
+          "text": "J'adore ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I love ..."
+        }
+      },
+      {
+        "id": "413f14ff-a240-4bb6-9c1f-fc7a8e2b4e59",
+        "left": {
+          "kind": "text",
+          "text": "J'aime ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I like ..."
+        }
+      },
+      {
+        "id": "9d39581e-a5b0-4a01-af7f-e2d4a38ad4cf",
+        "left": {
+          "kind": "text",
+          "text": "Je n'aime pas ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I don't like ..."
+        }
+      },
+      {
+        "id": "c1750cea-df6a-4144-9060-a7ab66cc666a",
+        "left": {
+          "kind": "text",
+          "text": "Je déteste ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I hate ..."
+        }
+      },
+      {
+        "id": "90a9028c-555a-483e-acdc-64de57336b8e",
+        "left": {
+          "kind": "text",
+          "text": "C'est super."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's great."
+        }
+      },
+      {
+        "id": "f4cc70a4-9a55-4be4-b3ae-380edf14c54e",
+        "left": {
+          "kind": "text",
+          "text": "C'est bien."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's good."
+        }
+      },
+      {
+        "id": "836d1764-94f1-4ea7-8d68-8b82d8aa8221",
+        "left": {
+          "kind": "text",
+          "text": "C'est nul."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's rubbish."
+        }
+      },
+      {
+        "id": "f20b4c04-a9ba-409f-93b7-9a88e8cf1448",
+        "left": {
+          "kind": "text",
+          "text": "Ça va."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's OK."
+        }
+      },
+      {
+        "id": "9f67ce24-2d48-4110-9199-89e8b67f2cf3",
+        "left": {
+          "kind": "text",
+          "text": "Le foot, ça va."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Football's OK."
+        }
+      },
+      {
+        "id": "9abd2cfc-10fd-443f-86dd-75b6e6f17501",
+        "left": {
+          "kind": "text",
+          "text": "en été"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in summer"
+        }
+      },
+      {
+        "id": "6c349370-9809-4b44-8a7d-a241c845904b",
+        "left": {
+          "kind": "text",
+          "text": "en hiver"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in winter"
+        }
+      },
+      {
+        "id": "7d921ec6-ec3b-47fa-b2c6-a84b4493f043",
+        "left": {
+          "kind": "text",
+          "text": "le lundi"
+        },
+        "right": {
+          "kind": "text",
+          "text": "on Mondays"
+        }
+      },
+      {
+        "id": "fe94a8d2-adcb-4666-8998-59c39d7c44cb",
+        "left": {
+          "kind": "text",
+          "text": "le mardi"
+        },
+        "right": {
+          "kind": "text",
+          "text": "on Tuesdays"
+        }
+      },
+      {
+        "id": "23c08215-6139-494a-bfc0-da2eb41d7d99",
+        "left": {
+          "kind": "text",
+          "text": "tous les jours"
+        },
+        "right": {
+          "kind": "text",
+          "text": "every day"
+        }
+      },
+      {
+        "id": "b9d62328-61c2-4c92-a55f-66ee14b36421",
+        "left": {
+          "kind": "text",
+          "text": "Je joue au foot."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I play football."
+        }
+      },
+      {
+        "id": "1cde5938-11e0-4df8-bb11-8bbe9221a3d1",
+        "left": {
+          "kind": "text",
+          "text": "Je joue au tennis."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I play tennis."
+        }
+      },
+      {
+        "id": "34521e8d-c6e7-43ce-a90f-62c8d4b6d936",
+        "left": {
+          "kind": "text",
+          "text": "Je joue aux cartes."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I play cards."
+        }
+      },
+      {
+        "id": "132fdc36-fee7-4c3d-9023-a9c02baa24d9",
+        "left": {
+          "kind": "text",
+          "text": "Je joue aux échecs."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I play chess."
+        }
+      },
+      {
+        "id": "449726a2-3aee-4e71-974f-f906a407a7d9",
+        "left": {
+          "kind": "text",
+          "text": "Je joue du saxophone/ du piano/du violon/ du clavier."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I play the saxophone/ piano/violin/ keyboard."
+        }
+      },
+      {
+        "id": "f3fa52e3-c689-4d3f-adaf-79a94e002f44",
+        "left": {
+          "kind": "text",
+          "text": "Je joue de la guitare (électrique)."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I play the (electric) guitar."
+        }
+      },
+      {
+        "id": "ac2ea519-fb02-45e9-bff9-977153678534",
+        "left": {
+          "kind": "text",
+          "text": "Je joue de la trompette/ de la batterie."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I play the trumpet/drums."
+        }
+      },
+      {
+        "id": "6d27f8da-fab8-4095-9b27-842c3e9bfdd0",
+        "left": {
+          "kind": "text",
+          "text": "Je ne joue pas d'instrument"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I don't play an instrument."
+        }
+      },
+      {
+        "id": "ecd50626-899c-484a-a6e5-0a2173f4b820",
+        "left": {
+          "kind": "text",
+          "text": "Je chante."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I sing."
+        }
+      },
+      {
+        "id": "ed782849-f53b-48d1-957f-5b6b2aee1f64",
+        "left": {
+          "kind": "text",
+          "text": "une fois par semaine"
+        },
+        "right": {
+          "kind": "text",
+          "text": "once a week"
+        }
+      },
+      {
+        "id": "b2a6dd77-87b6-4ad9-acf4-e08ab1b2e4cd",
+        "left": {
+          "kind": "text",
+          "text": "deux fois par semaine"
+        },
+        "right": {
+          "kind": "text",
+          "text": "twice a week"
+        }
+      },
+      {
+        "id": "84ddea7a-c2f2-41b5-a177-9b02ce054fe8",
+        "left": {
+          "kind": "text",
+          "text": "trois fois par semaine"
+        },
+        "right": {
+          "kind": "text",
+          "text": "three times a week"
+        }
+      },
+      {
+        "id": "27e52fdb-812c-435b-8b6e-b16312483adf",
+        "left": {
+          "kind": "text",
+          "text": "Il joue bien/mal."
+        },
+        "right": {
+          "kind": "text",
+          "text": "He plays well/ badly."
+        }
+      },
+      {
+        "id": "7b02e944-b1f9-4307-8bae-b52c58598c71",
+        "left": {
+          "kind": "text",
+          "text": "un groupe"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a band"
+        }
+      },
+      {
+        "id": "790c6407-5821-4719-98af-df91c85f4b53",
+        "left": {
+          "kind": "text",
+          "text": "J'aime/Je n'aime pas ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I like/don't like ..."
+        }
+      },
+      {
+        "id": "8fd44a64-e48a-4ec7-9ea9-9a1b08e803d9",
+        "left": {
+          "kind": "text",
+          "text": "faire de la planche à voile"
+        },
+        "right": {
+          "kind": "text",
+          "text": "going windsurfing"
+        }
+      },
+      {
+        "id": "193b17b7-204e-4e48-a587-438fa85477e0",
+        "left": {
+          "kind": "text",
+          "text": "faire du judo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "doing judo"
+        }
+      },
+      {
+        "id": "b9eebbae-6d5d-47d7-a46c-a5452c06b04b",
+        "left": {
+          "kind": "text",
+          "text": "faire du skate"
+        },
+        "right": {
+          "kind": "text",
+          "text": "skateboarding"
+        }
+      },
+      {
+        "id": "f25c49c8-1ff0-4b1c-920b-2fec9d388bb8",
+        "left": {
+          "kind": "text",
+          "text": "faire du ski"
+        },
+        "right": {
+          "kind": "text",
+          "text": "going skiing"
+        }
+      },
+      {
+        "id": "7f349f9e-a321-4f5d-9012-13d3cab311e7",
+        "left": {
+          "kind": "text",
+          "text": "faire du sport"
+        },
+        "right": {
+          "kind": "text",
+          "text": "doing sport"
+        }
+      },
+      {
+        "id": "3876ac59-650a-4a2e-9220-ea9be0408a1a",
+        "left": {
+          "kind": "text",
+          "text": "faire du vélo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "cycling"
+        }
+      },
+      {
+        "id": "601020b4-3bf9-41aa-984a-f702f11c5e03",
+        "left": {
+          "kind": "text",
+          "text": "faire la cuisine"
+        },
+        "right": {
+          "kind": "text",
+          "text": "doing the cooking"
+        }
+      },
+      {
+        "id": "0962b2e8-e4a0-45fe-ab03-6913cdc13dcd",
+        "left": {
+          "kind": "text",
+          "text": "faire les magasins"
+        },
+        "right": {
+          "kind": "text",
+          "text": "going shopping"
+        }
+      },
+      {
+        "id": "8bf5ea26-8841-49eb-be20-2880e1227dad",
+        "left": {
+          "kind": "text",
+          "text": "envoyer des textos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "texting"
+        }
+      },
+      {
+        "id": "7411199a-939d-4a3d-b7f4-d8698da0e7b2",
+        "left": {
+          "kind": "text",
+          "text": "jouer sur l'ordinateur"
+        },
+        "right": {
+          "kind": "text",
+          "text": "playing on the computer"
+        }
+      },
+      {
+        "id": "cd9ec883-02da-47f2-a9bd-b8f8d3ce4379",
+        "left": {
+          "kind": "text",
+          "text": "regarder des DVD"
+        },
+        "right": {
+          "kind": "text",
+          "text": "watching DVDs"
+        }
+      },
+      {
+        "id": "51af6d1d-58c1-44d1-bfca-5ac152d66580",
+        "left": {
+          "kind": "text",
+          "text": "surfer sur l'Internet"
+        },
+        "right": {
+          "kind": "text",
+          "text": "surfing the Internet"
+        }
+      },
+      {
+        "id": "248d4e9d-c8e4-4c67-85fc-71d358226d4d",
+        "left": {
+          "kind": "text",
+          "text": "la lecture"
+        },
+        "right": {
+          "kind": "text",
+          "text": "reading"
+        }
+      },
+      {
+        "id": "431ecd62-25a0-4df0-bd2e-33c0f08f46f2",
+        "left": {
+          "kind": "text",
+          "text": "la console de jeu"
+        },
+        "right": {
+          "kind": "text",
+          "text": "games console"
+        }
+      },
+      {
+        "id": "ff7c804c-b2f0-4cb5-9400-451b5453d955",
+        "left": {
+          "kind": "text",
+          "text": "les loisirs"
+        },
+        "right": {
+          "kind": "text",
+          "text": "leisure activities"
+        }
+      },
+      {
+        "id": "0b5a34ed-5d5a-45a1-88c7-ea7b743047e2",
+        "left": {
+          "kind": "text",
+          "text": "On peut ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We can ..."
+        }
+      },
+      {
+        "id": "34456530-4a2f-4ef7-be1e-196a1420fc5f",
+        "left": {
+          "kind": "text",
+          "text": "... faire de la danse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go dancing"
+        }
+      },
+      {
+        "id": "40ac9dc3-5d55-46c6-9ee8-d5d326731474",
+        "left": {
+          "kind": "text",
+          "text": "... faire de la gymnastique"
+        },
+        "right": {
+          "kind": "text",
+          "text": "do gymnastics"
+        }
+      },
+      {
+        "id": "1e809cbb-2bd3-403d-a996-08f6cd962a23",
+        "left": {
+          "kind": "text",
+          "text": "... faire de la natation"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go swimming"
+        }
+      },
+      {
+        "id": "80565b9d-93b6-4d8e-9e1b-6fbc3eb20e8e",
+        "left": {
+          "kind": "text",
+          "text": "... faire du bowling"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go bowling"
+        }
+      },
+      {
+        "id": "32a22115-414a-4628-8f70-dc6c8f3f26b4",
+        "left": {
+          "kind": "text",
+          "text": "... faire du patin à glace"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go ice-skating"
+        }
+      },
+      {
+        "id": "80b74594-5c79-4ef8-b4ae-6bc94b15db18",
+        "left": {
+          "kind": "text",
+          "text": "... faire du skate"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go skateboarding"
+        }
+      },
+      {
+        "id": "df2e53ad-d278-4220-8ce0-78dfe30cdccb",
+        "left": {
+          "kind": "text",
+          "text": "... jouer au baby-foot et au flipper"
+        },
+        "right": {
+          "kind": "text",
+          "text": "play table football and pinball"
+        }
+      },
+      {
+        "id": "a41ad1ad-a8d1-4103-b9c8-0483d62364c7",
+        "left": {
+          "kind": "text",
+          "text": "... acheter des articles de sport"
+        },
+        "right": {
+          "kind": "text",
+          "text": "buy sports things"
+        }
+      },
+      {
+        "id": "d9d7ad12-a6d5-4349-9076-3ef914817cd9",
+        "left": {
+          "kind": "text",
+          "text": "... acheter plein de choses"
+        },
+        "right": {
+          "kind": "text",
+          "text": "buy loads of things"
+        }
+      },
+      {
+        "id": "ed8a2b7f-d6a3-4dee-b167-359c09a596dc",
+        "left": {
+          "kind": "text",
+          "text": "un bowling"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a bowling alley"
+        }
+      },
+      {
+        "id": "608a22de-f2f6-423c-a4f5-b0350719cca8",
+        "left": {
+          "kind": "text",
+          "text": "une cafétéria"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a cafeteria"
+        }
+      },
+      {
+        "id": "48fecbdd-9303-4fd1-acfd-15548feeedec",
+        "left": {
+          "kind": "text",
+          "text": "un toboggan géant"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a giant slide"
+        }
+      },
+      {
+        "id": "40c1187c-3bc7-46a1-a7b2-7e146d2cbe67",
+        "left": {
+          "kind": "text",
+          "text": "une patinoire"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a skating rink"
+        }
+      },
+      {
+        "id": "6a361052-9265-44d6-9f29-8ce7b6b38423",
+        "left": {
+          "kind": "text",
+          "text": "une piscine"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a swimming pool"
+        }
+      },
+      {
+        "id": "71c5354d-d0f9-428f-9909-54b061bfe423",
+        "left": {
+          "kind": "text",
+          "text": "une grande salle (multisports)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a sports hall"
+        }
+      },
+      {
+        "id": "24c9b28a-2970-44af-950e-c18775a52de7",
+        "left": {
+          "kind": "text",
+          "text": "des courts de tennis"
+        },
+        "right": {
+          "kind": "text",
+          "text": "tennis courts"
+        }
+      },
+      {
+        "id": "454f64ab-1d26-4018-825d-ea94dd211e8f",
+        "left": {
+          "kind": "text",
+          "text": "Je vais ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am going to ..."
+        }
+      },
+      {
+        "id": "0410cd85-be9a-4133-8a0f-a7f772999ce8",
+        "left": {
+          "kind": "text",
+          "text": "... aller à la pêche"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go fishing"
+        }
+      },
+      {
+        "id": "bfa719ad-aab0-48fc-847a-c8139232c7a3",
+        "left": {
+          "kind": "text",
+          "text": "... faire de la planche à voile"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go windsurfing"
+        }
+      },
+      {
+        "id": "7612c465-8fbf-4e49-a062-72c39e735593",
+        "left": {
+          "kind": "text",
+          "text": "... faire de la voile"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go sailing"
+        }
+      },
+      {
+        "id": "8a15450b-20b3-4867-adef-22a055a143cc",
+        "left": {
+          "kind": "text",
+          "text": "... faire du camping"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go camping"
+        }
+      },
+      {
+        "id": "d653622e-c4c5-441d-a1af-2e14b94b9e64",
+        "left": {
+          "kind": "text",
+          "text": "... faire du canoë"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go canoeing"
+        }
+      },
+      {
+        "id": "28a0928b-78d3-4a0f-ba0a-daf28a21f336",
+        "left": {
+          "kind": "text",
+          "text": "... faire du VTT (vélo tout terrain)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go mountain biking"
+        }
+      },
+      {
+        "id": "6e9b2f0f-ce1e-4de2-a1e7-6779f43c4dda",
+        "left": {
+          "kind": "text",
+          "text": "... faire de l'équitation"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go horseriding"
+        }
+      },
+      {
+        "id": "a784cab0-acb9-47ac-87bc-fc0e3ee98b3d",
+        "left": {
+          "kind": "text",
+          "text": "... lire"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to read"
+        }
+      },
+      {
+        "id": "99439b29-f565-48ea-9f99-baeba87a1ce4",
+        "left": {
+          "kind": "text",
+          "text": "... rester"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to stay"
+        }
+      },
+      {
+        "id": "d716b9d0-4a13-4cf8-b511-3909626bbca4",
+        "left": {
+          "kind": "text",
+          "text": "... visiter des châteaux et des musées"
+        },
+        "right": {
+          "kind": "text",
+          "text": "visit castles and museums"
+        }
+      },
+      {
+        "id": "3e156b7f-bb1c-474b-bab8-168bbf72ca6e",
+        "left": {
+          "kind": "text",
+          "text": "un camping"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a campsite"
+        }
+      },
+      {
+        "id": "b1546c66-2442-4ad5-aa90-b356535a62db",
+        "left": {
+          "kind": "text",
+          "text": "la mer"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the sea"
+        }
+      },
+      {
+        "id": "7f2a498c-5eb2-40b3-9eee-88fcdf06edab",
+        "left": {
+          "kind": "text",
+          "text": "la plage"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the beach"
+        }
+      },
+      {
+        "id": "82e9ea42-4d85-4d03-a788-1f26e35f6805",
+        "left": {
+          "kind": "text",
+          "text": "le soleil"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the sun"
+        }
+      },
+      {
+        "id": "7ca572b7-eae9-4f37-bd50-79eb5a104a4d",
+        "left": {
+          "kind": "text",
+          "text": "au bord de la mer"
+        },
+        "right": {
+          "kind": "text",
+          "text": "at the seaside"
+        }
+      },
+      {
+        "id": "472caaf9-d4fe-4162-a2e9-a644392eb3b9",
+        "left": {
+          "kind": "text",
+          "text": "plein de bouquins"
+        },
+        "right": {
+          "kind": "text",
+          "text": "loads of books"
+        }
+      },
+      {
+        "id": "72423f12-bcec-492f-86b7-8ea78d5bc215",
+        "left": {
+          "kind": "text",
+          "text": "ennuyeux"
+        },
+        "right": {
+          "kind": "text",
+          "text": "boring"
+        }
+      },
+      {
+        "id": "57f2acb8-f622-49c3-8c12-b76492aca158",
+        "left": {
+          "kind": "text",
+          "text": "passer des heures"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to spend hours"
+        }
+      },
+      {
+        "id": "b9c98406-9628-4711-8ed9-294276a61429",
+        "left": {
+          "kind": "text",
+          "text": "passer une semaine"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to spend a week"
+        }
+      },
+      {
+        "id": "b8820a94-246f-44a8-9d59-bbe04ac5d3ee",
+        "left": {
+          "kind": "text",
+          "text": "passer les vacances"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to spend the holidays"
+        }
+      },
+      {
+        "id": "17b9d75b-c830-4a1d-bb39-1417eb423fa1",
+        "left": {
+          "kind": "text",
+          "text": "le soir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the evening, in the evening"
+        }
+      },
+      {
+        "id": "c8e8e155-80ff-45d1-8df4-0d27dba32f9b",
+        "left": {
+          "kind": "text",
+          "text": "car"
+        },
+        "right": {
+          "kind": "text",
+          "text": "because"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

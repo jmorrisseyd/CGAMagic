@@ -1,0 +1,490 @@
+{
+  "set": {
+    "id": "2efb782d-1199-435f-be58-93981f7e52a1",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish GCSE Module 5: Un día en el insti",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "28e3d22d-7e98-4ddc-8ef5-c05981aaf1ce",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo vas al instituto?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How do you go to school?"
+        }
+      },
+      {
+        "id": "44ba2378-6177-491a-8f60-c5a3a1a89483",
+        "left": {
+          "kind": "text",
+          "text": "Voy (al insti) ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I go (to school) ..."
+        }
+      },
+      {
+        "id": "4756e471-3bf0-45fb-a0cd-6bf3457ef738",
+        "left": {
+          "kind": "text",
+          "text": "a pie / en coche/tren"
+        },
+        "right": {
+          "kind": "text",
+          "text": "on foot / by car/train"
+        }
+      },
+      {
+        "id": "148dc3fe-acf2-48fb-9eef-b85d74af97bb",
+        "left": {
+          "kind": "text",
+          "text": "en autobús/bici"
+        },
+        "right": {
+          "kind": "text",
+          "text": "by bus/bike"
+        }
+      },
+      {
+        "id": "97285c77-93a4-402a-a8b4-2ee1277be8b6",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo es tu día escolar?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is your school day like?"
+        }
+      },
+      {
+        "id": "a9273628-a0f9-4b20-823f-acb43be4d794",
+        "left": {
+          "kind": "text",
+          "text": "Las clases empiezan/terminan a las ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Classes start/end at ..."
+        }
+      },
+      {
+        "id": "bd0a0768-5b05-4cbf-bce7-99274833fafd",
+        "left": {
+          "kind": "text",
+          "text": "Cada clase dura una hora."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Each class lasts an hour."
+        }
+      },
+      {
+        "id": "35029020-642c-49ec-94a7-3acc2a92f2ff",
+        "left": {
+          "kind": "text",
+          "text": "Hay un descanso a las ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "There is a break at ..."
+        }
+      },
+      {
+        "id": "ea8b4bc3-4bfb-4695-ac24-c30872df0eaa",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué sueles hacer a la hora de comer?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What do you usually do at lunchtime?"
+        }
+      },
+      {
+        "id": "42495f0c-4d19-4bba-90c5-10a4c48e259b",
+        "left": {
+          "kind": "text",
+          "text": "Salgo al patio."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I go out to the playground."
+        }
+      },
+      {
+        "id": "d7950ce9-0ffb-4178-ae52-ec281dabb070",
+        "left": {
+          "kind": "text",
+          "text": "Traigo un bocadillo."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I bring a sandwich."
+        }
+      },
+      {
+        "id": "78b083ef-ed99-4830-9780-be13a9d72feb",
+        "left": {
+          "kind": "text",
+          "text": "Voy a la biblioteca/cantina."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I go to the library/canteen."
+        }
+      },
+      {
+        "id": "1c6dfe69-31f5-4e36-aa74-dced514d3f35",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué día de la semana prefieres?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Which day of the week do you prefer?"
+        }
+      },
+      {
+        "id": "ac0b6c54-fb87-4507-99a2-0630a5b77e33",
+        "left": {
+          "kind": "text",
+          "text": "Prefiero los martes cuando tengo/tenemos ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I prefer Tuesdays when I/we have ..."
+        }
+      },
+      {
+        "id": "0fd67a92-170a-4181-9da7-dee9bafeecba",
+        "left": {
+          "kind": "text",
+          "text": "actividades extraescolares."
+        },
+        "right": {
+          "kind": "text",
+          "text": "extracurricular activities."
+        }
+      },
+      {
+        "id": "4852bef7-bb85-4c1e-863e-e6558e1a1882",
+        "left": {
+          "kind": "text",
+          "text": "todas mis asignaturas favoritas."
+        },
+        "right": {
+          "kind": "text",
+          "text": "all my favourite subjects."
+        }
+      },
+      {
+        "id": "0b36db2e-c92d-4b02-8c71-43c07511e69d",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué haces después del insti?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What do you do after school?"
+        }
+      },
+      {
+        "id": "77e34249-2d8d-483b-8c60-4f99efde9181",
+        "left": {
+          "kind": "text",
+          "text": "Soy miembro de un club."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am a member of a club."
+        }
+      },
+      {
+        "id": "27b15b99-bb06-4a1b-9fae-270feb70b30f",
+        "left": {
+          "kind": "text",
+          "text": "Soy capitán/capitana del equipo."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am captain of the team."
+        }
+      },
+      {
+        "id": "c6c2ecab-51cf-415e-9c83-1be36f5a45be",
+        "left": {
+          "kind": "text",
+          "text": "Ayudo con la radio escolar."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I help with the school radio."
+        }
+      },
+      {
+        "id": "5996b70f-0644-4082-bbd0-62de85abd785",
+        "left": {
+          "kind": "text",
+          "text": "Toco en la orquesta."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I play in the orchestra."
+        }
+      },
+      {
+        "id": "8ea7a91b-4991-4fbb-a968-0cb130bfb94f",
+        "left": {
+          "kind": "text",
+          "text": "¿Cuánto tiempo llevas ...?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How long have you been ...?"
+        }
+      },
+      {
+        "id": "d3dc933a-51e0-4c12-a47a-cec76678e157",
+        "left": {
+          "kind": "text",
+          "text": "Llevo/Llevamos dos años ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I/We have been ... for two years."
+        }
+      },
+      {
+        "id": "06890f16-4dd3-49b3-b73e-3574d58ae2f1",
+        "left": {
+          "kind": "text",
+          "text": "participando en el proyecto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "participating in the project"
+        }
+      },
+      {
+        "id": "81075dbe-93bb-4302-b695-56f5625274a9",
+        "left": {
+          "kind": "text",
+          "text": "asistiendo a clases de baile"
+        },
+        "right": {
+          "kind": "text",
+          "text": "attending dance classes"
+        }
+      },
+      {
+        "id": "7a0ac434-1506-4dc6-9542-59e42a0c90d5",
+        "left": {
+          "kind": "text",
+          "text": "jugando al voleibol"
+        },
+        "right": {
+          "kind": "text",
+          "text": "playing volleyball"
+        }
+      },
+      {
+        "id": "fb642fca-fd8b-4468-a032-37ed1f5a5107",
+        "left": {
+          "kind": "text",
+          "text": "¿Por qué te gusta esta actividad?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Why do you like this activity?"
+        }
+      },
+      {
+        "id": "851a45bc-479f-43ef-a77a-e6ab287f8827",
+        "left": {
+          "kind": "text",
+          "text": "Me encanta porque ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I love it because it..."
+        }
+      },
+      {
+        "id": "4ae1671b-1275-493e-a44a-cb4322448afe",
+        "left": {
+          "kind": "text",
+          "text": "te ayuda a ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "helps you to ..."
+        }
+      },
+      {
+        "id": "36286968-d626-4f7c-805d-3442ad7db82a",
+        "left": {
+          "kind": "text",
+          "text": "te da la oportunidad de ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "gives you the opportunity to ..."
+        }
+      },
+      {
+        "id": "b2f3259f-6a7d-4448-8978-215a4e0b9599",
+        "left": {
+          "kind": "text",
+          "text": "te anima a ... / te permite ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "encourages/allows you to ..."
+        }
+      },
+      {
+        "id": "f2914227-e798-4fa1-85ff-ac8c4ee62fa1",
+        "left": {
+          "kind": "text",
+          "text": "aprender cosas nuevas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "learn new things"
+        }
+      },
+      {
+        "id": "261961f4-9262-4f81-990f-bb430e70f03d",
+        "left": {
+          "kind": "text",
+          "text": "desarrollar tus talentos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "develop your talents"
+        }
+      },
+      {
+        "id": "c9933174-9fdb-46f9-b5a7-c11804e5026e",
+        "left": {
+          "kind": "text",
+          "text": "hacer nuevos amigos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "make new friends"
+        }
+      },
+      {
+        "id": "3a326226-c729-4ec9-96ca-e4172520a503",
+        "left": {
+          "kind": "text",
+          "text": "ser creativo/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "be creative"
+        }
+      },
+      {
+        "id": "0e7cf1c9-6d51-434b-aef7-e6fb6e866c90",
+        "left": {
+          "kind": "text",
+          "text": "te da ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "gives you ..."
+        }
+      },
+      {
+        "id": "b3da7808-1507-41b5-b9f0-8fc24773bee4",
+        "left": {
+          "kind": "text",
+          "text": "más confianza"
+        },
+        "right": {
+          "kind": "text",
+          "text": "more confidence"
+        }
+      },
+      {
+        "id": "09b386a6-adae-4a30-915e-c6e1e5fdd41e",
+        "left": {
+          "kind": "text",
+          "text": "un sentimiento de éxito"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a sense of accomplishment"
+        }
+      },
+      {
+        "id": "721dad94-10d7-4cd7-a15f-e257fad617ed",
+        "left": {
+          "kind": "text",
+          "text": "te hace sentir orgulloso/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "makes you feel proud"
+        }
+      },
+      {
+        "id": "1d529237-573b-4703-9137-ab6f26926c41",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué hiciste recientemente con el club/equipo?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What did you do recently with the club/team?"
+        }
+      },
+      {
+        "id": "bf48a9e5-fa42-4983-9119-32c834da6941",
+        "left": {
+          "kind": "text",
+          "text": "Organizamos una competición ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We organised a competition ..."
+        }
+      },
+      {
+        "id": "2d87b445-197f-4589-94f9-3804dd4e96d7",
+        "left": {
+          "kind": "text",
+          "text": "Hicimos un espectáculo de ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We did a ... show"
+        }
+      },
+      {
+        "id": "c3da8ae4-5a66-4808-9aed-78b425f8980c",
+        "left": {
+          "kind": "text",
+          "text": "Acabo de ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I have just ..."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

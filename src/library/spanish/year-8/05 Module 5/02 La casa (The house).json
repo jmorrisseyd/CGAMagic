@@ -1,0 +1,149 @@
+{
+  "set": {
+    "id": "f261adc9-8c32-4ac8-bb08-8a892c32d744",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 8 Module 5: La casa (The house)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "12a67e26-0041-4688-8b88-79ee013e1be6",
+        "left": {
+          "kind": "text",
+          "text": "Tiene..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It has..."
+        }
+      },
+      {
+        "id": "46a4cb83-72c5-4891-882c-8a187cd9a05d",
+        "left": {
+          "kind": "text",
+          "text": "una cocina"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a kitchen"
+        }
+      },
+      {
+        "id": "9370d6ba-cf70-4580-9ff6-0ed11d373806",
+        "left": {
+          "kind": "text",
+          "text": "un comedor"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a dining room"
+        }
+      },
+      {
+        "id": "37070c61-5d99-40a0-b048-ddccd8c863e5",
+        "left": {
+          "kind": "text",
+          "text": "un cuarto de baño"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a bathroom"
+        }
+      },
+      {
+        "id": "adebaa89-0caa-4a3d-b38d-39ec41895cce",
+        "left": {
+          "kind": "text",
+          "text": "un dormitorio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a bedroom"
+        }
+      },
+      {
+        "id": "ec1a5c80-a205-4a98-8023-3d7902dc0c13",
+        "left": {
+          "kind": "text",
+          "text": "un salón"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a living room"
+        }
+      },
+      {
+        "id": "cccf323e-a925-4089-8672-ff81bb23571c",
+        "left": {
+          "kind": "text",
+          "text": "una chimenea"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a fireplace"
+        }
+      },
+      {
+        "id": "62dd8a73-fad3-4c50-9291-2206ff34cf91",
+        "left": {
+          "kind": "text",
+          "text": "un jacuzzi"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a hot tub"
+        }
+      },
+      {
+        "id": "2628b882-48c9-44e9-a704-956e30f59eb8",
+        "left": {
+          "kind": "text",
+          "text": "un jardín"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a garden"
+        }
+      },
+      {
+        "id": "66ecf363-22f1-4d98-94cd-05d32af630df",
+        "left": {
+          "kind": "text",
+          "text": "una piscina"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a swimming pool"
+        }
+      },
+      {
+        "id": "52ad3496-346e-4bb9-97dc-d6b0426822af",
+        "left": {
+          "kind": "text",
+          "text": "una terraza"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a balcony, a terrace"
+        }
+      },
+      {
+        "id": "85ca81b3-e730-424d-8e2c-f682f1c05980",
+        "left": {
+          "kind": "text",
+          "text": "vistas al mar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "views of the sea"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

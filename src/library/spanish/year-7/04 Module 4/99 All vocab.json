@@ -1,0 +1,1227 @@
+{
+  "set": {
+    "id": "58c2ef74-ba97-4bb8-8233-7352ed45e53d",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 7 Module 4: All vocab",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "080a9d21-ae0d-47b0-9d28-4cac2a047a4a",
+        "left": {
+          "kind": "text",
+          "text": "¿Dónde vives?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Where do you live?"
+        }
+      },
+      {
+        "id": "cbdc65de-2a64-4b2c-a78e-54dfee364d89",
+        "left": {
+          "kind": "text",
+          "text": "vivir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to live"
+        }
+      },
+      {
+        "id": "835d0386-0713-4146-9df1-3b6fa8c3853a",
+        "left": {
+          "kind": "text",
+          "text": "Vivo en ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I live in ..."
+        }
+      },
+      {
+        "id": "4a873ecb-527c-4b4c-a108-990e8ef2dba2",
+        "left": {
+          "kind": "text",
+          "text": "Vive en ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "He/She lives in ..."
+        }
+      },
+      {
+        "id": "4a7fdf47-b606-4118-bb3c-ecb0e49c9bfd",
+        "left": {
+          "kind": "text",
+          "text": "Vivimos en ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We live in ..."
+        }
+      },
+      {
+        "id": "57709be6-7af9-4ae4-9b17-229f256c57aa",
+        "left": {
+          "kind": "text",
+          "text": "Viven en ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "They live in ..."
+        }
+      },
+      {
+        "id": "32ca1300-0d99-40ec-a409-91a12c7d4c77",
+        "left": {
+          "kind": "text",
+          "text": "Alemania"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Germany"
+        }
+      },
+      {
+        "id": "9d71e6af-ebba-4bb5-86cd-4e508cbaf9af",
+        "left": {
+          "kind": "text",
+          "text": "Escocia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Scotland"
+        }
+      },
+      {
+        "id": "6b820b84-c691-4da8-be64-1afcff5c94fd",
+        "left": {
+          "kind": "text",
+          "text": "España"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Spain"
+        }
+      },
+      {
+        "id": "bafe3558-b3f5-4097-8bc3-9bc5cc54f109",
+        "left": {
+          "kind": "text",
+          "text": "Francia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "France"
+        }
+      },
+      {
+        "id": "ce544a91-b880-45fa-b5ea-61fd09131c85",
+        "left": {
+          "kind": "text",
+          "text": "Gales"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Wales"
+        }
+      },
+      {
+        "id": "00a8f3ea-fd87-413b-b5a1-aebdfab28301",
+        "left": {
+          "kind": "text",
+          "text": "Grecia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Greece"
+        }
+      },
+      {
+        "id": "13e80960-86d6-411d-9844-0e9938ab03a6",
+        "left": {
+          "kind": "text",
+          "text": "Inglaterra"
+        },
+        "right": {
+          "kind": "text",
+          "text": "England"
+        }
+      },
+      {
+        "id": "9ca86f30-2c75-4524-b360-592c8ad7372d",
+        "left": {
+          "kind": "text",
+          "text": "Irlanda"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Ireland"
+        }
+      },
+      {
+        "id": "0d721a3e-3047-479f-a355-c9d0c2b3e4d8",
+        "left": {
+          "kind": "text",
+          "text": "Italia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Italy"
+        }
+      },
+      {
+        "id": "9e74e798-efbe-40bc-bb77-8a9c75cd3aba",
+        "left": {
+          "kind": "text",
+          "text": "Portugal"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Portugal"
+        }
+      },
+      {
+        "id": "bebab0e2-7910-40c9-8552-bb95958743c2",
+        "left": {
+          "kind": "text",
+          "text": "¿Vives en una casa o en un piso?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Do you live in a house or a flat?"
+        }
+      },
+      {
+        "id": "ce9318a1-432c-432d-8de6-1e3ec709cea8",
+        "left": {
+          "kind": "text",
+          "text": "Vivo en una casa."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I live in a house."
+        }
+      },
+      {
+        "id": "a7a5347d-0be3-4d2e-b196-3e3e5e0f98d1",
+        "left": {
+          "kind": "text",
+          "text": "Vivo en un piso."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I live in a flat."
+        }
+      },
+      {
+        "id": "340fe614-42c1-4f3d-aba2-e3e55a5b0cf5",
+        "left": {
+          "kind": "text",
+          "text": "¿Dónde está?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Where is it?"
+        }
+      },
+      {
+        "id": "dc5532b1-ca5d-4952-8044-1de6f6b3cfd2",
+        "left": {
+          "kind": "text",
+          "text": "Está ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's ..."
+        }
+      },
+      {
+        "id": "0438f5d8-073a-4e40-a63a-f9189290439a",
+        "left": {
+          "kind": "text",
+          "text": "en el campo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the countryside"
+        }
+      },
+      {
+        "id": "025e7972-51ea-411d-a140-7916de9dd009",
+        "left": {
+          "kind": "text",
+          "text": "en la montaña"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the mountains"
+        }
+      },
+      {
+        "id": "86ebe0e5-205b-4db5-b17b-af954838046f",
+        "left": {
+          "kind": "text",
+          "text": "en la costa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "on the coast"
+        }
+      },
+      {
+        "id": "377a2253-a8af-4fcf-8f2c-0168b31d64a2",
+        "left": {
+          "kind": "text",
+          "text": "en una ciudad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in a city/town"
+        }
+      },
+      {
+        "id": "730fab2f-a718-4f93-bad1-2aa43123f5e0",
+        "left": {
+          "kind": "text",
+          "text": "en un pueblo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in a village"
+        }
+      },
+      {
+        "id": "c757a9ff-4df0-4b7f-8a2c-6e913c18c506",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo es tu piso?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What's your flat like?"
+        }
+      },
+      {
+        "id": "d75e41a8-89be-4953-8ac0-902961efd403",
+        "left": {
+          "kind": "text",
+          "text": "Es ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's ..."
+        }
+      },
+      {
+        "id": "543be239-fa31-4cf7-8226-bed21f4840db",
+        "left": {
+          "kind": "text",
+          "text": "antiguo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "old(-fashioned)"
+        }
+      },
+      {
+        "id": "fdc73652-1244-4c9c-aecd-86cf5d563e37",
+        "left": {
+          "kind": "text",
+          "text": "moderno"
+        },
+        "right": {
+          "kind": "text",
+          "text": "modern"
+        }
+      },
+      {
+        "id": "a603d587-6c85-4ac8-96f7-ecb67b9bafbd",
+        "left": {
+          "kind": "text",
+          "text": "bonito"
+        },
+        "right": {
+          "kind": "text",
+          "text": "pretty"
+        }
+      },
+      {
+        "id": "6c026bdc-07bd-4779-9aae-b1da18cfb0db",
+        "left": {
+          "kind": "text",
+          "text": "feo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "ugly"
+        }
+      },
+      {
+        "id": "17a8c26b-a5ae-4bce-a114-4aca3d8d46dd",
+        "left": {
+          "kind": "text",
+          "text": "nuevo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "new"
+        }
+      },
+      {
+        "id": "c2a199b8-ece4-424a-9c6f-44a1abf05f49",
+        "left": {
+          "kind": "text",
+          "text": "viejo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "old"
+        }
+      },
+      {
+        "id": "df912cd3-c085-4c90-8c6d-332c440b27d3",
+        "left": {
+          "kind": "text",
+          "text": "pequeño"
+        },
+        "right": {
+          "kind": "text",
+          "text": "small"
+        }
+      },
+      {
+        "id": "5a5085a9-36aa-4c37-b285-900a9a798816",
+        "left": {
+          "kind": "text",
+          "text": "cómodo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "comfortable"
+        }
+      },
+      {
+        "id": "c86ec86f-aa94-4cc6-b026-03e95d9054f7",
+        "left": {
+          "kind": "text",
+          "text": "grande"
+        },
+        "right": {
+          "kind": "text",
+          "text": "big"
+        }
+      },
+      {
+        "id": "48c15acc-c2b6-4064-baf7-13e8fb542afb",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo es tu casa?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What's your house like?"
+        }
+      },
+      {
+        "id": "00fdad4a-28de-4c62-b172-adff3bd2f2b8",
+        "left": {
+          "kind": "text",
+          "text": "antigua"
+        },
+        "right": {
+          "kind": "text",
+          "text": "old(-fashioned)"
+        }
+      },
+      {
+        "id": "947cb4a0-f100-41c2-a8de-1ec131cd10f4",
+        "left": {
+          "kind": "text",
+          "text": "moderna"
+        },
+        "right": {
+          "kind": "text",
+          "text": "modern"
+        }
+      },
+      {
+        "id": "077fbd27-ff22-4afa-8e22-222032a6d4d6",
+        "left": {
+          "kind": "text",
+          "text": "bonita"
+        },
+        "right": {
+          "kind": "text",
+          "text": "pretty"
+        }
+      },
+      {
+        "id": "748e3747-fad0-4f75-ab49-5a6bdd28d95a",
+        "left": {
+          "kind": "text",
+          "text": "fea"
+        },
+        "right": {
+          "kind": "text",
+          "text": "ugly"
+        }
+      },
+      {
+        "id": "5173c7ab-8c43-430b-aad8-4606071fa789",
+        "left": {
+          "kind": "text",
+          "text": "nueva"
+        },
+        "right": {
+          "kind": "text",
+          "text": "new"
+        }
+      },
+      {
+        "id": "51d39740-6386-499d-b501-9a1971c9e421",
+        "left": {
+          "kind": "text",
+          "text": "vieja"
+        },
+        "right": {
+          "kind": "text",
+          "text": "old"
+        }
+      },
+      {
+        "id": "3e06f0dd-63bd-4767-a3f8-98b61cfeaab3",
+        "left": {
+          "kind": "text",
+          "text": "pequeña"
+        },
+        "right": {
+          "kind": "text",
+          "text": "small"
+        }
+      },
+      {
+        "id": "6e2e9bb2-4aa9-4a74-b0e6-31927136bf22",
+        "left": {
+          "kind": "text",
+          "text": "cómoda"
+        },
+        "right": {
+          "kind": "text",
+          "text": "comfortable"
+        }
+      },
+      {
+        "id": "2e080b02-e64f-4a00-8c16-c52842a96cec",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué hay en tu casa/piso?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is there in your house/flat?"
+        }
+      },
+      {
+        "id": "aabe2aff-0888-447d-805d-dbb06575dfc3",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué hay abajo?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is there downstairs?"
+        }
+      },
+      {
+        "id": "7687c4f5-571f-4bea-bc70-933df164b8f1",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué hay arriba?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is there upstairs?"
+        }
+      },
+      {
+        "id": "0e9ce6dc-cdca-47be-8298-5c834b73a83c",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué hay fuera?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is there outside?"
+        }
+      },
+      {
+        "id": "4fd78034-6e76-4113-b12d-0244314dd8a2",
+        "left": {
+          "kind": "text",
+          "text": "Hay ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "There's ..."
+        }
+      },
+      {
+        "id": "3c694937-9a08-4eb6-96e6-2fdde71adca3",
+        "left": {
+          "kind": "text",
+          "text": "un comedor"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a dining room"
+        }
+      },
+      {
+        "id": "7442118c-791e-40f5-917e-6348ea4dc844",
+        "left": {
+          "kind": "text",
+          "text": "un cuarto de baño"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a bathroom"
+        }
+      },
+      {
+        "id": "e519d7a4-b4b7-4f19-811f-1ee23e2e09a4",
+        "left": {
+          "kind": "text",
+          "text": "un aseo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a toilet"
+        }
+      },
+      {
+        "id": "9e36b571-9383-47d8-aceb-3822841078ea",
+        "left": {
+          "kind": "text",
+          "text": "un pasillo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a corridor"
+        }
+      },
+      {
+        "id": "f8991c85-3987-42ba-b2fd-bb626cb913c5",
+        "left": {
+          "kind": "text",
+          "text": "un salón"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a living room"
+        }
+      },
+      {
+        "id": "1c7e3256-7ceb-46de-99e0-29b88d2932b2",
+        "left": {
+          "kind": "text",
+          "text": "una cocina"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a kitchen"
+        }
+      },
+      {
+        "id": "34f95978-5b24-4bb9-9aad-b55659ff08de",
+        "left": {
+          "kind": "text",
+          "text": "un dormitorio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a bedroom"
+        }
+      },
+      {
+        "id": "b70d28e0-b468-49d2-be37-8417e596f08a",
+        "left": {
+          "kind": "text",
+          "text": "un garaje"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a garage"
+        }
+      },
+      {
+        "id": "f94c8910-0273-4324-a9cf-b36c8988fe83",
+        "left": {
+          "kind": "text",
+          "text": "un jardín"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a garden"
+        }
+      },
+      {
+        "id": "e9008d0e-c017-4d68-b896-9655b8e4f5e7",
+        "left": {
+          "kind": "text",
+          "text": "una terraza"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a terrace"
+        }
+      },
+      {
+        "id": "72e052cb-c568-4622-9b73-c15937b1977b",
+        "left": {
+          "kind": "text",
+          "text": "el dormitorio de mis padres"
+        },
+        "right": {
+          "kind": "text",
+          "text": "my parents' bedroom"
+        }
+      },
+      {
+        "id": "d6e5455a-684e-4b28-83f6-048c408a3ed8",
+        "left": {
+          "kind": "text",
+          "text": "el dormitorio de mi hermano"
+        },
+        "right": {
+          "kind": "text",
+          "text": "my brother's bedroom"
+        }
+      },
+      {
+        "id": "deb0becd-d35c-4442-b575-f165a6b9f109",
+        "left": {
+          "kind": "text",
+          "text": "Comemos en el comedor."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We eat in the dining room."
+        }
+      },
+      {
+        "id": "79c38fc5-fdf1-420e-add0-c0dea5cc1dce",
+        "left": {
+          "kind": "text",
+          "text": "Escuchamos música en el dormitorio."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We listen to music in the bedroom."
+        }
+      },
+      {
+        "id": "b99e87f6-8a5e-47e7-b78c-8bb8dac3da53",
+        "left": {
+          "kind": "text",
+          "text": "Estudiamos."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We study."
+        }
+      },
+      {
+        "id": "20fe645f-5052-498b-b2d4-19c9522d2dac",
+        "left": {
+          "kind": "text",
+          "text": "Hablamos con mamá en la cocina."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We talk to mum in the kitchen."
+        }
+      },
+      {
+        "id": "c0855526-a715-46a6-ac22-f9d3a23c0f78",
+        "left": {
+          "kind": "text",
+          "text": "Leemos libros en el jardín."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We read books in the garden."
+        }
+      },
+      {
+        "id": "4b030184-7eb6-4dd3-8dbe-b16254ee1372",
+        "left": {
+          "kind": "text",
+          "text": "Vemos la televisión en el salón."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We watch television in the living room."
+        }
+      },
+      {
+        "id": "c57aee16-4085-46b9-9f7d-46e2933fbe15",
+        "left": {
+          "kind": "text",
+          "text": "En mi dormitorio hay ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "In my bedroom there's ..."
+        }
+      },
+      {
+        "id": "86019423-fe9a-4af5-b6dc-2f0c9c9291a9",
+        "left": {
+          "kind": "text",
+          "text": "un armario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a wardrobe"
+        }
+      },
+      {
+        "id": "24ec24c0-5f9c-41eb-bff9-5d759b38b54c",
+        "left": {
+          "kind": "text",
+          "text": "un equipo de música"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a hi-fi"
+        }
+      },
+      {
+        "id": "4a88e6b7-cf59-4fb5-9b81-3ea184f37050",
+        "left": {
+          "kind": "text",
+          "text": "un ordenador"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a computer"
+        }
+      },
+      {
+        "id": "a683e66e-8656-4aae-9e55-09d356ae1677",
+        "left": {
+          "kind": "text",
+          "text": "una alfombra"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a rug"
+        }
+      },
+      {
+        "id": "02440e8f-5be2-4470-a182-c0f6c2252279",
+        "left": {
+          "kind": "text",
+          "text": "una cama"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a bed"
+        }
+      },
+      {
+        "id": "9ee0121b-fff1-4be3-9823-dbb26a2302bb",
+        "left": {
+          "kind": "text",
+          "text": "una estantería"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a shelf/shelves"
+        }
+      },
+      {
+        "id": "10a2566d-2537-442c-b809-49916e59cf3d",
+        "left": {
+          "kind": "text",
+          "text": "una lámpara"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a lamp"
+        }
+      },
+      {
+        "id": "630ff36f-a610-49c2-98c0-251be24fe70d",
+        "left": {
+          "kind": "text",
+          "text": "una mesa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a table"
+        }
+      },
+      {
+        "id": "82062fb7-50b4-46cb-9141-0a9f586afa63",
+        "left": {
+          "kind": "text",
+          "text": "una puerta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a door"
+        }
+      },
+      {
+        "id": "bb578fc5-72e8-4edb-8e2f-2f2d2b87c1df",
+        "left": {
+          "kind": "text",
+          "text": "una silla"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a chair"
+        }
+      },
+      {
+        "id": "8b41b4ea-ebf9-4cd8-a781-fe0d502aa865",
+        "left": {
+          "kind": "text",
+          "text": "una televisión"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a television"
+        }
+      },
+      {
+        "id": "abb7bbe1-4d9e-40a0-af1a-901040d23326",
+        "left": {
+          "kind": "text",
+          "text": "una ventana"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a window"
+        }
+      },
+      {
+        "id": "c2f8eada-f9af-40d8-a0cf-cfc03bfbf906",
+        "left": {
+          "kind": "text",
+          "text": "pósters"
+        },
+        "right": {
+          "kind": "text",
+          "text": "posters"
+        }
+      },
+      {
+        "id": "9b23c8d9-b421-4dc2-9071-804dd7387081",
+        "left": {
+          "kind": "text",
+          "text": "encima de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "on"
+        }
+      },
+      {
+        "id": "53bf6bc4-d106-433a-81dc-f951a9e23ee6",
+        "left": {
+          "kind": "text",
+          "text": "a la derecha de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to the right of"
+        }
+      },
+      {
+        "id": "2bbf5fca-2927-4d6b-bcbb-20f6d22c6379",
+        "left": {
+          "kind": "text",
+          "text": "a la izquierda de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to the left of"
+        }
+      },
+      {
+        "id": "dd51d46d-303c-412e-be21-cec8274fc3ab",
+        "left": {
+          "kind": "text",
+          "text": "debajo de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "under"
+        }
+      },
+      {
+        "id": "272bb858-c183-4d5f-9faa-a23ed9795c04",
+        "left": {
+          "kind": "text",
+          "text": "delante de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in front of"
+        }
+      },
+      {
+        "id": "6fcd9add-88d4-47aa-bef4-7d882a8aa091",
+        "left": {
+          "kind": "text",
+          "text": "al lado de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "beside"
+        }
+      },
+      {
+        "id": "91e8834c-b636-4899-a3bd-a04875229ac7",
+        "left": {
+          "kind": "text",
+          "text": "detrás de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "behind"
+        }
+      },
+      {
+        "id": "70bdeef2-ff5e-4974-97df-d5ebc22ac8ac",
+        "left": {
+          "kind": "text",
+          "text": "entre"
+        },
+        "right": {
+          "kind": "text",
+          "text": "between"
+        }
+      },
+      {
+        "id": "0cb853de-414d-46a3-8665-9b966760848c",
+        "left": {
+          "kind": "text",
+          "text": "a la derecha del armario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to the right of the wardrobe"
+        }
+      },
+      {
+        "id": "a66bcdc9-9bbd-418f-9c1b-8959225978ea",
+        "left": {
+          "kind": "text",
+          "text": "al lado de la cama"
+        },
+        "right": {
+          "kind": "text",
+          "text": "beside the bed"
+        }
+      },
+      {
+        "id": "8b9eae01-6bd7-447c-85ef-df844083bfcd",
+        "left": {
+          "kind": "text",
+          "text": "en las paredes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "on the walls"
+        }
+      },
+      {
+        "id": "836e4924-91ff-49f9-b77b-2fe9224538ea",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué haces en tu dormitorio?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What do you do in your bedroom?"
+        }
+      },
+      {
+        "id": "af5a507c-b759-40c1-acfc-710659b2d289",
+        "left": {
+          "kind": "text",
+          "text": "Mando mensajes."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I send text messages."
+        }
+      },
+      {
+        "id": "c9d040f8-410b-4851-88fc-d63dbb7131bc",
+        "left": {
+          "kind": "text",
+          "text": "Escucho música."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I listen to music."
+        }
+      },
+      {
+        "id": "e25a7a03-b890-43a2-af0f-3ca8e9376e70",
+        "left": {
+          "kind": "text",
+          "text": "Bebo Coca-Cola."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I drink Coca-Cola."
+        }
+      },
+      {
+        "id": "e7e9ab65-d452-479d-b842-6d0842233236",
+        "left": {
+          "kind": "text",
+          "text": "Duermo mucho."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I sleep a lot."
+        }
+      },
+      {
+        "id": "4df05555-e41b-43c6-a304-f144fb240cbf",
+        "left": {
+          "kind": "text",
+          "text": "Veo la televisión."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I watch television."
+        }
+      },
+      {
+        "id": "63a5338e-e0bc-4ce4-8ecc-9727571b14a4",
+        "left": {
+          "kind": "text",
+          "text": "Juego con el ordenador."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I play on the computer."
+        }
+      },
+      {
+        "id": "92df1fe9-1a26-4fb7-9d1a-e8ad91eb60ad",
+        "left": {
+          "kind": "text",
+          "text": "Estudio a veces."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I study sometimes."
+        }
+      },
+      {
+        "id": "4ff4e576-3ec0-4bf8-b4c1-c789479964df",
+        "left": {
+          "kind": "text",
+          "text": "Hablo por teléfono."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I talk on the phone."
+        }
+      },
+      {
+        "id": "dbbe4a53-f1f6-4d97-bf5e-d1ece2ecb7aa",
+        "left": {
+          "kind": "text",
+          "text": "Leo libros."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I read books."
+        }
+      },
+      {
+        "id": "cfa815ec-6ecf-4487-aad7-07553eef60f7",
+        "left": {
+          "kind": "text",
+          "text": "Como bocadillos."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I eat sandwiches."
+        }
+      },
+      {
+        "id": "82c1fa9b-986b-4aa4-a24e-aac6faa6664b",
+        "left": {
+          "kind": "text",
+          "text": "Navego por internet."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I surf the net."
+        }
+      },
+      {
+        "id": "c9233dc8-4640-4ba7-9b37-d18df661e856",
+        "left": {
+          "kind": "text",
+          "text": "siempre"
+        },
+        "right": {
+          "kind": "text",
+          "text": "always"
+        }
+      },
+      {
+        "id": "337bea94-dad0-4918-a6be-986ac2eaca42",
+        "left": {
+          "kind": "text",
+          "text": "a veces"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sometimes"
+        }
+      },
+      {
+        "id": "f9dead57-35c0-4b24-a952-d608ffc9eda9",
+        "left": {
+          "kind": "text",
+          "text": "normalmente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "normally"
+        }
+      },
+      {
+        "id": "3376213b-ed64-47ed-abd8-006a0b3bee99",
+        "left": {
+          "kind": "text",
+          "text": "somos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "we are"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

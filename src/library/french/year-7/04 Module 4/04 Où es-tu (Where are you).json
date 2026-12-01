@@ -1,0 +1,61 @@
+{
+  "set": {
+    "id": "967cf109-e384-41f4-8345-c73430d428cc",
+    "kind": "match",
+    "template": "text-match",
+    "title": "French Year 7 Module 4: Où es-tu? (Where are you?)",
+    "leftLabel": "French",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "3b12bf54-5c99-4a46-9fa8-c956b0228f3a",
+        "left": {
+          "kind": "text",
+          "text": "Je suis au café."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I’m at the café."
+        }
+      },
+      {
+        "id": "bb2b6925-1c39-4bcf-aa53-868d64d45220",
+        "left": {
+          "kind": "text",
+          "text": "Je suis à la banque."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I’m at the bank."
+        }
+      },
+      {
+        "id": "7963222c-4703-4554-a646-e5db1ca9792d",
+        "left": {
+          "kind": "text",
+          "text": "Je suis à l’église."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I’m at church."
+        }
+      },
+      {
+        "id": "5320ca5e-3577-42fa-b977-1d65dd5010a4",
+        "left": {
+          "kind": "text",
+          "text": "Je suis aux magasins."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I’m at the shops."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

@@ -1,0 +1,171 @@
+{
+  "set": {
+    "id": "a30d5fdb-7194-4974-a750-180d51161a09",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 9 Module 2: Opiniones (Opinions)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "bd6f7ccc-15a3-4f03-9fb6-d8a9447691dd",
+        "left": {
+          "kind": "text",
+          "text": "¿Te gusta tu trabajo?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Do you like your job?"
+        }
+      },
+      {
+        "id": "76aa01bd-ed01-4b0b-ab27-ac656163afa1",
+        "left": {
+          "kind": "text",
+          "text": "(No) Me gusta (nada) mi trabajo porque es..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I (don't) like my job (at all) because it is..."
+        }
+      },
+      {
+        "id": "90abf496-85af-43b2-9e75-5cb8ca8d40c7",
+        "left": {
+          "kind": "text",
+          "text": "difícil"
+        },
+        "right": {
+          "kind": "text",
+          "text": "difficult"
+        }
+      },
+      {
+        "id": "026fdb4a-765c-4da4-aacc-e39972e5a359",
+        "left": {
+          "kind": "text",
+          "text": "duro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "hard"
+        }
+      },
+      {
+        "id": "56bb5da7-75c0-4443-99ac-2f4115b1e78e",
+        "left": {
+          "kind": "text",
+          "text": "estimulante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "stimulating"
+        }
+      },
+      {
+        "id": "0a947148-f969-4c64-8df2-53c7396c4274",
+        "left": {
+          "kind": "text",
+          "text": "estresante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "stressful"
+        }
+      },
+      {
+        "id": "16f9cd13-1822-46ef-9826-bb042a7c2f0f",
+        "left": {
+          "kind": "text",
+          "text": "interesante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "interesting"
+        }
+      },
+      {
+        "id": "5e91a8c5-3573-4c99-bc95-620854df16df",
+        "left": {
+          "kind": "text",
+          "text": "monótono"
+        },
+        "right": {
+          "kind": "text",
+          "text": "monotonous"
+        }
+      },
+      {
+        "id": "4d3abbb7-0b38-423f-9b81-ddd6abfdcf5c",
+        "left": {
+          "kind": "text",
+          "text": "repetitivo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "repetitive"
+        }
+      },
+      {
+        "id": "822cc000-bc95-4494-b5c7-81ae425dc511",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo es tu jefe?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is your boss like?"
+        }
+      },
+      {
+        "id": "5d54209d-c937-4c96-a83d-d8e23ff8b8c3",
+        "left": {
+          "kind": "text",
+          "text": "Mi jefe/a (no) es muy educado/a."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My boss is (not) very polite."
+        }
+      },
+      {
+        "id": "5e03e0d7-fd99-4765-a894-1abfbeb4ce11",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo son los clientes?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What are the customers like?"
+        }
+      },
+      {
+        "id": "1ec3d439-fd01-401f-bfb1-bc4c50d0f3ee",
+        "left": {
+          "kind": "text",
+          "text": "Los clientes son exigentes / maleducados."
+        },
+        "right": {
+          "kind": "text",
+          "text": "The customers are demanding / rude."
+        }
+      },
+      {
+        "id": "33a9cbd6-d5e0-4a44-8486-e69a86e0cfdd",
+        "left": {
+          "kind": "text",
+          "text": "Mis compañeros son simpáticos."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My colleagues are nice."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

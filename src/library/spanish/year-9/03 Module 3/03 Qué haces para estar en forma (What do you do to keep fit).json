@@ -1,0 +1,237 @@
+{
+  "set": {
+    "id": "abc84526-4778-4190-b6ff-19c5cb21a2e2",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 9 Module 3: ¿Qué haces para estar en forma? (What do you do to keep fit?)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "ceab4b70-bb69-4b75-bb60-eecc30af7b40",
+        "left": {
+          "kind": "text",
+          "text": "Me gusta mucho hacer deporte."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I really like doing sport."
+        }
+      },
+      {
+        "id": "c2f4cdc1-83c8-4bdf-af21-1012db8c8049",
+        "left": {
+          "kind": "text",
+          "text": "Hago artes marciales."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I do martial arts."
+        }
+      },
+      {
+        "id": "10d739e2-e756-4b32-8323-854087c6e94e",
+        "left": {
+          "kind": "text",
+          "text": "Hago atletismo."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I do athletics."
+        }
+      },
+      {
+        "id": "b18a76c4-f12f-44fa-b41a-62a3c3f6dcc1",
+        "left": {
+          "kind": "text",
+          "text": "Hago footing."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I go jogging."
+        }
+      },
+      {
+        "id": "3ecb88e8-1094-4a15-aa17-3f975fa7f1bd",
+        "left": {
+          "kind": "text",
+          "text": "Hago gimnasia."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I do gymnastics."
+        }
+      },
+      {
+        "id": "15444154-6daa-4bfe-a9e1-26e6c52a1944",
+        "left": {
+          "kind": "text",
+          "text": "Hago natación."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I go swimming."
+        }
+      },
+      {
+        "id": "2d2cbad3-f323-4788-830c-a5e0812d949a",
+        "left": {
+          "kind": "text",
+          "text": "Juego al baloncesto."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I play basketball."
+        }
+      },
+      {
+        "id": "1cd2d6b5-1804-4aec-a210-7d33de85f71e",
+        "left": {
+          "kind": "text",
+          "text": "Juego al ping-pong."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I play table tennis."
+        }
+      },
+      {
+        "id": "d04c0c7e-2956-42f3-957c-c0a0c7b9a3c6",
+        "left": {
+          "kind": "text",
+          "text": "Juego al tenis."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I play tennis."
+        }
+      },
+      {
+        "id": "0a9af4dc-b363-415b-965d-7e1368d1701b",
+        "left": {
+          "kind": "text",
+          "text": "Juego al voleibol."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I play volleyball."
+        }
+      },
+      {
+        "id": "9b2b6014-d6e6-43c2-a4c3-6bac3eecfabb",
+        "left": {
+          "kind": "text",
+          "text": "Juego a la pelota vasca."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I play pelota (Basque ball game)."
+        }
+      },
+      {
+        "id": "29238f85-cafa-4a66-80da-f74abde4fc0c",
+        "left": {
+          "kind": "text",
+          "text": "...en el parque / gimnasio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "...in the park / gym"
+        }
+      },
+      {
+        "id": "6df51701-2127-45cc-9527-9e545d08e733",
+        "left": {
+          "kind": "text",
+          "text": "Voy al polideportivo."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I go to the sports centre."
+        }
+      },
+      {
+        "id": "c604dc37-c295-4eb0-978c-3962728013fd",
+        "left": {
+          "kind": "text",
+          "text": "Soy miembro de un club."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I belong to a club."
+        }
+      },
+      {
+        "id": "19b04133-e6ad-4f95-a7b3-7c63701caf37",
+        "left": {
+          "kind": "text",
+          "text": "Voy a clases de baile."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I go to dance classes."
+        }
+      },
+      {
+        "id": "d0b06855-59e0-4f7e-890d-4fea81ff3f83",
+        "left": {
+          "kind": "text",
+          "text": "Prefiero jugar al fútbol."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I prefer playing football."
+        }
+      },
+      {
+        "id": "a8fd2c05-9a9d-4fd1-9fad-6c6e8daeda8e",
+        "left": {
+          "kind": "text",
+          "text": "Es mi deporte preferido."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It is my favourite sport."
+        }
+      },
+      {
+        "id": "eaf8761f-f1bd-4158-be19-7e40f4e08975",
+        "left": {
+          "kind": "text",
+          "text": "Empecé (a jugar)..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I started (playing)..."
+        }
+      },
+      {
+        "id": "5315a675-b484-4d3c-b44d-dfbd2e61efb9",
+        "left": {
+          "kind": "text",
+          "text": "a los (diez) años"
+        },
+        "right": {
+          "kind": "text",
+          "text": "at the age of (ten)"
+        }
+      },
+      {
+        "id": "2877b78c-1b01-4cf5-86a5-e848b94231e5",
+        "left": {
+          "kind": "text",
+          "text": "Voy a empezar a (hacer)..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am going to start (doing)..."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

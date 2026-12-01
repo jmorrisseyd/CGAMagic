@@ -1,0 +1,292 @@
+{
+  "set": {
+    "id": "8217a626-034b-4793-9c02-99d73d3b1633",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 7 Module 3: Mis hermanos (My brothers and sisters)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "5c5265e0-704f-4b3a-9f5b-aa3d0960c7a3",
+        "left": {
+          "kind": "text",
+          "text": "¿Tienes hermanos?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Do you have any brothers or sisters?"
+        }
+      },
+      {
+        "id": "5ab0390c-4e67-4971-8a85-17f7cd227402",
+        "left": {
+          "kind": "text",
+          "text": "tener"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to have"
+        }
+      },
+      {
+        "id": "04ab2406-5dcd-44ee-8066-98d85cb51402",
+        "left": {
+          "kind": "text",
+          "text": "Tengo ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I have ..."
+        }
+      },
+      {
+        "id": "7608027c-3981-48fd-a2f0-ffd98f45c096",
+        "left": {
+          "kind": "text",
+          "text": "Tiene ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "He/She has ..."
+        }
+      },
+      {
+        "id": "2c970b7b-adb6-4ed8-bd9a-cf263aae989b",
+        "left": {
+          "kind": "text",
+          "text": "un hermano"
+        },
+        "right": {
+          "kind": "text",
+          "text": "one brother"
+        }
+      },
+      {
+        "id": "fe604974-8e39-4019-a650-7214909d410c",
+        "left": {
+          "kind": "text",
+          "text": "una hermana"
+        },
+        "right": {
+          "kind": "text",
+          "text": "one sister"
+        }
+      },
+      {
+        "id": "8d7f13d7-757b-4c11-94ee-9e55dd9c61a4",
+        "left": {
+          "kind": "text",
+          "text": "dos hermanos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "two brothers"
+        }
+      },
+      {
+        "id": "87473459-338c-49b7-a587-6103c59d6cb4",
+        "left": {
+          "kind": "text",
+          "text": "tres hermanas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "three sisters"
+        }
+      },
+      {
+        "id": "15aca8f2-329b-4bca-b44f-c14ac5f01313",
+        "left": {
+          "kind": "text",
+          "text": "No tengo hermanos."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I don't have any brothers or sisters."
+        }
+      },
+      {
+        "id": "2d5df8c4-0305-48dc-9ca0-b90e0a1bbba2",
+        "left": {
+          "kind": "text",
+          "text": "Soy hijo único."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I'm an only child. (male)"
+        }
+      },
+      {
+        "id": "b7274ec1-120a-4a9f-8b2b-3587f7b74488",
+        "left": {
+          "kind": "text",
+          "text": "Soy hija única."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I'm an only child. (female)"
+        }
+      },
+      {
+        "id": "edab2187-2020-4743-84ca-3dad339682b1",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo se llama tu hermano?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What's your brother called?"
+        }
+      },
+      {
+        "id": "33712bbc-84c8-419e-96e6-23c5e0697226",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo se llama tu hermana?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What's your sister called?"
+        }
+      },
+      {
+        "id": "26732aa0-35b7-481f-a96b-da991ac3ae59",
+        "left": {
+          "kind": "text",
+          "text": "Mi hermano se llama ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My brother is called ..."
+        }
+      },
+      {
+        "id": "99b336bb-0179-49bc-a729-9d6ee5da05c9",
+        "left": {
+          "kind": "text",
+          "text": "Mi hermana se llama ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My sister is called ..."
+        }
+      },
+      {
+        "id": "f220331e-da2c-448a-a614-f163af59e4aa",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo se llaman tus hermanos?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What are your brothers (and sisters) called?"
+        }
+      },
+      {
+        "id": "1cb35d8d-3a71-438a-9134-a7ae24771e8d",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo se llaman tus hermanas?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What are your sisters called?"
+        }
+      },
+      {
+        "id": "5d16e079-8d89-4c50-aa9c-8cdddbad6777",
+        "left": {
+          "kind": "text",
+          "text": "Mis hermanos se llaman ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My brothers (and sisters) are called ..."
+        }
+      },
+      {
+        "id": "28220c09-d718-438b-bb6f-bdb934216f1a",
+        "left": {
+          "kind": "text",
+          "text": "Mis hermanas se llaman ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "My sisters are called ..."
+        }
+      },
+      {
+        "id": "8651242c-1a77-4142-b4d4-aac4740144a5",
+        "left": {
+          "kind": "text",
+          "text": "su hermano"
+        },
+        "right": {
+          "kind": "text",
+          "text": "his/her brother"
+        }
+      },
+      {
+        "id": "010df817-1791-4578-bb4e-f8479d3776db",
+        "left": {
+          "kind": "text",
+          "text": "sus hermanos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "his/her brothers (and sisters)"
+        }
+      },
+      {
+        "id": "ed14095a-0193-4ad1-88c8-2908bda98327",
+        "left": {
+          "kind": "text",
+          "text": "su hermana"
+        },
+        "right": {
+          "kind": "text",
+          "text": "his/her sister"
+        }
+      },
+      {
+        "id": "3fe5489e-e748-4574-889c-c05e1d4c8467",
+        "left": {
+          "kind": "text",
+          "text": "sus hermanas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "his/her sisters"
+        }
+      },
+      {
+        "id": "d35dc8ee-7e85-45ce-88e8-9c460c9402f0",
+        "left": {
+          "kind": "text",
+          "text": "¿Cuántos años tiene tu hermano?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How old is your brother?"
+        }
+      },
+      {
+        "id": "6591e533-85f1-4ba1-948b-c1a514e505cd",
+        "left": {
+          "kind": "text",
+          "text": "Tiene nueve años."
+        },
+        "right": {
+          "kind": "text",
+          "text": "He's nine years old."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

@@ -1,0 +1,215 @@
+{
+  "set": {
+    "id": "4acbae10-fae6-4f37-836e-b8afe69f28e5",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Italian GCSE: GCSE Themes (Environment, Future & Work)",
+    "leftLabel": "Italian",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "b557079d-bc4d-4dd3-a16d-8a1c1de21718",
+        "left": {
+          "kind": "text",
+          "text": "secondo me"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in my opinion"
+        }
+      },
+      {
+        "id": "bf3d865f-ce05-4d73-92e1-1dcca8fc5328",
+        "left": {
+          "kind": "text",
+          "text": "vorrei diventare"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I would like to become"
+        }
+      },
+      {
+        "id": "2fe00378-7a5a-4860-b942-dd067fcb2fe4",
+        "left": {
+          "kind": "text",
+          "text": "il cambiamento climatico"
+        },
+        "right": {
+          "kind": "text",
+          "text": "climate change"
+        }
+      },
+      {
+        "id": "b911b3e4-da47-49f5-8872-bc9fee2d3c5d",
+        "left": {
+          "kind": "text",
+          "text": "in futuro, andrò a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the future, I am going to"
+        }
+      },
+      {
+        "id": "46e53bd1-3442-4b31-b60e-d0ea384c2f13",
+        "left": {
+          "kind": "text",
+          "text": "non ho mai"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I have never"
+        }
+      },
+      {
+        "id": "03db16dd-437a-49df-a6a6-d4987f234ec3",
+        "left": {
+          "kind": "text",
+          "text": "la disoccupazione"
+        },
+        "right": {
+          "kind": "text",
+          "text": "unemployment"
+        }
+      },
+      {
+        "id": "cde6967c-b747-4119-9fc8-6170a92026a4",
+        "left": {
+          "kind": "text",
+          "text": "per proteggere l'ambiente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in order to protect the environment"
+        }
+      },
+      {
+        "id": "b9ebabce-4a07-4fe8-b51a-cd34d1713384",
+        "left": {
+          "kind": "text",
+          "text": "sebbene"
+        },
+        "right": {
+          "kind": "text",
+          "text": "although"
+        }
+      },
+      {
+        "id": "abf9210e-106b-42bd-ae80-c8c7d73a3f4b",
+        "left": {
+          "kind": "text",
+          "text": "d'altra parte"
+        },
+        "right": {
+          "kind": "text",
+          "text": "on the other hand"
+        }
+      },
+      {
+        "id": "7c4cf3d8-094f-403b-a2f5-46849d1d0692",
+        "left": {
+          "kind": "text",
+          "text": "i social media"
+        },
+        "right": {
+          "kind": "text",
+          "text": "social media"
+        }
+      },
+      {
+        "id": "8a1098e2-e13a-4d18-950a-29eb12be0b69",
+        "left": {
+          "kind": "text",
+          "text": "al giorno d'oggi"
+        },
+        "right": {
+          "kind": "text",
+          "text": "nowadays"
+        }
+      },
+      {
+        "id": "f5df3010-3f93-4132-a465-820c8e0abb39",
+        "left": {
+          "kind": "text",
+          "text": "i vantaggi e gli svantaggi"
+        },
+        "right": {
+          "kind": "text",
+          "text": "advantages and disadvantages"
+        }
+      },
+      {
+        "id": "d294e58a-9401-4171-8fad-0ff87ffb6fda",
+        "left": {
+          "kind": "text",
+          "text": "uno stile di vita sano"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a healthy lifestyle"
+        }
+      },
+      {
+        "id": "c425da8e-07d0-4583-80d7-82b70a9533d7",
+        "left": {
+          "kind": "text",
+          "text": "ridurre l'inquinamento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to reduce pollution"
+        }
+      },
+      {
+        "id": "3a55c72e-376c-49e6-8410-4641cb91121f",
+        "left": {
+          "kind": "text",
+          "text": "se avessi più soldi, ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "if I had more money, I would..."
+        }
+      },
+      {
+        "id": "86b1ef48-b39d-4144-a357-c80a9f1b70fe",
+        "left": {
+          "kind": "text",
+          "text": "uno stage"
+        },
+        "right": {
+          "kind": "text",
+          "text": "work experience"
+        }
+      },
+      {
+        "id": "7290e3dd-bd50-406c-acfb-c987a1579495",
+        "left": {
+          "kind": "text",
+          "text": "sempre di più"
+        },
+        "right": {
+          "kind": "text",
+          "text": "more and more"
+        }
+      },
+      {
+        "id": "a2dcfdf2-7a4d-4795-acd3-2a32394265d7",
+        "left": {
+          "kind": "text",
+          "text": "bisogna"
+        },
+        "right": {
+          "kind": "text",
+          "text": "it is necessary to"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

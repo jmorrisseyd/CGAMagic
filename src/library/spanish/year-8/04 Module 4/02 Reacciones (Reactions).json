@@ -1,0 +1,116 @@
+{
+  "set": {
+    "id": "884b839c-989e-4db9-a3b3-13da11b2d3e7",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 8 Module 4: Reacciones (Reactions)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "660c43a0-68aa-4d51-a35e-9e1a73bfec53",
+        "left": {
+          "kind": "text",
+          "text": "De acuerdo."
+        },
+        "right": {
+          "kind": "text",
+          "text": "All right."
+        }
+      },
+      {
+        "id": "1126eb3b-7b5d-4531-a9da-58a3b011d4fe",
+        "left": {
+          "kind": "text",
+          "text": "Vale."
+        },
+        "right": {
+          "kind": "text",
+          "text": "OK."
+        }
+      },
+      {
+        "id": "45806a83-5095-486a-88ca-5a922dd307ce",
+        "left": {
+          "kind": "text",
+          "text": "Muy bien."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Very good."
+        }
+      },
+      {
+        "id": "5f9cd9af-217a-4730-8c6f-3017f8f55ae5",
+        "left": {
+          "kind": "text",
+          "text": "¡Genial!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Great!"
+        }
+      },
+      {
+        "id": "7b1db2bf-8316-43ae-8613-865a4d73a771",
+        "left": {
+          "kind": "text",
+          "text": "Si, me gustaría mucho."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Yes, I'd like that very much."
+        }
+      },
+      {
+        "id": "b44ff441-0a3c-4dc8-a1ac-c1007c28b9be",
+        "left": {
+          "kind": "text",
+          "text": "¡Ni hablar!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "No way!"
+        }
+      },
+      {
+        "id": "64f2cdaa-c0dc-4478-ac37-625eaa757512",
+        "left": {
+          "kind": "text",
+          "text": "¡Ni en sueños!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Not a chance!/Not in your wildest dreams!"
+        }
+      },
+      {
+        "id": "2048a62d-ee2b-4561-b3c2-ba0a94fc06ae",
+        "left": {
+          "kind": "text",
+          "text": "No tengo ganas."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I don't feel like (it)."
+        }
+      },
+      {
+        "id": "c48c0605-a610-41d3-8b21-f7c9dafbb3f9",
+        "left": {
+          "kind": "text",
+          "text": "¡Qué aburrido!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How boring!"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

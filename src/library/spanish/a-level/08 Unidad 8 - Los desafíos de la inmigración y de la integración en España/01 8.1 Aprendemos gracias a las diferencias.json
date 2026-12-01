@@ -1,0 +1,908 @@
+{
+  "set": {
+    "id": "8197c91e-7ce1-403a-abeb-33305f0bb731",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish A Level Unidad 8 - Los desafíos de la inmigración y de la integración en España: 8.1 Aprendemos gracias a las diferencias",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "19330dcd-12d6-45b1-9613-e1bacdd7fdcc",
+        "left": {
+          "kind": "text",
+          "text": "abandonar los estudios"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to drop out of school"
+        }
+      },
+      {
+        "id": "72ffbaa4-1be9-43da-a247-f62f2b9a5a5e",
+        "left": {
+          "kind": "text",
+          "text": "abusar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to abuse, to take advantage of"
+        }
+      },
+      {
+        "id": "1e928fec-5e9c-40b7-a20b-395df16d7baa",
+        "left": {
+          "kind": "text",
+          "text": "adaptarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to adapt"
+        }
+      },
+      {
+        "id": "fb9ede69-f523-4dd0-8f7f-0fa4b6b8207e",
+        "left": {
+          "kind": "text",
+          "text": "el barrio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "quarter"
+        }
+      },
+      {
+        "id": "d631f2ab-b9eb-454c-bd65-67b870b9fcc4",
+        "left": {
+          "kind": "text",
+          "text": "chinchar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to pester"
+        }
+      },
+      {
+        "id": "5f515663-2224-4f17-a3cb-6f884d7a57da",
+        "left": {
+          "kind": "text",
+          "text": "el choque cultural"
+        },
+        "right": {
+          "kind": "text",
+          "text": "culture shock"
+        }
+      },
+      {
+        "id": "25601a25-d277-4dfd-a31a-138eeab7f4ce",
+        "left": {
+          "kind": "text",
+          "text": "el colegio privado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "private school"
+        }
+      },
+      {
+        "id": "c619d86a-4e3b-4eb9-a715-9c953b92f044",
+        "left": {
+          "kind": "text",
+          "text": "el colegio público"
+        },
+        "right": {
+          "kind": "text",
+          "text": "state school"
+        }
+      },
+      {
+        "id": "5d047321-ef64-40af-b3b6-f8f7107a41c9",
+        "left": {
+          "kind": "text",
+          "text": "la conducta xenófoba"
+        },
+        "right": {
+          "kind": "text",
+          "text": "xenophobic behaviour"
+        }
+      },
+      {
+        "id": "231de084-e69f-44d3-ab1c-ac7f86183d81",
+        "left": {
+          "kind": "text",
+          "text": "costar (me cuesta) (+ infinitive)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to find it hard (to...)"
+        }
+      },
+      {
+        "id": "3a5cce31-6c55-4a07-b41e-ad474c8f9bc6",
+        "left": {
+          "kind": "text",
+          "text": "crear divisiones"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to create divisions"
+        }
+      },
+      {
+        "id": "4e3664af-685f-4368-8eae-9d2c8b9fe48c",
+        "left": {
+          "kind": "text",
+          "text": "las creencias religiosas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "religious beliefs"
+        }
+      },
+      {
+        "id": "2a62f35d-4c7b-4a4f-89ff-e013d93e733c",
+        "left": {
+          "kind": "text",
+          "text": "cuestionar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to question"
+        }
+      },
+      {
+        "id": "2bc71486-ab9c-4a70-97e1-a9e58caa31a7",
+        "left": {
+          "kind": "text",
+          "text": "cumplir los requisitos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to meet the requirements"
+        }
+      },
+      {
+        "id": "730a4054-3b38-4f1c-bd82-95f332cd756f",
+        "left": {
+          "kind": "text",
+          "text": "dar pena (doy)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to feel pity"
+        }
+      },
+      {
+        "id": "1bbb46a1-defa-4247-9e76-aec26d19bfe4",
+        "left": {
+          "kind": "text",
+          "text": "decir lo que piensas (digo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to speak your mind"
+        }
+      },
+      {
+        "id": "a21ce27f-affb-43ea-b4f9-3281c6c2c38d",
+        "left": {
+          "kind": "text",
+          "text": "la discriminación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "discrimination"
+        }
+      },
+      {
+        "id": "c97d9a38-b7d0-46a5-9821-3a4573e6f973",
+        "left": {
+          "kind": "text",
+          "text": "el domicilio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "abode"
+        }
+      },
+      {
+        "id": "18b5ce4f-eef8-4fc3-9c37-28bf25f594aa",
+        "left": {
+          "kind": "text",
+          "text": "escolarizar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to educate"
+        }
+      },
+      {
+        "id": "2e4cc007-824c-487c-9a57-367461deae71",
+        "left": {
+          "kind": "text",
+          "text": "establecerse (me establezco)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to settle down"
+        }
+      },
+      {
+        "id": "ec264c26-fe82-477e-a616-6e56fd6dceb2",
+        "left": {
+          "kind": "text",
+          "text": "estar (estoy) discriminado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be discriminated against"
+        }
+      },
+      {
+        "id": "2e357deb-8af2-41e3-a12c-9f4a0304be4e",
+        "left": {
+          "kind": "text",
+          "text": "el estereotipo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "stereotype"
+        }
+      },
+      {
+        "id": "98e48e8e-8dde-40de-9ba5-228fa55f2314",
+        "left": {
+          "kind": "text",
+          "text": "las expectativas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "expectations"
+        }
+      },
+      {
+        "id": "0664f974-8c13-490d-b2ec-04b274b18965",
+        "left": {
+          "kind": "text",
+          "text": "expulsar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to expel"
+        }
+      },
+      {
+        "id": "9feccf79-13ae-4e71-8904-d39b3c45ff12",
+        "left": {
+          "kind": "text",
+          "text": "facilitar la acogida"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to make the reception more welcoming"
+        }
+      },
+      {
+        "id": "67a923f7-f33a-4372-a247-eba5d5fc6cf0",
+        "left": {
+          "kind": "text",
+          "text": "falsificar documentos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to forge documentation"
+        }
+      },
+      {
+        "id": "dc6876b8-3c62-4813-8254-44529376eea6",
+        "left": {
+          "kind": "text",
+          "text": "el flujo migratorio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "flow of migrants"
+        }
+      },
+      {
+        "id": "1bb47674-4601-4dd4-98ec-f62e89c8a349",
+        "left": {
+          "kind": "text",
+          "text": "hacer las paces (hago)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to make up"
+        }
+      },
+      {
+        "id": "10ae1934-a627-4b47-acdd-2347a727381b",
+        "left": {
+          "kind": "text",
+          "text": "hacer malos amigos (hago)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to make friends with the wrong people"
+        }
+      },
+      {
+        "id": "a54e5c10-4488-415e-8785-4e1540e3b7d7",
+        "left": {
+          "kind": "text",
+          "text": "humillar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to put down"
+        }
+      },
+      {
+        "id": "37e174ec-8cb3-499b-80b6-a10b974976aa",
+        "left": {
+          "kind": "text",
+          "text": "el insulto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "insult"
+        }
+      },
+      {
+        "id": "fab5bbdd-f053-4d36-a550-a0b02e730a71",
+        "left": {
+          "kind": "text",
+          "text": "la integración"
+        },
+        "right": {
+          "kind": "text",
+          "text": "integration"
+        }
+      },
+      {
+        "id": "8aab8efe-c8a8-4655-86f5-43dda3a841d7",
+        "left": {
+          "kind": "text",
+          "text": "intimidar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to bully"
+        }
+      },
+      {
+        "id": "5edeef58-7e69-4286-a5d6-6164a94bd683",
+        "left": {
+          "kind": "text",
+          "text": "legalizar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to make legal, to legalise"
+        }
+      },
+      {
+        "id": "66f24b5d-c12b-488a-924c-576a7fad8d1d",
+        "left": {
+          "kind": "text",
+          "text": "la Ley de Extranjería"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Spanish immigration law"
+        }
+      },
+      {
+        "id": "b2495ca2-035f-43f1-8310-b93ad94d66ab",
+        "left": {
+          "kind": "text",
+          "text": "llegar de fuera"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to arrive from overseas"
+        }
+      },
+      {
+        "id": "34f8c063-ca32-452d-9070-c9b8fb4695c8",
+        "left": {
+          "kind": "text",
+          "text": "llevarse un disgusto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to get upset"
+        }
+      },
+      {
+        "id": "d1d4e20e-e692-4e08-8110-089b5882a61f",
+        "left": {
+          "kind": "text",
+          "text": "malvivir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to just about get by"
+        }
+      },
+      {
+        "id": "7e2e4659-b0d7-41db-81fd-a59b455a5c4e",
+        "left": {
+          "kind": "text",
+          "text": "matricularse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to enrol"
+        }
+      },
+      {
+        "id": "d06fc2b2-71f4-4b6e-81ab-1cab10eaadff",
+        "left": {
+          "kind": "text",
+          "text": "la minoría"
+        },
+        "right": {
+          "kind": "text",
+          "text": "minority"
+        }
+      },
+      {
+        "id": "689fd51a-0e47-4e06-a0c3-c937bc6a6616",
+        "left": {
+          "kind": "text",
+          "text": "la ola de inmigración"
+        },
+        "right": {
+          "kind": "text",
+          "text": "wave of immigration"
+        }
+      },
+      {
+        "id": "e8d6ecd9-d233-4c3a-98ac-18817dfff6a2",
+        "left": {
+          "kind": "text",
+          "text": "el país de destino"
+        },
+        "right": {
+          "kind": "text",
+          "text": "target country"
+        }
+      },
+      {
+        "id": "175e367b-bb89-4243-97f9-2b5a289689fc",
+        "left": {
+          "kind": "text",
+          "text": "el país de origen"
+        },
+        "right": {
+          "kind": "text",
+          "text": "country of provenance"
+        }
+      },
+      {
+        "id": "a00edf10-ea9b-4823-b0e1-037417fab3e8",
+        "left": {
+          "kind": "text",
+          "text": "el país receptor"
+        },
+        "right": {
+          "kind": "text",
+          "text": "host nation"
+        }
+      },
+      {
+        "id": "831decf7-be01-4d80-a4a6-2d286652bce8",
+        "left": {
+          "kind": "text",
+          "text": "parecer español (parezco)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to look Spanish"
+        }
+      },
+      {
+        "id": "877a85e9-7e7d-4223-9ecf-15e2e2ce8b2d",
+        "left": {
+          "kind": "text",
+          "text": "la patera"
+        },
+        "right": {
+          "kind": "text",
+          "text": "dinghy"
+        }
+      },
+      {
+        "id": "13b008f6-585e-4e49-baeb-97d4b3009ca3",
+        "left": {
+          "kind": "text",
+          "text": "pedir apoyo (pido)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to ask for support"
+        }
+      },
+      {
+        "id": "178c1e55-27be-4960-aaf2-1b6bd5e06aca",
+        "left": {
+          "kind": "text",
+          "text": "pedir (pido) la nacionalidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to request the nationality"
+        }
+      },
+      {
+        "id": "67dd7be3-8d3b-402d-bdf9-4cdcd0a60de0",
+        "left": {
+          "kind": "text",
+          "text": "la pelea"
+        },
+        "right": {
+          "kind": "text",
+          "text": "fight"
+        }
+      },
+      {
+        "id": "000a051d-31e0-4383-84e2-35fdfc389362",
+        "left": {
+          "kind": "text",
+          "text": "el prejuicio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "prejudice"
+        }
+      },
+      {
+        "id": "eb114b2a-eea5-4ef2-acb8-d54113b5bb72",
+        "left": {
+          "kind": "text",
+          "text": "presumir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to brag"
+        }
+      },
+      {
+        "id": "d6f1d3ae-8b47-4d1c-9599-6a29af2ccd04",
+        "left": {
+          "kind": "text",
+          "text": "el presupuesto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "budget"
+        }
+      },
+      {
+        "id": "d17e3774-e65f-42dc-9912-3a5a2d302ed2",
+        "left": {
+          "kind": "text",
+          "text": "procedente de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "coming from"
+        }
+      },
+      {
+        "id": "fbe29e91-d6a7-4ea4-99ac-a1e6ffbd5607",
+        "left": {
+          "kind": "text",
+          "text": "quitar importancia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to play down"
+        }
+      },
+      {
+        "id": "2394aba2-1ef5-4589-a39d-370b4166886c",
+        "left": {
+          "kind": "text",
+          "text": "la reagrupación familiar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "family reunification"
+        }
+      },
+      {
+        "id": "8c4515bc-6f3c-44d5-8b0b-0ad0c4e10b30",
+        "left": {
+          "kind": "text",
+          "text": "recurrir a las drogas/alcohol"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to resort to drugs/alcohol"
+        }
+      },
+      {
+        "id": "4109eec1-6e80-4d48-aed7-ff3b2be7dba6",
+        "left": {
+          "kind": "text",
+          "text": "la red de apoyo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "support network"
+        }
+      },
+      {
+        "id": "361be3f9-77a3-4749-9899-6b604e466e14",
+        "left": {
+          "kind": "text",
+          "text": "las reglas de convivencia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "co-existence rules"
+        }
+      },
+      {
+        "id": "88f34f47-8608-4929-8fd4-232d5e730b2a",
+        "left": {
+          "kind": "text",
+          "text": "regularizar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to obtain a formal status"
+        }
+      },
+      {
+        "id": "829fa31a-30da-4755-bf0d-e8b361e88048",
+        "left": {
+          "kind": "text",
+          "text": "sentirse (me siento) diferente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to feel different"
+        }
+      },
+      {
+        "id": "f3937020-5f68-4d50-a046-1c045c03740a",
+        "left": {
+          "kind": "text",
+          "text": "sentirse (me siento) inadaptado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to feel maladjusted"
+        }
+      },
+      {
+        "id": "678e041a-d4cc-4d9a-baf4-b56a62f6fb14",
+        "left": {
+          "kind": "text",
+          "text": "sentir rabia (siento)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to feel anger"
+        }
+      },
+      {
+        "id": "4506d7bf-6a18-4f13-a22c-ff1adb80c8ab",
+        "left": {
+          "kind": "text",
+          "text": "sentirse (me siento) impotente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to feel powerless"
+        }
+      },
+      {
+        "id": "a3341bef-3fc1-41f5-ba8c-36a3496458be",
+        "left": {
+          "kind": "text",
+          "text": "ser solidario (soy)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be charitable"
+        }
+      },
+      {
+        "id": "d50a7f7e-08d5-4864-91a3-10fec71f09d8",
+        "left": {
+          "kind": "text",
+          "text": "sumarse a unos valores"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to adhere to certain values"
+        }
+      },
+      {
+        "id": "655249b3-a38e-4215-9240-a1197dea1d2a",
+        "left": {
+          "kind": "text",
+          "text": "trabajos poco cualificados"
+        },
+        "right": {
+          "kind": "text",
+          "text": "low-qualified jobs"
+        }
+      },
+      {
+        "id": "be3b34bc-7875-426d-bd64-9dd365f0d7e1",
+        "left": {
+          "kind": "text",
+          "text": "tratar por igual"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to treat equally"
+        }
+      },
+      {
+        "id": "20469ea8-c19d-4bef-84b3-d01b0523772b",
+        "left": {
+          "kind": "text",
+          "text": "la remesa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "remittance"
+        }
+      },
+      {
+        "id": "b75e3478-76ce-40ae-92b0-6dbd6a524818",
+        "left": {
+          "kind": "text",
+          "text": "la repatriación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "repatriation"
+        }
+      },
+      {
+        "id": "f1d0cdf8-2520-43a0-b96a-524d7c7d53f5",
+        "left": {
+          "kind": "text",
+          "text": "el retorno voluntario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "voluntary return/repatriation"
+        }
+      },
+      {
+        "id": "8118f182-a19e-4898-9e2e-75e40915833c",
+        "left": {
+          "kind": "text",
+          "text": "el retorno forzoso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "obligatory return/repatriation"
+        }
+      },
+      {
+        "id": "eced86db-1095-4668-873c-e0e71a92cec9",
+        "left": {
+          "kind": "text",
+          "text": "saltar una valla"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to jump over a fence"
+        }
+      },
+      {
+        "id": "b303c8e7-0f43-42fa-bed0-fcbf5747de30",
+        "left": {
+          "kind": "text",
+          "text": "el secuestro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "kidnapping"
+        }
+      },
+      {
+        "id": "c2432533-d5f5-4497-98e3-dc1feb8bb1ce",
+        "left": {
+          "kind": "text",
+          "text": "el sello de entrada"
+        },
+        "right": {
+          "kind": "text",
+          "text": "entry stamp"
+        }
+      },
+      {
+        "id": "6700c826-e7fe-4b2b-b9d7-95706d244b45",
+        "left": {
+          "kind": "text",
+          "text": "sentirse discriminado (me siento)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to feel discriminated against"
+        }
+      },
+      {
+        "id": "49d17ddf-dc02-414e-a791-9dbae35818b1",
+        "left": {
+          "kind": "text",
+          "text": "ser (soy) ilegal"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be illegal"
+        }
+      },
+      {
+        "id": "6e0f4330-e5c5-4bfb-9c2d-0cc8301d9966",
+        "left": {
+          "kind": "text",
+          "text": "ser (soy) un luchador"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be a fighter"
+        }
+      },
+      {
+        "id": "ee92f7cd-e8fa-4829-8033-49935b2c4d1c",
+        "left": {
+          "kind": "text",
+          "text": "ser (soy) un sin papeles"
+        },
+        "right": {
+          "kind": "text",
+          "text": "person without documents, illegal immigrant"
+        }
+      },
+      {
+        "id": "e35951f0-0897-4987-b599-d55b769502b6",
+        "left": {
+          "kind": "text",
+          "text": "la solicitud"
+        },
+        "right": {
+          "kind": "text",
+          "text": "application"
+        }
+      },
+      {
+        "id": "dc79a618-0fd2-4a22-a4fc-fb69b16204ae",
+        "left": {
+          "kind": "text",
+          "text": "tener la doble nacionalidad (tengo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to hold dual citizenship"
+        }
+      },
+      {
+        "id": "ad726c90-0903-49d2-a4be-7e863151ecb2",
+        "left": {
+          "kind": "text",
+          "text": "vivir en el miedo continuo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to live in constant fear"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

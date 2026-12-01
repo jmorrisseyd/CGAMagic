@@ -1,0 +1,182 @@
+{
+  "set": {
+    "id": "15ebb25f-1e71-4a8e-a9b7-48eb7cef0ebb",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 9 Module 3: ¿Cuál es tu rutina diaria? (What is your daily routine?)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "66b2a3a6-1e92-457b-a20a-b0a1977abbd5",
+        "left": {
+          "kind": "text",
+          "text": "me despierto (muy temprano / a las siete)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I wake up (very early / at 7 o’clock)"
+        }
+      },
+      {
+        "id": "63eada2e-f93a-45ce-b165-344c4bf6e4cf",
+        "left": {
+          "kind": "text",
+          "text": "me levanto (enseguida)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I get up (straight away)"
+        }
+      },
+      {
+        "id": "aed24c95-bcaf-4c0e-9546-82aaa24a9098",
+        "left": {
+          "kind": "text",
+          "text": "me lavo los dientes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I brush my teeth"
+        }
+      },
+      {
+        "id": "d80030f0-61c5-4055-b541-6723d8603edd",
+        "left": {
+          "kind": "text",
+          "text": "me ducho"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I shower"
+        }
+      },
+      {
+        "id": "d5fcdcac-d7a1-4fe0-9b51-328771646766",
+        "left": {
+          "kind": "text",
+          "text": "me visto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I get dressed"
+        }
+      },
+      {
+        "id": "5a577f90-ca6d-440f-afc8-2853a43a39ec",
+        "left": {
+          "kind": "text",
+          "text": "me acuesto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I go to bed"
+        }
+      },
+      {
+        "id": "9027ffbb-c7cf-4166-a6ec-3d8212597370",
+        "left": {
+          "kind": "text",
+          "text": "desayuno"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I have breakfast"
+        }
+      },
+      {
+        "id": "7857a61b-916d-4d37-8f5e-223ca97f2db5",
+        "left": {
+          "kind": "text",
+          "text": "meriendo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I have an afternoon snack"
+        }
+      },
+      {
+        "id": "bbae0628-64ec-418c-a313-eb4fde3583a9",
+        "left": {
+          "kind": "text",
+          "text": "ceno (...)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I have (... for) dinner"
+        }
+      },
+      {
+        "id": "52cb7d9c-236c-4eb2-b7f7-a171403b5a5a",
+        "left": {
+          "kind": "text",
+          "text": "salgo (a correr)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I go out (running)"
+        }
+      },
+      {
+        "id": "98167f7d-216b-4368-9ae5-a930b8d51cd4",
+        "left": {
+          "kind": "text",
+          "text": "corro (veinte kilómetros)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I run (twenty kilometres)"
+        }
+      },
+      {
+        "id": "de482282-9a5d-4043-bee5-3ab0bd400b13",
+        "left": {
+          "kind": "text",
+          "text": "entreno"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I exercise / train"
+        }
+      },
+      {
+        "id": "30818b3b-78de-4d0c-b8a3-d2fcc4618d18",
+        "left": {
+          "kind": "text",
+          "text": "voy al insti / trabajo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I go to school / work"
+        }
+      },
+      {
+        "id": "3fd35f1c-488c-4c1a-a9b6-275cf65af642",
+        "left": {
+          "kind": "text",
+          "text": "termino (a las dos)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I finish (at two o’clock)"
+        }
+      },
+      {
+        "id": "962f63ed-5e3e-45c6-b84f-9c324e319df0",
+        "left": {
+          "kind": "text",
+          "text": "duermo (ocho horas)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I sleep (for eight hours)"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

@@ -1,0 +1,72 @@
+{
+  "set": {
+    "id": "18497e95-dec8-4ecf-99a2-be829666a367",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 8 Module 4: ¿Dónde quedamos? (Where do we meet up?)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "56d95413-7064-4762-b56e-6aea0ed9bce7",
+        "left": {
+          "kind": "text",
+          "text": "al lado de la bolera"
+        },
+        "right": {
+          "kind": "text",
+          "text": "next to the bowling alley"
+        }
+      },
+      {
+        "id": "fd53e750-a1c2-4698-bd7e-12648acd1971",
+        "left": {
+          "kind": "text",
+          "text": "delante de la cafetería"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in front of the café"
+        }
+      },
+      {
+        "id": "62af1b67-defd-4e6b-909f-33c70dba03d8",
+        "left": {
+          "kind": "text",
+          "text": "detrás del centro comercial"
+        },
+        "right": {
+          "kind": "text",
+          "text": "behind the shopping centre"
+        }
+      },
+      {
+        "id": "ab8482c1-8fa9-4765-9ff2-819da4f7657e",
+        "left": {
+          "kind": "text",
+          "text": "enfrente del polideportivo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "opposite the sports centre"
+        }
+      },
+      {
+        "id": "d2250526-045d-4673-bafe-8046560873e4",
+        "left": {
+          "kind": "text",
+          "text": "en tu casa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "at your house"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

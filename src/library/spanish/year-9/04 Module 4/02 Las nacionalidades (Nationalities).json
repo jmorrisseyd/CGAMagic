@@ -1,0 +1,105 @@
+{
+  "set": {
+    "id": "9ec6eee3-1bd6-4dfe-ab4f-64642d7668b4",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 9 Module 4: Las nacionalidades (Nationalities)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "dbfc2bc0-bd1f-4e72-81bd-6117d61c83a1",
+        "left": {
+          "kind": "text",
+          "text": "Soy..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am..."
+        }
+      },
+      {
+        "id": "885a9855-d5f9-4374-b5ad-0cd2c277bf23",
+        "left": {
+          "kind": "text",
+          "text": "boliviano/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Bolivian"
+        }
+      },
+      {
+        "id": "d23b4adc-d28b-443b-b6b6-2dcd54599116",
+        "left": {
+          "kind": "text",
+          "text": "colombiano/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Colombian"
+        }
+      },
+      {
+        "id": "7bf3a190-18d8-4065-a111-48382678655e",
+        "left": {
+          "kind": "text",
+          "text": "mexicano/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Mexican"
+        }
+      },
+      {
+        "id": "0e8b18e0-18c9-4d63-8493-5e3ce1bc770d",
+        "left": {
+          "kind": "text",
+          "text": "norteamericano/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "North American"
+        }
+      },
+      {
+        "id": "d5895e7e-dd0e-459b-a146-fffc88096003",
+        "left": {
+          "kind": "text",
+          "text": "inglés/inglesa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "English"
+        }
+      },
+      {
+        "id": "f320ff0c-27b8-4144-81cf-de1d4480f2d8",
+        "left": {
+          "kind": "text",
+          "text": "español(a)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Spanish"
+        }
+      },
+      {
+        "id": "4cb85229-812c-43a1-8aef-b1ad230bab85",
+        "left": {
+          "kind": "text",
+          "text": "paquistaní"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Pakistani"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

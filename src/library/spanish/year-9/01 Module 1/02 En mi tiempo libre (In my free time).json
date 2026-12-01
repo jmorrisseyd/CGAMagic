@@ -1,0 +1,61 @@
+{
+  "set": {
+    "id": "ed75295e-cf69-46bc-b736-7a6fd277cc38",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 9 Module 1: En mi tiempo libre (In my free time)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "e6d58dc3-d0e6-4464-9ab0-d21c8c0dcee7",
+        "left": {
+          "kind": "text",
+          "text": "Hago judo / natación."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I do judo / go swimming."
+        }
+      },
+      {
+        "id": "df5730ab-5cfc-49e4-ac46-5319c164e80b",
+        "left": {
+          "kind": "text",
+          "text": "Voy al parque / polideportivo."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I go to the park / sports centre."
+        }
+      },
+      {
+        "id": "a9ae2aa6-3cfa-43c3-a7bc-28d2e426ecbf",
+        "left": {
+          "kind": "text",
+          "text": "Voy de pesca."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I go fishing."
+        }
+      },
+      {
+        "id": "21c62950-eb06-45a7-88e9-26a460fc367c",
+        "left": {
+          "kind": "text",
+          "text": "Soy miembro de un club / un equipo."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am a member of a club / a team."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

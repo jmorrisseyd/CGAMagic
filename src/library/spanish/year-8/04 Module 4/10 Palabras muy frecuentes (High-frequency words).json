@@ -1,0 +1,105 @@
+{
+  "set": {
+    "id": "5e3e20a0-e52c-4411-9d86-960c8e054e24",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 8 Module 4: Palabras muy frecuentes (High-frequency words)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "042d5855-12f9-4c2c-b231-4ac7a4e5b0c1",
+        "left": {
+          "kind": "text",
+          "text": "al/a la"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to the"
+        }
+      },
+      {
+        "id": "c2105dc5-ff9c-4dcf-9771-da8297dae0c7",
+        "left": {
+          "kind": "text",
+          "text": "del/de la"
+        },
+        "right": {
+          "kind": "text",
+          "text": "of the"
+        }
+      },
+      {
+        "id": "59b946ec-ad49-43de-a574-65a0cdfe2379",
+        "left": {
+          "kind": "text",
+          "text": "demasiado/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "too much"
+        }
+      },
+      {
+        "id": "45fb2fa6-4482-4d59-b27e-48d373bb36c8",
+        "left": {
+          "kind": "text",
+          "text": "demasiados/as"
+        },
+        "right": {
+          "kind": "text",
+          "text": "too many"
+        }
+      },
+      {
+        "id": "8314373b-f816-4570-a4aa-5f31872f6464",
+        "left": {
+          "kind": "text",
+          "text": "este/esta / estos/estas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "this / these"
+        }
+      },
+      {
+        "id": "db963a51-feaf-440e-a6ea-58e2e8e4d764",
+        "left": {
+          "kind": "text",
+          "text": "por eso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "for this reason"
+        }
+      },
+      {
+        "id": "dd06ec63-e7f4-4a40-ac88-46220826961e",
+        "left": {
+          "kind": "text",
+          "text": "por supuesto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "of course"
+        }
+      },
+      {
+        "id": "15a18f4b-13f7-4ef3-b839-56328d356913",
+        "left": {
+          "kind": "text",
+          "text": "¡Lo pasé fenomenal!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I had a fantastic time!"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

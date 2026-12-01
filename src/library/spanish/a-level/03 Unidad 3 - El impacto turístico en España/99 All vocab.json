@@ -1,0 +1,2074 @@
+{
+  "set": {
+    "id": "fd90d309-4b57-4d1a-8dd9-22310adcfb2d",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish A Level Unidad 3 - El impacto turístico en España: All vocab",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "fcdd07c4-c390-4402-b5a4-c0615d55d8d9",
+        "left": {
+          "kind": "text",
+          "text": "acogedor"
+        },
+        "right": {
+          "kind": "text",
+          "text": "welcoming"
+        }
+      },
+      {
+        "id": "9b34f9f7-c136-433b-9356-b2c3c380168c",
+        "left": {
+          "kind": "text",
+          "text": "la actualidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "now, at the present time"
+        }
+      },
+      {
+        "id": "94a9f3fa-4b76-4af4-96df-0c053a2fd133",
+        "left": {
+          "kind": "text",
+          "text": "adivinar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to guess"
+        }
+      },
+      {
+        "id": "ccd45636-e67a-4ee8-b7a6-21514dbd0cd3",
+        "left": {
+          "kind": "text",
+          "text": "alargar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to lengthen, extend"
+        }
+      },
+      {
+        "id": "4431e598-558c-4528-a465-3113239017f3",
+        "left": {
+          "kind": "text",
+          "text": "el alojamiento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "accommodation"
+        }
+      },
+      {
+        "id": "d6cdb707-5e04-4e6f-ab3f-c856b25a5fa2",
+        "left": {
+          "kind": "text",
+          "text": "de alquiler"
+        },
+        "right": {
+          "kind": "text",
+          "text": "hired"
+        }
+      },
+      {
+        "id": "b51f92c1-649e-49ff-a24f-dbab66362a05",
+        "left": {
+          "kind": "text",
+          "text": "ampliar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to widen, extend"
+        }
+      },
+      {
+        "id": "0fd90b10-5579-42a5-9e9c-01e366374586",
+        "left": {
+          "kind": "text",
+          "text": "anticuado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "old fashioned"
+        }
+      },
+      {
+        "id": "565a18d4-7813-495a-a2a4-7174ce1a5080",
+        "left": {
+          "kind": "text",
+          "text": "los apuntes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "notes"
+        }
+      },
+      {
+        "id": "97d13fa4-8328-444a-9a16-8b53574f8973",
+        "left": {
+          "kind": "text",
+          "text": "la autopista"
+        },
+        "right": {
+          "kind": "text",
+          "text": "motorway"
+        }
+      },
+      {
+        "id": "73a59133-1135-4600-a4f3-983ac3f2e161",
+        "left": {
+          "kind": "text",
+          "text": "el balance"
+        },
+        "right": {
+          "kind": "text",
+          "text": "evaluation, balance"
+        }
+      },
+      {
+        "id": "ec363cd0-5fc6-4ee4-990e-5722af7e9e5d",
+        "left": {
+          "kind": "text",
+          "text": "la basura"
+        },
+        "right": {
+          "kind": "text",
+          "text": "rubbish"
+        }
+      },
+      {
+        "id": "44f7d07a-08ed-44c7-a163-25f4bad92d2b",
+        "left": {
+          "kind": "text",
+          "text": "beneficiarse de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to benefit from"
+        }
+      },
+      {
+        "id": "3be74f72-4e12-4e4d-a0d0-c72b4114e14d",
+        "left": {
+          "kind": "text",
+          "text": "borrar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to erase"
+        }
+      },
+      {
+        "id": "152c3dd8-0916-499e-9bb7-1cd4e2b8349e",
+        "left": {
+          "kind": "text",
+          "text": "la calidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "quality"
+        }
+      },
+      {
+        "id": "7059e23b-163e-4a95-ad90-42a6d74d0fe5",
+        "left": {
+          "kind": "text",
+          "text": "el campesino"
+        },
+        "right": {
+          "kind": "text",
+          "text": "peasant, agricultural labourer"
+        }
+      },
+      {
+        "id": "f52d2ba4-cea9-4fa0-9572-975c66f9855b",
+        "left": {
+          "kind": "text",
+          "text": "la cantidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "quantity"
+        }
+      },
+      {
+        "id": "4300dbff-2481-4d28-93d8-67233cfd8f75",
+        "left": {
+          "kind": "text",
+          "text": "la cara"
+        },
+        "right": {
+          "kind": "text",
+          "text": "face"
+        }
+      },
+      {
+        "id": "f4ee2da9-b96a-4156-8f4f-37d70ca29a4b",
+        "left": {
+          "kind": "text",
+          "text": "la cebolla"
+        },
+        "right": {
+          "kind": "text",
+          "text": "onion"
+        }
+      },
+      {
+        "id": "2dd8d407-2cba-4b10-a05b-50421155d573",
+        "left": {
+          "kind": "text",
+          "text": "la cifra"
+        },
+        "right": {
+          "kind": "text",
+          "text": "figure, number"
+        }
+      },
+      {
+        "id": "19ea73f5-d57b-431f-bda4-4c3777026463",
+        "left": {
+          "kind": "text",
+          "text": "compartir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "share"
+        }
+      },
+      {
+        "id": "4aabe1e6-4c37-44d6-954a-ed3d093df291",
+        "left": {
+          "kind": "text",
+          "text": "conducir (conduzco)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to drive"
+        }
+      },
+      {
+        "id": "96551dcb-327c-47a8-bcf1-6b951ab95641",
+        "left": {
+          "kind": "text",
+          "text": "el/la conocido/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "acquaintance"
+        }
+      },
+      {
+        "id": "b4e8538f-3df3-4461-939a-2074931e6533",
+        "left": {
+          "kind": "text",
+          "text": "a corto plazo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the short term"
+        }
+      },
+      {
+        "id": "a296a2b4-c8f4-4663-8e09-489eca938d57",
+        "left": {
+          "kind": "text",
+          "text": "el cuadro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "table, picture"
+        }
+      },
+      {
+        "id": "f743b3d5-c0e2-4593-9f4e-7c9efafe1ee5",
+        "left": {
+          "kind": "text",
+          "text": "cuidar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to take care of"
+        }
+      },
+      {
+        "id": "911d37e8-1666-40d4-903f-5a4fd33267e6",
+        "left": {
+          "kind": "text",
+          "text": "darse cuenta (me doy)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to realise"
+        }
+      },
+      {
+        "id": "cf0b767b-f055-44d3-a473-965a188b0398",
+        "left": {
+          "kind": "text",
+          "text": "los datos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "data"
+        }
+      },
+      {
+        "id": "8cc650c8-1c06-43a0-b19a-9991df0f0398",
+        "left": {
+          "kind": "text",
+          "text": "demostrar (demuestro)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to show"
+        }
+      },
+      {
+        "id": "e44d6fc0-e52b-42ce-b872-00d39a480386",
+        "left": {
+          "kind": "text",
+          "text": "desaparecer (desaparezco)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to disappear"
+        }
+      },
+      {
+        "id": "8446f7d3-1457-454b-a473-500f80da7d95",
+        "left": {
+          "kind": "text",
+          "text": "el desarrollo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "development"
+        }
+      },
+      {
+        "id": "aef74be3-c4a4-4e8c-9280-709f3db5bf4f",
+        "left": {
+          "kind": "text",
+          "text": "descontrolado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "out of control"
+        }
+      },
+      {
+        "id": "98bf58b4-6fd5-41f7-af12-d3e739561cb5",
+        "left": {
+          "kind": "text",
+          "text": "desgraciadamente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "unfortunately"
+        }
+      },
+      {
+        "id": "fae81f51-ed95-418b-b64e-c83431ad7db1",
+        "left": {
+          "kind": "text",
+          "text": "la duración"
+        },
+        "right": {
+          "kind": "text",
+          "text": "length, duration"
+        }
+      },
+      {
+        "id": "d72d1a5d-2ba3-4174-85a8-71ea9f324629",
+        "left": {
+          "kind": "text",
+          "text": "la entrevista"
+        },
+        "right": {
+          "kind": "text",
+          "text": "interview"
+        }
+      },
+      {
+        "id": "b02322ff-b333-4417-9015-7231fecc064e",
+        "left": {
+          "kind": "text",
+          "text": "el equipo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "equipment, team"
+        }
+      },
+      {
+        "id": "e4e1bcaa-47a9-40b2-a627-0443344634d9",
+        "left": {
+          "kind": "text",
+          "text": "la estadística"
+        },
+        "right": {
+          "kind": "text",
+          "text": "statistics"
+        }
+      },
+      {
+        "id": "08a5e570-2dec-462f-b180-d246616e2e7d",
+        "left": {
+          "kind": "text",
+          "text": "el establecimiento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "establishment (as in hotel)"
+        }
+      },
+      {
+        "id": "5453170e-f7ba-413e-8bf0-bb8ae6fe85c5",
+        "left": {
+          "kind": "text",
+          "text": "el éxito"
+        },
+        "right": {
+          "kind": "text",
+          "text": "success"
+        }
+      },
+      {
+        "id": "86753812-31fe-4647-bce2-dd85d3f08cb1",
+        "left": {
+          "kind": "text",
+          "text": "la fase"
+        },
+        "right": {
+          "kind": "text",
+          "text": "phase, period"
+        }
+      },
+      {
+        "id": "ac28f937-5d3d-411c-8a63-dbf1d311b68d",
+        "left": {
+          "kind": "text",
+          "text": "la ficha"
+        },
+        "right": {
+          "kind": "text",
+          "text": "form"
+        }
+      },
+      {
+        "id": "34cf1c2d-234a-4790-8ecc-c97a8247c3de",
+        "left": {
+          "kind": "text",
+          "text": "favorecer (favorezco)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to favour"
+        }
+      },
+      {
+        "id": "56127ee1-1576-4f6d-92fe-2458bfd838c8",
+        "left": {
+          "kind": "text",
+          "text": "la gastronomía"
+        },
+        "right": {
+          "kind": "text",
+          "text": "gastronomy, cooking"
+        }
+      },
+      {
+        "id": "eac0e13f-592f-4a4e-b4ed-6ab17fcaa92f",
+        "left": {
+          "kind": "text",
+          "text": "las hortalizas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "market garden produce"
+        }
+      },
+      {
+        "id": "337cf974-13ea-4835-8a49-26e1ab7af74d",
+        "left": {
+          "kind": "text",
+          "text": "la imagen"
+        },
+        "right": {
+          "kind": "text",
+          "text": "image"
+        }
+      },
+      {
+        "id": "ae30ca85-e66a-4684-b2da-0065fb253bb8",
+        "left": {
+          "kind": "text",
+          "text": "incluso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "even"
+        }
+      },
+      {
+        "id": "cdd6db5c-d115-4b6b-9528-896416781a0a",
+        "left": {
+          "kind": "text",
+          "text": "a largo plazo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the long term"
+        }
+      },
+      {
+        "id": "f9f41719-22b1-4234-80d2-5c122b249f1e",
+        "left": {
+          "kind": "text",
+          "text": "llenar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to fill"
+        }
+      },
+      {
+        "id": "e6712776-31cc-4d5f-a007-9ca44288de48",
+        "left": {
+          "kind": "text",
+          "text": "a mediados de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "mid-month"
+        }
+      },
+      {
+        "id": "b792345c-91bb-4c90-b761-171ef7841e58",
+        "left": {
+          "kind": "text",
+          "text": "medio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "means"
+        }
+      },
+      {
+        "id": "abac956d-1c91-4d0a-b2b8-5d4a257dd7b5",
+        "left": {
+          "kind": "text",
+          "text": "a menudo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "often"
+        }
+      },
+      {
+        "id": "8419108c-9500-4765-bf5b-08b5d27741ac",
+        "left": {
+          "kind": "text",
+          "text": "la parcela"
+        },
+        "right": {
+          "kind": "text",
+          "text": "plot (of land)"
+        }
+      },
+      {
+        "id": "4383ab1a-9430-483b-b656-ccec2d217005",
+        "left": {
+          "kind": "text",
+          "text": "el peón"
+        },
+        "right": {
+          "kind": "text",
+          "text": "labourer"
+        }
+      },
+      {
+        "id": "1c96445c-4603-4dde-8649-71303a16c6c7",
+        "left": {
+          "kind": "text",
+          "text": "el pinar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "pine forest"
+        }
+      },
+      {
+        "id": "3c502ee0-e2b3-4f8e-90db-41139d52f3bd",
+        "left": {
+          "kind": "text",
+          "text": "polémico"
+        },
+        "right": {
+          "kind": "text",
+          "text": "controversial"
+        }
+      },
+      {
+        "id": "2066845c-9541-45c7-bcaa-fd1c1a5eef19",
+        "left": {
+          "kind": "text",
+          "text": "el porcentaje"
+        },
+        "right": {
+          "kind": "text",
+          "text": "percentage"
+        }
+      },
+      {
+        "id": "d75de73d-ffda-4d64-86d1-a548e9978489",
+        "left": {
+          "kind": "text",
+          "text": "la porquería"
+        },
+        "right": {
+          "kind": "text",
+          "text": "rubbish, mess"
+        }
+      },
+      {
+        "id": "05fd35fa-8462-4c20-be92-4d1a5d4e0b15",
+        "left": {
+          "kind": "text",
+          "text": "la prensa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "press, newspapers"
+        }
+      },
+      {
+        "id": "f701a05d-a938-4dea-839f-11cc15049dee",
+        "left": {
+          "kind": "text",
+          "text": "rebelde"
+        },
+        "right": {
+          "kind": "text",
+          "text": "rebellious"
+        }
+      },
+      {
+        "id": "49ccbd3e-2da2-4b0b-bcab-c587f605e583",
+        "left": {
+          "kind": "text",
+          "text": "rellenar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to complete, fill out a form"
+        }
+      },
+      {
+        "id": "3d26e242-8899-4012-9c0f-81aefa2993d0",
+        "left": {
+          "kind": "text",
+          "text": "satisfecho"
+        },
+        "right": {
+          "kind": "text",
+          "text": "satisfied"
+        }
+      },
+      {
+        "id": "8b4a76e5-e90e-440c-b41f-37dd61c62380",
+        "left": {
+          "kind": "text",
+          "text": "el sentido"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sense"
+        }
+      },
+      {
+        "id": "969405a3-ab71-41b8-b999-32e0e3fb46da",
+        "left": {
+          "kind": "text",
+          "text": "el siglo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "century"
+        }
+      },
+      {
+        "id": "f32403a2-5cf8-4db6-8840-e08919324354",
+        "left": {
+          "kind": "text",
+          "text": "el suelo urbanizado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "built up land"
+        }
+      },
+      {
+        "id": "d5bbc791-10e6-4e00-804b-e8a2d79935bf",
+        "left": {
+          "kind": "text",
+          "text": "tardar en"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to take time (to do something)"
+        }
+      },
+      {
+        "id": "42ccb06f-424d-47ad-a633-4d0e051370d6",
+        "left": {
+          "kind": "text",
+          "text": "la temporada"
+        },
+        "right": {
+          "kind": "text",
+          "text": "season"
+        }
+      },
+      {
+        "id": "ad723312-c2e1-4996-a828-d4e9b2b3b284",
+        "left": {
+          "kind": "text",
+          "text": "terreno"
+        },
+        "right": {
+          "kind": "text",
+          "text": "land"
+        }
+      },
+      {
+        "id": "652bbfdf-78bc-4447-a579-31fbddc41eb7",
+        "left": {
+          "kind": "text",
+          "text": "el tópico"
+        },
+        "right": {
+          "kind": "text",
+          "text": "cliché"
+        }
+      },
+      {
+        "id": "1d613ff8-0cdb-4a1b-a707-60944447b654",
+        "left": {
+          "kind": "text",
+          "text": "traer (traigo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to bring"
+        }
+      },
+      {
+        "id": "d46f19b3-b719-4f08-8398-7c15d72bb5f7",
+        "left": {
+          "kind": "text",
+          "text": "tratarse de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be about, to refer to"
+        }
+      },
+      {
+        "id": "df82c7fa-2949-49db-8e91-aba7ac0ccdcf",
+        "left": {
+          "kind": "text",
+          "text": "el turismo de juerga"
+        },
+        "right": {
+          "kind": "text",
+          "text": "binge tourism"
+        }
+      },
+      {
+        "id": "73802bc8-57a6-47db-abee-e361a18d730e",
+        "left": {
+          "kind": "text",
+          "text": "el turismo de masas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "mass tourism"
+        }
+      },
+      {
+        "id": "75849500-2819-4f33-b46d-a1632df2777b",
+        "left": {
+          "kind": "text",
+          "text": "el vuelo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "flight"
+        }
+      },
+      {
+        "id": "b0b3d136-70b3-4aa1-9414-68cfdde08833",
+        "left": {
+          "kind": "text",
+          "text": "actualmente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "currently"
+        }
+      },
+      {
+        "id": "5c8d2449-60f7-46e3-95af-643340fe23e9",
+        "left": {
+          "kind": "text",
+          "text": "el alquiler"
+        },
+        "right": {
+          "kind": "text",
+          "text": "hire"
+        }
+      },
+      {
+        "id": "b473d336-1b34-4ee3-8736-bd90f0abf4ae",
+        "left": {
+          "kind": "text",
+          "text": "los alrededores"
+        },
+        "right": {
+          "kind": "text",
+          "text": "surroundings"
+        }
+      },
+      {
+        "id": "046246d2-62c9-4e68-abbf-8016391dc4f1",
+        "left": {
+          "kind": "text",
+          "text": "la apertura"
+        },
+        "right": {
+          "kind": "text",
+          "text": "opening"
+        }
+      },
+      {
+        "id": "7fcface7-38be-4efa-9150-8624e05af315",
+        "left": {
+          "kind": "text",
+          "text": "el ataque cardíaco"
+        },
+        "right": {
+          "kind": "text",
+          "text": "heart attack"
+        }
+      },
+      {
+        "id": "f593074f-6f4b-420e-90eb-d2f94f51d3d0",
+        "left": {
+          "kind": "text",
+          "text": "el caso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "case"
+        }
+      },
+      {
+        "id": "a10e7e8c-86f1-47f2-bcb3-9686bfcc4095",
+        "left": {
+          "kind": "text",
+          "text": "cercano"
+        },
+        "right": {
+          "kind": "text",
+          "text": "nearby"
+        }
+      },
+      {
+        "id": "735312ba-8116-4430-9c37-3748d9a5d88b",
+        "left": {
+          "kind": "text",
+          "text": "cobrar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to earn"
+        }
+      },
+      {
+        "id": "418900ac-9f12-4b93-976c-9abb3cd2f0a1",
+        "left": {
+          "kind": "text",
+          "text": "el combustible"
+        },
+        "right": {
+          "kind": "text",
+          "text": "fuel"
+        }
+      },
+      {
+        "id": "fd5dea44-93c5-4254-a6ca-ad539c87e70f",
+        "left": {
+          "kind": "text",
+          "text": "la constructora"
+        },
+        "right": {
+          "kind": "text",
+          "text": "developer"
+        }
+      },
+      {
+        "id": "ef2c93dd-df44-490c-837d-647d6895c68c",
+        "left": {
+          "kind": "text",
+          "text": "el crucero"
+        },
+        "right": {
+          "kind": "text",
+          "text": "cruise liner"
+        }
+      },
+      {
+        "id": "06414cc1-4801-4820-b07b-ce4df71d8c63",
+        "left": {
+          "kind": "text",
+          "text": "cumplir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to carry out, complete"
+        }
+      },
+      {
+        "id": "bdcd4fc3-cc63-4d65-8a8a-0861af56648f",
+        "left": {
+          "kind": "text",
+          "text": "dar (doy) la razón"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to agree with, side with"
+        }
+      },
+      {
+        "id": "db6045e6-dc2b-4fd7-b950-18270be48003",
+        "left": {
+          "kind": "text",
+          "text": "la demolición"
+        },
+        "right": {
+          "kind": "text",
+          "text": "demolition"
+        }
+      },
+      {
+        "id": "dcddf75e-1b3d-4937-968d-0b6040a147b3",
+        "left": {
+          "kind": "text",
+          "text": "la denuncia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "(official) complaint"
+        }
+      },
+      {
+        "id": "df53277f-f118-4e91-8d34-be11ad607747",
+        "left": {
+          "kind": "text",
+          "text": "denunciar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to complain"
+        }
+      },
+      {
+        "id": "f66d1b92-f58b-4cf2-b198-9fd02c7eb4e5",
+        "left": {
+          "kind": "text",
+          "text": "el desenlace"
+        },
+        "right": {
+          "kind": "text",
+          "text": "ending"
+        }
+      },
+      {
+        "id": "60b99826-b5a5-4761-8148-59929399f353",
+        "left": {
+          "kind": "text",
+          "text": "la dimensión"
+        },
+        "right": {
+          "kind": "text",
+          "text": "dimension, size"
+        }
+      },
+      {
+        "id": "b7daa444-3811-45a6-83a8-4dbf8994e72f",
+        "left": {
+          "kind": "text",
+          "text": "el dominio público"
+        },
+        "right": {
+          "kind": "text",
+          "text": "public domain"
+        }
+      },
+      {
+        "id": "9b62a577-4c76-4d3d-8c60-bd3e7376dd04",
+        "left": {
+          "kind": "text",
+          "text": "el empleo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "employment, job"
+        }
+      },
+      {
+        "id": "a9ba65ae-360c-4c6d-880f-f63b4da16395",
+        "left": {
+          "kind": "text",
+          "text": "el entorno"
+        },
+        "right": {
+          "kind": "text",
+          "text": "surroundings"
+        }
+      },
+      {
+        "id": "eb4b1971-fb15-4e23-9f72-827bf1548c6d",
+        "left": {
+          "kind": "text",
+          "text": "el especulador"
+        },
+        "right": {
+          "kind": "text",
+          "text": "speculator"
+        }
+      },
+      {
+        "id": "028674eb-4798-45a3-b76d-68eec23923a9",
+        "left": {
+          "kind": "text",
+          "text": "la estancia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "stay"
+        }
+      },
+      {
+        "id": "fa06accb-5bf9-459e-9394-1830128379a0",
+        "left": {
+          "kind": "text",
+          "text": "la estacionalidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "seasonal variation"
+        }
+      },
+      {
+        "id": "ed1c32dc-ebf7-4b23-8b93-9e7c63e812c8",
+        "left": {
+          "kind": "text",
+          "text": "el/la extranjero/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "foreigner, abroad"
+        }
+      },
+      {
+        "id": "c961afed-e977-46da-8583-8df3b8c999c3",
+        "left": {
+          "kind": "text",
+          "text": "extrañar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to surprise"
+        }
+      },
+      {
+        "id": "8bc1edf3-38d7-43bd-8aad-16bb3e4d3c53",
+        "left": {
+          "kind": "text",
+          "text": "la fama"
+        },
+        "right": {
+          "kind": "text",
+          "text": "reputation"
+        }
+      },
+      {
+        "id": "5be625d2-4499-4332-b7b4-36355afd0f95",
+        "left": {
+          "kind": "text",
+          "text": "feroz"
+        },
+        "right": {
+          "kind": "text",
+          "text": "aggressive"
+        }
+      },
+      {
+        "id": "f31faa6f-875f-4452-baba-6ee8779deadb",
+        "left": {
+          "kind": "text",
+          "text": "la gama"
+        },
+        "right": {
+          "kind": "text",
+          "text": "range, series"
+        }
+      },
+      {
+        "id": "f83f219f-d21c-4e9f-96b7-16bb436cad86",
+        "left": {
+          "kind": "text",
+          "text": "el gobierno"
+        },
+        "right": {
+          "kind": "text",
+          "text": "government"
+        }
+      },
+      {
+        "id": "c9afc9b0-e1dc-470a-bed0-dade1e340c28",
+        "left": {
+          "kind": "text",
+          "text": "los ingresos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "income"
+        }
+      },
+      {
+        "id": "5b5a2701-3a96-4440-b81e-c84877bc8567",
+        "left": {
+          "kind": "text",
+          "text": "el ladrillo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "brick"
+        }
+      },
+      {
+        "id": "cdca8163-15a2-47c6-8065-edab275819ec",
+        "left": {
+          "kind": "text",
+          "text": "lento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "slow"
+        }
+      },
+      {
+        "id": "54d15a33-8f4f-472f-bf0f-5c47a2c3c2e6",
+        "left": {
+          "kind": "text",
+          "text": "la ley"
+        },
+        "right": {
+          "kind": "text",
+          "text": "law"
+        }
+      },
+      {
+        "id": "9be839be-dc96-4449-965c-4244dd2c9bbc",
+        "left": {
+          "kind": "text",
+          "text": "el lujo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "luxury"
+        }
+      },
+      {
+        "id": "2a5e2873-9d1a-47cc-b6f1-173332b36632",
+        "left": {
+          "kind": "text",
+          "text": "la maniobra"
+        },
+        "right": {
+          "kind": "text",
+          "text": "manoeuvre"
+        }
+      },
+      {
+        "id": "8155efa7-d59f-45be-9015-342c72b2bb6f",
+        "left": {
+          "kind": "text",
+          "text": "mayoritariamente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "predominantly"
+        }
+      },
+      {
+        "id": "aa4ef40f-aacd-4eda-b580-c8ad26a7d0ee",
+        "left": {
+          "kind": "text",
+          "text": "mejorar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to improve"
+        }
+      },
+      {
+        "id": "b49fc486-4b4b-40e4-9465-288b7c2bf5f0",
+        "left": {
+          "kind": "text",
+          "text": "la naturaleza"
+        },
+        "right": {
+          "kind": "text",
+          "text": "nature"
+        }
+      },
+      {
+        "id": "de725904-4d4a-4d6f-8ec1-08e3bc4cbe2c",
+        "left": {
+          "kind": "text",
+          "text": "el nivel"
+        },
+        "right": {
+          "kind": "text",
+          "text": "level"
+        }
+      },
+      {
+        "id": "3e7f3abf-7c47-46a3-9729-842f5debbb3a",
+        "left": {
+          "kind": "text",
+          "text": "nocivo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "harmful"
+        }
+      },
+      {
+        "id": "8c6b37a4-3974-42e5-a50b-fbd706f0a5a3",
+        "left": {
+          "kind": "text",
+          "text": "el paraíso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "paradise"
+        }
+      },
+      {
+        "id": "70f722f1-9dca-444e-adba-4bcf39e218ae",
+        "left": {
+          "kind": "text",
+          "text": "pasárselo bien"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to have a good time"
+        }
+      },
+      {
+        "id": "75dcc36f-8b66-4a29-a6e2-eefcff4096af",
+        "left": {
+          "kind": "text",
+          "text": "el permiso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "permit, permission"
+        }
+      },
+      {
+        "id": "db3a5aca-c6d6-4109-a5d0-1c88a706bc73",
+        "left": {
+          "kind": "text",
+          "text": "PIB (Producto Interior Bruto)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "GDP (gross domestic product)"
+        }
+      },
+      {
+        "id": "4825350b-0b81-462f-881f-9c8eecec62d8",
+        "left": {
+          "kind": "text",
+          "text": "presentar una denuncia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to make (an official) complaint"
+        }
+      },
+      {
+        "id": "5a9a5587-5bc8-4425-b292-84c5bfe9e1e2",
+        "left": {
+          "kind": "text",
+          "text": "prometedor"
+        },
+        "right": {
+          "kind": "text",
+          "text": "hopeful, promising"
+        }
+      },
+      {
+        "id": "2059c68a-5d24-4af1-a539-bb9796016987",
+        "left": {
+          "kind": "text",
+          "text": "proporcionar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to provide"
+        }
+      },
+      {
+        "id": "b4cbc76f-da5d-4887-aac4-4205037bcaf2",
+        "left": {
+          "kind": "text",
+          "text": "protestar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to protest"
+        }
+      },
+      {
+        "id": "0ac74566-f183-49b0-9028-a0a826b10a5e",
+        "left": {
+          "kind": "text",
+          "text": "recoger (recojo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to collect"
+        }
+      },
+      {
+        "id": "d651dc3d-ed6f-4bdc-ae00-535a0444d032",
+        "left": {
+          "kind": "text",
+          "text": "remontar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to stretch back (in time)"
+        }
+      },
+      {
+        "id": "15f33713-a462-4000-ad01-6f9789f0e882",
+        "left": {
+          "kind": "text",
+          "text": "retratar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to photograph"
+        }
+      },
+      {
+        "id": "69823c2e-705c-4198-bd32-0b9cfa5a87a6",
+        "left": {
+          "kind": "text",
+          "text": "el riesgo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "risk"
+        }
+      },
+      {
+        "id": "90326d81-e440-49ed-ae5c-44cf6f0f8246",
+        "left": {
+          "kind": "text",
+          "text": "la salud"
+        },
+        "right": {
+          "kind": "text",
+          "text": "health"
+        }
+      },
+      {
+        "id": "bc7aa348-6917-477a-b3a8-f347f829d5be",
+        "left": {
+          "kind": "text",
+          "text": "seguir (sigo) adelante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to continue, proceed"
+        }
+      },
+      {
+        "id": "38b8b8fc-15b4-4ecd-bb1d-79ce17ee63d5",
+        "left": {
+          "kind": "text",
+          "text": "el símbolo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "symbol"
+        }
+      },
+      {
+        "id": "7c89e9fe-81b9-4ae1-b0fe-a78d4f5b9b78",
+        "left": {
+          "kind": "text",
+          "text": "la sombra"
+        },
+        "right": {
+          "kind": "text",
+          "text": "shadow, shade"
+        }
+      },
+      {
+        "id": "5eb6e42b-93e8-44d5-a177-98cc8d603fa0",
+        "left": {
+          "kind": "text",
+          "text": "el sueldo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "salary"
+        }
+      },
+      {
+        "id": "ef2158b5-efb1-4568-87f0-a45c86aee3ba",
+        "left": {
+          "kind": "text",
+          "text": "tardar en"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to take time to do something"
+        }
+      },
+      {
+        "id": "4ecbdbf7-534f-462a-9860-0eca92531cd2",
+        "left": {
+          "kind": "text",
+          "text": "tener (tengo) en cuenta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to bear in mind"
+        }
+      },
+      {
+        "id": "535797e8-87c1-4307-b73b-a12bd368d273",
+        "left": {
+          "kind": "text",
+          "text": "el terreno"
+        },
+        "right": {
+          "kind": "text",
+          "text": "land"
+        }
+      },
+      {
+        "id": "1646893a-c44a-4eda-9a25-1a65b71c65ed",
+        "left": {
+          "kind": "text",
+          "text": "tras"
+        },
+        "right": {
+          "kind": "text",
+          "text": "after (time)"
+        }
+      },
+      {
+        "id": "886fb2a3-1c15-43fe-80f3-661fb7f73f71",
+        "left": {
+          "kind": "text",
+          "text": "el tribunal"
+        },
+        "right": {
+          "kind": "text",
+          "text": "court"
+        }
+      },
+      {
+        "id": "4b44b166-ea80-488c-8aac-72214a599504",
+        "left": {
+          "kind": "text",
+          "text": "el turismo sostenible"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sustainable tourism"
+        }
+      },
+      {
+        "id": "471ded0c-4bca-417e-bf97-97bb80703a7f",
+        "left": {
+          "kind": "text",
+          "text": "la urbanización"
+        },
+        "right": {
+          "kind": "text",
+          "text": "resort, development"
+        }
+      },
+      {
+        "id": "c0ec0f5d-6afa-4410-bfd0-15028e7b407f",
+        "left": {
+          "kind": "text",
+          "text": "el vecino"
+        },
+        "right": {
+          "kind": "text",
+          "text": "local person, neighbour"
+        }
+      },
+      {
+        "id": "077419da-ed1e-4dd0-b5dd-a7f66077b68e",
+        "left": {
+          "kind": "text",
+          "text": "vulnerar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to break (a law)"
+        }
+      },
+      {
+        "id": "0bd62504-90d2-4c10-9eda-ee58435267d2",
+        "left": {
+          "kind": "text",
+          "text": "la agencia inmobiliaria"
+        },
+        "right": {
+          "kind": "text",
+          "text": "estate agency"
+        }
+      },
+      {
+        "id": "3832b3a2-3d14-4075-a900-91861af1b5b7",
+        "left": {
+          "kind": "text",
+          "text": "aprovechar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to take advantage of"
+        }
+      },
+      {
+        "id": "15efbd07-8be0-45ad-9e85-1ff66d9fcc9e",
+        "left": {
+          "kind": "text",
+          "text": "la arena"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sand"
+        }
+      },
+      {
+        "id": "0a998729-30a4-4126-847f-526f08fd35e3",
+        "left": {
+          "kind": "text",
+          "text": "asegurar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to ensure"
+        }
+      },
+      {
+        "id": "a7217987-e021-4f51-b70e-f67447644671",
+        "left": {
+          "kind": "text",
+          "text": "los beneficios"
+        },
+        "right": {
+          "kind": "text",
+          "text": "benefits, gains"
+        }
+      },
+      {
+        "id": "9bcf6e39-3821-4cf6-bd35-e3148b1b1964",
+        "left": {
+          "kind": "text",
+          "text": "la búsqueda"
+        },
+        "right": {
+          "kind": "text",
+          "text": "search"
+        }
+      },
+      {
+        "id": "af4c2e7c-f8d8-4a26-a7fe-fc5ff42cfd5c",
+        "left": {
+          "kind": "text",
+          "text": "el centro (acreditado)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "official centre"
+        }
+      },
+      {
+        "id": "29e56fb9-987e-4e34-a96b-abd86988b24d",
+        "left": {
+          "kind": "text",
+          "text": "el comentario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "commentary"
+        }
+      },
+      {
+        "id": "8d20e6fb-bb65-4650-a912-bdf22e39e759",
+        "left": {
+          "kind": "text",
+          "text": "la confianza"
+        },
+        "right": {
+          "kind": "text",
+          "text": "confidence"
+        }
+      },
+      {
+        "id": "77a0e630-8ac1-4e9d-a4f6-753d8e22ab45",
+        "left": {
+          "kind": "text",
+          "text": "la convivencia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "living with a family"
+        }
+      },
+      {
+        "id": "c0af1977-331d-41b6-9ff2-3bdc236af857",
+        "left": {
+          "kind": "text",
+          "text": "el corazón"
+        },
+        "right": {
+          "kind": "text",
+          "text": "heart"
+        }
+      },
+      {
+        "id": "2470255c-f592-416b-87bf-f6c7adcdb3ca",
+        "left": {
+          "kind": "text",
+          "text": "cursiva"
+        },
+        "right": {
+          "kind": "text",
+          "text": "italics"
+        }
+      },
+      {
+        "id": "290e988a-e307-4b8e-9914-4cc81a2ce68a",
+        "left": {
+          "kind": "text",
+          "text": "discreto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "average, middling"
+        }
+      },
+      {
+        "id": "74d9bf6c-c6f4-40fb-a62a-ae2a4d85396a",
+        "left": {
+          "kind": "text",
+          "text": "la empresa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "company, firm"
+        }
+      },
+      {
+        "id": "c6bc644e-c3aa-4d29-a2ba-062a1003483a",
+        "left": {
+          "kind": "text",
+          "text": "por encima de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in excess of, above"
+        }
+      },
+      {
+        "id": "679bf409-e952-4468-8670-99add7a280e3",
+        "left": {
+          "kind": "text",
+          "text": "la enseñanza"
+        },
+        "right": {
+          "kind": "text",
+          "text": "teaching"
+        }
+      },
+      {
+        "id": "23851bcb-61a6-4fa4-af5a-11a1717e4f3a",
+        "left": {
+          "kind": "text",
+          "text": "entregar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to hand over/in"
+        }
+      },
+      {
+        "id": "a6e6cf16-280d-4df2-9439-c1653d8eed28",
+        "left": {
+          "kind": "text",
+          "text": "escalar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "climb"
+        }
+      },
+      {
+        "id": "87cd9731-af99-4472-9b81-bb6120fbbcd2",
+        "left": {
+          "kind": "text",
+          "text": "estimular"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to encourage, stimulate"
+        }
+      },
+      {
+        "id": "86e9f0c4-5732-422a-9e0e-f4908abb1777",
+        "left": {
+          "kind": "text",
+          "text": "las familias anfitrionas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "host families"
+        }
+      },
+      {
+        "id": "bb989315-3111-46f6-812c-966c2dfe56a7",
+        "left": {
+          "kind": "text",
+          "text": "fijarse en algo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to notice"
+        }
+      },
+      {
+        "id": "387d90a6-e20b-4aee-8a70-f1efe7378d0b",
+        "left": {
+          "kind": "text",
+          "text": "fomentar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to encourage"
+        }
+      },
+      {
+        "id": "26ba259d-f166-4892-ba7a-2ef4469d8437",
+        "left": {
+          "kind": "text",
+          "text": "las ganancias"
+        },
+        "right": {
+          "kind": "text",
+          "text": "gains, earnings"
+        }
+      },
+      {
+        "id": "7e019a88-eb21-4ac5-aff2-dc46bfdb050a",
+        "left": {
+          "kind": "text",
+          "text": "el gasto medio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "average spending"
+        }
+      },
+      {
+        "id": "4c60d435-bc56-4867-9a40-2c571dfe3d28",
+        "left": {
+          "kind": "text",
+          "text": "hechos a medida"
+        },
+        "right": {
+          "kind": "text",
+          "text": "made to measure"
+        }
+      },
+      {
+        "id": "43784534-9317-46ee-9bda-0736250d03e0",
+        "left": {
+          "kind": "text",
+          "text": "el hormigón"
+        },
+        "right": {
+          "kind": "text",
+          "text": "concrete"
+        }
+      },
+      {
+        "id": "5290d179-766a-4b1c-a6cb-6055cb81f1ac",
+        "left": {
+          "kind": "text",
+          "text": "el índice de paro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "rate of unemployment"
+        }
+      },
+      {
+        "id": "b1456831-e685-4b87-a9fc-b505e3f1ff98",
+        "left": {
+          "kind": "text",
+          "text": "la inversión"
+        },
+        "right": {
+          "kind": "text",
+          "text": "investment"
+        }
+      },
+      {
+        "id": "9e13fb65-01f2-486d-934d-f17aebd1bdb1",
+        "left": {
+          "kind": "text",
+          "text": "estar (estoy) en juego"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be at stake"
+        }
+      },
+      {
+        "id": "9c6d5790-b268-4381-9bd7-39863ab3b25b",
+        "left": {
+          "kind": "text",
+          "text": "el litoral"
+        },
+        "right": {
+          "kind": "text",
+          "text": "coast"
+        }
+      },
+      {
+        "id": "c433a31f-a15c-45d5-99b4-6ffd1e789094",
+        "left": {
+          "kind": "text",
+          "text": "la marisma"
+        },
+        "right": {
+          "kind": "text",
+          "text": "marshland"
+        }
+      },
+      {
+        "id": "b46dfea6-d7c7-451e-9c82-65b84d942777",
+        "left": {
+          "kind": "text",
+          "text": "la masificación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "overcrowding"
+        }
+      },
+      {
+        "id": "8aa2f4ac-cd7a-4362-b331-5d5b71645616",
+        "left": {
+          "kind": "text",
+          "text": "el metro cuadrado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "square metre"
+        }
+      },
+      {
+        "id": "fda18202-7a0c-4b2f-af61-05fb4e9b0273",
+        "left": {
+          "kind": "text",
+          "text": "pasarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to go too far"
+        }
+      },
+      {
+        "id": "0f4e76af-601f-4874-8abf-1e3519467b6b",
+        "left": {
+          "kind": "text",
+          "text": "el patrimonio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "assets, heritage"
+        }
+      },
+      {
+        "id": "1c1fde4b-7763-43c0-8d82-ef10e29170a9",
+        "left": {
+          "kind": "text",
+          "text": "la pernoctación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "overnight stay"
+        }
+      },
+      {
+        "id": "ff8c8fe1-f871-4374-b2d7-fbbd76b06d19",
+        "left": {
+          "kind": "text",
+          "text": "el poder adquisitivo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "purchasing power"
+        }
+      },
+      {
+        "id": "6a83ca45-a79a-4e6e-8475-49550be24183",
+        "left": {
+          "kind": "text",
+          "text": "el presupuesto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "budget"
+        }
+      },
+      {
+        "id": "a035038f-519a-46f4-88f6-e39d7ce7c31a",
+        "left": {
+          "kind": "text",
+          "text": "el propietario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "owner"
+        }
+      },
+      {
+        "id": "47127667-b9dd-4dad-8e8a-48f4f95624ba",
+        "left": {
+          "kind": "text",
+          "text": "el puente (de mayo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "long weekend (e.g. May)"
+        }
+      },
+      {
+        "id": "2ce60231-b1fb-40b2-a39b-23a8d64f76ae",
+        "left": {
+          "kind": "text",
+          "text": "registrar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to register"
+        }
+      },
+      {
+        "id": "783b2182-4bff-4337-bebf-57210b3df3ec",
+        "left": {
+          "kind": "text",
+          "text": "rentable"
+        },
+        "right": {
+          "kind": "text",
+          "text": "profitable"
+        }
+      },
+      {
+        "id": "aa7c037c-782b-471a-95be-46eb2192e441",
+        "left": {
+          "kind": "text",
+          "text": "el reto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "challenge"
+        }
+      },
+      {
+        "id": "16289177-3e33-4d6a-bbb8-83db3ff89f15",
+        "left": {
+          "kind": "text",
+          "text": "la segunda vivienda"
+        },
+        "right": {
+          "kind": "text",
+          "text": "holiday home"
+        }
+      },
+      {
+        "id": "93106e95-012b-4e00-aa17-0dd52c2aa30f",
+        "left": {
+          "kind": "text",
+          "text": "el senderismo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "hiking"
+        }
+      },
+      {
+        "id": "fdde18de-147d-4921-beb2-5141fc4f8677",
+        "left": {
+          "kind": "text",
+          "text": "la sequía"
+        },
+        "right": {
+          "kind": "text",
+          "text": "drought"
+        }
+      },
+      {
+        "id": "743a2c87-ce7f-48e3-9930-d29dd4da3a8f",
+        "left": {
+          "kind": "text",
+          "text": "en venta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "for sale"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

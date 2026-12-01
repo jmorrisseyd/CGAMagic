@@ -1,0 +1,149 @@
+{
+  "set": {
+    "id": "0ba1d0c8-95e4-4175-8d57-d597224c7cb4",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 8 Module 4: Los colores (Colours)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "b5ffd33b-8728-4b73-b78a-0044f320d0ab",
+        "left": {
+          "kind": "text",
+          "text": "amarillo/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "yellow"
+        }
+      },
+      {
+        "id": "0485dccc-28bf-4290-a17b-0453ab247cab",
+        "left": {
+          "kind": "text",
+          "text": "azul"
+        },
+        "right": {
+          "kind": "text",
+          "text": "blue"
+        }
+      },
+      {
+        "id": "ab0992e8-60ff-46f9-8fd2-a6503f4ce860",
+        "left": {
+          "kind": "text",
+          "text": "blanco/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "white"
+        }
+      },
+      {
+        "id": "5459d7b4-6841-4db2-a1ff-6f46d8ae8f69",
+        "left": {
+          "kind": "text",
+          "text": "gris"
+        },
+        "right": {
+          "kind": "text",
+          "text": "grey"
+        }
+      },
+      {
+        "id": "6c8865f1-0e6d-4e5a-ae4d-741b09dbd9ce",
+        "left": {
+          "kind": "text",
+          "text": "marrón"
+        },
+        "right": {
+          "kind": "text",
+          "text": "brown"
+        }
+      },
+      {
+        "id": "072463a5-3353-4ffc-a78f-6e045dee2fa9",
+        "left": {
+          "kind": "text",
+          "text": "morado/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "purple"
+        }
+      },
+      {
+        "id": "fc5ba8cc-0a1d-4c7a-a326-543060f4d9a0",
+        "left": {
+          "kind": "text",
+          "text": "naranja"
+        },
+        "right": {
+          "kind": "text",
+          "text": "orange"
+        }
+      },
+      {
+        "id": "8d88c11f-a06f-4ccc-a6d8-4c13077ccc22",
+        "left": {
+          "kind": "text",
+          "text": "negro/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "black"
+        }
+      },
+      {
+        "id": "7e5ce2a1-315a-4884-861a-ca94bb994d8c",
+        "left": {
+          "kind": "text",
+          "text": "rojo/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "red"
+        }
+      },
+      {
+        "id": "f8f8cdc2-2578-4b99-ae12-a69bc759c7de",
+        "left": {
+          "kind": "text",
+          "text": "rosa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "pink"
+        }
+      },
+      {
+        "id": "7e27e77a-fdbf-4a00-ae28-b8d75e477394",
+        "left": {
+          "kind": "text",
+          "text": "verde"
+        },
+        "right": {
+          "kind": "text",
+          "text": "green"
+        }
+      },
+      {
+        "id": "8a457d83-c8ee-4986-9a15-1d1f2150bbf2",
+        "left": {
+          "kind": "text",
+          "text": "de muchos colores"
+        },
+        "right": {
+          "kind": "text",
+          "text": "multi-coloured"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

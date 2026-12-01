@@ -1,0 +1,215 @@
+{
+  "set": {
+    "id": "a1451e6a-6d3f-4b57-8f4c-a3050bb794a7",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 7 Module 2: Las asignaturas (School subjects)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "c4c16170-f6b3-46b4-b2d4-d28a4636c1ca",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué estudias?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What do you study?"
+        }
+      },
+      {
+        "id": "ea878aa1-7777-48d1-8cda-64507dd385f2",
+        "left": {
+          "kind": "text",
+          "text": "Estudio ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I study ..."
+        }
+      },
+      {
+        "id": "ed20b1e4-505b-4fd5-8d2f-c7f6ffde4c74",
+        "left": {
+          "kind": "text",
+          "text": "Estudia ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "He/She studies ..."
+        }
+      },
+      {
+        "id": "d98b8ab2-9fc0-497d-adae-af33a2719a3f",
+        "left": {
+          "kind": "text",
+          "text": "No estudia ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "He/She doesn’t study ..."
+        }
+      },
+      {
+        "id": "b6791475-06b7-4b8f-aac8-3661f3b63870",
+        "left": {
+          "kind": "text",
+          "text": "el dibujo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "art"
+        }
+      },
+      {
+        "id": "af759b4b-6431-4f5f-805b-bc4a00d04749",
+        "left": {
+          "kind": "text",
+          "text": "la educación física"
+        },
+        "right": {
+          "kind": "text",
+          "text": "PE"
+        }
+      },
+      {
+        "id": "6d905dbf-c069-4629-9cd0-f8a781f7b536",
+        "left": {
+          "kind": "text",
+          "text": "el español"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Spanish"
+        }
+      },
+      {
+        "id": "15738972-458b-40f8-89fe-72b2cdfe9b20",
+        "left": {
+          "kind": "text",
+          "text": "el francés"
+        },
+        "right": {
+          "kind": "text",
+          "text": "French"
+        }
+      },
+      {
+        "id": "3cb1af56-1709-4eb8-bc62-40116063fd96",
+        "left": {
+          "kind": "text",
+          "text": "el inglés"
+        },
+        "right": {
+          "kind": "text",
+          "text": "English"
+        }
+      },
+      {
+        "id": "4f41dc01-f4e8-4be5-b30b-3f4b237963d5",
+        "left": {
+          "kind": "text",
+          "text": "el teatro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "drama"
+        }
+      },
+      {
+        "id": "176c6d8a-d898-451a-919a-ec17dc243f4e",
+        "left": {
+          "kind": "text",
+          "text": "la historia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "history"
+        }
+      },
+      {
+        "id": "d2f7e5be-7b04-4253-8711-6428e0b2f3b8",
+        "left": {
+          "kind": "text",
+          "text": "la informática"
+        },
+        "right": {
+          "kind": "text",
+          "text": "ICT"
+        }
+      },
+      {
+        "id": "70324181-6bc0-41d0-8f9a-9bbd31aa0801",
+        "left": {
+          "kind": "text",
+          "text": "la música"
+        },
+        "right": {
+          "kind": "text",
+          "text": "music"
+        }
+      },
+      {
+        "id": "7a141682-1c2f-4ea1-bbf1-aef527f5985c",
+        "left": {
+          "kind": "text",
+          "text": "la religión"
+        },
+        "right": {
+          "kind": "text",
+          "text": "RE"
+        }
+      },
+      {
+        "id": "341c3b19-c805-4f79-95bf-dc44e3e97dd1",
+        "left": {
+          "kind": "text",
+          "text": "la geografía"
+        },
+        "right": {
+          "kind": "text",
+          "text": "geography"
+        }
+      },
+      {
+        "id": "956482dd-4f2b-44e1-b735-9ded4bb9dcfc",
+        "left": {
+          "kind": "text",
+          "text": "la tecnología"
+        },
+        "right": {
+          "kind": "text",
+          "text": "technology"
+        }
+      },
+      {
+        "id": "0bd3b8b6-5a2a-4197-a712-2ed812f92bcc",
+        "left": {
+          "kind": "text",
+          "text": "las ciencias"
+        },
+        "right": {
+          "kind": "text",
+          "text": "science"
+        }
+      },
+      {
+        "id": "beb5d922-456f-4054-92d0-79c7dddfe68a",
+        "left": {
+          "kind": "text",
+          "text": "las matemáticas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "maths"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

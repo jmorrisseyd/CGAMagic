@@ -1,5 +1,11 @@
-import { edexcelUnit1Sets } from "../data/edexcelUnit1";
-import { exampleSets, type ExampleSet } from "../data/exampleSets";
+import {
+  getLibraryEntry,
+  getLibrarySet,
+  isLibraryId,
+  LANGUAGES,
+  libraryMediaUrl,
+  STAGES,
+} from "../library";
 import { makeId } from "../lib/id";
 import { parseMdl3, titleFromFilename } from "../lib/mdl3";
 import type {
@@ -9,7 +15,6 @@ import type {
   MatchTemplate,
   MixGapSet,
   MultiChoiceSet,
-  Pair,
   Side,
 } from "../types";
 import {
@@ -81,7 +86,9 @@ export function listSets(): AnySet[] {
   return readAll().sort((a, b) => b.updatedAt - a.updatedAt);
 }
 
+/** Looks a set up in the built-in library or the teacher's own sets. */
 export function getSet(id: string): AnySet | undefined {
+  if (isLibraryId(id)) return getLibrarySet(id);
   return readAll().find((s) => s.id === id);
 }
 
@@ -362,54 +369,50 @@ export function importMdl3Files(
 }
 
 /**
- * Seeds a built-in collection. Skips any set whose title already exists,
- * so it's safe to call more than once.
+ * Makes an editable copy of a library set in the teacher's own sets.
+ * Library sets are read-only and bundled with the app, so changing one
+ * means working on a copy. Pictures and sounds are copied into the
+ * browser's own media storage so the copy stands alone.
  */
-export function loadSetCollection(collection: ExampleSet[]): {
-  added: number;
-  skipped: number;
-} {
-  const all = readAll();
-  const existingTitles = new Set(all.map((s) => s.title));
+export async function copyLibrarySet(libraryId: string): Promise<AnySet | undefined> {
+  const entry = getLibraryEntry(libraryId);
+  if (!entry) return undefined;
+  const language = LANGUAGES.find((l) => l.id === entry.language)!.name;
+  const stage = STAGES.find((st) => st.id === entry.stage)!.name;
+
+  const copySide = async (side: Side): Promise<Side> => {
+    if (side.kind !== "image" && side.kind !== "audio") return side;
+    const dataUrl = libraryMediaUrl(side.mediaId);
+    if (!dataUrl) return side;
+    const mediaId = makeId();
+    await putMedia(mediaId, base64ToBlob(dataUrl));
+    return { ...side, mediaId };
+  };
+
+  const source = entry.set;
+  const copied: AnySet =
+    source.kind === "match"
+      ? {
+          ...source,
+          pairs: await Promise.all(
+            source.pairs.map(async (p) => ({
+              ...p,
+              id: makeId(),
+              left: await copySide(p.left),
+              right: await copySide(p.right),
+            })),
+          ),
+        }
+      : structuredClone(source);
+
   const now = Date.now();
-  const toAdd: AnySet[] = [];
-  let skipped = 0;
-
-  for (const example of collection) {
-    if (existingTitles.has(example.title)) {
-      skipped++;
-      continue;
-    }
-    const pairs: Pair[] = example.pairs.map((p) => ({
-      id: makeId(),
-      left: { kind: "text", text: p.left },
-      right: { kind: "text", text: p.right },
-    }));
-    toAdd.push({
-      id: makeId(),
-      kind: "match",
-      template: "text-match",
-      title: example.title,
-      leftLabel: example.leftLabel,
-      rightLabel: example.rightLabel,
-      leftKind: "text",
-      rightKind: "text",
-      pairs,
-      createdAt: now,
-      updatedAt: now,
-    });
-  }
-
-  if (toAdd.length > 0) writeAll([...all, ...toAdd]);
-  return { added: toAdd.length, skipped };
-}
-
-/** Seeds the built-in demo sets (French/Italian/Spanish x Year 7/9/11). */
-export function loadExampleSets(): { added: number; skipped: number } {
-  return loadSetCollection(exampleSets);
-}
-
-/** Seeds the A Level Spanish Edexcel Unit 1 vocab sets (1.1, 1.2, 1.3). */
-export function loadEdexcelUnit1Sets(): { added: number; skipped: number } {
-  return loadSetCollection(edexcelUnit1Sets);
+  const stored: AnySet = {
+    ...copied,
+    id: makeId(),
+    title: `${entry.title} (${language} ${stage})`,
+    createdAt: now,
+    updatedAt: now,
+  };
+  writeAll([...readAll(), stored]);
+  return stored;
 }

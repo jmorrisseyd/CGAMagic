@@ -1,0 +1,171 @@
+{
+  "set": {
+    "id": "397ea1b9-435a-4658-affe-56220fb51b7c",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 7 Module 2: ¿Qué haces en inglés? (What do you do in English?)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "b728f200-b86b-4666-ba4e-384d9aeb9b30",
+        "left": {
+          "kind": "text",
+          "text": "En inglés escucho, hablo, leo y escribo."
+        },
+        "right": {
+          "kind": "text",
+          "text": "In English, I listen, speak, read and write."
+        }
+      },
+      {
+        "id": "af8cc5d0-1068-490c-8cb5-823df13f9195",
+        "left": {
+          "kind": "text",
+          "text": "Escucho música."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I listen to music."
+        }
+      },
+      {
+        "id": "1e1132df-d5e5-4eb5-9776-818c88912e90",
+        "left": {
+          "kind": "text",
+          "text": "Hablo con mis amigos."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I speak with my friends."
+        }
+      },
+      {
+        "id": "dd78eafb-6430-466c-837c-57123706bfa1",
+        "left": {
+          "kind": "text",
+          "text": "Hablo por teléfono."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I speak on the phone."
+        }
+      },
+      {
+        "id": "a2243740-693c-4012-ab6c-ff407aa9d445",
+        "left": {
+          "kind": "text",
+          "text": "No leo."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I don’t read."
+        }
+      },
+      {
+        "id": "b67a4c1e-86de-4c41-8616-391f6c3b0d39",
+        "left": {
+          "kind": "text",
+          "text": "Escribo mucho."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I write a lot."
+        }
+      },
+      {
+        "id": "bd3befcf-7625-48de-a8c6-f92c9ffc0e9a",
+        "left": {
+          "kind": "text",
+          "text": "No como."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I don’t eat."
+        }
+      },
+      {
+        "id": "15ad4e2d-373a-46ff-99e7-47d3f169014a",
+        "left": {
+          "kind": "text",
+          "text": "Como chicle."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I chew gum. (I eat chewing gum.)"
+        }
+      },
+      {
+        "id": "ee5d4943-0677-45ed-b9d6-9ed05f9bb608",
+        "left": {
+          "kind": "text",
+          "text": "escuchar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to listen"
+        }
+      },
+      {
+        "id": "e30c754d-5184-47e5-a6c8-bae89f48582f",
+        "left": {
+          "kind": "text",
+          "text": "hablar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to speak"
+        }
+      },
+      {
+        "id": "056c0dce-a34c-41ba-987f-43187e6a4595",
+        "left": {
+          "kind": "text",
+          "text": "comer"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to eat"
+        }
+      },
+      {
+        "id": "bf68d7ea-affa-4293-bb6c-2874d469d59a",
+        "left": {
+          "kind": "text",
+          "text": "leer"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to read"
+        }
+      },
+      {
+        "id": "444aba3d-0136-4d1e-9585-92c6e4cc1240",
+        "left": {
+          "kind": "text",
+          "text": "escribir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to write"
+        }
+      },
+      {
+        "id": "45c0e629-3e94-4b19-ac23-c77cb6e74024",
+        "left": {
+          "kind": "text",
+          "text": "vivir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to live"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

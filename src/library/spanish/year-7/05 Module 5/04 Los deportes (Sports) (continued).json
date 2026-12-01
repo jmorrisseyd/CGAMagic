@@ -1,0 +1,193 @@
+{
+  "set": {
+    "id": "e56eaf71-b3cd-42dc-b4e3-476b702c70ee",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 7 Module 5: Los deportes (Sports) (continued)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "cd8b974d-5526-455f-8165-89fd0f1e1b3b",
+        "left": {
+          "kind": "text",
+          "text": "Son las ocho menos veinte."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's twenty to eight."
+        }
+      },
+      {
+        "id": "a61079e0-5929-4692-8ae7-bd4e2f8a8572",
+        "left": {
+          "kind": "text",
+          "text": "Son las nueve menos cuarto."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's quarter to nine."
+        }
+      },
+      {
+        "id": "e8151169-7141-44be-809e-d3a3335aa094",
+        "left": {
+          "kind": "text",
+          "text": "Son las diez menos diez."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's ten to ten."
+        }
+      },
+      {
+        "id": "3aab632f-de45-4ea5-bfeb-7437ef98dc4a",
+        "left": {
+          "kind": "text",
+          "text": "Son las once menos cinco."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's five to eleven."
+        }
+      },
+      {
+        "id": "4eef92e2-53e7-46f3-b02a-be89128cb7cc",
+        "left": {
+          "kind": "text",
+          "text": "Son las doce."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's midday/midnight."
+        }
+      },
+      {
+        "id": "74b44718-2900-4059-bbaf-e6b56ebb505f",
+        "left": {
+          "kind": "text",
+          "text": "de la mañana"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the morning"
+        }
+      },
+      {
+        "id": "64e8b3b7-2d46-43bd-bbda-b53b6cc0b24f",
+        "left": {
+          "kind": "text",
+          "text": "de la tarde"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the afternoon"
+        }
+      },
+      {
+        "id": "57d92741-72ff-4ec5-b628-51350715676f",
+        "left": {
+          "kind": "text",
+          "text": "de la noche"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the evening"
+        }
+      },
+      {
+        "id": "39919cf2-2d38-4fc5-a515-3ec5aa8559ae",
+        "left": {
+          "kind": "text",
+          "text": "¿A qué hora comes?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "At what time do you eat?"
+        }
+      },
+      {
+        "id": "a9473f62-ef7d-4940-b828-44a58f8dc520",
+        "left": {
+          "kind": "text",
+          "text": "¿A qué hora vas al cine?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "At what time do you go to the cinema?"
+        }
+      },
+      {
+        "id": "cd670e06-544c-4f00-b333-151bc7ac1faa",
+        "left": {
+          "kind": "text",
+          "text": "¿A qué hora escuchas música?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "At what time do you listen to music?"
+        }
+      },
+      {
+        "id": "c50bac8c-86df-4fb6-9031-a4ecb759cf97",
+        "left": {
+          "kind": "text",
+          "text": "¿A qué hora sales con tus amigos?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "At what time do you go out with your friends?"
+        }
+      },
+      {
+        "id": "a255263a-1b53-4b0c-b53c-92fb3cb2de10",
+        "left": {
+          "kind": "text",
+          "text": "¿A qué hora vas de compras?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "At what time do you go shopping?"
+        }
+      },
+      {
+        "id": "206db899-5778-42c4-a423-69d28592a539",
+        "left": {
+          "kind": "text",
+          "text": "¿A qué hora navegas por internet?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "At what time do you surf the net?"
+        }
+      },
+      {
+        "id": "33799f06-450a-4d6e-82fe-724c8068d4a4",
+        "left": {
+          "kind": "text",
+          "text": "¿A qué hora ves la televisión?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "At what time do you watch TV?"
+        }
+      },
+      {
+        "id": "07f45967-a19a-4bbe-8195-6a80dd4edec0",
+        "left": {
+          "kind": "text",
+          "text": "A las dos."
+        },
+        "right": {
+          "kind": "text",
+          "text": "At two o'clock."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

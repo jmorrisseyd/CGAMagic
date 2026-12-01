@@ -1,0 +1,83 @@
+{
+  "set": {
+    "id": "0f9db416-fe2c-443b-b79c-e88235e49f9e",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 8 Module 5: Palabras muy frecuentes (High-frequency words)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "41821441-d2a6-4741-a3cd-26fad6513061",
+        "left": {
+          "kind": "text",
+          "text": "bastante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "quite"
+        }
+      },
+      {
+        "id": "f3aad6ac-45d4-4992-a167-c2b51519046b",
+        "left": {
+          "kind": "text",
+          "text": "donde"
+        },
+        "right": {
+          "kind": "text",
+          "text": "where"
+        }
+      },
+      {
+        "id": "162bff40-b602-430b-a0f9-c8637dd540c7",
+        "left": {
+          "kind": "text",
+          "text": "esta/este"
+        },
+        "right": {
+          "kind": "text",
+          "text": "this"
+        }
+      },
+      {
+        "id": "3a6a3eb3-d5f1-4a28-9c1d-ad8294436dd6",
+        "left": {
+          "kind": "text",
+          "text": "está"
+        },
+        "right": {
+          "kind": "text",
+          "text": "it is"
+        }
+      },
+      {
+        "id": "fbd28c90-08bb-44e5-b766-dc69e1a5ada9",
+        "left": {
+          "kind": "text",
+          "text": "muy"
+        },
+        "right": {
+          "kind": "text",
+          "text": "very"
+        }
+      },
+      {
+        "id": "ba8b9904-3da0-4bb6-8a38-eba91f0e3fc7",
+        "left": {
+          "kind": "text",
+          "text": "también"
+        },
+        "right": {
+          "kind": "text",
+          "text": "also, too"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

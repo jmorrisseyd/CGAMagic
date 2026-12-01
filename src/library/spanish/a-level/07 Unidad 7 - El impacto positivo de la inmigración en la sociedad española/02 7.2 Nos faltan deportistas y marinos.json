@@ -1,0 +1,853 @@
+{
+  "set": {
+    "id": "be83c227-efc1-4407-85d8-f8b4c6846a3a",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish A Level Unidad 7 - El impacto positivo de la inmigración en la sociedad española: 7.2 Nos faltan deportistas y marinos",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "eff9427f-02da-4d87-9c5b-09ff09656c6d",
+        "left": {
+          "kind": "text",
+          "text": "la acogida"
+        },
+        "right": {
+          "kind": "text",
+          "text": "reception"
+        }
+      },
+      {
+        "id": "252ddd32-4d3e-4f2d-beaf-47b58fa9ef91",
+        "left": {
+          "kind": "text",
+          "text": "agradecer (agradezco)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be grateful"
+        }
+      },
+      {
+        "id": "488c8de4-cd06-4146-972e-32455f277fe4",
+        "left": {
+          "kind": "text",
+          "text": "alimentar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to feed"
+        }
+      },
+      {
+        "id": "e01c319f-9170-470d-9fef-b61bd3a42c7b",
+        "left": {
+          "kind": "text",
+          "text": "a medio/largo plazo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the medium/long term"
+        }
+      },
+      {
+        "id": "462cdb89-068f-435c-a26b-e43f739533d8",
+        "left": {
+          "kind": "text",
+          "text": "aportar al sistema"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to contribute to the system"
+        }
+      },
+      {
+        "id": "5f25079f-a415-45bb-92b4-61d54579b302",
+        "left": {
+          "kind": "text",
+          "text": "apoyarse (en)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to rely on"
+        }
+      },
+      {
+        "id": "7c70b630-1458-4133-8ab3-ad96ea16b501",
+        "left": {
+          "kind": "text",
+          "text": "aprovecharse de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to take advantage of"
+        }
+      },
+      {
+        "id": "d79c6eb6-3adc-4866-b12d-88855568cbc0",
+        "left": {
+          "kind": "text",
+          "text": "arrebatar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to snatch"
+        }
+      },
+      {
+        "id": "725c7ae8-d7cd-4783-a7b0-22e6519bdd3d",
+        "left": {
+          "kind": "text",
+          "text": "arriesgar su vida"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to risk one’s life"
+        }
+      },
+      {
+        "id": "717242ad-28fa-4c6e-9ff4-aa0775722266",
+        "left": {
+          "kind": "text",
+          "text": "asentarse (me asiento)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to settle down"
+        }
+      },
+      {
+        "id": "c7cf80e0-f9d2-4fe1-83e9-61558133739a",
+        "left": {
+          "kind": "text",
+          "text": "el balance fiscal"
+        },
+        "right": {
+          "kind": "text",
+          "text": "tax balance"
+        }
+      },
+      {
+        "id": "d3901ba4-e70f-4a4f-a286-fea403a895d2",
+        "left": {
+          "kind": "text",
+          "text": "bienes y servicios"
+        },
+        "right": {
+          "kind": "text",
+          "text": "goods and services"
+        }
+      },
+      {
+        "id": "7b096530-9cbf-4a7a-a1f2-23dea90f653d",
+        "left": {
+          "kind": "text",
+          "text": "el bienestar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "welfare"
+        }
+      },
+      {
+        "id": "f4ad3484-074d-4806-b806-b90ef7e1f2f6",
+        "left": {
+          "kind": "text",
+          "text": "cambiar de residencia/sector"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to change abode/sector"
+        }
+      },
+      {
+        "id": "b860f886-63fa-4451-bbd9-517b6c999139",
+        "left": {
+          "kind": "text",
+          "text": "la carencia de personal cualificado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "skills gap"
+        }
+      },
+      {
+        "id": "a79ef2f6-8270-41eb-a46a-102edb7afc16",
+        "left": {
+          "kind": "text",
+          "text": "cerrar un negocio (cierro)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to close a business"
+        }
+      },
+      {
+        "id": "d31ef5c6-0780-4461-aa3a-f8cf5da4f459",
+        "left": {
+          "kind": "text",
+          "text": "cobrar impuestos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "collect taxes"
+        }
+      },
+      {
+        "id": "1a3aadd5-7bca-4a0a-a6ef-a9957a66a597",
+        "left": {
+          "kind": "text",
+          "text": "el comercio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "trade"
+        }
+      },
+      {
+        "id": "3be4db3b-f566-407d-9b85-c1c130b5b885",
+        "left": {
+          "kind": "text",
+          "text": "competir por un puesto (compito)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to compete for a job position"
+        }
+      },
+      {
+        "id": "747893dc-b3a9-4fb1-9ecb-126db31f4afa",
+        "left": {
+          "kind": "text",
+          "text": "la concordia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "harmony"
+        }
+      },
+      {
+        "id": "3be221c5-f571-452b-915e-ac6013f4ee3d",
+        "left": {
+          "kind": "text",
+          "text": "confiar en la inmigración (confío)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to rely on immigration"
+        }
+      },
+      {
+        "id": "2782b4d4-5fdf-45e9-8514-77a8d5ed4e4b",
+        "left": {
+          "kind": "text",
+          "text": "el contrato precario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "abusive contract"
+        }
+      },
+      {
+        "id": "c5a328b1-5b4f-4777-a8b1-5b8557d26d35",
+        "left": {
+          "kind": "text",
+          "text": "correr riesgos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to run risks"
+        }
+      },
+      {
+        "id": "5ecb369f-82b4-405c-8532-956769477496",
+        "left": {
+          "kind": "text",
+          "text": "la crisis interna"
+        },
+        "right": {
+          "kind": "text",
+          "text": "internal crisis"
+        }
+      },
+      {
+        "id": "dac5c8f3-c6f2-4ed9-9caf-f6d56d88df12",
+        "left": {
+          "kind": "text",
+          "text": "cuidar a los mayores"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to look after the elderly"
+        }
+      },
+      {
+        "id": "d51817a5-369f-42ba-8834-4817117cab21",
+        "left": {
+          "kind": "text",
+          "text": "cumplir con sus expectativas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to meet one’s expectations"
+        }
+      },
+      {
+        "id": "acd252d9-22aa-4841-b3dd-ee6377169ea0",
+        "left": {
+          "kind": "text",
+          "text": "dejar escapar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to let go"
+        }
+      },
+      {
+        "id": "fdd17b56-5c0a-441c-be41-c2a410e5eb72",
+        "left": {
+          "kind": "text",
+          "text": "la demanda interna"
+        },
+        "right": {
+          "kind": "text",
+          "text": "domestic demand"
+        }
+      },
+      {
+        "id": "7d90b011-9d8d-45a5-aae9-bed88f7fd134",
+        "left": {
+          "kind": "text",
+          "text": "el desafío migratorio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "immigration challenge"
+        }
+      },
+      {
+        "id": "d8abbf1e-7b5c-4774-917a-91da2aa2c9aa",
+        "left": {
+          "kind": "text",
+          "text": "desempeñar un puesto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to perform a job"
+        }
+      },
+      {
+        "id": "6ac52f0b-e1a6-4a40-aeef-1b3b8c4bd58d",
+        "left": {
+          "kind": "text",
+          "text": "emprendedor"
+        },
+        "right": {
+          "kind": "text",
+          "text": "entrepreneurial"
+        }
+      },
+      {
+        "id": "75ddae74-0649-43af-9770-ea373ecfd25b",
+        "left": {
+          "kind": "text",
+          "text": "el entrenador deportivo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sports trainer"
+        }
+      },
+      {
+        "id": "39ba1bb7-5594-43b4-9562-976e5a2cab27",
+        "left": {
+          "kind": "text",
+          "text": "envejecer (envejezco)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to age"
+        }
+      },
+      {
+        "id": "7aad497b-8d9a-4b02-9d05-99516df03b3c",
+        "left": {
+          "kind": "text",
+          "text": "el estímulo económico"
+        },
+        "right": {
+          "kind": "text",
+          "text": "boost/stimulus for the economy"
+        }
+      },
+      {
+        "id": "de1c8a97-7f9b-4386-82d3-a414972d6f2e",
+        "left": {
+          "kind": "text",
+          "text": "el flujo migratorio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "migratory flow"
+        }
+      },
+      {
+        "id": "02dfec3e-df68-414c-9ca0-35f335a1499c",
+        "left": {
+          "kind": "text",
+          "text": "el funcionario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "civil servant"
+        }
+      },
+      {
+        "id": "45e3a0c2-ebe4-445e-aa21-68d9f25e805c",
+        "left": {
+          "kind": "text",
+          "text": "el futuro próspero"
+        },
+        "right": {
+          "kind": "text",
+          "text": "successful future"
+        }
+      },
+      {
+        "id": "0098f1bc-7195-489f-8497-cdc26326670d",
+        "left": {
+          "kind": "text",
+          "text": "gastar sus ingresos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to spend their income"
+        }
+      },
+      {
+        "id": "aadcb016-31b5-48c8-bbe8-c5d431975e18",
+        "left": {
+          "kind": "text",
+          "text": "generar riqueza"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to generate wealth"
+        }
+      },
+      {
+        "id": "22ae8890-5db2-4c6a-94fe-52f7fa8c1383",
+        "left": {
+          "kind": "text",
+          "text": "el habitante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "inhabitant"
+        }
+      },
+      {
+        "id": "bbacf988-645f-4e82-ac1d-6be8ce577efc",
+        "left": {
+          "kind": "text",
+          "text": "hacer falta (hago)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be needed"
+        }
+      },
+      {
+        "id": "d20bc9bd-699b-4e7e-81b2-e155506efc66",
+        "left": {
+          "kind": "text",
+          "text": "hacer un esfuerzo por (hago)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to make an effort to"
+        }
+      },
+      {
+        "id": "babcacec-94a9-4d8c-bf1f-952197d87baa",
+        "left": {
+          "kind": "text",
+          "text": "la hostelería"
+        },
+        "right": {
+          "kind": "text",
+          "text": "hospitality sector"
+        }
+      },
+      {
+        "id": "1faeccfe-3d20-4ca3-b777-a5c6b6d6426e",
+        "left": {
+          "kind": "text",
+          "text": "incentivar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to encourage"
+        }
+      },
+      {
+        "id": "33acac5a-65a9-47f2-b5b2-02d5d3d1a68f",
+        "left": {
+          "kind": "text",
+          "text": "incorporarse al mercado laboral"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to enter the job market"
+        }
+      },
+      {
+        "id": "76b0f77b-4227-4c2e-a413-4049164fc0ff",
+        "left": {
+          "kind": "text",
+          "text": "inestimable"
+        },
+        "right": {
+          "kind": "text",
+          "text": "invaluable"
+        }
+      },
+      {
+        "id": "e2bb244d-4620-4574-a495-028c18ec4989",
+        "left": {
+          "kind": "text",
+          "text": "la iniciativa empresarial"
+        },
+        "right": {
+          "kind": "text",
+          "text": "business initiative"
+        }
+      },
+      {
+        "id": "ba5ed26e-62d5-4752-91ac-7af9d9e5502b",
+        "left": {
+          "kind": "text",
+          "text": "jubilarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to retire"
+        }
+      },
+      {
+        "id": "5c84a6b8-9d1b-49bc-94e3-00888631ccf3",
+        "left": {
+          "kind": "text",
+          "text": "labrarse un futuro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to carve out a future for oneself"
+        }
+      },
+      {
+        "id": "b604fdbf-b3d7-4aa6-8768-2abc7ecd5a8f",
+        "left": {
+          "kind": "text",
+          "text": "la mala gestión"
+        },
+        "right": {
+          "kind": "text",
+          "text": "bad management"
+        }
+      },
+      {
+        "id": "242ff3cc-fa4e-48b6-878a-e4c0fa9a1f5a",
+        "left": {
+          "kind": "text",
+          "text": "la mano de obra cualificada"
+        },
+        "right": {
+          "kind": "text",
+          "text": "qualified workforce"
+        }
+      },
+      {
+        "id": "e2778227-499f-40d0-bd8f-a661f3b7ecda",
+        "left": {
+          "kind": "text",
+          "text": "la marina mercante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "merchant navy"
+        }
+      },
+      {
+        "id": "2b2d383a-c925-4608-b313-538e8407b7f8",
+        "left": {
+          "kind": "text",
+          "text": "el marino"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sailor"
+        }
+      },
+      {
+        "id": "9351052e-81f6-4779-bdb4-845a262ebbbf",
+        "left": {
+          "kind": "text",
+          "text": "mendigar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to beg"
+        }
+      },
+      {
+        "id": "bcc54856-da8e-4000-8d3f-539cc2260dc9",
+        "left": {
+          "kind": "text",
+          "text": "el mercado laboral"
+        },
+        "right": {
+          "kind": "text",
+          "text": "job market"
+        }
+      },
+      {
+        "id": "5b806e32-7707-4f34-a8f0-dea6ed261170",
+        "left": {
+          "kind": "text",
+          "text": "el miedo al inmigrante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "fear of immigrants"
+        }
+      },
+      {
+        "id": "bf3ab486-c913-4404-a847-34a5aad7422b",
+        "left": {
+          "kind": "text",
+          "text": "negarse a (me niego)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to refuse to"
+        }
+      },
+      {
+        "id": "41530246-526d-460f-95e5-a894e9e2dc32",
+        "left": {
+          "kind": "text",
+          "text": "la oferta de trabajo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "job offer"
+        }
+      },
+      {
+        "id": "8a0e26d1-49d5-4dec-b184-9924c83c0700",
+        "left": {
+          "kind": "text",
+          "text": "pagar impuestos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to pay taxes"
+        }
+      },
+      {
+        "id": "0833c374-4e50-4547-9f8a-c1496f0ccf02",
+        "left": {
+          "kind": "text",
+          "text": "el país receptor"
+        },
+        "right": {
+          "kind": "text",
+          "text": "destination country"
+        }
+      },
+      {
+        "id": "f86f5ff4-2e1a-4de3-8126-753521838267",
+        "left": {
+          "kind": "text",
+          "text": "pasar desapercibido"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to go unnoticed"
+        }
+      },
+      {
+        "id": "ec83ceb0-a99c-4f01-a255-e1194383e134",
+        "left": {
+          "kind": "text",
+          "text": "perder población (pierdo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to lose population"
+        }
+      },
+      {
+        "id": "861462cd-9378-45a1-95a3-83ef1c443dec",
+        "left": {
+          "kind": "text",
+          "text": "permitirse el lujo de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to allow oneself the luxury of"
+        }
+      },
+      {
+        "id": "ffef0de4-0ca1-4265-9d9c-31e03a28e40f",
+        "left": {
+          "kind": "text",
+          "text": "el plan de pensiones"
+        },
+        "right": {
+          "kind": "text",
+          "text": "pension scheme"
+        }
+      },
+      {
+        "id": "636bc0ee-eff3-4b4a-a330-13f638cd19d8",
+        "left": {
+          "kind": "text",
+          "text": "la política migratoria"
+        },
+        "right": {
+          "kind": "text",
+          "text": "immigration policy"
+        }
+      },
+      {
+        "id": "b0a5638e-ed39-4fcb-821b-86b7180be8e9",
+        "left": {
+          "kind": "text",
+          "text": "la política de expulsión"
+        },
+        "right": {
+          "kind": "text",
+          "text": "expulsion and repatration policy"
+        }
+      },
+      {
+        "id": "6182b1ef-6d6a-4c45-9519-8571e604fba7",
+        "left": {
+          "kind": "text",
+          "text": "poner en duda los beneficios (pongo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to doubt about the benefits"
+        }
+      },
+      {
+        "id": "190ba191-9550-4751-a6f8-1fb8857e719c",
+        "left": {
+          "kind": "text",
+          "text": "pymes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "SMEs"
+        }
+      },
+      {
+        "id": "7ffbd70f-5238-4e3d-b0f6-9438f95ccb86",
+        "left": {
+          "kind": "text",
+          "text": "quedarse de brazos cruzados"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to remain idle, not react"
+        }
+      },
+      {
+        "id": "83188d9b-58a9-43ec-829c-230dc8d5d95a",
+        "left": {
+          "kind": "text",
+          "text": "restringir la entrada (restrinjo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to limit access"
+        }
+      },
+      {
+        "id": "0bea61fe-7ef8-428f-bb2d-f91c879815e9",
+        "left": {
+          "kind": "text",
+          "text": "retroceder"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to go back"
+        }
+      },
+      {
+        "id": "317c2c40-b26b-48cf-8b0d-90c0e15314c5",
+        "left": {
+          "kind": "text",
+          "text": "sobrevivir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to survive"
+        }
+      },
+      {
+        "id": "128dd322-b985-4bb4-bcdf-5f93a47a5106",
+        "left": {
+          "kind": "text",
+          "text": "el sueldo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "salary"
+        }
+      },
+      {
+        "id": "21eb8738-7f39-4945-bb1f-fe85cddb9da5",
+        "left": {
+          "kind": "text",
+          "text": "tener propensión (tengo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be prone to"
+        }
+      },
+      {
+        "id": "2de6dad5-1458-4db4-9f38-50c65b1d2b7b",
+        "left": {
+          "kind": "text",
+          "text": "tramitar la autorización"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to process the authorisation"
+        }
+      },
+      {
+        "id": "ac4b6736-4107-432f-9a44-a30ebd529dd6",
+        "left": {
+          "kind": "text",
+          "text": "ver (algo) amenazado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to see (something) under threat"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

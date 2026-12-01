@@ -1,0 +1,226 @@
+{
+  "set": {
+    "id": "4edaf0c3-aaab-4dbd-b1f0-433f878dbcd1",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 8 Module 1: ¿Cómo te fue? (How was it?)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "3a1f6628-b149-4faf-b93d-18502da7cfc7",
+        "left": {
+          "kind": "text",
+          "text": "Fue divertido."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It was fun/funny."
+        }
+      },
+      {
+        "id": "0af29bcf-22f6-40c2-874a-a47f2017505c",
+        "left": {
+          "kind": "text",
+          "text": "Fue estupendo."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It was brilliant."
+        }
+      },
+      {
+        "id": "50746762-975e-465e-a117-b795729916a2",
+        "left": {
+          "kind": "text",
+          "text": "Fue fenomenal."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It was fantastic."
+        }
+      },
+      {
+        "id": "f4dd4af5-f799-404e-ae84-59053ba50937",
+        "left": {
+          "kind": "text",
+          "text": "Fue flipante."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It was awesome."
+        }
+      },
+      {
+        "id": "eee71b7c-7997-463a-a1b5-7bacf9b1210a",
+        "left": {
+          "kind": "text",
+          "text": "Fue genial."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It was great."
+        }
+      },
+      {
+        "id": "01b0b2fb-e147-448c-ae6b-6a7fd27ccc96",
+        "left": {
+          "kind": "text",
+          "text": "Fue guay."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It was cool."
+        }
+      },
+      {
+        "id": "9aaf41d3-f685-41e7-8fb8-fc36657493f1",
+        "left": {
+          "kind": "text",
+          "text": "Fue regular."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It was OK."
+        }
+      },
+      {
+        "id": "9529ab46-c7dd-4359-8105-5e2b62ee852c",
+        "left": {
+          "kind": "text",
+          "text": "Fue un desastre."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It was a disaster."
+        }
+      },
+      {
+        "id": "c5e70976-530a-43ae-afad-4822ba2829c9",
+        "left": {
+          "kind": "text",
+          "text": "Fue horrible."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It was horrible."
+        }
+      },
+      {
+        "id": "33e80450-9415-41d3-a1a2-de0ded8da06c",
+        "left": {
+          "kind": "text",
+          "text": "Fue horroroso."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It was terrible."
+        }
+      },
+      {
+        "id": "b4403e0d-f727-435c-aec1-daae86741b6f",
+        "left": {
+          "kind": "text",
+          "text": "Fue raro."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It was weird."
+        }
+      },
+      {
+        "id": "2fc7ed93-3cd5-4374-9337-559a5d9cbe83",
+        "left": {
+          "kind": "text",
+          "text": "Me gustó."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I liked (it)."
+        }
+      },
+      {
+        "id": "73775dec-7786-41a7-857f-b1ad921b850d",
+        "left": {
+          "kind": "text",
+          "text": "Me encantó."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I loved (it)."
+        }
+      },
+      {
+        "id": "1396a18c-5480-4c52-8b37-3212b6b2d4b7",
+        "left": {
+          "kind": "text",
+          "text": "¿Por qué?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Why?"
+        }
+      },
+      {
+        "id": "67ef0950-bee3-4931-a931-0a483c4723bc",
+        "left": {
+          "kind": "text",
+          "text": "porque"
+        },
+        "right": {
+          "kind": "text",
+          "text": "because"
+        }
+      },
+      {
+        "id": "e1cd4465-ac79-4be4-8c34-006074781634",
+        "left": {
+          "kind": "text",
+          "text": "Hizo buen tiempo."
+        },
+        "right": {
+          "kind": "text",
+          "text": "The weather was good."
+        }
+      },
+      {
+        "id": "285a2769-3117-441d-a22b-7e4db41f390e",
+        "left": {
+          "kind": "text",
+          "text": "Comí algo malo y vomité."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I ate something bad and vomited."
+        }
+      },
+      {
+        "id": "c0b5a9d3-95d0-4afc-bef1-d16079b432f3",
+        "left": {
+          "kind": "text",
+          "text": "Llovió."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It rained."
+        }
+      },
+      {
+        "id": "7c91af76-2645-49b3-b139-5cee43d70f8c",
+        "left": {
+          "kind": "text",
+          "text": "Perdí mi pasaporte/mi móvil"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I lost my passport/my mobile."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

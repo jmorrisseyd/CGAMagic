@@ -1,0 +1,83 @@
+{
+  "set": {
+    "id": "2f5f488e-a5e5-413f-88a4-f1217b66eff7",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 9 Module 1: Expresiones de frecuencia (Expressions of frequency)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "ecff1263-c633-4c3c-a74a-a13a316fcb3f",
+        "left": {
+          "kind": "text",
+          "text": "a veces"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sometimes"
+        }
+      },
+      {
+        "id": "714cb178-22cb-4b27-a0e2-7e864a42decb",
+        "left": {
+          "kind": "text",
+          "text": "dos veces a la semana"
+        },
+        "right": {
+          "kind": "text",
+          "text": "twice a week"
+        }
+      },
+      {
+        "id": "248358ee-6494-4351-96bc-a971d751fe99",
+        "left": {
+          "kind": "text",
+          "text": "muy a menudo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "very often"
+        }
+      },
+      {
+        "id": "5d318bd1-8be0-4a92-881b-9cbf904ed5ee",
+        "left": {
+          "kind": "text",
+          "text": "casi todos los días"
+        },
+        "right": {
+          "kind": "text",
+          "text": "almost every day"
+        }
+      },
+      {
+        "id": "de395918-35c5-4196-9e8a-2fa0abf378c1",
+        "left": {
+          "kind": "text",
+          "text": "todo el tiempo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "all the time"
+        }
+      },
+      {
+        "id": "7736b553-1b53-4863-97bf-438061527984",
+        "left": {
+          "kind": "text",
+          "text": "siempre"
+        },
+        "right": {
+          "kind": "text",
+          "text": "always"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

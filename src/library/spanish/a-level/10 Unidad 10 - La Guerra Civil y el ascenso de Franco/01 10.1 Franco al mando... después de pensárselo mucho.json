@@ -1,0 +1,699 @@
+{
+  "set": {
+    "id": "15e60b34-24fa-4ef7-957f-57df6a957bce",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish A Level Unidad 10 - La Guerra Civil y el ascenso de Franco: 10.1 Franco al mando... después de pensárselo mucho",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "cf3487f8-167e-4a10-9ace-d5e5fa668122",
+        "left": {
+          "kind": "text",
+          "text": "en el acto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "straight away"
+        }
+      },
+      {
+        "id": "a2f6bc94-b4b3-401c-a072-0cac9d5f97e0",
+        "left": {
+          "kind": "text",
+          "text": "adivinar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to guess"
+        }
+      },
+      {
+        "id": "60d1d3d6-8afe-4dc1-96d4-8a9303063bd1",
+        "left": {
+          "kind": "text",
+          "text": "adquirir (adquiero)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to acquire"
+        }
+      },
+      {
+        "id": "22d11615-3239-4202-bf9b-94c785a18c5e",
+        "left": {
+          "kind": "text",
+          "text": "agrícola"
+        },
+        "right": {
+          "kind": "text",
+          "text": "agricultural"
+        }
+      },
+      {
+        "id": "58320fb4-5cfe-4fdf-8600-3765674adc8b",
+        "left": {
+          "kind": "text",
+          "text": "el alcalde"
+        },
+        "right": {
+          "kind": "text",
+          "text": "mayor"
+        }
+      },
+      {
+        "id": "ed6c8d70-df57-4259-929e-0989c23bf0d2",
+        "left": {
+          "kind": "text",
+          "text": "alimentar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to feed"
+        }
+      },
+      {
+        "id": "9dbc7655-4edb-4b66-a73c-8eb4b62c6d0e",
+        "left": {
+          "kind": "text",
+          "text": "apreciar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to appreciate"
+        }
+      },
+      {
+        "id": "d1428e32-35b7-4e8d-9565-decee9bf55a4",
+        "left": {
+          "kind": "text",
+          "text": "el asesinato"
+        },
+        "right": {
+          "kind": "text",
+          "text": "murder"
+        }
+      },
+      {
+        "id": "f5a30023-a1e2-4950-a5a1-eda13f50195b",
+        "left": {
+          "kind": "text",
+          "text": "ateo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "atheistic"
+        }
+      },
+      {
+        "id": "b2667377-01db-46cd-8027-3e9f63ebe673",
+        "left": {
+          "kind": "text",
+          "text": "el ático"
+        },
+        "right": {
+          "kind": "text",
+          "text": "attic"
+        }
+      },
+      {
+        "id": "a7310fc7-e564-4de4-981e-e6d6612cbce3",
+        "left": {
+          "kind": "text",
+          "text": "burgués"
+        },
+        "right": {
+          "kind": "text",
+          "text": "middle class"
+        }
+      },
+      {
+        "id": "7a1c0be7-22f5-4bcf-b0a2-7526fa28f15a",
+        "left": {
+          "kind": "text",
+          "text": "la burguesía"
+        },
+        "right": {
+          "kind": "text",
+          "text": "middle classes"
+        }
+      },
+      {
+        "id": "f1c170ec-fb24-41fd-a030-6e78f8b1f0b1",
+        "left": {
+          "kind": "text",
+          "text": "el/la campesino/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "peasant"
+        }
+      },
+      {
+        "id": "934c649c-8807-46d6-9d34-ea59e8d06182",
+        "left": {
+          "kind": "text",
+          "text": "la clase media"
+        },
+        "right": {
+          "kind": "text",
+          "text": "middle class"
+        }
+      },
+      {
+        "id": "cd4ec31b-7344-45fc-a1f3-d0196573cdf9",
+        "left": {
+          "kind": "text",
+          "text": "cobrar importancia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to increase in importance"
+        }
+      },
+      {
+        "id": "cad87be2-0bd4-4976-b3f3-c8b0fd33e012",
+        "left": {
+          "kind": "text",
+          "text": "coger (cojo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to catch"
+        }
+      },
+      {
+        "id": "e70010e7-15d7-4fa3-944d-adc820f6f049",
+        "left": {
+          "kind": "text",
+          "text": "correr el peligro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to run the risk"
+        }
+      },
+      {
+        "id": "55cf8d56-b2aa-4d1d-a7ac-d5335d29b531",
+        "left": {
+          "kind": "text",
+          "text": "el cuartel"
+        },
+        "right": {
+          "kind": "text",
+          "text": "barracks"
+        }
+      },
+      {
+        "id": "0ec71b2a-f1e8-4b16-8f49-5be962c49795",
+        "left": {
+          "kind": "text",
+          "text": "curtido"
+        },
+        "right": {
+          "kind": "text",
+          "text": "experienced, tough"
+        }
+      },
+      {
+        "id": "641e1953-d49f-4691-8eb0-ebd3174300b2",
+        "left": {
+          "kind": "text",
+          "text": "darse (me doy) cuenta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to realise"
+        }
+      },
+      {
+        "id": "4f284190-e580-4046-8de4-980f4eb7c7e3",
+        "left": {
+          "kind": "text",
+          "text": "de hecho"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in fact"
+        }
+      },
+      {
+        "id": "711ea4fe-7843-4f5b-80b4-7e8b20362fec",
+        "left": {
+          "kind": "text",
+          "text": "denunciar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to report, turn in"
+        }
+      },
+      {
+        "id": "7fbc0f0a-6c4b-4efa-b849-acfaed694b4c",
+        "left": {
+          "kind": "text",
+          "text": "desaparecer (desaparezco)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to disappear"
+        }
+      },
+      {
+        "id": "bb27d4e0-b317-4c84-a04a-6b1cc19c3ba4",
+        "left": {
+          "kind": "text",
+          "text": "desertar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to desert"
+        }
+      },
+      {
+        "id": "ac39ae3c-ba2f-40b4-a24b-527246d24896",
+        "left": {
+          "kind": "text",
+          "text": "detallado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "detailed"
+        }
+      },
+      {
+        "id": "e28cc3b6-5628-4210-b2e2-55b9d53cfefa",
+        "left": {
+          "kind": "text",
+          "text": "disfrutar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to enjoy"
+        }
+      },
+      {
+        "id": "c140936b-2caa-4250-925f-756b7000d297",
+        "left": {
+          "kind": "text",
+          "text": "el ejército"
+        },
+        "right": {
+          "kind": "text",
+          "text": "army"
+        }
+      },
+      {
+        "id": "aec4af72-3807-4df1-a519-ee1a7d57a722",
+        "left": {
+          "kind": "text",
+          "text": "encaminarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to head towards"
+        }
+      },
+      {
+        "id": "6a5101af-6885-4832-8db2-90f753048f15",
+        "left": {
+          "kind": "text",
+          "text": "el enfrentamiento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "confrontation"
+        }
+      },
+      {
+        "id": "7d36d725-1b9f-4b9f-a110-eba34867b186",
+        "left": {
+          "kind": "text",
+          "text": "la época"
+        },
+        "right": {
+          "kind": "text",
+          "text": "period, era"
+        }
+      },
+      {
+        "id": "c896da81-c30d-48f3-9693-c2a17e93aa03",
+        "left": {
+          "kind": "text",
+          "text": "esconder"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to hide"
+        }
+      },
+      {
+        "id": "40db1ead-90f2-4791-a64b-0d9155bf4eeb",
+        "left": {
+          "kind": "text",
+          "text": "la esperanza"
+        },
+        "right": {
+          "kind": "text",
+          "text": "hope"
+        }
+      },
+      {
+        "id": "35fd7ebd-628e-4043-aa15-a331983f2773",
+        "left": {
+          "kind": "text",
+          "text": "estallar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to break out (war)"
+        }
+      },
+      {
+        "id": "68ca869b-ddca-4e42-929a-f5b2bda49051",
+        "left": {
+          "kind": "text",
+          "text": "la etapa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "period of time"
+        }
+      },
+      {
+        "id": "5bc9bc4a-e6ee-4629-9223-353ba3086404",
+        "left": {
+          "kind": "text",
+          "text": "forzar (fuerzo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to force"
+        }
+      },
+      {
+        "id": "0940690a-0b58-47cc-9c95-475beddcbe92",
+        "left": {
+          "kind": "text",
+          "text": "fusilar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to shoot"
+        }
+      },
+      {
+        "id": "f6ddfbb2-457b-46ce-8cfd-4989936627f1",
+        "left": {
+          "kind": "text",
+          "text": "el giro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "turn, shift"
+        }
+      },
+      {
+        "id": "ad806f5d-cac0-4f6b-902f-dfde5daf62c8",
+        "left": {
+          "kind": "text",
+          "text": "el gobierno"
+        },
+        "right": {
+          "kind": "text",
+          "text": "government"
+        }
+      },
+      {
+        "id": "8ddbea04-5ac1-4dc8-a9bb-a24b15c0f497",
+        "left": {
+          "kind": "text",
+          "text": "el golpe de estado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "military coup"
+        }
+      },
+      {
+        "id": "fa45d2e5-cc4c-46c5-aee1-300bd4437ded",
+        "left": {
+          "kind": "text",
+          "text": "la interferencia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "meddling, interference"
+        }
+      },
+      {
+        "id": "04a78b32-39b1-401d-99f4-9b6f1bd98c02",
+        "left": {
+          "kind": "text",
+          "text": "llevar a cabo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to carry out"
+        }
+      },
+      {
+        "id": "3c4b4ab4-fb29-492e-92a7-594f91c362ef",
+        "left": {
+          "kind": "text",
+          "text": "luchar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to fight"
+        }
+      },
+      {
+        "id": "89255381-78cd-498c-bf6d-d539dc4aeea4",
+        "left": {
+          "kind": "text",
+          "text": "marcharse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to go away"
+        }
+      },
+      {
+        "id": "ec982942-e591-4f54-8358-d13059375738",
+        "left": {
+          "kind": "text",
+          "text": "el permiso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "leave, permission"
+        }
+      },
+      {
+        "id": "033e12ef-7ad1-471b-abee-230e5c41a3a0",
+        "left": {
+          "kind": "text",
+          "text": "la prometida"
+        },
+        "right": {
+          "kind": "text",
+          "text": "fiancée"
+        }
+      },
+      {
+        "id": "a995ba0b-8247-42b0-bb77-168e4a00a46f",
+        "left": {
+          "kind": "text",
+          "text": "quitarse un gran peso de encima"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to take a weight off one's shoulders"
+        }
+      },
+      {
+        "id": "73abc170-aef1-4547-863b-c3a0249e0cb6",
+        "left": {
+          "kind": "text",
+          "text": "refugiarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to take refuge, to hide"
+        }
+      },
+      {
+        "id": "8df9aaf8-4f08-4a74-b4e0-d4a49013a17a",
+        "left": {
+          "kind": "text",
+          "text": "relatar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to relate, tell"
+        }
+      },
+      {
+        "id": "e0cd749b-5b34-4536-b732-f9e4cdf73141",
+        "left": {
+          "kind": "text",
+          "text": "sangriento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "bloody"
+        }
+      },
+      {
+        "id": "64a3e4a0-a021-4316-8b2f-8f396821a9c4",
+        "left": {
+          "kind": "text",
+          "text": "el servicio militar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "military service"
+        }
+      },
+      {
+        "id": "e6253dec-8a08-46f3-9dc5-1750fdb7501a",
+        "left": {
+          "kind": "text",
+          "text": "el siglo actual"
+        },
+        "right": {
+          "kind": "text",
+          "text": "current century"
+        }
+      },
+      {
+        "id": "abbd196f-cd05-4187-b419-526bcff073c5",
+        "left": {
+          "kind": "text",
+          "text": "sobrevivir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to survive"
+        }
+      },
+      {
+        "id": "e10ee1c6-4279-4341-835a-59327a5acaf7",
+        "left": {
+          "kind": "text",
+          "text": "soñar (sueño) con"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to dream of"
+        }
+      },
+      {
+        "id": "db027672-3c18-4fe6-b93b-5332b3b7d54c",
+        "left": {
+          "kind": "text",
+          "text": "la sospecha"
+        },
+        "right": {
+          "kind": "text",
+          "text": "suspicion"
+        }
+      },
+      {
+        "id": "275555de-734c-4263-a107-7dbffc1627c9",
+        "left": {
+          "kind": "text",
+          "text": "el sueldo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "income, wages"
+        }
+      },
+      {
+        "id": "f053c93d-144e-4b2f-85b3-9631a0015799",
+        "left": {
+          "kind": "text",
+          "text": "el sufragio universal"
+        },
+        "right": {
+          "kind": "text",
+          "text": "votes for all"
+        }
+      },
+      {
+        "id": "592b2ef0-7687-4904-8f7d-39c62c3c91e6",
+        "left": {
+          "kind": "text",
+          "text": "sumarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to join"
+        }
+      },
+      {
+        "id": "038a4ae3-f645-4a57-8804-b329da96f963",
+        "left": {
+          "kind": "text",
+          "text": "tajante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "clear"
+        }
+      },
+      {
+        "id": "ef71a5e5-1b64-4cb0-af35-b82fcb68734b",
+        "left": {
+          "kind": "text",
+          "text": "el temor"
+        },
+        "right": {
+          "kind": "text",
+          "text": "fear"
+        }
+      },
+      {
+        "id": "3de9bea6-930b-43c4-887f-a00e5acde1ab",
+        "left": {
+          "kind": "text",
+          "text": "el testimonio presencial"
+        },
+        "right": {
+          "kind": "text",
+          "text": "eye-witness account"
+        }
+      },
+      {
+        "id": "ab026382-3b3a-4c3c-a79b-7102a50205fe",
+        "left": {
+          "kind": "text",
+          "text": "vacilar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to hesitate"
+        }
+      },
+      {
+        "id": "b98481e5-eba8-4428-a683-4e5a56c06253",
+        "left": {
+          "kind": "text",
+          "text": "el/la vecino/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "neighbour"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

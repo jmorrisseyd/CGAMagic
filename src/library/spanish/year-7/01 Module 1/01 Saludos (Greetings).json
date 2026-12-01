@@ -1,0 +1,83 @@
+{
+  "set": {
+    "id": "4628254b-169c-44d1-8f1c-f7831c1d82f8",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 7 Module 1: Saludos (Greetings)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "c2dccf0e-62bb-4737-a55b-96f17a5d61f5",
+        "left": {
+          "kind": "text",
+          "text": "¡Hola!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Hello!"
+        }
+      },
+      {
+        "id": "340e4e2e-587a-43d5-898e-7d22a5c8a9ed",
+        "left": {
+          "kind": "text",
+          "text": "¡Buenos días!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Good morning!"
+        }
+      },
+      {
+        "id": "6c90511f-286c-4fa0-a1d3-5a7e6c78c635",
+        "left": {
+          "kind": "text",
+          "text": "¡Buenas tardes!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Good afternoon!"
+        }
+      },
+      {
+        "id": "6c4a1ddd-1b52-47f5-b5bb-e227ab663cbc",
+        "left": {
+          "kind": "text",
+          "text": "¡Buenas noches!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Good evening!"
+        }
+      },
+      {
+        "id": "3b30c1b9-b888-4735-b5de-2e914e2181be",
+        "left": {
+          "kind": "text",
+          "text": "¡Adiós!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Goodbye!"
+        }
+      },
+      {
+        "id": "99e0d9ca-2f95-43a8-8f0c-23931469eade",
+        "left": {
+          "kind": "text",
+          "text": "¡Hasta luego!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "See you later!"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

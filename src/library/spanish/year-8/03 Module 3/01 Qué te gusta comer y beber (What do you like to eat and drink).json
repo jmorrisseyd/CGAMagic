@@ -1,0 +1,215 @@
+{
+  "set": {
+    "id": "08aab3af-f202-47af-980e-d146ad1c0c95",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 8 Module 3: ¿Qué te gusta comer y beber? (What do you like to eat and drink?)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "6512aab7-97c7-49cf-8a34-44ee78c9a284",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué no te gusta comer/beber?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What don't you like to eat/drink?"
+        }
+      },
+      {
+        "id": "68877d88-d600-4b18-9b1e-69e6a3f2de30",
+        "left": {
+          "kind": "text",
+          "text": "Me gusta(n) mucho"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I really like..."
+        }
+      },
+      {
+        "id": "e2b005da-22be-478e-95fe-3e580bc84ca2",
+        "left": {
+          "kind": "text",
+          "text": "Me encanta(n)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I love..."
+        }
+      },
+      {
+        "id": "1892cf7d-9166-459d-9f9e-2a2094afaa9a",
+        "left": {
+          "kind": "text",
+          "text": "No me gusta(n) nada"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I don't like... at all."
+        }
+      },
+      {
+        "id": "4b026845-c826-4a9c-b869-d61526905b42",
+        "left": {
+          "kind": "text",
+          "text": "Odio..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I hate..."
+        }
+      },
+      {
+        "id": "adc7a77a-dbe1-4e3d-a871-e65c67357ba4",
+        "left": {
+          "kind": "text",
+          "text": "Prefiero..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I prefer..."
+        }
+      },
+      {
+        "id": "f571cbb0-7b72-4a9e-81a0-e440b1a99454",
+        "left": {
+          "kind": "text",
+          "text": "el agua"
+        },
+        "right": {
+          "kind": "text",
+          "text": "water"
+        }
+      },
+      {
+        "id": "a8db95c0-0cb4-48c5-b5f9-38eb1701168c",
+        "left": {
+          "kind": "text",
+          "text": "el arroz"
+        },
+        "right": {
+          "kind": "text",
+          "text": "rice"
+        }
+      },
+      {
+        "id": "a589d6bd-2560-43e1-92c6-4eca26b90f03",
+        "left": {
+          "kind": "text",
+          "text": "la carne"
+        },
+        "right": {
+          "kind": "text",
+          "text": "meat"
+        }
+      },
+      {
+        "id": "27d5732e-e259-448b-8f29-90b50e6b6f08",
+        "left": {
+          "kind": "text",
+          "text": "los caramelos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sweets"
+        }
+      },
+      {
+        "id": "be2b5c54-4563-45bc-9356-c9f418d33dc3",
+        "left": {
+          "kind": "text",
+          "text": "la fruta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "fruit"
+        }
+      },
+      {
+        "id": "e9a30f83-873e-40db-b7dc-78c23b1fe38b",
+        "left": {
+          "kind": "text",
+          "text": "las hamburguesas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "hamburgers"
+        }
+      },
+      {
+        "id": "b93a2429-529d-47cb-a23a-c562931de9b4",
+        "left": {
+          "kind": "text",
+          "text": "los huevos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "eggs"
+        }
+      },
+      {
+        "id": "9e8a19fd-cb07-4660-be1f-627b2e754664",
+        "left": {
+          "kind": "text",
+          "text": "la leche"
+        },
+        "right": {
+          "kind": "text",
+          "text": "milk"
+        }
+      },
+      {
+        "id": "cac01840-6120-4fd6-bf92-dfab58114707",
+        "left": {
+          "kind": "text",
+          "text": "el marisco"
+        },
+        "right": {
+          "kind": "text",
+          "text": "seafood/shellfish"
+        }
+      },
+      {
+        "id": "eecf9d9f-6838-49b1-89a1-45343a0150ab",
+        "left": {
+          "kind": "text",
+          "text": "el pescado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "fish"
+        }
+      },
+      {
+        "id": "13a91329-dea4-4be9-a3a3-f4412d88d161",
+        "left": {
+          "kind": "text",
+          "text": "el queso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "cheese"
+        }
+      },
+      {
+        "id": "9c5d2569-10a3-4c54-b914-72db3d619315",
+        "left": {
+          "kind": "text",
+          "text": "las verduras"
+        },
+        "right": {
+          "kind": "text",
+          "text": "vegetables"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

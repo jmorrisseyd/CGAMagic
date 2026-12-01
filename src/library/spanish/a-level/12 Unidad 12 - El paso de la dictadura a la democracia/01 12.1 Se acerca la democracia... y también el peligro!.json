@@ -1,0 +1,523 @@
+{
+  "set": {
+    "id": "746bfb78-48ae-489e-be5a-870c09463cb4",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish A Level Unidad 12 - El paso de la dictadura a la democracia: 12.1 Se acerca la democracia... ¡y también el peligro!",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "29f3e97c-d0e8-4d3e-a855-2cf48cacd308",
+        "left": {
+          "kind": "text",
+          "text": "adelantar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to advance"
+        }
+      },
+      {
+        "id": "ac3f60f5-cbdb-4ea5-ab46-566bb73d8747",
+        "left": {
+          "kind": "text",
+          "text": "el alivio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "relief"
+        }
+      },
+      {
+        "id": "05ddfe9e-c380-479a-9826-7a580c22f0fb",
+        "left": {
+          "kind": "text",
+          "text": "amenazar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to threaten"
+        }
+      },
+      {
+        "id": "e1a73d0f-7559-437c-8c82-499aa401db36",
+        "left": {
+          "kind": "text",
+          "text": "el asaltante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "attacker"
+        }
+      },
+      {
+        "id": "428d1db7-f858-4ae6-8f08-39c11f0566b8",
+        "left": {
+          "kind": "text",
+          "text": "asegurar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to ensure"
+        }
+      },
+      {
+        "id": "48808fc1-9530-4507-82a3-d0ca05b06aa7",
+        "left": {
+          "kind": "text",
+          "text": "el asiento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "seat"
+        }
+      },
+      {
+        "id": "5d1e34bf-a8ea-4990-82a2-89287c27d91a",
+        "left": {
+          "kind": "text",
+          "text": "chocar de pleno"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to meet head on"
+        }
+      },
+      {
+        "id": "784ef51f-ec6b-4d19-9739-ded09cf9a3cb",
+        "left": {
+          "kind": "text",
+          "text": "confiar (confío)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to trust"
+        }
+      },
+      {
+        "id": "7c072454-a3e5-4edf-bc5b-c2e8e928b412",
+        "left": {
+          "kind": "text",
+          "text": "el cuartel"
+        },
+        "right": {
+          "kind": "text",
+          "text": "barracks"
+        }
+      },
+      {
+        "id": "20555643-4407-46ef-8e8d-d04d996f6c89",
+        "left": {
+          "kind": "text",
+          "text": "desafiar (desafío)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to challenge"
+        }
+      },
+      {
+        "id": "954c2b99-4516-467d-ba98-71e7541a7863",
+        "left": {
+          "kind": "text",
+          "text": "devolver (devuelvo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to return, give back"
+        }
+      },
+      {
+        "id": "19a5ba6d-9def-48fb-bf44-9f8968b17de3",
+        "left": {
+          "kind": "text",
+          "text": "el/la dirigente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "leader"
+        }
+      },
+      {
+        "id": "754bc613-9077-4f91-b407-1917642c9ff7",
+        "left": {
+          "kind": "text",
+          "text": "el disparo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "shot"
+        }
+      },
+      {
+        "id": "4e608944-96e8-4e16-b900-8a22c829486f",
+        "left": {
+          "kind": "text",
+          "text": "enfrentarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to oppose"
+        }
+      },
+      {
+        "id": "c3fd5438-a2b2-4220-96af-6bdb437c4b5f",
+        "left": {
+          "kind": "text",
+          "text": "entregarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to surrender"
+        }
+      },
+      {
+        "id": "12be7bd4-c136-4327-9e19-d459db37525c",
+        "left": {
+          "kind": "text",
+          "text": "en vez de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "instead of"
+        }
+      },
+      {
+        "id": "0907cb61-4b58-4ec9-84b7-95165a3aea36",
+        "left": {
+          "kind": "text",
+          "text": "el golpe de estado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "military coup"
+        }
+      },
+      {
+        "id": "008ebd06-ed25-4c77-a49c-ada5972423c0",
+        "left": {
+          "kind": "text",
+          "text": "el golpista"
+        },
+        "right": {
+          "kind": "text",
+          "text": "conspirator"
+        }
+      },
+      {
+        "id": "9032b910-8fbb-4f3e-bd49-717897a44141",
+        "left": {
+          "kind": "text",
+          "text": "la intervención."
+        },
+        "right": {
+          "kind": "text",
+          "text": "intervention"
+        }
+      },
+      {
+        "id": "24637b88-7a03-4d20-9d6e-bfaad175040e",
+        "left": {
+          "kind": "text",
+          "text": "irrumpir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to rush in"
+        }
+      },
+      {
+        "id": "5d3c6d08-50ec-4022-96ed-537e4df5ff6e",
+        "left": {
+          "kind": "text",
+          "text": "de madrugada"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the early morning"
+        }
+      },
+      {
+        "id": "dbceedea-d4b6-4a3e-a031-f19a26f1d1c4",
+        "left": {
+          "kind": "text",
+          "text": "el milagro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "miracle"
+        }
+      },
+      {
+        "id": "71a50df5-4c45-41c2-81c1-533c5d7cb06e",
+        "left": {
+          "kind": "text",
+          "text": "la pancarta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "banner"
+        }
+      },
+      {
+        "id": "6373b618-fb05-48fb-a160-b4071b3d940d",
+        "left": {
+          "kind": "text",
+          "text": "el papel"
+        },
+        "right": {
+          "kind": "text",
+          "text": "role"
+        }
+      },
+      {
+        "id": "0e58b185-a8c3-49b7-9caf-4117193cbc8d",
+        "left": {
+          "kind": "text",
+          "text": "pegarle un tiro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to shoot"
+        }
+      },
+      {
+        "id": "7c7df3a5-d8eb-4be9-b453-921258461d47",
+        "left": {
+          "kind": "text",
+          "text": "permanecer (permanezco)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to remain"
+        }
+      },
+      {
+        "id": "9fad0fdb-81a0-406b-bec2-9c010c22e25c",
+        "left": {
+          "kind": "text",
+          "text": "el peso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "weight"
+        }
+      },
+      {
+        "id": "699d86a3-90cc-4964-93ff-73dc03cc7af0",
+        "left": {
+          "kind": "text",
+          "text": "presagiar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be an omen of"
+        }
+      },
+      {
+        "id": "600c5155-0ae6-4698-8af0-33ce2667ce1f",
+        "left": {
+          "kind": "text",
+          "text": "el presentimiento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "inkling"
+        }
+      },
+      {
+        "id": "6779ff3f-abe9-4c1a-9528-d92fe017e96e",
+        "left": {
+          "kind": "text",
+          "text": "pretender"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to try to"
+        }
+      },
+      {
+        "id": "38f57565-9dda-45d6-b2e7-87c1c91d3f67",
+        "left": {
+          "kind": "text",
+          "text": "el reinado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "reign"
+        }
+      },
+      {
+        "id": "bcd0499c-848b-4cfb-bded-a3ceb94f454b",
+        "left": {
+          "kind": "text",
+          "text": "la rendición"
+        },
+        "right": {
+          "kind": "text",
+          "text": "surrender"
+        }
+      },
+      {
+        "id": "db9602a1-db85-4005-8fe4-7cf4013252ea",
+        "left": {
+          "kind": "text",
+          "text": "retener (retengo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to retain"
+        }
+      },
+      {
+        "id": "d8573c93-a62b-4f11-877c-2710ff12ec6f",
+        "left": {
+          "kind": "text",
+          "text": "rezar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to carry a message"
+        }
+      },
+      {
+        "id": "f8db1ea0-1e75-4d9a-9716-ed7aa16bdf01",
+        "left": {
+          "kind": "text",
+          "text": "secuestrar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to kidnap, hijack"
+        }
+      },
+      {
+        "id": "41ac198d-efe8-4958-a245-e26e982dd64e",
+        "left": {
+          "kind": "text",
+          "text": "la sede"
+        },
+        "right": {
+          "kind": "text",
+          "text": "seat, base"
+        }
+      },
+      {
+        "id": "da144834-401d-4f02-acf0-b9fbd3622ea8",
+        "left": {
+          "kind": "text",
+          "text": "según"
+        },
+        "right": {
+          "kind": "text",
+          "text": "according to"
+        }
+      },
+      {
+        "id": "1f11800b-27fd-406b-8658-c5273311f457",
+        "left": {
+          "kind": "text",
+          "text": "la soberanía nacional"
+        },
+        "right": {
+          "kind": "text",
+          "text": "national sovereignty"
+        }
+      },
+      {
+        "id": "7b06add3-1173-481e-87f8-a52cfa11d30c",
+        "left": {
+          "kind": "text",
+          "text": "soportar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to put up with"
+        }
+      },
+      {
+        "id": "430e9d10-7280-470e-8fbb-395d2ac0ecce",
+        "left": {
+          "kind": "text",
+          "text": "el sublevado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "rebel"
+        }
+      },
+      {
+        "id": "d919ebdc-287d-43e6-95c5-ec19870a650c",
+        "left": {
+          "kind": "text",
+          "text": "el suelo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "floor"
+        }
+      },
+      {
+        "id": "c1c279e2-4288-40c7-b707-47fb866631d1",
+        "left": {
+          "kind": "text",
+          "text": "la suerte está echada"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the die is cast"
+        }
+      },
+      {
+        "id": "3e3e3d42-31d2-414a-aa0c-fd9ecbd0f350",
+        "left": {
+          "kind": "text",
+          "text": "el techo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "roof"
+        }
+      },
+      {
+        "id": "8c8aea3d-2045-44a4-98b9-7faed63cbed2",
+        "left": {
+          "kind": "text",
+          "text": "tirarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to throw oneself down"
+        }
+      },
+      {
+        "id": "d22554d4-28b1-431d-b5f4-738dc3371b8a",
+        "left": {
+          "kind": "text",
+          "text": "tras"
+        },
+        "right": {
+          "kind": "text",
+          "text": "following, after"
+        }
+      },
+      {
+        "id": "851b8a8d-640b-4b2b-a95b-e868bfaa60a9",
+        "left": {
+          "kind": "text",
+          "text": "el vencedor"
+        },
+        "right": {
+          "kind": "text",
+          "text": "winner"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

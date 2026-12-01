@@ -1,0 +1,281 @@
+{
+  "set": {
+    "id": "989e144f-ca5b-4726-8813-d6165ad43659",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 7 Module 1: En clase (In the classroom)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "36d6b444-fbc4-43d3-87a8-3f0e9b33392f",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo se escribe ... ?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How do you spell ... ?"
+        }
+      },
+      {
+        "id": "792fee81-9577-4592-bd43-2d6df7b779de",
+        "left": {
+          "kind": "text",
+          "text": "Se escribe ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "You spell it ..."
+        }
+      },
+      {
+        "id": "7d4c9005-cfc2-43aa-a215-2d817b554b8b",
+        "left": {
+          "kind": "text",
+          "text": "Tengo ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I have ..."
+        }
+      },
+      {
+        "id": "d1fde614-85f6-46c9-96a2-d72a16529b93",
+        "left": {
+          "kind": "text",
+          "text": "No tengo ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I don’t have ..."
+        }
+      },
+      {
+        "id": "ad9c8e5a-2037-46c5-917c-1bfb90b8a81f",
+        "left": {
+          "kind": "text",
+          "text": "¿No tienes ... ?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Don’t you have ... ?"
+        }
+      },
+      {
+        "id": "e03c34f0-550b-44b9-a0e6-3d408a0c8c28",
+        "left": {
+          "kind": "text",
+          "text": "Necesito ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I need ..."
+        }
+      },
+      {
+        "id": "3dbb8cb2-02ff-4729-be14-0b2b636e3b83",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué hay en la clase?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is there in the classroom?"
+        }
+      },
+      {
+        "id": "0aaef949-c8d1-4a0c-a157-c20b5e553ce8",
+        "left": {
+          "kind": "text",
+          "text": "Hay ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "There is/are ..."
+        }
+      },
+      {
+        "id": "d4a7944c-33c6-4e63-8261-8a106f7b7f25",
+        "left": {
+          "kind": "text",
+          "text": "No hay ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "There isn’t/There aren’t ..."
+        }
+      },
+      {
+        "id": "584314c7-5cbf-499b-a533-762fead473c8",
+        "left": {
+          "kind": "text",
+          "text": "el alumno"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the pupil (male)"
+        }
+      },
+      {
+        "id": "d1621b3d-6b12-40f7-825d-c4614c492ba7",
+        "left": {
+          "kind": "text",
+          "text": "el profesor"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the teacher (male)"
+        }
+      },
+      {
+        "id": "9167e668-5098-4977-8466-0aaa331ecc0a",
+        "left": {
+          "kind": "text",
+          "text": "el equipo de música"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the stereo"
+        }
+      },
+      {
+        "id": "efb01d85-ffc8-4c32-a24e-0d0f50a9e541",
+        "left": {
+          "kind": "text",
+          "text": "el ordenador"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the computer"
+        }
+      },
+      {
+        "id": "0372e28b-b0ab-4ce5-a187-3adecf76e0a9",
+        "left": {
+          "kind": "text",
+          "text": "el proyector"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the overhead projector"
+        }
+      },
+      {
+        "id": "ec2a408b-2e53-43d2-9327-558a5cd8bda4",
+        "left": {
+          "kind": "text",
+          "text": "la pizarra"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the board"
+        }
+      },
+      {
+        "id": "4cb7b5a1-493d-4cd5-a178-b0ca21f9e761",
+        "left": {
+          "kind": "text",
+          "text": "la puerta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the door"
+        }
+      },
+      {
+        "id": "a55de5ce-0c76-4128-8510-f88251ab0204",
+        "left": {
+          "kind": "text",
+          "text": "la ventana"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the window"
+        }
+      },
+      {
+        "id": "3c7b0671-a7cb-4ebc-8ee6-2640cf9822bb",
+        "left": {
+          "kind": "text",
+          "text": "los libros"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the books"
+        }
+      },
+      {
+        "id": "8bd34bbd-f99b-4e80-afb4-2be82fd67389",
+        "left": {
+          "kind": "text",
+          "text": "los rotuladores"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the felt-tip pens"
+        }
+      },
+      {
+        "id": "a1ac9d0e-ad71-4923-88e8-2e9657137d49",
+        "left": {
+          "kind": "text",
+          "text": "las mesas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the tables"
+        }
+      },
+      {
+        "id": "1dbf9c50-36b9-474a-b8ae-0b1f36d83b2e",
+        "left": {
+          "kind": "text",
+          "text": "las sillas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the chairs"
+        }
+      },
+      {
+        "id": "77a63643-ec3c-4585-8f7e-6ed7fa084d80",
+        "left": {
+          "kind": "text",
+          "text": "Hay unos alumnos."
+        },
+        "right": {
+          "kind": "text",
+          "text": "There are some pupils."
+        }
+      },
+      {
+        "id": "3be39ed0-3d1b-48cb-8e5e-03551da847d6",
+        "left": {
+          "kind": "text",
+          "text": "Hay unas sillas."
+        },
+        "right": {
+          "kind": "text",
+          "text": "There are some chairs."
+        }
+      },
+      {
+        "id": "256c6c1c-5f20-444d-8081-cb103ff53456",
+        "left": {
+          "kind": "text",
+          "text": "No hay rotuladores."
+        },
+        "right": {
+          "kind": "text",
+          "text": "There are no felt-tip pens."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

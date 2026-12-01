@@ -1,0 +1,578 @@
+{
+  "set": {
+    "id": "7357921e-3791-480e-80cd-2b68bedf401c",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish A Level Unidad 3 - El impacto turístico en España: 3.3 Lo que nos ha dejado el turismo...",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "550a69bd-89b1-4c46-9b27-6f85aa6731fd",
+        "left": {
+          "kind": "text",
+          "text": "la agencia inmobiliaria"
+        },
+        "right": {
+          "kind": "text",
+          "text": "estate agency"
+        }
+      },
+      {
+        "id": "f3b633be-fe7e-4554-83c0-879fb23093c1",
+        "left": {
+          "kind": "text",
+          "text": "el alquiler"
+        },
+        "right": {
+          "kind": "text",
+          "text": "hire"
+        }
+      },
+      {
+        "id": "4ceb9a66-5755-4c33-a8b0-d712128a522c",
+        "left": {
+          "kind": "text",
+          "text": "aprovechar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to take advantage of"
+        }
+      },
+      {
+        "id": "e4bf0685-458d-4f3b-bebf-e03b354df5be",
+        "left": {
+          "kind": "text",
+          "text": "la arena"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sand"
+        }
+      },
+      {
+        "id": "5aca6202-5fba-4ae6-8008-384ac4b717a2",
+        "left": {
+          "kind": "text",
+          "text": "asegurar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to ensure"
+        }
+      },
+      {
+        "id": "365a26df-a5e7-4f16-9fba-c08cd2336820",
+        "left": {
+          "kind": "text",
+          "text": "los beneficios"
+        },
+        "right": {
+          "kind": "text",
+          "text": "benefits, gains"
+        }
+      },
+      {
+        "id": "7a8daebb-6dcb-4978-91d3-0aba85aebb0b",
+        "left": {
+          "kind": "text",
+          "text": "la búsqueda"
+        },
+        "right": {
+          "kind": "text",
+          "text": "search"
+        }
+      },
+      {
+        "id": "d5f89adf-3213-46e4-933e-d4d159d5de44",
+        "left": {
+          "kind": "text",
+          "text": "el centro (acreditado)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "official centre"
+        }
+      },
+      {
+        "id": "7377caa8-4749-4530-926b-40eeb109ab71",
+        "left": {
+          "kind": "text",
+          "text": "el comentario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "commentary"
+        }
+      },
+      {
+        "id": "85c8b926-cc17-4a1a-b06b-453b5be684d7",
+        "left": {
+          "kind": "text",
+          "text": "la confianza"
+        },
+        "right": {
+          "kind": "text",
+          "text": "confidence"
+        }
+      },
+      {
+        "id": "610e259b-2fc7-41f5-9081-bc6740d153c3",
+        "left": {
+          "kind": "text",
+          "text": "la constructora"
+        },
+        "right": {
+          "kind": "text",
+          "text": "developer"
+        }
+      },
+      {
+        "id": "c1a29ddc-8a36-47b1-8e01-a19f58eee1e2",
+        "left": {
+          "kind": "text",
+          "text": "la convivencia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "living with a family"
+        }
+      },
+      {
+        "id": "e8733c8f-02c7-40a9-a996-dd7132e80b68",
+        "left": {
+          "kind": "text",
+          "text": "el corazón"
+        },
+        "right": {
+          "kind": "text",
+          "text": "heart"
+        }
+      },
+      {
+        "id": "384102c2-c711-40e4-9330-38f2dc041e8c",
+        "left": {
+          "kind": "text",
+          "text": "cursiva"
+        },
+        "right": {
+          "kind": "text",
+          "text": "italics"
+        }
+      },
+      {
+        "id": "88a14e82-605f-4158-aa83-dd1a3602902a",
+        "left": {
+          "kind": "text",
+          "text": "discreto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "average, middling"
+        }
+      },
+      {
+        "id": "91fc8d6d-89b5-471e-a180-6e953e9bdac4",
+        "left": {
+          "kind": "text",
+          "text": "la empresa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "company, firm"
+        }
+      },
+      {
+        "id": "a9400f0f-c597-43e8-a77f-7656f309385e",
+        "left": {
+          "kind": "text",
+          "text": "por encima de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in excess of, above"
+        }
+      },
+      {
+        "id": "7637f708-8785-4a82-b7c0-3002bc5a1a0a",
+        "left": {
+          "kind": "text",
+          "text": "la enseñanza"
+        },
+        "right": {
+          "kind": "text",
+          "text": "teaching"
+        }
+      },
+      {
+        "id": "26a8b745-1574-4365-b9c6-d7c8e59a86d6",
+        "left": {
+          "kind": "text",
+          "text": "entregar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to hand over/in"
+        }
+      },
+      {
+        "id": "aa712e85-fd40-4e16-9687-0f8c1ca701c0",
+        "left": {
+          "kind": "text",
+          "text": "escalar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "climb"
+        }
+      },
+      {
+        "id": "c1db9453-8126-4c2d-a29f-4ec6e92e0aa8",
+        "left": {
+          "kind": "text",
+          "text": "estimular"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to encourage, stimulate"
+        }
+      },
+      {
+        "id": "673b3fb2-bca8-41a0-98fa-12e6e4d5be85",
+        "left": {
+          "kind": "text",
+          "text": "las familias anfitrionas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "host families"
+        }
+      },
+      {
+        "id": "d8aac8cb-a2f6-448c-ba61-f64924297dfd",
+        "left": {
+          "kind": "text",
+          "text": "fijarse en algo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to notice"
+        }
+      },
+      {
+        "id": "205dbf41-f9d1-4c19-b50d-4a947a562673",
+        "left": {
+          "kind": "text",
+          "text": "fomentar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to encourage"
+        }
+      },
+      {
+        "id": "7fb5c93e-9553-41a1-adc3-b7464f207f32",
+        "left": {
+          "kind": "text",
+          "text": "las ganancias"
+        },
+        "right": {
+          "kind": "text",
+          "text": "gains, earnings"
+        }
+      },
+      {
+        "id": "4d26b898-f861-48d2-bbcf-792805a3d44d",
+        "left": {
+          "kind": "text",
+          "text": "el gasto medio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "average spending"
+        }
+      },
+      {
+        "id": "687f0840-e66a-4b66-b70d-7cc64655eee9",
+        "left": {
+          "kind": "text",
+          "text": "hechos a medida"
+        },
+        "right": {
+          "kind": "text",
+          "text": "made to measure"
+        }
+      },
+      {
+        "id": "437091f8-e836-4da3-9dd4-4f4eda138c00",
+        "left": {
+          "kind": "text",
+          "text": "el hormigón"
+        },
+        "right": {
+          "kind": "text",
+          "text": "concrete"
+        }
+      },
+      {
+        "id": "688472e9-136f-4918-ba0e-5f1143744e8d",
+        "left": {
+          "kind": "text",
+          "text": "el índice de paro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "rate of unemployment"
+        }
+      },
+      {
+        "id": "fe2c981e-ea3b-4434-bb10-597c1b53ab2c",
+        "left": {
+          "kind": "text",
+          "text": "la inversión"
+        },
+        "right": {
+          "kind": "text",
+          "text": "investment"
+        }
+      },
+      {
+        "id": "99166d45-f970-431f-8f56-4983fccce36f",
+        "left": {
+          "kind": "text",
+          "text": "estar (estoy) en juego"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be at stake"
+        }
+      },
+      {
+        "id": "eb0b469d-e7d9-4970-8e77-e89c90942e13",
+        "left": {
+          "kind": "text",
+          "text": "el litoral"
+        },
+        "right": {
+          "kind": "text",
+          "text": "coast"
+        }
+      },
+      {
+        "id": "0ec5bbb1-bd63-43a6-b6f6-a4f3218ef9eb",
+        "left": {
+          "kind": "text",
+          "text": "la marisma"
+        },
+        "right": {
+          "kind": "text",
+          "text": "marshland"
+        }
+      },
+      {
+        "id": "3f0ef5f5-fe56-4c7d-b850-8e831a171a8d",
+        "left": {
+          "kind": "text",
+          "text": "la masificación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "overcrowding"
+        }
+      },
+      {
+        "id": "c51e7708-a111-4aea-9c9d-a45e85c633c2",
+        "left": {
+          "kind": "text",
+          "text": "el metro cuadrado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "square metre"
+        }
+      },
+      {
+        "id": "9fca5354-15b7-4cd1-ae21-56f3daea5592",
+        "left": {
+          "kind": "text",
+          "text": "pasarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to go too far"
+        }
+      },
+      {
+        "id": "0abe2816-a113-4d45-a78c-d1fb4a81ee4c",
+        "left": {
+          "kind": "text",
+          "text": "el patrimonio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "assets, heritage"
+        }
+      },
+      {
+        "id": "dc1c2b38-b9e8-4327-83cb-c6866e3beabf",
+        "left": {
+          "kind": "text",
+          "text": "la pernoctación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "overnight stay"
+        }
+      },
+      {
+        "id": "f91f30c9-cc19-412e-bb7d-32a692920a90",
+        "left": {
+          "kind": "text",
+          "text": "el poder adquisitivo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "purchasing power"
+        }
+      },
+      {
+        "id": "61f63579-9f73-45df-bcee-c9daa7247e07",
+        "left": {
+          "kind": "text",
+          "text": "el presupuesto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "budget"
+        }
+      },
+      {
+        "id": "aa7f4f5e-260e-47df-a049-93918159589c",
+        "left": {
+          "kind": "text",
+          "text": "el propietario"
+        },
+        "right": {
+          "kind": "text",
+          "text": "owner"
+        }
+      },
+      {
+        "id": "7c14a071-71a4-433b-8b76-ec75d5450b6e",
+        "left": {
+          "kind": "text",
+          "text": "el puente (de mayo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "long weekend (e.g. May)"
+        }
+      },
+      {
+        "id": "a28bc0ab-d0f5-4651-88bb-a6dac1939601",
+        "left": {
+          "kind": "text",
+          "text": "registrar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to register"
+        }
+      },
+      {
+        "id": "5b429e37-78d6-46ba-9115-206736e9ea1e",
+        "left": {
+          "kind": "text",
+          "text": "rentable"
+        },
+        "right": {
+          "kind": "text",
+          "text": "profitable"
+        }
+      },
+      {
+        "id": "4c42fa2d-4943-4588-857a-23bae2d51851",
+        "left": {
+          "kind": "text",
+          "text": "el reto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "challenge"
+        }
+      },
+      {
+        "id": "59cf1448-e7e1-43f1-9a8c-f18d137a5dc0",
+        "left": {
+          "kind": "text",
+          "text": "seguir (sigo) adelante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to continue, proceed"
+        }
+      },
+      {
+        "id": "d0f8177f-91a0-47ed-88a1-021ceb0e9fff",
+        "left": {
+          "kind": "text",
+          "text": "la segunda vivienda"
+        },
+        "right": {
+          "kind": "text",
+          "text": "holiday home"
+        }
+      },
+      {
+        "id": "abb5838c-9640-434d-b3ca-e15a26c2437e",
+        "left": {
+          "kind": "text",
+          "text": "el senderismo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "hiking"
+        }
+      },
+      {
+        "id": "a5792cb1-27e8-419b-b857-dd4840b42448",
+        "left": {
+          "kind": "text",
+          "text": "la sequía"
+        },
+        "right": {
+          "kind": "text",
+          "text": "drought"
+        }
+      },
+      {
+        "id": "cdff7038-db2d-447e-809a-24a1b105a53d",
+        "left": {
+          "kind": "text",
+          "text": "el turismo sostenible"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sustainable tourism"
+        }
+      },
+      {
+        "id": "5bfb2b12-f75c-4e8a-b31c-c757908ccb27",
+        "left": {
+          "kind": "text",
+          "text": "en venta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "for sale"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

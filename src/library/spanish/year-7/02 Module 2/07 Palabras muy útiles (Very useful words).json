@@ -1,0 +1,72 @@
+{
+  "set": {
+    "id": "bafa541a-c686-4dae-8abd-f047afcac307",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 7 Module 2: Palabras muy útiles (Very useful words)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "6ec1ec36-a42c-43c3-ba94-efc99cef7bcc",
+        "left": {
+          "kind": "text",
+          "text": "un poco"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a bit"
+        }
+      },
+      {
+        "id": "a90d3f0a-985b-4bc6-96c1-28751f0d7f97",
+        "left": {
+          "kind": "text",
+          "text": "bastante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "quite"
+        }
+      },
+      {
+        "id": "10e8a4a3-cb28-444c-ad77-a8bfdea07831",
+        "left": {
+          "kind": "text",
+          "text": "muy"
+        },
+        "right": {
+          "kind": "text",
+          "text": "very"
+        }
+      },
+      {
+        "id": "024242a9-a03a-4afb-b76c-4222cc27fe46",
+        "left": {
+          "kind": "text",
+          "text": "me gusta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I like"
+        }
+      },
+      {
+        "id": "2179e980-90fa-4a19-bf42-e3f44d938e27",
+        "left": {
+          "kind": "text",
+          "text": "no me gusta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "I don’t like"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

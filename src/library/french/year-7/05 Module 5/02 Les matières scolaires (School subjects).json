@@ -1,0 +1,160 @@
+{
+  "set": {
+    "id": "8bf5a269-7e10-4786-8aaa-1afcae86e5f4",
+    "kind": "match",
+    "template": "text-match",
+    "title": "French Year 7 Module 5: Les matières scolaires (School subjects)",
+    "leftLabel": "French",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "37c5cd01-f968-443a-9d26-2450c3f37e2a",
+        "left": {
+          "kind": "text",
+          "text": "l'anglais"
+        },
+        "right": {
+          "kind": "text",
+          "text": "English"
+        }
+      },
+      {
+        "id": "3246e00a-681d-4b93-90c4-d0dd977d8680",
+        "left": {
+          "kind": "text",
+          "text": "le dessin"
+        },
+        "right": {
+          "kind": "text",
+          "text": "art"
+        }
+      },
+      {
+        "id": "f2f62a88-d588-441d-91f6-0f5af2536285",
+        "left": {
+          "kind": "text",
+          "text": "le français"
+        },
+        "right": {
+          "kind": "text",
+          "text": "French"
+        }
+      },
+      {
+        "id": "77bd363c-6a7a-45e7-9d6a-fd90b9c65972",
+        "left": {
+          "kind": "text",
+          "text": "la géographie"
+        },
+        "right": {
+          "kind": "text",
+          "text": "geography"
+        }
+      },
+      {
+        "id": "ab092ad8-4eb6-4f98-8865-71a10a3c4de0",
+        "left": {
+          "kind": "text",
+          "text": "l'histoire"
+        },
+        "right": {
+          "kind": "text",
+          "text": "history"
+        }
+      },
+      {
+        "id": "0e78555b-fd6f-4d45-92cb-bacae4751820",
+        "left": {
+          "kind": "text",
+          "text": "l'histoire-géo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "humanities"
+        }
+      },
+      {
+        "id": "eba64cc1-10b3-472e-a252-bb99623e7477",
+        "left": {
+          "kind": "text",
+          "text": "l'informatique"
+        },
+        "right": {
+          "kind": "text",
+          "text": "IT"
+        }
+      },
+      {
+        "id": "5229a9db-cde0-4f95-82d2-65d76ea5aa7d",
+        "left": {
+          "kind": "text",
+          "text": "les maths"
+        },
+        "right": {
+          "kind": "text",
+          "text": "maths"
+        }
+      },
+      {
+        "id": "c0defaaa-5cfc-4738-b027-27be1544428a",
+        "left": {
+          "kind": "text",
+          "text": "la musique"
+        },
+        "right": {
+          "kind": "text",
+          "text": "music"
+        }
+      },
+      {
+        "id": "cd26afab-99df-4b4a-b22c-680adc009a3d",
+        "left": {
+          "kind": "text",
+          "text": "le sport"
+        },
+        "right": {
+          "kind": "text",
+          "text": "PE"
+        }
+      },
+      {
+        "id": "a8fefcd4-c286-44da-932b-865f23e2dbc0",
+        "left": {
+          "kind": "text",
+          "text": "la technologie"
+        },
+        "right": {
+          "kind": "text",
+          "text": "technology"
+        }
+      },
+      {
+        "id": "bad07375-a5a2-44ea-8a72-1a73b7d9e17b",
+        "left": {
+          "kind": "text",
+          "text": "le théâtre"
+        },
+        "right": {
+          "kind": "text",
+          "text": "drama"
+        }
+      },
+      {
+        "id": "521a7374-182e-4e9b-b506-a1d12aba7194",
+        "left": {
+          "kind": "text",
+          "text": "les sciences"
+        },
+        "right": {
+          "kind": "text",
+          "text": "science"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

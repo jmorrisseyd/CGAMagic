@@ -1,0 +1,171 @@
+{
+  "set": {
+    "id": "24690c3b-91f2-4eb9-93a9-2da30146571f",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish GCSE Module 5: El viaje de fin de curso",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "d852c07a-a68e-4609-86da-a9728a44c956",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo fue el viaje?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How was the trip?"
+        }
+      },
+      {
+        "id": "c179adae-a703-4e35-8b4e-34c7ff5aba30",
+        "left": {
+          "kind": "text",
+          "text": "(des)afortunadamente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "(un)fortunately"
+        }
+      },
+      {
+        "id": "84fab098-f32e-49f9-a301-bb372a01ba4b",
+        "left": {
+          "kind": "text",
+          "text": "especialmente / generalmente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "especially / generally"
+        }
+      },
+      {
+        "id": "cb7439c4-7b15-4023-9d3a-7012e5f1f190",
+        "left": {
+          "kind": "text",
+          "text": "inmediatamente / rápidamente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "immediately / quickly"
+        }
+      },
+      {
+        "id": "b257dc1c-47a5-4409-9acc-9ca430392eb2",
+        "left": {
+          "kind": "text",
+          "text": "recientemente / actualmente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "recently / currently"
+        }
+      },
+      {
+        "id": "f4f6794f-79aa-47ab-bce0-63f42779671c",
+        "left": {
+          "kind": "text",
+          "text": "seguramente / verdaderamente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "surely / truly"
+        }
+      },
+      {
+        "id": "5c2152af-7553-4441-8590-435393a13142",
+        "left": {
+          "kind": "text",
+          "text": "Hicimos un viaje de fin de curso."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We went on an end-of-year trip."
+        }
+      },
+      {
+        "id": "dbbacc64-4935-40e1-8daf-befad7bf8a0f",
+        "left": {
+          "kind": "text",
+          "text": "El primer/segundo/tercer día ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "The first/second/third day ..."
+        }
+      },
+      {
+        "id": "7553f44e-1276-42d4-bc5b-064a18563a83",
+        "left": {
+          "kind": "text",
+          "text": "¿Visitaste algún lugar de interés?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Did you visit any place of interest?"
+        }
+      },
+      {
+        "id": "7848e3ba-805f-4c64-b1e5-47705be70eb9",
+        "left": {
+          "kind": "text",
+          "text": "Visitamos el parque nacional ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We visited the ... national park."
+        }
+      },
+      {
+        "id": "6078b2fb-559b-4730-929f-28c4c82fa38b",
+        "left": {
+          "kind": "text",
+          "text": "Fuimos al parque temático ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We went to the ... theme park."
+        }
+      },
+      {
+        "id": "1a43e482-5bbf-4862-b576-7b0c57f0d668",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué otras actividades hiciste?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What other activities did you do?"
+        }
+      },
+      {
+        "id": "e770d859-689c-42ec-b581-d049324fb3e2",
+        "left": {
+          "kind": "text",
+          "text": "Cada día hicimos actividades distintas."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We did different activities each day."
+        }
+      },
+      {
+        "id": "ca4a2297-894d-464b-86ff-6bc20978f84c",
+        "left": {
+          "kind": "text",
+          "text": "Asistimos a una clase de cocina."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We attended a cookery class."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

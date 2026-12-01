@@ -1,0 +1,1326 @@
+{
+  "set": {
+    "id": "fcf442af-cd4c-42c6-862a-c65abf208ece",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish A Level Unidad 1 - Los cambios en la estructura familiar: 1.3 El casado casa quiere",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "8d81393c-9779-4001-b749-4e21fd9d1eb9",
+        "left": {
+          "kind": "text",
+          "text": "administrarse bien"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to spend wisely"
+        }
+      },
+      {
+        "id": "8f160d0a-43a0-4d36-9e14-3dc007c4edef",
+        "left": {
+          "kind": "text",
+          "text": "ahorrar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to save"
+        }
+      },
+      {
+        "id": "765bfa4a-d835-45bb-97b1-695da98d0ede",
+        "left": {
+          "kind": "text",
+          "text": "aliarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to band together"
+        }
+      },
+      {
+        "id": "f310e177-bb48-4a76-9ac4-91779f67429d",
+        "left": {
+          "kind": "text",
+          "text": "el alojamiento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "accommodation"
+        }
+      },
+      {
+        "id": "064baeb0-3cbd-4652-9d10-fd42e754c3d2",
+        "left": {
+          "kind": "text",
+          "text": "amenazar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to threaten"
+        }
+      },
+      {
+        "id": "2cd15e3f-902a-4ef4-9dcc-c9fd5ef53763",
+        "left": {
+          "kind": "text",
+          "text": "antiguamente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the old days"
+        }
+      },
+      {
+        "id": "4d144917-c889-4ccd-b878-3b908b7488af",
+        "left": {
+          "kind": "text",
+          "text": "arraigado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "deeply rooted"
+        }
+      },
+      {
+        "id": "88a15ccd-d6d5-4fb5-a05b-d585e6060117",
+        "left": {
+          "kind": "text",
+          "text": "ayudar con los deberes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to help with homework"
+        }
+      },
+      {
+        "id": "d4d695c3-b3b3-4ef9-a790-495824ad7680",
+        "left": {
+          "kind": "text",
+          "text": "barrer"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to sweep"
+        }
+      },
+      {
+        "id": "926442f2-fc14-4f2e-9a03-3e244a7b3e94",
+        "left": {
+          "kind": "text",
+          "text": "caerse (me caigo) el mundo encima"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to have one’s world fall apart"
+        }
+      },
+      {
+        "id": "125d81ce-c24d-4a7e-9a40-30f2a0ed667f",
+        "left": {
+          "kind": "text",
+          "text": "cambiar pañales"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to change nappies"
+        }
+      },
+      {
+        "id": "8c24e92c-6eb9-404e-b8fb-707685bf9433",
+        "left": {
+          "kind": "text",
+          "text": "el cansancio físico"
+        },
+        "right": {
+          "kind": "text",
+          "text": "physical exhaustion"
+        }
+      },
+      {
+        "id": "9655d1fa-4da9-48af-8582-08d2eafcc6fa",
+        "left": {
+          "kind": "text",
+          "text": "la casa familiar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "family home"
+        }
+      },
+      {
+        "id": "9034d0b8-61ff-4ec4-b613-1c7103337f09",
+        "left": {
+          "kind": "text",
+          "text": "los celos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "jealousy"
+        }
+      },
+      {
+        "id": "7df34175-04ee-4591-a2a9-815175daad47",
+        "left": {
+          "kind": "text",
+          "text": "la cita"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a (romantic) date"
+        }
+      },
+      {
+        "id": "58532dc1-2465-4db0-b9c1-1fda365f0230",
+        "left": {
+          "kind": "text",
+          "text": "compartir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to share"
+        }
+      },
+      {
+        "id": "f1cca419-8541-43c0-86aa-07395273987d",
+        "left": {
+          "kind": "text",
+          "text": "la conciliación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "reconciliation"
+        }
+      },
+      {
+        "id": "a15e8627-f0a6-4163-90b4-0b4f3e279fcf",
+        "left": {
+          "kind": "text",
+          "text": "conectarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to connect"
+        }
+      },
+      {
+        "id": "3b17bd76-b784-4ed7-a885-b8b8d143416c",
+        "left": {
+          "kind": "text",
+          "text": "conocidos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "acquaintances"
+        }
+      },
+      {
+        "id": "5ba06b38-94b0-4113-bb30-cf9534070ac1",
+        "left": {
+          "kind": "text",
+          "text": "construir (construyo) su hogar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to make one’s home"
+        }
+      },
+      {
+        "id": "4efead58-9dfa-49f2-b095-6202bd35a4ff",
+        "left": {
+          "kind": "text",
+          "text": "el consumo de droga"
+        },
+        "right": {
+          "kind": "text",
+          "text": "drug consumption"
+        }
+      },
+      {
+        "id": "5b360294-90f7-4cd5-8717-875311d065ac",
+        "left": {
+          "kind": "text",
+          "text": "correr detrás"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to run after"
+        }
+      },
+      {
+        "id": "afd5c32f-d0c6-4f0d-8951-8a45c2816310",
+        "left": {
+          "kind": "text",
+          "text": "la crisis"
+        },
+        "right": {
+          "kind": "text",
+          "text": "recession"
+        }
+      },
+      {
+        "id": "9c322014-32d3-4cc5-b7f1-9c5a929bfc4b",
+        "left": {
+          "kind": "text",
+          "text": "el cuarentón"
+        },
+        "right": {
+          "kind": "text",
+          "text": "person in his forties"
+        }
+      },
+      {
+        "id": "9680740d-812f-4cbd-9ccc-516905937097",
+        "left": {
+          "kind": "text",
+          "text": "dar de merendar/cenar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to give a mid-afternoon snack/dinner"
+        }
+      },
+      {
+        "id": "e6b02883-bfcd-4616-9239-e78889618658",
+        "left": {
+          "kind": "text",
+          "text": "dejar de hablarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to stop talking to each other"
+        }
+      },
+      {
+        "id": "81f19e91-1669-497b-8562-c04f8f328cd8",
+        "left": {
+          "kind": "text",
+          "text": "deprimido"
+        },
+        "right": {
+          "kind": "text",
+          "text": "depressed"
+        }
+      },
+      {
+        "id": "20b8b5fb-e8c3-44ce-a7e9-7904591b4b28",
+        "left": {
+          "kind": "text",
+          "text": "el derecho"
+        },
+        "right": {
+          "kind": "text",
+          "text": "right"
+        }
+      },
+      {
+        "id": "ae32f5ae-d564-4e77-88e2-accf96c089a5",
+        "left": {
+          "kind": "text",
+          "text": "derrumbar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to knock down"
+        }
+      },
+      {
+        "id": "99664d05-83d7-4fa8-8152-45d75b997acb",
+        "left": {
+          "kind": "text",
+          "text": "el desacuerdo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "disagreement"
+        }
+      },
+      {
+        "id": "ab64d20f-cf56-4e99-a1f2-ad245ac01ae8",
+        "left": {
+          "kind": "text",
+          "text": "el desequilibrio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "imbalance"
+        }
+      },
+      {
+        "id": "fbfb3466-c992-48c0-94bb-8e5f5cd01cfb",
+        "left": {
+          "kind": "text",
+          "text": "de mutuo acuerdo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "mutually agreed"
+        }
+      },
+      {
+        "id": "d6cef92b-4aef-41fe-adb9-7befbe12fbc1",
+        "left": {
+          "kind": "text",
+          "text": "desperdiciar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to waste"
+        }
+      },
+      {
+        "id": "007ec394-8fd4-40c9-81dc-9ab0f7193919",
+        "left": {
+          "kind": "text",
+          "text": "la diferencia cultural"
+        },
+        "right": {
+          "kind": "text",
+          "text": "cultural difference"
+        }
+      },
+      {
+        "id": "ae70a814-cc8b-4652-aa7a-0934e2b10d6e",
+        "left": {
+          "kind": "text",
+          "text": "discutir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to argue"
+        }
+      },
+      {
+        "id": "e8374d1b-ff40-4445-b4ec-b502411ff2e8",
+        "left": {
+          "kind": "text",
+          "text": "disimular"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to hide"
+        }
+      },
+      {
+        "id": "12c088b0-ab4c-45d4-9b49-f876cfca76f0",
+        "left": {
+          "kind": "text",
+          "text": "echar de menos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to miss"
+        }
+      },
+      {
+        "id": "d664f5dc-f4e9-4113-a9a1-0bd1563db9ec",
+        "left": {
+          "kind": "text",
+          "text": "encantar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to love"
+        }
+      },
+      {
+        "id": "802c7ab9-3c42-4751-886e-1c3904028116",
+        "left": {
+          "kind": "text",
+          "text": "engancharse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to get hooked (on)"
+        }
+      },
+      {
+        "id": "9c22e3e1-a707-48be-a8b0-193c4a7c1896",
+        "left": {
+          "kind": "text",
+          "text": "engañar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to deceive"
+        }
+      },
+      {
+        "id": "7dc807af-e41f-40a6-b1d4-77b452c1cbfe",
+        "left": {
+          "kind": "text",
+          "text": "el entorno familiar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "family environment"
+        }
+      },
+      {
+        "id": "08210095-6aac-4d8e-aed9-d29d91b18a9d",
+        "left": {
+          "kind": "text",
+          "text": "la época"
+        },
+        "right": {
+          "kind": "text",
+          "text": "period"
+        }
+      },
+      {
+        "id": "8145104c-f647-4337-bc54-a1446f5d80ee",
+        "left": {
+          "kind": "text",
+          "text": "estar (estoy) de buen/mal humor"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be in a good/bad mood"
+        }
+      },
+      {
+        "id": "ba9743dd-f3a6-42a8-b63f-76dcdc46f057",
+        "left": {
+          "kind": "text",
+          "text": "la expectativa diferente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "different expectation"
+        }
+      },
+      {
+        "id": "ef946eb9-64d1-4aa1-a863-8cff31033977",
+        "left": {
+          "kind": "text",
+          "text": "el fallecimiento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "death"
+        }
+      },
+      {
+        "id": "600570ec-84ab-4aad-ba2f-c3130f85bc16",
+        "left": {
+          "kind": "text",
+          "text": "la falta de comunicación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "lack of communication"
+        }
+      },
+      {
+        "id": "a1099112-2da1-4e77-8741-0a6f44ef12e1",
+        "left": {
+          "kind": "text",
+          "text": "la falta de tiempo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "lack of time"
+        }
+      },
+      {
+        "id": "165cf35a-ac19-4518-a765-7ea81b49dfef",
+        "left": {
+          "kind": "text",
+          "text": "los familiares"
+        },
+        "right": {
+          "kind": "text",
+          "text": "relatives"
+        }
+      },
+      {
+        "id": "e4ada2a8-477d-4175-a65d-3dcbd5488f0a",
+        "left": {
+          "kind": "text",
+          "text": "la fecundación in vitro (FIV)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "IVF (in-vitro fertilisation)"
+        }
+      },
+      {
+        "id": "c3004c0b-67a4-4a5f-83b2-01964b760515",
+        "left": {
+          "kind": "text",
+          "text": "fregar (friego) el suelo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to mop the floor"
+        }
+      },
+      {
+        "id": "57416c83-90e9-4fa8-bd07-59f256975bd7",
+        "left": {
+          "kind": "text",
+          "text": "fregar (friego) los platos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to do the washing-up"
+        }
+      },
+      {
+        "id": "7477a202-656e-44a9-bc70-e3b65908eaf4",
+        "left": {
+          "kind": "text",
+          "text": "gastar más de la cuenta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to spend more than necessary"
+        }
+      },
+      {
+        "id": "6e578ae8-ac48-47ab-adf9-f9d1d56118ee",
+        "left": {
+          "kind": "text",
+          "text": "la generación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "generation"
+        }
+      },
+      {
+        "id": "d5815ac7-5c30-4b90-ac1c-0f905dfbb4f2",
+        "left": {
+          "kind": "text",
+          "text": "gozar de buena salud"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to have good health"
+        }
+      },
+      {
+        "id": "31d1ab20-43d1-4bb0-8235-9d949314d1a3",
+        "left": {
+          "kind": "text",
+          "text": "hacer (hago) daño"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to hurt"
+        }
+      },
+      {
+        "id": "324a4676-a680-425b-a43f-88969d6ff6b3",
+        "left": {
+          "kind": "text",
+          "text": "hacer (hago) la cama"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to make the bed"
+        }
+      },
+      {
+        "id": "9db6a158-4c7b-4205-b8bc-1736faa3c09f",
+        "left": {
+          "kind": "text",
+          "text": "hacer (hago) la compra"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to do the shopping"
+        }
+      },
+      {
+        "id": "f31d1329-5e45-4fdc-989f-5ef298f95b8a",
+        "left": {
+          "kind": "text",
+          "text": "hacerse (me hago) cargo de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to take care of"
+        }
+      },
+      {
+        "id": "1c954d28-fc3b-41ce-8b0e-0a3dfac4bd5a",
+        "left": {
+          "kind": "text",
+          "text": "la herencia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "inheritance"
+        }
+      },
+      {
+        "id": "5d0e42cf-2ee2-48a2-a8ad-8f71d6af578f",
+        "left": {
+          "kind": "text",
+          "text": "herir (hiero)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to hurt"
+        }
+      },
+      {
+        "id": "7ecede95-867a-4ef1-b588-8de0c8210b49",
+        "left": {
+          "kind": "text",
+          "text": "la incompatibilidad de caracteres"
+        },
+        "right": {
+          "kind": "text",
+          "text": "personality clash"
+        }
+      },
+      {
+        "id": "525a0bff-bd4a-43b5-86f1-ad9ba2bd526e",
+        "left": {
+          "kind": "text",
+          "text": "incorporarse al mundo laboral"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to join the work scene"
+        }
+      },
+      {
+        "id": "4f1351fe-5849-40a1-a5cd-eebca0564120",
+        "left": {
+          "kind": "text",
+          "text": "la infidelidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "unfaithfulness, infidelity"
+        }
+      },
+      {
+        "id": "412a4e3c-be18-46cc-bb2a-4cdb6097ab7b",
+        "left": {
+          "kind": "text",
+          "text": "la intimidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "privacy"
+        }
+      },
+      {
+        "id": "4e6d143b-ad8c-4947-a90a-132dd42748b6",
+        "left": {
+          "kind": "text",
+          "text": "jubilarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to retire"
+        }
+      },
+      {
+        "id": "2ff473aa-a20a-4889-87f3-7dff2033c348",
+        "left": {
+          "kind": "text",
+          "text": "jugar un papel (juego)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to play a role"
+        }
+      },
+      {
+        "id": "4ab2aa9f-5ccb-4aa8-ad37-88d67c44e106",
+        "left": {
+          "kind": "text",
+          "text": "limpiar el polvo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to dust"
+        }
+      },
+      {
+        "id": "e4c4bb37-3cce-451a-a8f6-474f3e4f4246",
+        "left": {
+          "kind": "text",
+          "text": "llevarse (me llevo) bien/mal"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to get on well/badly"
+        }
+      },
+      {
+        "id": "e9f1b557-cd0b-4ec3-afa0-1f8a8e94f315",
+        "left": {
+          "kind": "text",
+          "text": "llegar a fin de mes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to stretch the salary to the end of the month"
+        }
+      },
+      {
+        "id": "08a266e3-318f-4e58-8692-b3d65d3bc036",
+        "left": {
+          "kind": "text",
+          "text": "mantener (mantengo) una larga charla"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to have a long, serious chat"
+        }
+      },
+      {
+        "id": "c2c18417-6766-4354-82e4-95f47ebe2fc8",
+        "left": {
+          "kind": "text",
+          "text": "marcharse de casa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to leave home"
+        }
+      },
+      {
+        "id": "3f8834e1-4eba-4c7c-8bd4-3e73b593d64b",
+        "left": {
+          "kind": "text",
+          "text": "el modo de vida"
+        },
+        "right": {
+          "kind": "text",
+          "text": "lifestyle"
+        }
+      },
+      {
+        "id": "6d6b9cb7-bc60-4988-8bcb-bbe4bce64d15",
+        "left": {
+          "kind": "text",
+          "text": "el/la “niño/a bien”"
+        },
+        "right": {
+          "kind": "text",
+          "text": "rich kid"
+        }
+      },
+      {
+        "id": "5557e8ab-6b5e-4ef9-93ea-4129168bb333",
+        "left": {
+          "kind": "text",
+          "text": "la nuera"
+        },
+        "right": {
+          "kind": "text",
+          "text": "daughter-in-law"
+        }
+      },
+      {
+        "id": "3f556704-2560-4944-9d0c-86af3ba93cd9",
+        "left": {
+          "kind": "text",
+          "text": "obsesionarse (con)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to get obsessed (about)"
+        }
+      },
+      {
+        "id": "85080943-cd07-4f58-b8b9-f05eb869af3d",
+        "left": {
+          "kind": "text",
+          "text": "ocuparse (de)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to take care (of)"
+        }
+      },
+      {
+        "id": "9fa48431-bc06-4211-85cc-cb67948d6b7c",
+        "left": {
+          "kind": "text",
+          "text": "los padres"
+        },
+        "right": {
+          "kind": "text",
+          "text": "parents"
+        }
+      },
+      {
+        "id": "ac1987f8-6d07-4833-a29a-93000b98e741",
+        "left": {
+          "kind": "text",
+          "text": "la paga"
+        },
+        "right": {
+          "kind": "text",
+          "text": "pocket money"
+        }
+      },
+      {
+        "id": "97be72f8-9356-4249-81ec-57dec2bb171f",
+        "left": {
+          "kind": "text",
+          "text": "pagarlo con otro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to take something out on someone else"
+        }
+      },
+      {
+        "id": "3901b5ce-5f52-4d20-a680-61c985bed54b",
+        "left": {
+          "kind": "text",
+          "text": "el pañal"
+        },
+        "right": {
+          "kind": "text",
+          "text": "nappy"
+        }
+      },
+      {
+        "id": "45387024-5afc-4b5c-b2af-a931d5d094d3",
+        "left": {
+          "kind": "text",
+          "text": "la pareja"
+        },
+        "right": {
+          "kind": "text",
+          "text": "partner"
+        }
+      },
+      {
+        "id": "03caf16e-d62d-457f-a94c-5d1cf8200d34",
+        "left": {
+          "kind": "text",
+          "text": "pasar la aspiradora"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to hoover"
+        }
+      },
+      {
+        "id": "39a42eed-2095-401d-b608-03426ebdcb3e",
+        "left": {
+          "kind": "text",
+          "text": "pensarse algo dos veces"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to think twice"
+        }
+      },
+      {
+        "id": "e08bf31d-efad-4391-bd96-d4bafeed7e41",
+        "left": {
+          "kind": "text",
+          "text": "la pérdida de ilusión"
+        },
+        "right": {
+          "kind": "text",
+          "text": "loss of enthusiasm"
+        }
+      },
+      {
+        "id": "b61456b3-37a7-4e0f-9cdf-bdb660fbd387",
+        "left": {
+          "kind": "text",
+          "text": "el perfil"
+        },
+        "right": {
+          "kind": "text",
+          "text": "profile"
+        }
+      },
+      {
+        "id": "cfe57ec5-d071-4c91-abf5-56fcfdda4fbd",
+        "left": {
+          "kind": "text",
+          "text": "poner (pongo) el friegaplatos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to put the dishwasher on"
+        }
+      },
+      {
+        "id": "85211d33-fda1-4008-985e-b93ce8c35aae",
+        "left": {
+          "kind": "text",
+          "text": "poner (pongo) la lavadora"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to put the washing machine on"
+        }
+      },
+      {
+        "id": "17d2ae64-f39d-43c9-89c7-70088dff2287",
+        "left": {
+          "kind": "text",
+          "text": "poner (pongo) la mesa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to lay the table"
+        }
+      },
+      {
+        "id": "621b2d27-7c15-430a-92b3-27f4da3d37d5",
+        "left": {
+          "kind": "text",
+          "text": "quejarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to complain"
+        }
+      },
+      {
+        "id": "4990ed44-8a2e-4deb-8245-28620d82970c",
+        "left": {
+          "kind": "text",
+          "text": "reconciliarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to make up"
+        }
+      },
+      {
+        "id": "e04c4348-90ce-474d-b677-4fcc09d89d49",
+        "left": {
+          "kind": "text",
+          "text": "recurrir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to resort to"
+        }
+      },
+      {
+        "id": "ef054d5c-da40-496b-9632-612347cd32e5",
+        "left": {
+          "kind": "text",
+          "text": "las relaciones familiares"
+        },
+        "right": {
+          "kind": "text",
+          "text": "family relationships"
+        }
+      },
+      {
+        "id": "da926574-f56c-4bb4-ac0c-2312f0fd8e4b",
+        "left": {
+          "kind": "text",
+          "text": "reprochar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to reproach"
+        }
+      },
+      {
+        "id": "1d729664-2061-4895-823e-158ae42f3e5b",
+        "left": {
+          "kind": "text",
+          "text": "sacar la basura"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to take the rubbish out"
+        }
+      },
+      {
+        "id": "989c8757-fb1d-40f7-9b94-d4357b014ec5",
+        "left": {
+          "kind": "text",
+          "text": "el salón"
+        },
+        "right": {
+          "kind": "text",
+          "text": "living room"
+        }
+      },
+      {
+        "id": "0df732ea-b1d3-42d7-9613-5fc979741935",
+        "left": {
+          "kind": "text",
+          "text": "sentirse (me siento) (útil/solo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to feel (useful/lonely)"
+        }
+      },
+      {
+        "id": "61d07bd6-5f7c-4bf2-bc7b-5f658adb947f",
+        "left": {
+          "kind": "text",
+          "text": "separarse de mutuo acuerdo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to separate by mutual agreement"
+        }
+      },
+      {
+        "id": "a948e568-0aec-4cc2-ba36-4ae5e63cb7a4",
+        "left": {
+          "kind": "text",
+          "text": "ser (soy) menor/mayor de edad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be underage/of age"
+        }
+      },
+      {
+        "id": "3b1adce4-e96a-4cf2-97a0-add65d96a86a",
+        "left": {
+          "kind": "text",
+          "text": "ser (soy) egoista"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be selfish"
+        }
+      },
+      {
+        "id": "be21ea5a-9aa5-4a2c-978b-ccd18b1972be",
+        "left": {
+          "kind": "text",
+          "text": "soltero"
+        },
+        "right": {
+          "kind": "text",
+          "text": "single"
+        }
+      },
+      {
+        "id": "c299bc03-4a6c-4fae-814d-b30e958e412d",
+        "left": {
+          "kind": "text",
+          "text": "sospechar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to suspect"
+        }
+      },
+      {
+        "id": "e25cc065-9dc2-4065-81f4-02bbb93bca32",
+        "left": {
+          "kind": "text",
+          "text": "el suegro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "father-in-law"
+        }
+      },
+      {
+        "id": "f909ffd0-d3a7-477f-a63d-0991bc5cc12c",
+        "left": {
+          "kind": "text",
+          "text": "la suegra"
+        },
+        "right": {
+          "kind": "text",
+          "text": "mother-in-law"
+        }
+      },
+      {
+        "id": "1c59e120-9eba-4e8a-bfc1-c2ddf92ee2c5",
+        "left": {
+          "kind": "text",
+          "text": "la tarea de la casa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "household chore"
+        }
+      },
+      {
+        "id": "b6a1e30c-2090-4c25-bbd8-7032706b5cd6",
+        "left": {
+          "kind": "text",
+          "text": "tener (tengo) diferentes expectativas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to have different expectations"
+        }
+      },
+      {
+        "id": "70802d1a-007e-4b79-839e-1837496317c5",
+        "left": {
+          "kind": "text",
+          "text": "tener (tengo) mano izquierda"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to have a deft touch"
+        }
+      },
+      {
+        "id": "435855a1-063a-4af4-87f7-65f12c7f7acb",
+        "left": {
+          "kind": "text",
+          "text": "tener (tengo) problemas de salud"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to have health problems"
+        }
+      },
+      {
+        "id": "b2d9244d-4a1b-4b67-8764-44107723e170",
+        "left": {
+          "kind": "text",
+          "text": "tener (tengo) problemas económicos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to have money problems"
+        }
+      },
+      {
+        "id": "d3d4905d-1ba9-4984-8283-8ca8dba50add",
+        "left": {
+          "kind": "text",
+          "text": "tener (tengo) sentido común"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to have common sense"
+        }
+      },
+      {
+        "id": "76f49568-2838-4793-bc8e-74024b06000c",
+        "left": {
+          "kind": "text",
+          "text": "tener (tengo) su propio espacio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to have one’s own space"
+        }
+      },
+      {
+        "id": "59e9e2ef-fe43-434c-a584-a982346d4e31",
+        "left": {
+          "kind": "text",
+          "text": "tirar la toalla"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to throw in the towel"
+        }
+      },
+      {
+        "id": "f919558d-661e-43ce-9a97-1b11bbb029ff",
+        "left": {
+          "kind": "text",
+          "text": "tirar todo por la borda"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to throw overboard"
+        }
+      },
+      {
+        "id": "348f0f57-5b74-438c-8bc6-9a6eb9a4d05f",
+        "left": {
+          "kind": "text",
+          "text": "transmitir valores familiares"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to pass on family values"
+        }
+      },
+      {
+        "id": "46245a35-03e9-4890-bdfa-128aabab5838",
+        "left": {
+          "kind": "text",
+          "text": "vestirse (me visto) de blanco"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to dress in white"
+        }
+      },
+      {
+        "id": "0a00585b-d2c1-4b7a-9520-9bd93e1c9f53",
+        "left": {
+          "kind": "text",
+          "text": "la vivienda"
+        },
+        "right": {
+          "kind": "text",
+          "text": "housing"
+        }
+      },
+      {
+        "id": "94fd4be3-2b12-4b11-b069-ae7265434e6a",
+        "left": {
+          "kind": "text",
+          "text": "vivir alejados"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to live far away"
+        }
+      },
+      {
+        "id": "9cc050df-865c-426f-989f-7cd022e16b85",
+        "left": {
+          "kind": "text",
+          "text": "vivir juntos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to live together"
+        }
+      },
+      {
+        "id": "038d1cd7-260f-4b49-8efd-e0326a24f3d6",
+        "left": {
+          "kind": "text",
+          "text": "volar del nido"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to fly the nest"
+        }
+      },
+      {
+        "id": "813c2d18-729e-4be4-b060-dd363ea7ab29",
+        "left": {
+          "kind": "text",
+          "text": "el yerno"
+        },
+        "right": {
+          "kind": "text",
+          "text": "son-in-law"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

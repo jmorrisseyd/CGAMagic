@@ -1,0 +1,39 @@
+{
+  "set": {
+    "id": "b78bd20d-fc09-4415-823d-5f7f93daeba0",
+    "kind": "match",
+    "template": "text-match",
+    "title": "French Year 7 Module 1: Les âges (Ages)",
+    "leftLabel": "French",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "86af0509-ceb4-4da5-aa1d-581ed3363628",
+        "left": {
+          "kind": "text",
+          "text": "Quel âge as-tu?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "How old are you?"
+        }
+      },
+      {
+        "id": "1e5cc66e-b305-4b8c-a6b4-bbdd4a860062",
+        "left": {
+          "kind": "text",
+          "text": "J'ai ... ans."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I'm ... years old."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

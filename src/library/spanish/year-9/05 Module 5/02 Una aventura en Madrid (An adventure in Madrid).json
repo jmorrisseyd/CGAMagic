@@ -1,0 +1,248 @@
+{
+  "set": {
+    "id": "984b718d-7c2b-402a-a9b2-11622e86df3c",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 9 Module 5: Una aventura en Madrid (An adventure in Madrid)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "dbd7368b-7505-48f0-b600-28b9b3d0df1a",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué vamos a hacer?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What are we going to do?"
+        }
+      },
+      {
+        "id": "969b7374-8ec6-45c9-9e76-311e8959da56",
+        "left": {
+          "kind": "text",
+          "text": "Vamos a hacer una caza del tesoro."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We are going to go on a treasure hunt."
+        }
+      },
+      {
+        "id": "fd9deaf2-84cc-441b-867d-fa2bf35543dc",
+        "left": {
+          "kind": "text",
+          "text": "Hay que..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "You/We have to..."
+        }
+      },
+      {
+        "id": "e116df93-4d69-4ed5-ac60-3c36fadc5a1f",
+        "left": {
+          "kind": "text",
+          "text": "Tenemos que..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We have to..."
+        }
+      },
+      {
+        "id": "121dc89c-2e91-4734-ace1-dc6b931efeb1",
+        "left": {
+          "kind": "text",
+          "text": "buscar un perro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "find a dog"
+        }
+      },
+      {
+        "id": "8863b8e0-f2d1-4786-a5b2-fb74d9f3c8e9",
+        "left": {
+          "kind": "text",
+          "text": "coger el teleférico"
+        },
+        "right": {
+          "kind": "text",
+          "text": "take the cable car"
+        }
+      },
+      {
+        "id": "1305cdc6-e52a-4af7-b070-d71243fd1e8c",
+        "left": {
+          "kind": "text",
+          "text": "comer churros"
+        },
+        "right": {
+          "kind": "text",
+          "text": "eat churros"
+        }
+      },
+      {
+        "id": "8d11721e-7306-46cf-93e7-0524c82b9373",
+        "left": {
+          "kind": "text",
+          "text": "comprar una postal"
+        },
+        "right": {
+          "kind": "text",
+          "text": "buy a postcard"
+        }
+      },
+      {
+        "id": "9c5145bb-e901-477a-b92d-0ce83d6daee4",
+        "left": {
+          "kind": "text",
+          "text": "dibujar (el león)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "draw (the lion)"
+        }
+      },
+      {
+        "id": "57008871-bb62-42a9-9289-10c6401458c6",
+        "left": {
+          "kind": "text",
+          "text": "guardar la entrada"
+        },
+        "right": {
+          "kind": "text",
+          "text": "keep the ticket"
+        }
+      },
+      {
+        "id": "584e6a52-5333-474e-a9eb-dc6d423e14ec",
+        "left": {
+          "kind": "text",
+          "text": "ir a la churrería"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go to the churros shop"
+        }
+      },
+      {
+        "id": "6d48680b-3acd-4c08-a4b6-e7357c572064",
+        "left": {
+          "kind": "text",
+          "text": "ir al estadio Santiago Bernabéu"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Santiago Bernabéu Stadium"
+        }
+      },
+      {
+        "id": "3e8a1291-2858-4d94-8bb1-278f20621001",
+        "left": {
+          "kind": "text",
+          "text": "ir al parque del Retiro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "go to Retiro Park"
+        }
+      },
+      {
+        "id": "5c356cea-4ff2-47db-8407-aa69048c059d",
+        "left": {
+          "kind": "text",
+          "text": "sacar fotos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "take photos"
+        }
+      },
+      {
+        "id": "8ec2c5c9-9425-48f9-8ee8-9dd855938bc9",
+        "left": {
+          "kind": "text",
+          "text": "ver un cuadro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "see a painting"
+        }
+      },
+      {
+        "id": "5df97816-1e80-4735-85a5-6a6db0077d13",
+        "left": {
+          "kind": "text",
+          "text": "¡Lo vamos a pasar guay!"
+        },
+        "right": {
+          "kind": "text",
+          "text": "We are going to have a brilliant time!"
+        }
+      },
+      {
+        "id": "a4d8f34d-73bf-4c55-a12d-3be5f824d466",
+        "left": {
+          "kind": "text",
+          "text": "Vamos a visitar / ver..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We are going to visit / see..."
+        }
+      },
+      {
+        "id": "7d67f4e2-a5dd-4c04-b1da-7c67dea18497",
+        "left": {
+          "kind": "text",
+          "text": "el parque más grande de la ciudad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the biggest park in the city"
+        }
+      },
+      {
+        "id": "71482afb-9af5-4686-a9ed-8b584f9a35cf",
+        "left": {
+          "kind": "text",
+          "text": "la tienda más famosa de Madrid"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the most famous shop in Madrid"
+        }
+      },
+      {
+        "id": "cac4758c-45cb-41e5-9c92-c8e00c270d71",
+        "left": {
+          "kind": "text",
+          "text": "los museos más espectaculares"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the most spectacular museums"
+        }
+      },
+      {
+        "id": "f16dbee4-707c-42ae-bf27-e67ddeb9c18f",
+        "left": {
+          "kind": "text",
+          "text": "las tiendas más antiguas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the oldest shops"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

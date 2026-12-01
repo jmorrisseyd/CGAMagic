@@ -1,0 +1,237 @@
+{
+  "set": {
+    "id": "272a51f6-4110-470d-b2af-55d601d6d713",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 7: Numbers, Colours & Classroom",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "77598d99-7c24-46be-8f2e-17a760cea211",
+        "left": {
+          "kind": "text",
+          "text": "uno"
+        },
+        "right": {
+          "kind": "text",
+          "text": "one"
+        }
+      },
+      {
+        "id": "f8d8a51f-8ec5-4a7c-91f3-a005fb477476",
+        "left": {
+          "kind": "text",
+          "text": "dos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "two"
+        }
+      },
+      {
+        "id": "f2b5623f-2ee7-43a4-816a-684ec42e55b5",
+        "left": {
+          "kind": "text",
+          "text": "tres"
+        },
+        "right": {
+          "kind": "text",
+          "text": "three"
+        }
+      },
+      {
+        "id": "09dcd46f-ec5d-40db-91ad-a542226a4b0d",
+        "left": {
+          "kind": "text",
+          "text": "cuatro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "four"
+        }
+      },
+      {
+        "id": "a77d61c0-e70e-4e5d-a2c6-3295bacebfd4",
+        "left": {
+          "kind": "text",
+          "text": "cinco"
+        },
+        "right": {
+          "kind": "text",
+          "text": "five"
+        }
+      },
+      {
+        "id": "a93ac6e6-e6b4-4dd2-a191-892b1e0bd442",
+        "left": {
+          "kind": "text",
+          "text": "seis"
+        },
+        "right": {
+          "kind": "text",
+          "text": "six"
+        }
+      },
+      {
+        "id": "d6885683-a555-4095-9cc2-81cb8c268890",
+        "left": {
+          "kind": "text",
+          "text": "siete"
+        },
+        "right": {
+          "kind": "text",
+          "text": "seven"
+        }
+      },
+      {
+        "id": "0c0e0ca6-dbc0-482d-96be-79b10183690d",
+        "left": {
+          "kind": "text",
+          "text": "ocho"
+        },
+        "right": {
+          "kind": "text",
+          "text": "eight"
+        }
+      },
+      {
+        "id": "80719c94-a75d-41b8-80c9-c3219f87c5ce",
+        "left": {
+          "kind": "text",
+          "text": "nueve"
+        },
+        "right": {
+          "kind": "text",
+          "text": "nine"
+        }
+      },
+      {
+        "id": "f6622261-60a9-4fcb-809a-39902455b472",
+        "left": {
+          "kind": "text",
+          "text": "diez"
+        },
+        "right": {
+          "kind": "text",
+          "text": "ten"
+        }
+      },
+      {
+        "id": "5f54e028-5d8d-42f3-b90e-cead1de23643",
+        "left": {
+          "kind": "text",
+          "text": "rojo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "red"
+        }
+      },
+      {
+        "id": "32368259-387f-4f29-be31-c779982f8bd7",
+        "left": {
+          "kind": "text",
+          "text": "azul"
+        },
+        "right": {
+          "kind": "text",
+          "text": "blue"
+        }
+      },
+      {
+        "id": "850a547a-0d01-4177-8350-273a17c365e3",
+        "left": {
+          "kind": "text",
+          "text": "verde"
+        },
+        "right": {
+          "kind": "text",
+          "text": "green"
+        }
+      },
+      {
+        "id": "39e223be-3d84-421d-ba79-867d316d113a",
+        "left": {
+          "kind": "text",
+          "text": "amarillo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "yellow"
+        }
+      },
+      {
+        "id": "61f6060b-8ba4-4ed6-aa8b-7e6500879bb3",
+        "left": {
+          "kind": "text",
+          "text": "negro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "black"
+        }
+      },
+      {
+        "id": "4f86a3a7-029c-4631-bc55-afaafbcdd04f",
+        "left": {
+          "kind": "text",
+          "text": "blanco"
+        },
+        "right": {
+          "kind": "text",
+          "text": "white"
+        }
+      },
+      {
+        "id": "a3f4a072-3199-4ac8-bc39-d2d0c6fa975d",
+        "left": {
+          "kind": "text",
+          "text": "un bolígrafo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a pen"
+        }
+      },
+      {
+        "id": "adcd975e-4f2b-477b-b5f5-45d5b7feaa82",
+        "left": {
+          "kind": "text",
+          "text": "un libro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a book"
+        }
+      },
+      {
+        "id": "0bb1294d-8c21-45c9-b122-b3798955b2b9",
+        "left": {
+          "kind": "text",
+          "text": "una mesa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a table"
+        }
+      },
+      {
+        "id": "5b25ada4-21ed-43ff-a060-a9d6334b72b6",
+        "left": {
+          "kind": "text",
+          "text": "un profesor"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a teacher"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

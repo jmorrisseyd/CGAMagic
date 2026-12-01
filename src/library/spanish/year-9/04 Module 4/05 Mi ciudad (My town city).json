@@ -1,0 +1,226 @@
+{
+  "set": {
+    "id": "782b5a8d-f74a-47da-88ff-70e7d9f3dea9",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 9 Module 4: Mi ciudad (My town / city)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "18155c3b-82a1-412d-b99a-6e1fd8fed485",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo era tu ciudad antes?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What was your town / city like before?"
+        }
+      },
+      {
+        "id": "a5d533e8-f310-4411-b538-bfa42f905256",
+        "left": {
+          "kind": "text",
+          "text": "Antes..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Before..."
+        }
+      },
+      {
+        "id": "4f33cd2a-083b-462d-a8a7-a582de5f897b",
+        "left": {
+          "kind": "text",
+          "text": "era (bastante) aburrida"
+        },
+        "right": {
+          "kind": "text",
+          "text": "it used to be (quite) boring"
+        }
+      },
+      {
+        "id": "f923ba17-6393-46c3-91fc-9ef58464c0da",
+        "left": {
+          "kind": "text",
+          "text": "era (muy) peligrosa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "it used to be (very) dangerous"
+        }
+      },
+      {
+        "id": "f4b6fc66-4c43-41ed-a839-5c2931e73009",
+        "left": {
+          "kind": "text",
+          "text": "estaba sucia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "it used to be dirty"
+        }
+      },
+      {
+        "id": "1fd8dac4-093f-4cac-a747-c1c45e38ae5f",
+        "left": {
+          "kind": "text",
+          "text": "había mucha basura"
+        },
+        "right": {
+          "kind": "text",
+          "text": "there used to be a lot of rubbish"
+        }
+      },
+      {
+        "id": "624d532b-aad6-4575-b364-e8e66a9f4a68",
+        "left": {
+          "kind": "text",
+          "text": "había mucha contaminación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "there used to be a lot of pollution"
+        }
+      },
+      {
+        "id": "abb6e6c6-f49f-465d-80b9-173891f5d723",
+        "left": {
+          "kind": "text",
+          "text": "había mucha violencia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "there used to be a lot of violence"
+        }
+      },
+      {
+        "id": "61bfaf3c-de7a-41d2-9612-f54da8c83688",
+        "left": {
+          "kind": "text",
+          "text": "no había medios de transporte público"
+        },
+        "right": {
+          "kind": "text",
+          "text": "there didn't use to be means of public transport"
+        }
+      },
+      {
+        "id": "be2c0aec-c319-40cf-a425-85a436e86220",
+        "left": {
+          "kind": "text",
+          "text": "no había nada para los jóvenes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "there didn't use to be anything for young people"
+        }
+      },
+      {
+        "id": "2125c738-78fd-479a-829c-4e8f5db43692",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo es ahora?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is it like now?"
+        }
+      },
+      {
+        "id": "74c9ff1e-f388-4758-a6ac-4297d2c12934",
+        "left": {
+          "kind": "text",
+          "text": "Ahora..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Now..."
+        }
+      },
+      {
+        "id": "0aafd4ba-9198-4a63-8d4a-074a8ba62069",
+        "left": {
+          "kind": "text",
+          "text": "está limpia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "it is clean"
+        }
+      },
+      {
+        "id": "2720186e-d276-42a5-9cbc-25b1449cc95f",
+        "left": {
+          "kind": "text",
+          "text": "hay menos basura"
+        },
+        "right": {
+          "kind": "text",
+          "text": "there is less rubbish"
+        }
+      },
+      {
+        "id": "bbea31d9-8646-4020-9b69-4d146141d0ad",
+        "left": {
+          "kind": "text",
+          "text": "hay menos contaminación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "there is less pollution"
+        }
+      },
+      {
+        "id": "3b52d257-2d98-424d-85eb-1457e180036b",
+        "left": {
+          "kind": "text",
+          "text": "hay parques y espacios públicos muy bonitos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "there are very nice parks and public spaces"
+        }
+      },
+      {
+        "id": "4426a7cf-83fa-491b-aa7e-d9d91d42b193",
+        "left": {
+          "kind": "text",
+          "text": "hay una red de transporte muy buena"
+        },
+        "right": {
+          "kind": "text",
+          "text": "there is a very good transport network"
+        }
+      },
+      {
+        "id": "19500a6d-c157-4d68-bf54-d57d98d95d64",
+        "left": {
+          "kind": "text",
+          "text": "hay muchas cosas para los jóvenes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "there are lots of things for young people"
+        }
+      },
+      {
+        "id": "d0fda313-cb3e-4ccb-a857-b5b0df2e91e6",
+        "left": {
+          "kind": "text",
+          "text": "no tiene barrios peligrosos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "it doesn't have dangerous neighbourhoods"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

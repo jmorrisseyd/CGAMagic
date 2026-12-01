@@ -1,0 +1,710 @@
+{
+  "set": {
+    "id": "e88a178d-7235-4fd1-8ab1-abe09b7dab69",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 7 Module 5: All vocab",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "525a47ee-b8f7-41af-944c-c3eaa7ad2932",
+        "left": {
+          "kind": "text",
+          "text": "Navego por internet."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I surf the net."
+        }
+      },
+      {
+        "id": "d68a6076-d4d1-4281-8c3d-f986df1cc007",
+        "left": {
+          "kind": "text",
+          "text": "Juego con mi ordenador."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I play with my computer."
+        }
+      },
+      {
+        "id": "aded6e4a-08eb-4e01-8563-27915c6d6d02",
+        "left": {
+          "kind": "text",
+          "text": "todos los días"
+        },
+        "right": {
+          "kind": "text",
+          "text": "every day"
+        }
+      },
+      {
+        "id": "7823a120-bc6f-43fd-abad-135324a0df87",
+        "left": {
+          "kind": "text",
+          "text": "los lunes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "on Mondays"
+        }
+      },
+      {
+        "id": "f0d3a44d-f0cf-4df9-ac06-19e26aedb6c7",
+        "left": {
+          "kind": "text",
+          "text": "una vez por semana"
+        },
+        "right": {
+          "kind": "text",
+          "text": "once a week"
+        }
+      },
+      {
+        "id": "23397837-e82c-4e24-863a-7b2858116a19",
+        "left": {
+          "kind": "text",
+          "text": "dos veces a la semana"
+        },
+        "right": {
+          "kind": "text",
+          "text": "twice a week"
+        }
+      },
+      {
+        "id": "4060521b-76c0-43e3-a00f-ce91cd55539b",
+        "left": {
+          "kind": "text",
+          "text": "los fines de semana"
+        },
+        "right": {
+          "kind": "text",
+          "text": "at weekends"
+        }
+      },
+      {
+        "id": "1d87b81a-6afe-4f73-a2bf-eb14c6cab819",
+        "left": {
+          "kind": "text",
+          "text": "nunca"
+        },
+        "right": {
+          "kind": "text",
+          "text": "never"
+        }
+      },
+      {
+        "id": "4a189fd4-91cf-484d-b73e-68519b6a6c82",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué deportes haces?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What sports do you do?"
+        }
+      },
+      {
+        "id": "703672e6-9658-4848-9762-d8b4f255b458",
+        "left": {
+          "kind": "text",
+          "text": "Hago atletismo."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I do athletics."
+        }
+      },
+      {
+        "id": "8335f30b-32d6-45af-bb9d-e6ca06674887",
+        "left": {
+          "kind": "text",
+          "text": "Hago ciclismo."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I do/go cycling."
+        }
+      },
+      {
+        "id": "fdc1e126-8453-4689-b434-471ca6771375",
+        "left": {
+          "kind": "text",
+          "text": "Hago equitación."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I do/go riding."
+        }
+      },
+      {
+        "id": "3639e032-39f6-432c-9dca-3c6e39c8dc6e",
+        "left": {
+          "kind": "text",
+          "text": "Hago esquí."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I do/go skiing."
+        }
+      },
+      {
+        "id": "2a18466f-8211-4a05-9081-51a6447e82ab",
+        "left": {
+          "kind": "text",
+          "text": "Hago natación."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I do/go swimming."
+        }
+      },
+      {
+        "id": "18343c16-7c8d-48b8-9707-4d76aeab6a5e",
+        "left": {
+          "kind": "text",
+          "text": "Hago patinaje."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I do/go skating."
+        }
+      },
+      {
+        "id": "b7a005d8-d23b-46a4-b605-c2f801f70507",
+        "left": {
+          "kind": "text",
+          "text": "Juego al baloncesto."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I play basketball."
+        }
+      },
+      {
+        "id": "169f4e5f-b5cf-40b9-a466-34cd1f7a5f59",
+        "left": {
+          "kind": "text",
+          "text": "Juego al fútbol."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I play football."
+        }
+      },
+      {
+        "id": "577d697c-26b9-42a1-a392-c204a517a291",
+        "left": {
+          "kind": "text",
+          "text": "Juego al hockey."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I play hockey."
+        }
+      },
+      {
+        "id": "6dca8945-5def-409d-abc2-dec9b4ab75d4",
+        "left": {
+          "kind": "text",
+          "text": "Juego al tenis."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I play tennis."
+        }
+      },
+      {
+        "id": "ae8d1659-238f-4dcc-b842-fc75b2cecf66",
+        "left": {
+          "kind": "text",
+          "text": "Juego al voleibol."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I play volleyball."
+        }
+      },
+      {
+        "id": "4c97b65e-caa7-449d-aadb-fc596d320b42",
+        "left": {
+          "kind": "text",
+          "text": "No hago deporte."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I don't do any sports."
+        }
+      },
+      {
+        "id": "5ecfd820-e759-4a0d-bdab-0679bd7fa255",
+        "left": {
+          "kind": "text",
+          "text": "Son las ocho menos veinte."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's twenty to eight."
+        }
+      },
+      {
+        "id": "46408186-ac46-4a75-b3d9-fc43d84421d9",
+        "left": {
+          "kind": "text",
+          "text": "Son las nueve menos cuarto."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's quarter to nine."
+        }
+      },
+      {
+        "id": "a87642c9-2363-4123-a3d3-1dc9e1d332d1",
+        "left": {
+          "kind": "text",
+          "text": "Son las diez menos diez."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's ten to ten."
+        }
+      },
+      {
+        "id": "e1450bc7-cb7e-4334-8d21-bd81d7fa7abd",
+        "left": {
+          "kind": "text",
+          "text": "Son las once menos cinco."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's five to eleven."
+        }
+      },
+      {
+        "id": "f082ab15-46cc-46e0-be03-44f564bbe68e",
+        "left": {
+          "kind": "text",
+          "text": "Son las doce."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's midday/midnight."
+        }
+      },
+      {
+        "id": "c671e57b-9607-4d90-a22b-f9458d836711",
+        "left": {
+          "kind": "text",
+          "text": "de la mañana"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the morning"
+        }
+      },
+      {
+        "id": "0636d21d-2509-497c-b28d-43a6db2456cf",
+        "left": {
+          "kind": "text",
+          "text": "de la tarde"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the afternoon"
+        }
+      },
+      {
+        "id": "fa60790e-025e-42a7-a7e2-98e566841671",
+        "left": {
+          "kind": "text",
+          "text": "de la noche"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the evening"
+        }
+      },
+      {
+        "id": "9f5fbfc8-465c-4a7e-885c-ada6e1d83f03",
+        "left": {
+          "kind": "text",
+          "text": "¿A qué hora comes?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "At what time do you eat?"
+        }
+      },
+      {
+        "id": "f299de18-4181-4c78-aa95-8567e6d47071",
+        "left": {
+          "kind": "text",
+          "text": "¿A qué hora vas al cine?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "At what time do you go to the cinema?"
+        }
+      },
+      {
+        "id": "28b1b2b5-230f-4766-95eb-65e35a3b233e",
+        "left": {
+          "kind": "text",
+          "text": "¿A qué hora escuchas música?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "At what time do you listen to music?"
+        }
+      },
+      {
+        "id": "1633089e-bd74-49e8-835c-1e0061c53b49",
+        "left": {
+          "kind": "text",
+          "text": "¿A qué hora sales con tus amigos?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "At what time do you go out with your friends?"
+        }
+      },
+      {
+        "id": "0e3373d6-01f3-47bb-ad46-90fbe2e542d6",
+        "left": {
+          "kind": "text",
+          "text": "¿A qué hora vas de compras?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "At what time do you go shopping?"
+        }
+      },
+      {
+        "id": "92ecf9b0-29fe-476c-b552-566b5e37312d",
+        "left": {
+          "kind": "text",
+          "text": "¿A qué hora navegas por internet?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "At what time do you surf the net?"
+        }
+      },
+      {
+        "id": "65f42460-7c24-4b30-837c-aff7884fec9e",
+        "left": {
+          "kind": "text",
+          "text": "¿A qué hora ves la televisión?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "At what time do you watch TV?"
+        }
+      },
+      {
+        "id": "7d89966c-749d-4cae-8e53-56d1ace179f8",
+        "left": {
+          "kind": "text",
+          "text": "A las dos."
+        },
+        "right": {
+          "kind": "text",
+          "text": "At two o'clock."
+        }
+      },
+      {
+        "id": "5a5fc48a-82f1-49e5-9ae5-44ee5e690246",
+        "left": {
+          "kind": "text",
+          "text": "Prefiero ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I prefer ..."
+        }
+      },
+      {
+        "id": "f78f2c50-2126-48d8-8b97-febf99f33259",
+        "left": {
+          "kind": "text",
+          "text": "jugar al fútbol"
+        },
+        "right": {
+          "kind": "text",
+          "text": "playing football"
+        }
+      },
+      {
+        "id": "e0301f7e-a394-4790-8b30-8da20d89cb43",
+        "left": {
+          "kind": "text",
+          "text": "hacer atletismo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "doing athletics"
+        }
+      },
+      {
+        "id": "da7f770d-5e86-44f3-8255-9c39c90566b3",
+        "left": {
+          "kind": "text",
+          "text": "navegar por internet"
+        },
+        "right": {
+          "kind": "text",
+          "text": "surfing the internet"
+        }
+      },
+      {
+        "id": "863d1f37-d374-4af9-86e7-8bb3d02a5071",
+        "left": {
+          "kind": "text",
+          "text": "ir al cine"
+        },
+        "right": {
+          "kind": "text",
+          "text": "going to the cinema"
+        }
+      },
+      {
+        "id": "e4d574c3-d5d3-4450-a800-83d951b8fe05",
+        "left": {
+          "kind": "text",
+          "text": "salir con mis amigos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "going out with my friends"
+        }
+      },
+      {
+        "id": "68c8ed11-e23d-45e7-a620-5e0ff60519af",
+        "left": {
+          "kind": "text",
+          "text": "ver la televisión"
+        },
+        "right": {
+          "kind": "text",
+          "text": "watching television"
+        }
+      },
+      {
+        "id": "df5e9745-8d7a-42ae-99ae-a634651ad786",
+        "left": {
+          "kind": "text",
+          "text": "hacer mis deberes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "doing my homework"
+        }
+      },
+      {
+        "id": "039f33f3-2229-4886-8afb-4dca92fcd68c",
+        "left": {
+          "kind": "text",
+          "text": "escuchar música"
+        },
+        "right": {
+          "kind": "text",
+          "text": "listening to music"
+        }
+      },
+      {
+        "id": "cf741d6c-8523-4403-9139-d751688ed496",
+        "left": {
+          "kind": "text",
+          "text": "ir de compras"
+        },
+        "right": {
+          "kind": "text",
+          "text": "going shopping"
+        }
+      },
+      {
+        "id": "3f6bc402-40c5-40cf-970e-c84204548c6d",
+        "left": {
+          "kind": "text",
+          "text": "hacer natación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "going swimming"
+        }
+      },
+      {
+        "id": "0c0b4e92-c18f-45bd-a317-f8be58dadf57",
+        "left": {
+          "kind": "text",
+          "text": "¿Por qué?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Why?"
+        }
+      },
+      {
+        "id": "4a710c0c-621b-4660-9bfb-4520bcaebf5a",
+        "left": {
+          "kind": "text",
+          "text": "Porque es ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Because it's ..."
+        }
+      },
+      {
+        "id": "7909707c-9287-4bf9-bac6-b4624ba2912c",
+        "left": {
+          "kind": "text",
+          "text": "aburrido"
+        },
+        "right": {
+          "kind": "text",
+          "text": "boring"
+        }
+      },
+      {
+        "id": "00b5d2ba-7aa4-4569-a643-d8de926a624c",
+        "left": {
+          "kind": "text",
+          "text": "barato"
+        },
+        "right": {
+          "kind": "text",
+          "text": "cheap"
+        }
+      },
+      {
+        "id": "dafd4367-ee1b-49d5-96ef-e5ac6e7da9a5",
+        "left": {
+          "kind": "text",
+          "text": "bueno"
+        },
+        "right": {
+          "kind": "text",
+          "text": "good"
+        }
+      },
+      {
+        "id": "4d91d2e9-cdac-4e32-a6d4-f28f08a6f89a",
+        "left": {
+          "kind": "text",
+          "text": "caro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "expensive"
+        }
+      },
+      {
+        "id": "40beb463-1c8e-45a4-be16-9172b042eeff",
+        "left": {
+          "kind": "text",
+          "text": "divertido"
+        },
+        "right": {
+          "kind": "text",
+          "text": "amusing"
+        }
+      },
+      {
+        "id": "2c7d2e6b-7e43-4305-beb0-07c7504dc6fd",
+        "left": {
+          "kind": "text",
+          "text": "fácil"
+        },
+        "right": {
+          "kind": "text",
+          "text": "easy"
+        }
+      },
+      {
+        "id": "0e5fdbeb-16a6-45a0-9c57-5bd897eb22cb",
+        "left": {
+          "kind": "text",
+          "text": "interesante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "interesting"
+        }
+      },
+      {
+        "id": "f5ef386d-384c-461a-8325-3837054d14dd",
+        "left": {
+          "kind": "text",
+          "text": "sano"
+        },
+        "right": {
+          "kind": "text",
+          "text": "healthy"
+        }
+      },
+      {
+        "id": "9d239325-757b-4bde-9777-cefabc70a3f5",
+        "left": {
+          "kind": "text",
+          "text": "mañana"
+        },
+        "right": {
+          "kind": "text",
+          "text": "tomorrow"
+        }
+      },
+      {
+        "id": "c91e9fdf-95fc-4ef7-8ead-d9af1a0ecd33",
+        "left": {
+          "kind": "text",
+          "text": "la semana que viene"
+        },
+        "right": {
+          "kind": "text",
+          "text": "next week"
+        }
+      },
+      {
+        "id": "010179e5-badf-4c8e-bc88-0dc01a5373b8",
+        "left": {
+          "kind": "text",
+          "text": "este fin de semana"
+        },
+        "right": {
+          "kind": "text",
+          "text": "this weekend"
+        }
+      },
+      {
+        "id": "0a91b7cc-f7cd-42fa-910d-5b9e67c8f2c6",
+        "left": {
+          "kind": "text",
+          "text": "en las vacaciones"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the holidays"
+        }
+      },
+      {
+        "id": "19ebdffd-8a09-4476-9342-260cefc35ee2",
+        "left": {
+          "kind": "text",
+          "text": "sobre todo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "above all"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

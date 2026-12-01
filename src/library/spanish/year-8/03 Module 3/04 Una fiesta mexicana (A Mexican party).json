@@ -1,0 +1,160 @@
+{
+  "set": {
+    "id": "bb69ab3e-d406-4b5a-950f-b62741e8a9bd",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 8 Module 3: Una fiesta mexicana (A Mexican party)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "c8065ca2-0dd2-47c2-8713-af5b1b60fb52",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué vas a traer/comprar?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What are you going to bring/buy?"
+        }
+      },
+      {
+        "id": "4a30dd33-daf6-4313-92c5-fb6fd8ae932c",
+        "left": {
+          "kind": "text",
+          "text": "Voy a traer..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I'm going to bring..."
+        }
+      },
+      {
+        "id": "c997b9c9-35c2-4d0f-9b4b-6394109125c7",
+        "left": {
+          "kind": "text",
+          "text": "quesadillas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "quesadillas (toasted cheese tortillas)"
+        }
+      },
+      {
+        "id": "216007d8-c810-4a39-9be3-ec6deaeb8dec",
+        "left": {
+          "kind": "text",
+          "text": "limonada"
+        },
+        "right": {
+          "kind": "text",
+          "text": "lemonade"
+        }
+      },
+      {
+        "id": "ecf0b507-04b8-4c4d-a165-f2ccb6ca8b27",
+        "left": {
+          "kind": "text",
+          "text": "Voy a comprar..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am going to buy..."
+        }
+      },
+      {
+        "id": "1ea20545-7f88-428c-bf1f-0dd4bc547c66",
+        "left": {
+          "kind": "text",
+          "text": "una lechuga"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a lettuce"
+        }
+      },
+      {
+        "id": "afc9c3f6-893e-44e3-a267-3ad3e46d131f",
+        "left": {
+          "kind": "text",
+          "text": "un pimiento verde/rojo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a green/red pepper"
+        }
+      },
+      {
+        "id": "82be6b2d-7b1c-4f4c-ac5b-84a6656cebeb",
+        "left": {
+          "kind": "text",
+          "text": "un aguacate"
+        },
+        "right": {
+          "kind": "text",
+          "text": "an avocado"
+        }
+      },
+      {
+        "id": "b37f2716-6011-42e9-916e-14e7ed353401",
+        "left": {
+          "kind": "text",
+          "text": "un kilo de tomates"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a kilo of tomatoes"
+        }
+      },
+      {
+        "id": "684ccd2a-edbf-4633-8b16-5656bd0aaac3",
+        "left": {
+          "kind": "text",
+          "text": "medio kilo de queso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "half a kilo of cheese"
+        }
+      },
+      {
+        "id": "e7deba67-814e-4a13-a8f4-1e93c44c560f",
+        "left": {
+          "kind": "text",
+          "text": "200 gramos de pollo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "200 grammes of chicken"
+        }
+      },
+      {
+        "id": "93a259d8-ad97-4c1d-8e72-7225651d8b2d",
+        "left": {
+          "kind": "text",
+          "text": "Un paquete de tortillas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a packet of tortilla wraps"
+        }
+      },
+      {
+        "id": "87e15079-ca19-4c7e-a820-077fbbafe20e",
+        "left": {
+          "kind": "text",
+          "text": "una botella de limonada"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a bottle of lemonade"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

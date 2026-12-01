@@ -1,0 +1,160 @@
+{
+  "set": {
+    "id": "a9884688-7c98-48e1-8dd5-3869e2949a2c",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 9 Module 2: ¿Cómo eres? (What are you like?)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "057bb3bc-f0dc-4ae3-ac24-1c7020505fdc",
+        "left": {
+          "kind": "text",
+          "text": "En mi opinión, soy..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "In my opinion, I am..."
+        }
+      },
+      {
+        "id": "e5488b26-f36d-421d-b381-fc9c340f8872",
+        "left": {
+          "kind": "text",
+          "text": "Creo / Pienso que soy..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I think I am..."
+        }
+      },
+      {
+        "id": "bd7e5ff4-dc0e-473b-ab4b-4118de3a9cf5",
+        "left": {
+          "kind": "text",
+          "text": "Soy muy / bastante..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am very / quite..."
+        }
+      },
+      {
+        "id": "a25d6025-9905-443e-ad31-7cb5a703c9ea",
+        "left": {
+          "kind": "text",
+          "text": "ambicioso/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "ambitious"
+        }
+      },
+      {
+        "id": "69618ade-1b69-47ff-80dc-8c13ea9153e4",
+        "left": {
+          "kind": "text",
+          "text": "creativo/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "creative"
+        }
+      },
+      {
+        "id": "70dafee7-4cdf-4a73-9e66-8178efc6573b",
+        "left": {
+          "kind": "text",
+          "text": "independiente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "independent"
+        }
+      },
+      {
+        "id": "d6903d3d-9841-4f73-b5e2-d95c91003b79",
+        "left": {
+          "kind": "text",
+          "text": "inteligente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "intelligent"
+        }
+      },
+      {
+        "id": "a7abe9ab-c08d-46f1-9452-b5c2779ab1ea",
+        "left": {
+          "kind": "text",
+          "text": "organizado/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "organised"
+        }
+      },
+      {
+        "id": "bdf1460f-69b5-4c9b-8082-e690dfae6ca5",
+        "left": {
+          "kind": "text",
+          "text": "paciente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "patient"
+        }
+      },
+      {
+        "id": "96bc7d76-c837-4132-b3b8-8b86c8bdabb1",
+        "left": {
+          "kind": "text",
+          "text": "práctico/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "practical"
+        }
+      },
+      {
+        "id": "e22cd692-1274-4ce6-9bbc-a01a0291a66c",
+        "left": {
+          "kind": "text",
+          "text": "responsable"
+        },
+        "right": {
+          "kind": "text",
+          "text": "responsible"
+        }
+      },
+      {
+        "id": "033b8d05-6458-49c1-8675-cadc45839015",
+        "left": {
+          "kind": "text",
+          "text": "serio/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "serious"
+        }
+      },
+      {
+        "id": "4d889959-79a9-4cb9-986f-3631c5259d52",
+        "left": {
+          "kind": "text",
+          "text": "sociable"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sociable"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

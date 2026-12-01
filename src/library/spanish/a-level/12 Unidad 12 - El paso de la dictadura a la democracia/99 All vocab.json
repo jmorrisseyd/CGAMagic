@@ -1,0 +1,2613 @@
+{
+  "set": {
+    "id": "85f1755b-2a06-4e92-a18c-b9bcaee9812c",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish A Level Unidad 12 - El paso de la dictadura a la democracia: All vocab",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "8c1000ab-fafc-4ffb-a7df-76a133a87f3e",
+        "left": {
+          "kind": "text",
+          "text": "adelantar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to advance"
+        }
+      },
+      {
+        "id": "e57dff51-4c01-459e-b99a-e05d98fbb3f9",
+        "left": {
+          "kind": "text",
+          "text": "el alivio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "relief"
+        }
+      },
+      {
+        "id": "be77f76d-0701-4284-911c-e741db5562df",
+        "left": {
+          "kind": "text",
+          "text": "amenazar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to threaten"
+        }
+      },
+      {
+        "id": "6f3c3351-edfa-497f-8449-fa6196644727",
+        "left": {
+          "kind": "text",
+          "text": "el asaltante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "attacker"
+        }
+      },
+      {
+        "id": "6f2a4aad-d4aa-4cab-acc5-2160a8254a11",
+        "left": {
+          "kind": "text",
+          "text": "asegurar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to ensure"
+        }
+      },
+      {
+        "id": "797c1186-63ae-4f1d-8b8b-b785ed4d4507",
+        "left": {
+          "kind": "text",
+          "text": "el asiento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "seat"
+        }
+      },
+      {
+        "id": "38b63982-4f21-400c-995d-70bba69272ac",
+        "left": {
+          "kind": "text",
+          "text": "chocar de pleno"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to meet head on"
+        }
+      },
+      {
+        "id": "144c08ad-3bfa-4d88-bfdb-301f9df48d51",
+        "left": {
+          "kind": "text",
+          "text": "confiar (confío)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to trust"
+        }
+      },
+      {
+        "id": "f746e1ea-5d56-4efe-808e-208f84ed0cf6",
+        "left": {
+          "kind": "text",
+          "text": "el cuartel"
+        },
+        "right": {
+          "kind": "text",
+          "text": "barracks"
+        }
+      },
+      {
+        "id": "4a805121-00ae-4828-b480-770d2aaaa373",
+        "left": {
+          "kind": "text",
+          "text": "desafiar (desafío)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to challenge"
+        }
+      },
+      {
+        "id": "7a40831f-cfc7-4678-8db5-77a812d93575",
+        "left": {
+          "kind": "text",
+          "text": "devolver (devuelvo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to return, give back"
+        }
+      },
+      {
+        "id": "d26276a2-e3ee-43f1-8da8-9ce073a2f45a",
+        "left": {
+          "kind": "text",
+          "text": "el/la dirigente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "leader"
+        }
+      },
+      {
+        "id": "ffb73efe-032a-472a-bf6c-6572cbee988b",
+        "left": {
+          "kind": "text",
+          "text": "el disparo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "shot"
+        }
+      },
+      {
+        "id": "6157c4b1-f834-4cd6-81a5-8a56f11c79db",
+        "left": {
+          "kind": "text",
+          "text": "enfrentarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to oppose"
+        }
+      },
+      {
+        "id": "b021c461-7df1-42ee-a2e2-76a096b5841a",
+        "left": {
+          "kind": "text",
+          "text": "entregarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to surrender"
+        }
+      },
+      {
+        "id": "481d1020-9fa3-4678-bef8-ca6da543e628",
+        "left": {
+          "kind": "text",
+          "text": "en vez de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "instead of"
+        }
+      },
+      {
+        "id": "efd6ba19-ed70-45f3-8ab7-37476ff6e0de",
+        "left": {
+          "kind": "text",
+          "text": "el golpe de estado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "military coup"
+        }
+      },
+      {
+        "id": "fd2a7542-6000-4de3-86f7-768224417991",
+        "left": {
+          "kind": "text",
+          "text": "el golpista"
+        },
+        "right": {
+          "kind": "text",
+          "text": "conspirator"
+        }
+      },
+      {
+        "id": "fc486012-0447-472b-8365-f0e3e49be35c",
+        "left": {
+          "kind": "text",
+          "text": "la intervención."
+        },
+        "right": {
+          "kind": "text",
+          "text": "intervention"
+        }
+      },
+      {
+        "id": "1316ffe0-e909-425f-b302-e90706c47ca1",
+        "left": {
+          "kind": "text",
+          "text": "irrumpir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to rush in"
+        }
+      },
+      {
+        "id": "f946a3a4-7034-45c8-a754-2a5ce8586657",
+        "left": {
+          "kind": "text",
+          "text": "de madrugada"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the early morning"
+        }
+      },
+      {
+        "id": "7ac5dc6d-ad8d-4c0c-b15f-2c7fd2ce1c3c",
+        "left": {
+          "kind": "text",
+          "text": "el milagro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "miracle"
+        }
+      },
+      {
+        "id": "6ec51f7c-779b-41f2-857e-c79c628d8781",
+        "left": {
+          "kind": "text",
+          "text": "la pancarta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "banner"
+        }
+      },
+      {
+        "id": "7bf9e93a-44a5-4a6f-8c82-96f95d0b15c2",
+        "left": {
+          "kind": "text",
+          "text": "el papel"
+        },
+        "right": {
+          "kind": "text",
+          "text": "role"
+        }
+      },
+      {
+        "id": "d6420a1c-0b11-4845-9558-9829266e4da0",
+        "left": {
+          "kind": "text",
+          "text": "pegarle un tiro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to shoot"
+        }
+      },
+      {
+        "id": "7fdd62b3-b9bc-41b7-b68e-12acfa315fa6",
+        "left": {
+          "kind": "text",
+          "text": "permanecer (permanezco)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to remain"
+        }
+      },
+      {
+        "id": "f75214af-fec4-4c63-b528-ed94c7b1a597",
+        "left": {
+          "kind": "text",
+          "text": "el peso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "weight"
+        }
+      },
+      {
+        "id": "60335548-f345-445d-a145-3012e88bf3de",
+        "left": {
+          "kind": "text",
+          "text": "presagiar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be an omen of"
+        }
+      },
+      {
+        "id": "19b4557c-6bb7-48a1-a877-19794eea4dd5",
+        "left": {
+          "kind": "text",
+          "text": "el presentimiento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "inkling"
+        }
+      },
+      {
+        "id": "7dd85be7-6da0-4c95-a21a-72dfed33871a",
+        "left": {
+          "kind": "text",
+          "text": "pretender"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to try to"
+        }
+      },
+      {
+        "id": "d144da2d-5104-4184-8fd5-7a760473cdd5",
+        "left": {
+          "kind": "text",
+          "text": "el reinado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "reign"
+        }
+      },
+      {
+        "id": "42872785-7457-4ad8-8f4f-d605c4004763",
+        "left": {
+          "kind": "text",
+          "text": "la rendición"
+        },
+        "right": {
+          "kind": "text",
+          "text": "surrender"
+        }
+      },
+      {
+        "id": "2c7df40a-c3f9-4af0-ae91-16dc78ecaa31",
+        "left": {
+          "kind": "text",
+          "text": "retener (retengo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to retain"
+        }
+      },
+      {
+        "id": "f3dabf85-cf74-4926-af93-b8115baaaf57",
+        "left": {
+          "kind": "text",
+          "text": "rezar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to carry a message"
+        }
+      },
+      {
+        "id": "a9ed87d8-10e6-428a-ac3a-a80b3e0c9c3e",
+        "left": {
+          "kind": "text",
+          "text": "secuestrar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to kidnap, hijack"
+        }
+      },
+      {
+        "id": "c4b308ff-d346-4276-b1ff-f3cb3e5f8744",
+        "left": {
+          "kind": "text",
+          "text": "la sede"
+        },
+        "right": {
+          "kind": "text",
+          "text": "seat, base"
+        }
+      },
+      {
+        "id": "532da776-222d-47fb-adbe-a97821c6feb6",
+        "left": {
+          "kind": "text",
+          "text": "según"
+        },
+        "right": {
+          "kind": "text",
+          "text": "according to"
+        }
+      },
+      {
+        "id": "425c6695-0886-4a0f-8e9c-8c1f3e4c9b2c",
+        "left": {
+          "kind": "text",
+          "text": "la soberanía nacional"
+        },
+        "right": {
+          "kind": "text",
+          "text": "national sovereignty"
+        }
+      },
+      {
+        "id": "0fe01720-bac4-40fb-a6f4-2094ec9a6403",
+        "left": {
+          "kind": "text",
+          "text": "soportar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to put up with"
+        }
+      },
+      {
+        "id": "d9144cb3-d98a-499b-b7f7-d26173601551",
+        "left": {
+          "kind": "text",
+          "text": "el sublevado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "rebel"
+        }
+      },
+      {
+        "id": "1fe28863-92ea-451d-aa2d-32c380414fff",
+        "left": {
+          "kind": "text",
+          "text": "el suelo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "floor"
+        }
+      },
+      {
+        "id": "7d8bfe1e-c1b0-4f47-93a8-e7d4ff5b502d",
+        "left": {
+          "kind": "text",
+          "text": "la suerte está echada"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the die is cast"
+        }
+      },
+      {
+        "id": "08c08c6f-ac80-4626-99c8-fc1c17228247",
+        "left": {
+          "kind": "text",
+          "text": "el techo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "roof"
+        }
+      },
+      {
+        "id": "ea5b7795-a8f7-4214-be7f-c90b2127417f",
+        "left": {
+          "kind": "text",
+          "text": "tirarse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to throw oneself down"
+        }
+      },
+      {
+        "id": "14839f14-7a86-4dce-9d37-79c20d84bddb",
+        "left": {
+          "kind": "text",
+          "text": "tras"
+        },
+        "right": {
+          "kind": "text",
+          "text": "following, after"
+        }
+      },
+      {
+        "id": "d40b071c-930b-47e5-9ae7-ea32c6d51360",
+        "left": {
+          "kind": "text",
+          "text": "el vencedor"
+        },
+        "right": {
+          "kind": "text",
+          "text": "winner"
+        }
+      },
+      {
+        "id": "a87712d8-44ef-45b3-a984-c51ab073d2a9",
+        "left": {
+          "kind": "text",
+          "text": "abrumador"
+        },
+        "right": {
+          "kind": "text",
+          "text": "overwhelming"
+        }
+      },
+      {
+        "id": "ddf89feb-b282-469f-a3ac-b5f101eaf3ab",
+        "left": {
+          "kind": "text",
+          "text": "acechar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to loom, to stalk"
+        }
+      },
+      {
+        "id": "f7e15d0b-ba01-44e9-93f7-77befb46d065",
+        "left": {
+          "kind": "text",
+          "text": "el acierto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "success"
+        }
+      },
+      {
+        "id": "c3130c88-6b97-44c7-82cc-aa625fcbbdfa",
+        "left": {
+          "kind": "text",
+          "text": "la anulación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "abolition"
+        }
+      },
+      {
+        "id": "2f08c7de-b0fd-42f0-a33c-fc6216a940ce",
+        "left": {
+          "kind": "text",
+          "text": "apostar (apuesto) por"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to back"
+        }
+      },
+      {
+        "id": "0b8aebde-3e03-4f80-b28f-8b8ec02efec9",
+        "left": {
+          "kind": "text",
+          "text": "apoyar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to support"
+        }
+      },
+      {
+        "id": "a7c71ebf-819c-4880-8779-0b470cb74de7",
+        "left": {
+          "kind": "text",
+          "text": "el apoyo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "support"
+        }
+      },
+      {
+        "id": "1501e325-8d8b-4371-9eb7-7cb13f2322dc",
+        "left": {
+          "kind": "text",
+          "text": "aprobar (apruebo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to approve, pass (law)"
+        }
+      },
+      {
+        "id": "ddcb0a34-2671-4b35-8dec-60b0fc6265bf",
+        "left": {
+          "kind": "text",
+          "text": "el asesinato"
+        },
+        "right": {
+          "kind": "text",
+          "text": "murder"
+        }
+      },
+      {
+        "id": "2e270083-fb66-4b9f-8622-1c2b5ca71338",
+        "left": {
+          "kind": "text",
+          "text": "asimilar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to assimilate"
+        }
+      },
+      {
+        "id": "150ef969-280d-43df-a6a2-9dab3a5178f5",
+        "left": {
+          "kind": "text",
+          "text": "la autodestrucción"
+        },
+        "right": {
+          "kind": "text",
+          "text": "self-destruction"
+        }
+      },
+      {
+        "id": "bd455bae-a8af-4dca-9300-feeebd9a54b9",
+        "left": {
+          "kind": "text",
+          "text": "el/la catedrático/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "professor"
+        }
+      },
+      {
+        "id": "3443d082-4dd9-45c2-b257-c92c8d5c8447",
+        "left": {
+          "kind": "text",
+          "text": "colmar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to fill"
+        }
+      },
+      {
+        "id": "69157f1b-253b-412b-af9a-69f7f5a46831",
+        "left": {
+          "kind": "text",
+          "text": "colocar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to place"
+        }
+      },
+      {
+        "id": "17a69db8-029c-4f5a-b3bd-4abaeae07e9c",
+        "left": {
+          "kind": "text",
+          "text": "conciliador"
+        },
+        "right": {
+          "kind": "text",
+          "text": "conciliatory"
+        }
+      },
+      {
+        "id": "f6d77fd7-9612-4303-9d54-4c9450b511f8",
+        "left": {
+          "kind": "text",
+          "text": "confeccionar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to design"
+        }
+      },
+      {
+        "id": "77714ea1-352c-4ce3-9ac8-3620685f8764",
+        "left": {
+          "kind": "text",
+          "text": "consciente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "conscious, aware"
+        }
+      },
+      {
+        "id": "2a3e285e-e444-4c01-a1f5-5673cc7f191d",
+        "left": {
+          "kind": "text",
+          "text": "el consejero"
+        },
+        "right": {
+          "kind": "text",
+          "text": "adviser"
+        }
+      },
+      {
+        "id": "0f6a4aa4-9601-4727-9208-207fb4083379",
+        "left": {
+          "kind": "text",
+          "text": "el consenso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "consensus"
+        }
+      },
+      {
+        "id": "3222239f-4bc7-4872-af55-fd2ffa9c3bbd",
+        "left": {
+          "kind": "text",
+          "text": "las Cortes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Spanish Parliament"
+        }
+      },
+      {
+        "id": "d5bac586-fb5f-42f1-a833-afc9666f5062",
+        "left": {
+          "kind": "text",
+          "text": "culminante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "culminating"
+        }
+      },
+      {
+        "id": "3205f8af-f37f-4904-b3ad-3df7e9f5ccb7",
+        "left": {
+          "kind": "text",
+          "text": "darle (doy) la razón a alguien"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to prove right, to agree"
+        }
+      },
+      {
+        "id": "05dc8dad-a0aa-45bb-81c1-b9fdffb2056d",
+        "left": {
+          "kind": "text",
+          "text": "darse (doy) cuenta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to realise"
+        }
+      },
+      {
+        "id": "476c17bc-496e-4f28-996f-032d2df73b10",
+        "left": {
+          "kind": "text",
+          "text": "desafecto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "disaffected"
+        }
+      },
+      {
+        "id": "efff0847-708a-4efb-ad99-35169b248af4",
+        "left": {
+          "kind": "text",
+          "text": "desmantelar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to take apart"
+        }
+      },
+      {
+        "id": "37718689-ac38-4456-8943-75943c5911c7",
+        "left": {
+          "kind": "text",
+          "text": "destacado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "outstanding"
+        }
+      },
+      {
+        "id": "c607da43-84df-49e3-a64b-c66e711907af",
+        "left": {
+          "kind": "text",
+          "text": "el discurso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "speech"
+        }
+      },
+      {
+        "id": "8b815149-c468-4db3-a174-ab43d469f033",
+        "left": {
+          "kind": "text",
+          "text": "encargar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to put in charge"
+        }
+      },
+      {
+        "id": "ef914916-ebbe-472a-857f-93bef1876cb6",
+        "left": {
+          "kind": "text",
+          "text": "encarrilar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to direct"
+        }
+      },
+      {
+        "id": "19917d1e-220d-4394-bcee-8ca3724a8bb7",
+        "left": {
+          "kind": "text",
+          "text": "enfocar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to focus on"
+        }
+      },
+      {
+        "id": "d64aafc7-0063-4944-8f69-f0bc364ce602",
+        "left": {
+          "kind": "text",
+          "text": "el escaño"
+        },
+        "right": {
+          "kind": "text",
+          "text": "(parliamentary) seat"
+        }
+      },
+      {
+        "id": "06a90403-756c-4c82-b0bd-fef2c618368b",
+        "left": {
+          "kind": "text",
+          "text": "el esfuerzo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "effort"
+        }
+      },
+      {
+        "id": "00a2cec9-6a10-4447-95e2-d68718b87891",
+        "left": {
+          "kind": "text",
+          "text": "evolucionar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to evolve, develop"
+        }
+      },
+      {
+        "id": "8031e2cb-de08-47d4-ad56-dfc83395f6d4",
+        "left": {
+          "kind": "text",
+          "text": "exigir (exijo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to demand"
+        }
+      },
+      {
+        "id": "e6194c90-ceb9-4eda-8be6-60ec17d9f960",
+        "left": {
+          "kind": "text",
+          "text": "fallido"
+        },
+        "right": {
+          "kind": "text",
+          "text": "failed"
+        }
+      },
+      {
+        "id": "cc5e335c-3e3b-4d33-85c0-c9adc34d6660",
+        "left": {
+          "kind": "text",
+          "text": "el historiador"
+        },
+        "right": {
+          "kind": "text",
+          "text": "historian"
+        }
+      },
+      {
+        "id": "dac68b92-7272-4323-9e8c-a37ad289d7de",
+        "left": {
+          "kind": "text",
+          "text": "impulsar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to push"
+        }
+      },
+      {
+        "id": "c85a12c3-1dbd-47fe-a0f2-df699c6ac762",
+        "left": {
+          "kind": "text",
+          "text": "el legado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "legacy"
+        }
+      },
+      {
+        "id": "731ebf5d-d1e2-4d53-b1db-5763993a1d94",
+        "left": {
+          "kind": "text",
+          "text": "la obra"
+        },
+        "right": {
+          "kind": "text",
+          "text": "work, plan"
+        }
+      },
+      {
+        "id": "07703031-8b8b-44c0-aac0-30650c3719ec",
+        "left": {
+          "kind": "text",
+          "text": "el papel clave"
+        },
+        "right": {
+          "kind": "text",
+          "text": "key role"
+        }
+      },
+      {
+        "id": "cafe2f03-94d9-43d6-9bc1-ec067f86fdcb",
+        "left": {
+          "kind": "text",
+          "text": "perpetrar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to carry out"
+        }
+      },
+      {
+        "id": "c64dbdff-6c00-466a-9f86-50de06dc4b67",
+        "left": {
+          "kind": "text",
+          "text": "pertenecer"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to belong"
+        }
+      },
+      {
+        "id": "1bb8cca1-3a02-4dfe-be11-7b1b4cd4d07a",
+        "left": {
+          "kind": "text",
+          "text": "el pluralismo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "pluralism, multiparty"
+        }
+      },
+      {
+        "id": "184c9d7c-5a5e-4b2c-ae49-928b95457589",
+        "left": {
+          "kind": "text",
+          "text": "promulgar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to pass (law)"
+        }
+      },
+      {
+        "id": "3c78c824-7992-4536-958c-294295d325f2",
+        "left": {
+          "kind": "text",
+          "text": "la propuesta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "proposal"
+        }
+      },
+      {
+        "id": "92db7256-3f8a-48d1-8ae1-d96c99df89d0",
+        "left": {
+          "kind": "text",
+          "text": "el protagonista"
+        },
+        "right": {
+          "kind": "text",
+          "text": "hero, main character"
+        }
+      },
+      {
+        "id": "d9e9eeb1-c2c2-4845-99e9-58f887c1c63b",
+        "left": {
+          "kind": "text",
+          "text": "el pueblo español"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Spain, Spanish people"
+        }
+      },
+      {
+        "id": "76f98e59-275f-4ded-81a3-57b16e8199f4",
+        "left": {
+          "kind": "text",
+          "text": "el puesto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "position"
+        }
+      },
+      {
+        "id": "6ca0288a-81cb-45e0-a2eb-5d1e8a6441f1",
+        "left": {
+          "kind": "text",
+          "text": "el punto de no retorno"
+        },
+        "right": {
+          "kind": "text",
+          "text": "point of no return"
+        }
+      },
+      {
+        "id": "3303cf28-9a66-4a8f-963b-6e3426ce96eb",
+        "left": {
+          "kind": "text",
+          "text": "el rechazo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "rejection"
+        }
+      },
+      {
+        "id": "752eef66-d659-4d3e-880d-8c533bf8e4e0",
+        "left": {
+          "kind": "text",
+          "text": "el riesgo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "risk"
+        }
+      },
+      {
+        "id": "9ac57166-eddb-488c-9ace-3088e87c5178",
+        "left": {
+          "kind": "text",
+          "text": "el sindicato"
+        },
+        "right": {
+          "kind": "text",
+          "text": "(trade) union"
+        }
+      },
+      {
+        "id": "49f13da1-c2e2-4505-a485-d321f637f99a",
+        "left": {
+          "kind": "text",
+          "text": "urgir (urjo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to urge"
+        }
+      },
+      {
+        "id": "1015a826-c31a-4711-bf10-08d2430d73ac",
+        "left": {
+          "kind": "text",
+          "text": "acometer"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to undertake"
+        }
+      },
+      {
+        "id": "b20afe56-386e-4a91-bb53-79421962d280",
+        "left": {
+          "kind": "text",
+          "text": "aflorar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to appear, to surface"
+        }
+      },
+      {
+        "id": "0eff5b0f-8692-49b6-99f1-2a4df9fffbf1",
+        "left": {
+          "kind": "text",
+          "text": "aguantar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to put up with"
+        }
+      },
+      {
+        "id": "07a7c267-6933-49af-b045-bc6a77d14d0f",
+        "left": {
+          "kind": "text",
+          "text": "a largo plazo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the long run"
+        }
+      },
+      {
+        "id": "19bebae1-ccd1-46a6-a7f8-340f5bfdef79",
+        "left": {
+          "kind": "text",
+          "text": "amnistiar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to pardon"
+        }
+      },
+      {
+        "id": "f67679b0-6baf-4306-87d8-79ba26dc893d",
+        "left": {
+          "kind": "text",
+          "text": "aperturista"
+        },
+        "right": {
+          "kind": "text",
+          "text": "liberal, liberalising"
+        }
+      },
+      {
+        "id": "03fafb80-1a16-414d-8161-059f0b4f0119",
+        "left": {
+          "kind": "text",
+          "text": "el apoyo popular"
+        },
+        "right": {
+          "kind": "text",
+          "text": "public support"
+        }
+      },
+      {
+        "id": "ed3d4951-fbdd-4ce6-84f5-cd3ce0e66843",
+        "left": {
+          "kind": "text",
+          "text": "atender (atiendo) órdenes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to obey orders"
+        }
+      },
+      {
+        "id": "f0490a9c-2091-4209-afeb-3baf468f733b",
+        "left": {
+          "kind": "text",
+          "text": "el atentado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "attack"
+        }
+      },
+      {
+        "id": "c5f51e03-e638-45c0-979a-989bfa504400",
+        "left": {
+          "kind": "text",
+          "text": "el bando nacionalista"
+        },
+        "right": {
+          "kind": "text",
+          "text": "nationalists"
+        }
+      },
+      {
+        "id": "fbbfbfd1-e0b0-40d9-8b00-8862b25edcef",
+        "left": {
+          "kind": "text",
+          "text": "el bando republicano"
+        },
+        "right": {
+          "kind": "text",
+          "text": "republicans"
+        }
+      },
+      {
+        "id": "1165c180-2d3d-46c9-af96-0fe2185ca302",
+        "left": {
+          "kind": "text",
+          "text": "la carestía"
+        },
+        "right": {
+          "kind": "text",
+          "text": "shortage, lack"
+        }
+      },
+      {
+        "id": "e6cdb14d-0b6f-409e-afaa-81027bc0a840",
+        "left": {
+          "kind": "text",
+          "text": "cautela"
+        },
+        "right": {
+          "kind": "text",
+          "text": "caution, prudence"
+        }
+      },
+      {
+        "id": "2c1a551a-3cf9-4ae4-9919-bed237491651",
+        "left": {
+          "kind": "text",
+          "text": "centrarse en"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to focus on"
+        }
+      },
+      {
+        "id": "90a198a8-bf9d-477d-a789-0c16c8c28436",
+        "left": {
+          "kind": "text",
+          "text": "con miras a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "with a view to"
+        }
+      },
+      {
+        "id": "8c52e6ad-a7fa-4abf-87f9-540f67e309e8",
+        "left": {
+          "kind": "text",
+          "text": "consensuar (consensúo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to reach an agreement"
+        }
+      },
+      {
+        "id": "3f334f9b-05bc-48bb-9947-91683dc20fd1",
+        "left": {
+          "kind": "text",
+          "text": "convocar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to call"
+        }
+      },
+      {
+        "id": "12f2b5a8-f0eb-4f86-bb5a-7a1022d00aa9",
+        "left": {
+          "kind": "text",
+          "text": "el derrocamiento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "overthrow"
+        }
+      },
+      {
+        "id": "8af0c7e2-ad88-4f06-a276-011cb94c8587",
+        "left": {
+          "kind": "text",
+          "text": "destacar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to stand out"
+        }
+      },
+      {
+        "id": "56347892-bb8e-4b83-9975-4eae6c04c95e",
+        "left": {
+          "kind": "text",
+          "text": "la dictadura"
+        },
+        "right": {
+          "kind": "text",
+          "text": "dictatorship"
+        }
+      },
+      {
+        "id": "a4ca9b6f-5042-4f8d-a8ba-9c0b10339534",
+        "left": {
+          "kind": "text",
+          "text": "dimitir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to resign"
+        }
+      },
+      {
+        "id": "b0234639-31c5-405a-9c9f-ebe1886e8494",
+        "left": {
+          "kind": "text",
+          "text": "la dinastía"
+        },
+        "right": {
+          "kind": "text",
+          "text": "dynasty"
+        }
+      },
+      {
+        "id": "87273d7f-89cc-4156-acb0-902f730a5caf",
+        "left": {
+          "kind": "text",
+          "text": "dotar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to equip"
+        }
+      },
+      {
+        "id": "84e219cb-fffc-46e0-ab3e-6723c887d320",
+        "left": {
+          "kind": "text",
+          "text": "embrollar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to complicate"
+        }
+      },
+      {
+        "id": "14d7a7d0-c4cd-499e-be6c-ca839a54ca3c",
+        "left": {
+          "kind": "text",
+          "text": "emprender"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to start, undertake"
+        }
+      },
+      {
+        "id": "df3159fc-028c-4278-ae27-759762542e96",
+        "left": {
+          "kind": "text",
+          "text": "en el seno del partido"
+        },
+        "right": {
+          "kind": "text",
+          "text": "within the party"
+        }
+      },
+      {
+        "id": "5b511a9b-277a-4f4a-b15d-e08597f9c4a4",
+        "left": {
+          "kind": "text",
+          "text": "en vigor"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in force"
+        }
+      },
+      {
+        "id": "54ad393c-e6df-47e4-b331-ea64cefe3cab",
+        "left": {
+          "kind": "text",
+          "text": "esperanzado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "hopeful"
+        }
+      },
+      {
+        "id": "e794d6ef-a33d-4bb7-a478-527da5bf90ef",
+        "left": {
+          "kind": "text",
+          "text": "estar por la labor (estoy)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be prepared to"
+        }
+      },
+      {
+        "id": "552034bc-c79c-43f3-b32e-36c0c3e174ac",
+        "left": {
+          "kind": "text",
+          "text": "la fidelidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "loyalty"
+        }
+      },
+      {
+        "id": "163c3567-8aa8-400a-bb17-be82786797c9",
+        "left": {
+          "kind": "text",
+          "text": "la fuente de conflictos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "source of conflict"
+        }
+      },
+      {
+        "id": "bb7a7741-195d-4df2-abe6-4e3d07d2b092",
+        "left": {
+          "kind": "text",
+          "text": "ganar terreno a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to gain ground"
+        }
+      },
+      {
+        "id": "dc4df0bc-22e6-4951-8c86-d8bf922714e9",
+        "left": {
+          "kind": "text",
+          "text": "el golpe de estado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "coup d’état"
+        }
+      },
+      {
+        "id": "4432c100-97de-4f62-925f-7ab7eb67574b",
+        "left": {
+          "kind": "text",
+          "text": "los grises"
+        },
+        "right": {
+          "kind": "text",
+          "text": "(grey uniform) national police under Franco"
+        }
+      },
+      {
+        "id": "d5b79680-e5d0-45dc-9564-aff12d86fdd4",
+        "left": {
+          "kind": "text",
+          "text": "heredar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to inherit"
+        }
+      },
+      {
+        "id": "514f544f-f3ef-4630-b4e7-a2c1257f8fff",
+        "left": {
+          "kind": "text",
+          "text": "el hito"
+        },
+        "right": {
+          "kind": "text",
+          "text": "milestone"
+        }
+      },
+      {
+        "id": "130ab917-cd85-4f14-a3ba-9e3f127b885d",
+        "left": {
+          "kind": "text",
+          "text": "el impulso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "boost"
+        }
+      },
+      {
+        "id": "cc7ddc00-1f02-4d85-8a0b-bc7bae5d850f",
+        "left": {
+          "kind": "text",
+          "text": "la incertidumbre"
+        },
+        "right": {
+          "kind": "text",
+          "text": "uncertainty"
+        }
+      },
+      {
+        "id": "f81d7556-2c29-4a7f-b6e1-2fe5c3bbf889",
+        "left": {
+          "kind": "text",
+          "text": "instaurar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to establish"
+        }
+      },
+      {
+        "id": "f61dcb80-0c02-441d-8b09-f44444adde82",
+        "left": {
+          "kind": "text",
+          "text": "jugar (juego) un papel primordial"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to play a key role"
+        }
+      },
+      {
+        "id": "f9362937-d27e-46f6-a72f-8cabc6da9ab4",
+        "left": {
+          "kind": "text",
+          "text": "la legislatura"
+        },
+        "right": {
+          "kind": "text",
+          "text": "term (in office)"
+        }
+      },
+      {
+        "id": "e2178e26-c63a-479d-a766-815c9e24576d",
+        "left": {
+          "kind": "text",
+          "text": "la magistratura"
+        },
+        "right": {
+          "kind": "text",
+          "text": "judiciary"
+        }
+      },
+      {
+        "id": "46bc8a70-21a3-4f61-98f6-62c7e5e8ff17",
+        "left": {
+          "kind": "text",
+          "text": "el malestar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "uneasiness, discomfort"
+        }
+      },
+      {
+        "id": "3dfb3e70-6c9c-47ae-8f3a-e51577349ffe",
+        "left": {
+          "kind": "text",
+          "text": "el mandato"
+        },
+        "right": {
+          "kind": "text",
+          "text": "term, mandate"
+        }
+      },
+      {
+        "id": "994f3576-0f6c-433a-98ed-36f5d4d53c81",
+        "left": {
+          "kind": "text",
+          "text": "la manifestación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "demonstration"
+        }
+      },
+      {
+        "id": "3f8cd8fe-5f2c-40cd-b450-3bdcf2be1fee",
+        "left": {
+          "kind": "text",
+          "text": "la matanza"
+        },
+        "right": {
+          "kind": "text",
+          "text": "slaughter"
+        }
+      },
+      {
+        "id": "91911e0c-68b9-47e5-9bcb-81833f556748",
+        "left": {
+          "kind": "text",
+          "text": "la monarquía parlamentaria"
+        },
+        "right": {
+          "kind": "text",
+          "text": "parliamentary monarchy"
+        }
+      },
+      {
+        "id": "87b4b122-8d14-4552-beca-dab969e21af1",
+        "left": {
+          "kind": "text",
+          "text": "la oleada de huelgas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a series of strikes"
+        }
+      },
+      {
+        "id": "55b4ba6d-e76e-44ea-ad17-ca4097ef3708",
+        "left": {
+          "kind": "text",
+          "text": "paliar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to alleviate"
+        }
+      },
+      {
+        "id": "f77c6b0b-3b5d-404b-911a-13d4065a45ee",
+        "left": {
+          "kind": "text",
+          "text": "pedir (pido) disculpas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to apologise"
+        }
+      },
+      {
+        "id": "fb5924a3-de68-4332-9193-e0c99e9f4390",
+        "left": {
+          "kind": "text",
+          "text": "la pena de muerte"
+        },
+        "right": {
+          "kind": "text",
+          "text": "death penalty"
+        }
+      },
+      {
+        "id": "b6524b39-494a-4862-acda-45ea00e51031",
+        "left": {
+          "kind": "text",
+          "text": "poner en marcha"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to set in motion"
+        }
+      },
+      {
+        "id": "aba44a24-1a97-4cd9-a0ee-48beb997c41e",
+        "left": {
+          "kind": "text",
+          "text": "la prensa"
+        },
+        "right": {
+          "kind": "text",
+          "text": "press"
+        }
+      },
+      {
+        "id": "81fa6fb3-0219-4c54-a653-2006670c2327",
+        "left": {
+          "kind": "text",
+          "text": "el recelo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "mistrust"
+        }
+      },
+      {
+        "id": "786f9ff7-a1e2-4e9e-9870-734400ccb248",
+        "left": {
+          "kind": "text",
+          "text": "redactar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to draw up"
+        }
+      },
+      {
+        "id": "b155f895-8706-4b6e-a231-c6d400918555",
+        "left": {
+          "kind": "text",
+          "text": "refrendar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to endorse"
+        }
+      },
+      {
+        "id": "78cd7576-d30b-49d3-936a-4792effa0dd9",
+        "left": {
+          "kind": "text",
+          "text": "renegar (reniego)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to reject"
+        }
+      },
+      {
+        "id": "5aebc0a6-70aa-42b9-a8cc-3d9cfb2db11f",
+        "left": {
+          "kind": "text",
+          "text": "respaldar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to back (up)"
+        }
+      },
+      {
+        "id": "ab0171ab-8022-4d75-8b4c-3c78d1af8071",
+        "left": {
+          "kind": "text",
+          "text": "respondón (inf)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "mouthy, rebellious"
+        }
+      },
+      {
+        "id": "df03a3bd-26b2-4a0e-9ba1-2c8f5bf135c2",
+        "left": {
+          "kind": "text",
+          "text": "restablecer (restablezco) la democracia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to restore democracy"
+        }
+      },
+      {
+        "id": "c591a178-29d1-4759-8dd3-d7ccf9d5369b",
+        "left": {
+          "kind": "text",
+          "text": "romper tajantemente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to break radically from"
+        }
+      },
+      {
+        "id": "2cb11869-582f-4204-a612-896ac62fa380",
+        "left": {
+          "kind": "text",
+          "text": "sanear"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to clean up"
+        }
+      },
+      {
+        "id": "f19d6ffd-a362-4c29-9ff3-faf876ea53e8",
+        "left": {
+          "kind": "text",
+          "text": "el secuestro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "kidnapping"
+        }
+      },
+      {
+        "id": "2751d61e-8139-4602-971c-472894ac9880",
+        "left": {
+          "kind": "text",
+          "text": "secundar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to support"
+        }
+      },
+      {
+        "id": "aa65f915-574d-4b0e-a711-f0918fb9bd36",
+        "left": {
+          "kind": "text",
+          "text": "señalar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to point to"
+        }
+      },
+      {
+        "id": "eb45ea3b-34b3-4169-8716-74bdfbadb56a",
+        "left": {
+          "kind": "text",
+          "text": "la traición"
+        },
+        "right": {
+          "kind": "text",
+          "text": "betrayal"
+        }
+      },
+      {
+        "id": "8f89cd59-57f0-4052-bb9f-9d8449b1f2b9",
+        "left": {
+          "kind": "text",
+          "text": "el trato"
+        },
+        "right": {
+          "kind": "text",
+          "text": "deal, agreement"
+        }
+      },
+      {
+        "id": "ed4fd374-2f16-4d35-a317-17a1769107c4",
+        "left": {
+          "kind": "text",
+          "text": "velar por"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to protect, to safeguard"
+        }
+      },
+      {
+        "id": "63eb198c-3492-47bb-803f-9d3973604c20",
+        "left": {
+          "kind": "text",
+          "text": "verse atado"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to have your hands tied"
+        }
+      },
+      {
+        "id": "d301d450-c6a5-4073-a203-030c182a846a",
+        "left": {
+          "kind": "text",
+          "text": "el vínculo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "link"
+        }
+      },
+      {
+        "id": "2c41a21a-8f51-462f-8be2-6aebab099c7d",
+        "left": {
+          "kind": "text",
+          "text": "la voluntad de diálogo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "desire for dialogue"
+        }
+      },
+      {
+        "id": "de2d7767-b5d6-4777-bbcc-1480d8472454",
+        "left": {
+          "kind": "text",
+          "text": "vulnerar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to infringe, to break"
+        }
+      },
+      {
+        "id": "1d66cfc9-dc99-4a58-b24c-1324525ec281",
+        "left": {
+          "kind": "text",
+          "text": "la abdicación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "abdication"
+        }
+      },
+      {
+        "id": "db9d141b-39cd-445a-8003-d3d326e31574",
+        "left": {
+          "kind": "text",
+          "text": "aclararse"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to sort things out"
+        }
+      },
+      {
+        "id": "89cdcad6-922b-43fd-b023-074c9315b3fc",
+        "left": {
+          "kind": "text",
+          "text": "a corto/largo plazo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the short/long term"
+        }
+      },
+      {
+        "id": "9e14bc38-25d9-4660-b1f7-5190cca5df55",
+        "left": {
+          "kind": "text",
+          "text": "agrio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "bitter"
+        }
+      },
+      {
+        "id": "8f17e62d-898c-40eb-85d9-8ab222747cf2",
+        "left": {
+          "kind": "text",
+          "text": "la amenaza"
+        },
+        "right": {
+          "kind": "text",
+          "text": "threat"
+        }
+      },
+      {
+        "id": "61d4fd60-be2f-432a-bf8d-957563d1a024",
+        "left": {
+          "kind": "text",
+          "text": "aplastante"
+        },
+        "right": {
+          "kind": "text",
+          "text": "crushing"
+        }
+      },
+      {
+        "id": "0ce7bfee-3fcc-4fd7-bff2-3998a549be96",
+        "left": {
+          "kind": "text",
+          "text": "la asignatura pendiente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "unresolved matter"
+        }
+      },
+      {
+        "id": "dd4a9893-7027-4f9d-9f3c-8c1775afa74b",
+        "left": {
+          "kind": "text",
+          "text": "a tiro de piedra"
+        },
+        "right": {
+          "kind": "text",
+          "text": "a stone's throw away"
+        }
+      },
+      {
+        "id": "c43cf814-df21-4c6d-a362-3eaffea44883",
+        "left": {
+          "kind": "text",
+          "text": "la barrida"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sweeping aside, wiping out"
+        }
+      },
+      {
+        "id": "2bc0c32e-9db4-4b40-afcd-7cca9e722470",
+        "left": {
+          "kind": "text",
+          "text": "la competencia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "responsibility"
+        }
+      },
+      {
+        "id": "bc3afac8-0555-4a44-a433-3931d7c3814c",
+        "left": {
+          "kind": "text",
+          "text": "conjuntamente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "jointly"
+        }
+      },
+      {
+        "id": "30fe111e-d9a7-40d7-bca0-79c56e09870f",
+        "left": {
+          "kind": "text",
+          "text": "consolidar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to consolidate"
+        }
+      },
+      {
+        "id": "09d4a488-9a6f-42cf-b358-98fe0ccdd7d1",
+        "left": {
+          "kind": "text",
+          "text": "contundente"
+        },
+        "right": {
+          "kind": "text",
+          "text": "heavy, solid"
+        }
+      },
+      {
+        "id": "2a09fe84-fad2-4c8a-a1cc-9593f42512b0",
+        "left": {
+          "kind": "text",
+          "text": "convivir"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to live with"
+        }
+      },
+      {
+        "id": "663804a1-10fa-4761-a801-1c260fe46468",
+        "left": {
+          "kind": "text",
+          "text": "el cuerpo de policía"
+        },
+        "right": {
+          "kind": "text",
+          "text": "police force"
+        }
+      },
+      {
+        "id": "dad8dd93-b241-455f-bdd4-925922171a8f",
+        "left": {
+          "kind": "text",
+          "text": "darle igual a alguien (doy)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be indifferent to something"
+        }
+      },
+      {
+        "id": "c4af9a5f-9b88-4a4c-a8ec-7dd27250b408",
+        "left": {
+          "kind": "text",
+          "text": "el decenio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "decade"
+        }
+      },
+      {
+        "id": "c365ad56-cfc5-4369-8d23-4429daada443",
+        "left": {
+          "kind": "text",
+          "text": "dejar de hacer algo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to stop doing something"
+        }
+      },
+      {
+        "id": "b1c40328-c869-46a8-b576-c4a7924df513",
+        "left": {
+          "kind": "text",
+          "text": "deshecho"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in tatters"
+        }
+      },
+      {
+        "id": "84ec9843-c0b8-4794-a6d9-d437e5cc3972",
+        "left": {
+          "kind": "text",
+          "text": "dictar una sentencia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to pass sentence"
+        }
+      },
+      {
+        "id": "5ee95ea9-9352-41a6-84ab-e8b34419095b",
+        "left": {
+          "kind": "text",
+          "text": "distar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be far from"
+        }
+      },
+      {
+        "id": "ba276bbb-50c8-40f0-b332-6df3e1509211",
+        "left": {
+          "kind": "text",
+          "text": "la encuesta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "survey, opinion poll"
+        }
+      },
+      {
+        "id": "8e423e84-3d1a-4e99-bae8-e32f443a2a9c",
+        "left": {
+          "kind": "text",
+          "text": "enderezar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to put right"
+        }
+      },
+      {
+        "id": "1b6b2449-054e-4cb2-b188-61b8315c2661",
+        "left": {
+          "kind": "text",
+          "text": "entre luces y sombras"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in fits and starts"
+        }
+      },
+      {
+        "id": "77e41d95-b24d-43d2-b6bc-dfd6e1e90a59",
+        "left": {
+          "kind": "text",
+          "text": "en última instancia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the final analysis"
+        }
+      },
+      {
+        "id": "52e2d396-8632-432f-989b-bc47ab0d56cb",
+        "left": {
+          "kind": "text",
+          "text": "la ertzaintza"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Basque police force"
+        }
+      },
+      {
+        "id": "7ac60891-ab67-40b7-859b-ae90f1df2508",
+        "left": {
+          "kind": "text",
+          "text": "el espaldarazo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "trump card"
+        }
+      },
+      {
+        "id": "3615481c-b202-4c2d-98e9-fe7f6d32bd52",
+        "left": {
+          "kind": "text",
+          "text": "estadounidense"
+        },
+        "right": {
+          "kind": "text",
+          "text": "American"
+        }
+      },
+      {
+        "id": "30ad581a-eb46-4db8-92c0-eab57b477967",
+        "left": {
+          "kind": "text",
+          "text": "estar (estoy) pendiente de"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be waiting for/on the lookout for dependent on, to be hostage to"
+        }
+      },
+      {
+        "id": "a2796fe8-67e6-4423-a2ad-a8e388d9057f",
+        "left": {
+          "kind": "text",
+          "text": "el éxito"
+        },
+        "right": {
+          "kind": "text",
+          "text": "success"
+        }
+      },
+      {
+        "id": "4b532d79-7a18-4d17-91de-1dbc864dc0b3",
+        "left": {
+          "kind": "text",
+          "text": "la firmeza"
+        },
+        "right": {
+          "kind": "text",
+          "text": "firmness"
+        }
+      },
+      {
+        "id": "6ccc78d0-b878-4b45-a478-62f17f31265c",
+        "left": {
+          "kind": "text",
+          "text": "frenar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to halt, to slow down"
+        }
+      },
+      {
+        "id": "5e679bda-705d-42ad-9716-a257d8cffaf8",
+        "left": {
+          "kind": "text",
+          "text": "la gestión"
+        },
+        "right": {
+          "kind": "text",
+          "text": "management"
+        }
+      },
+      {
+        "id": "a9dbbeee-bd6d-4d30-99c5-da9b1ca627f8",
+        "left": {
+          "kind": "text",
+          "text": "el giro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "switch, turnaround"
+        }
+      },
+      {
+        "id": "4b39951f-1872-487c-a96f-c2fc667f936b",
+        "left": {
+          "kind": "text",
+          "text": "el guía"
+        },
+        "right": {
+          "kind": "text",
+          "text": "guide"
+        }
+      },
+      {
+        "id": "ed15c773-b311-48d6-b4f7-dc1977c825fa",
+        "left": {
+          "kind": "text",
+          "text": "el ingreso"
+        },
+        "right": {
+          "kind": "text",
+          "text": "entry"
+        }
+      },
+      {
+        "id": "5dbe64d6-c45a-41fc-8cfe-3603307fcaaa",
+        "left": {
+          "kind": "text",
+          "text": "juzgar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to judge"
+        }
+      },
+      {
+        "id": "fa70f938-f04d-49b6-b626-bab35c892c2b",
+        "left": {
+          "kind": "text",
+          "text": "llevar a cabo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to carry out"
+        }
+      },
+      {
+        "id": "ae2b5b27-e19f-493c-bde9-1290fc5785c7",
+        "left": {
+          "kind": "text",
+          "text": "lograr"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to achieve"
+        }
+      },
+      {
+        "id": "1abea0fc-8f51-46d4-a889-d0a5ccda51e4",
+        "left": {
+          "kind": "text",
+          "text": "la meta"
+        },
+        "right": {
+          "kind": "text",
+          "text": "goal, aim"
+        }
+      },
+      {
+        "id": "5dd9d086-64cd-4087-89db-d96ec109b7d3",
+        "left": {
+          "kind": "text",
+          "text": "los Mossos (d'Escuadra)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Catalan police force"
+        }
+      },
+      {
+        "id": "3e84f47d-470c-4d38-b6c1-2268d0f4e676",
+        "left": {
+          "kind": "text",
+          "text": "mostrarse (me muestro) de acuerdo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to be in agreement"
+        }
+      },
+      {
+        "id": "747bbf05-d7f2-444e-8bf6-a034949843f0",
+        "left": {
+          "kind": "text",
+          "text": "la OTAN"
+        },
+        "right": {
+          "kind": "text",
+          "text": "NATO (North Atlantic Treaty Organisation)"
+        }
+      },
+      {
+        "id": "9856861c-7233-411a-a823-d1dd6a4d3354",
+        "left": {
+          "kind": "text",
+          "text": "el paro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "unemployment"
+        }
+      },
+      {
+        "id": "d593dfdf-2f6e-4a01-836d-765dd05bda23",
+        "left": {
+          "kind": "text",
+          "text": "pisar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to tread"
+        }
+      },
+      {
+        "id": "c6ef6838-8493-4aba-a850-ba93bb545421",
+        "left": {
+          "kind": "text",
+          "text": "el planteamiento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "approach"
+        }
+      },
+      {
+        "id": "62add0d7-98af-4dfb-991e-d3ce5b2935da",
+        "left": {
+          "kind": "text",
+          "text": "el poder"
+        },
+        "right": {
+          "kind": "text",
+          "text": "power"
+        }
+      },
+      {
+        "id": "94ee49cb-42cb-4f86-9725-8e3693fbe657",
+        "left": {
+          "kind": "text",
+          "text": "el prestigio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "fame, prestige"
+        }
+      },
+      {
+        "id": "652ca5c4-0726-41e5-a6d0-2956103e53c8",
+        "left": {
+          "kind": "text",
+          "text": "los problemas de fondo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "background problems"
+        }
+      },
+      {
+        "id": "8c135832-f8ab-4f1d-994d-844c313d378a",
+        "left": {
+          "kind": "text",
+          "text": "profundizar"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to discover more"
+        }
+      },
+      {
+        "id": "120755f5-2cf6-4666-95f7-0ab56f83bc5d",
+        "left": {
+          "kind": "text",
+          "text": "la querella"
+        },
+        "right": {
+          "kind": "text",
+          "text": "dispute"
+        }
+      },
+      {
+        "id": "f4c3477a-40db-4a5a-98f2-af966b3ad7bf",
+        "left": {
+          "kind": "text",
+          "text": "recaer (recaigo)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "to fall on"
+        }
+      },
+      {
+        "id": "c67ee411-d7e9-4ecc-a122-bade7bf69af5",
+        "left": {
+          "kind": "text",
+          "text": "resuelto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "resolved"
+        }
+      },
+      {
+        "id": "da04c31c-2e29-442b-8b62-18bb3ec241d8",
+        "left": {
+          "kind": "text",
+          "text": "el roce"
+        },
+        "right": {
+          "kind": "text",
+          "text": "clash"
+        }
+      },
+      {
+        "id": "b4343a28-62b0-4060-a878-ab762e4a7baa",
+        "left": {
+          "kind": "text",
+          "text": "la sanidad"
+        },
+        "right": {
+          "kind": "text",
+          "text": "health"
+        }
+      },
+      {
+        "id": "668445d9-5da5-455b-b379-1a2301683028",
+        "left": {
+          "kind": "text",
+          "text": "satisfecho"
+        },
+        "right": {
+          "kind": "text",
+          "text": "satisfied"
+        }
+      },
+      {
+        "id": "648b6e10-b0d4-499a-907e-0e6e4b037755",
+        "left": {
+          "kind": "text",
+          "text": "la secuela"
+        },
+        "right": {
+          "kind": "text",
+          "text": "consequence"
+        }
+      },
+      {
+        "id": "4e897795-1250-419f-a30f-80632460ddad",
+        "left": {
+          "kind": "text",
+          "text": "sediento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "parched, thirsty"
+        }
+      },
+      {
+        "id": "49045f87-5aec-443e-989b-68fb1c2dde76",
+        "left": {
+          "kind": "text",
+          "text": "la senda"
+        },
+        "right": {
+          "kind": "text",
+          "text": "path"
+        }
+      },
+      {
+        "id": "568b3bc7-8d4b-4dcb-9d78-0ce96dedc7f5",
+        "left": {
+          "kind": "text",
+          "text": "el terreno"
+        },
+        "right": {
+          "kind": "text",
+          "text": "ground, terrain"
+        }
+      },
+      {
+        "id": "7cd04249-ff2d-4e0e-93fe-fe01fc6bda3b",
+        "left": {
+          "kind": "text",
+          "text": "tomar las riendas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "take the reins (of power)"
+        }
+      },
+      {
+        "id": "5bba3b34-7fbd-4241-9b52-5137ff191f3a",
+        "left": {
+          "kind": "text",
+          "text": "el Tribunal Supremo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Supreme Court"
+        }
+      },
+      {
+        "id": "b44c0f55-93df-4623-a607-8605828d5ad7",
+        "left": {
+          "kind": "text",
+          "text": "unánime"
+        },
+        "right": {
+          "kind": "text",
+          "text": "unanimous"
+        }
+      },
+      {
+        "id": "c2aa986d-0edd-4df3-8358-489ee4536b1b",
+        "left": {
+          "kind": "text",
+          "text": "el vaciamiento"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sweeping away"
+        }
+      },
+      {
+        "id": "f0a97be5-3674-485e-83a8-25dbc247bdf1",
+        "left": {
+          "kind": "text",
+          "text": "el vacío"
+        },
+        "right": {
+          "kind": "text",
+          "text": "vacuum, emptiness"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

@@ -1,0 +1,204 @@
+{
+  "set": {
+    "id": "8420d75e-c349-4203-9348-a72605d2e943",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish Year 9 Module 1: Opiniones (Opinions)",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "273c1f77-5f48-456d-b919-08aa84cf2b3d",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué cosas te gustan?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What things do you like?"
+        }
+      },
+      {
+        "id": "b828e0b2-5c93-445e-a54c-0b78c93365f8",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué cosas te encantan / te chiflan / te flipan / te molan?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What things do you love?"
+        }
+      },
+      {
+        "id": "9969a15b-1122-41b6-b67e-58fedbffac67",
+        "left": {
+          "kind": "text",
+          "text": "Me gusta(n)..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I like..."
+        }
+      },
+      {
+        "id": "79a3404f-b929-4918-8b4d-c68ebea8f0ca",
+        "left": {
+          "kind": "text",
+          "text": "Me encanta(n) / Me chifla(n) / Me flipa(n) / Me mola(n)..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I love..."
+        }
+      },
+      {
+        "id": "21fa7ecf-258a-431b-9e25-ad6b8e24f027",
+        "left": {
+          "kind": "text",
+          "text": "No me gusta(n) (nada)..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I don't like... (at all)."
+        }
+      },
+      {
+        "id": "1c2f5837-1370-4148-917b-ff55ca93e217",
+        "left": {
+          "kind": "text",
+          "text": "el baile / el cine"
+        },
+        "right": {
+          "kind": "text",
+          "text": "dance / cinema"
+        }
+      },
+      {
+        "id": "646a5253-9c55-4927-9f69-36ec02188213",
+        "left": {
+          "kind": "text",
+          "text": "el deporte / el dibujo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "sport / drawing"
+        }
+      },
+      {
+        "id": "8287c773-e390-4286-9e47-db60d82ffce6",
+        "left": {
+          "kind": "text",
+          "text": "el racismo / el teatro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "racism / theatre"
+        }
+      },
+      {
+        "id": "000f57f6-8ea8-4731-9a0a-603edbdb620f",
+        "left": {
+          "kind": "text",
+          "text": "la moda / la música"
+        },
+        "right": {
+          "kind": "text",
+          "text": "fashion / music"
+        }
+      },
+      {
+        "id": "bb7c6a6d-1b3a-421d-b9bf-ff9e5ea57b52",
+        "left": {
+          "kind": "text",
+          "text": "la naturaleza / la pesca"
+        },
+        "right": {
+          "kind": "text",
+          "text": "nature / fishing"
+        }
+      },
+      {
+        "id": "cc6b795f-4627-4e2d-8859-12b47278d564",
+        "left": {
+          "kind": "text",
+          "text": "la violencia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "violence"
+        }
+      },
+      {
+        "id": "f6a1075b-2d3d-48f9-a673-32ae75737431",
+        "left": {
+          "kind": "text",
+          "text": "los cómics"
+        },
+        "right": {
+          "kind": "text",
+          "text": "comics"
+        }
+      },
+      {
+        "id": "1073a387-85bd-48b7-9679-b04479d89824",
+        "left": {
+          "kind": "text",
+          "text": "los insectos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "insects"
+        }
+      },
+      {
+        "id": "4ca8304b-8aef-4684-a9a9-08875ee20394",
+        "left": {
+          "kind": "text",
+          "text": "los lunes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Mondays"
+        }
+      },
+      {
+        "id": "2816023a-e194-4ef2-8f2b-cef83b71620c",
+        "left": {
+          "kind": "text",
+          "text": "las artes marciales"
+        },
+        "right": {
+          "kind": "text",
+          "text": "martial arts"
+        }
+      },
+      {
+        "id": "23331656-3522-412a-b7ac-06073989dcfb",
+        "left": {
+          "kind": "text",
+          "text": "las injusticias"
+        },
+        "right": {
+          "kind": "text",
+          "text": "injustice"
+        }
+      },
+      {
+        "id": "73c4af26-9dea-46ce-8c08-f48d7c54c6eb",
+        "left": {
+          "kind": "text",
+          "text": "las tareas domésticas"
+        },
+        "right": {
+          "kind": "text",
+          "text": "household chores"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

@@ -1,0 +1,534 @@
+{
+  "set": {
+    "id": "4d5f37f9-971a-4e38-9f4e-a7e7020597b5",
+    "kind": "match",
+    "template": "text-match",
+    "title": "Spanish GCSE Module 3: Esta es mi gente",
+    "leftLabel": "Spanish",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "8b1864f1-2a20-4d26-a513-3c5ae4841ce8",
+        "left": {
+          "kind": "text",
+          "text": "¿Quién está en la foto?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Who is in the photo?"
+        }
+      },
+      {
+        "id": "0809fcbe-891b-489e-8b8b-432f582f112c",
+        "left": {
+          "kind": "text",
+          "text": "Aquí hay una foto de ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "Here is a photo of ..."
+        }
+      },
+      {
+        "id": "4d187b47-827c-40bf-95aa-bab0fd7a3829",
+        "left": {
+          "kind": "text",
+          "text": "¿Dónde están?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Where are they?"
+        }
+      },
+      {
+        "id": "b632cc23-3461-40e7-bec3-a0df8bf8edf2",
+        "left": {
+          "kind": "text",
+          "text": "Está / Están ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "He/She is / They are ..."
+        }
+      },
+      {
+        "id": "b4dbb49f-34e7-415a-b83c-cb918ae8d3c3",
+        "left": {
+          "kind": "text",
+          "text": "en el jardín"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the garden"
+        }
+      },
+      {
+        "id": "89aec5da-a4f1-4e7a-95f5-a9052cba1d09",
+        "left": {
+          "kind": "text",
+          "text": "en la sala"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the living room"
+        }
+      },
+      {
+        "id": "b22122d5-c6fc-48ed-ae0e-9022d5714007",
+        "left": {
+          "kind": "text",
+          "text": "en casa / en la cocina"
+        },
+        "right": {
+          "kind": "text",
+          "text": "at home / in the kitchen"
+        }
+      },
+      {
+        "id": "43c8dc1e-8eab-4a1b-81cf-5c593bf45282",
+        "left": {
+          "kind": "text",
+          "text": "en su habitación"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in his/her/their room"
+        }
+      },
+      {
+        "id": "f86c3732-83dc-4eea-9f7b-8ba5c2a0f3fb",
+        "left": {
+          "kind": "text",
+          "text": "al fondo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "in the background"
+        }
+      },
+      {
+        "id": "177d4823-cac5-48ab-9ba2-a1a49e7252fd",
+        "left": {
+          "kind": "text",
+          "text": "¿Qué están haciendo?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What are they doing?"
+        }
+      },
+      {
+        "id": "33cdf607-a117-4384-a92f-2c566a4502ac",
+        "left": {
+          "kind": "text",
+          "text": "Estoy / Estamos ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am / We are ..."
+        }
+      },
+      {
+        "id": "c448d673-b7e9-4070-ba0a-15eb1e12cf3c",
+        "left": {
+          "kind": "text",
+          "text": "Está / Están ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "He/She is / They are ..."
+        }
+      },
+      {
+        "id": "6de426b6-99c5-42f1-b5ae-119cb3cf9055",
+        "left": {
+          "kind": "text",
+          "text": "bebiendo / chateando"
+        },
+        "right": {
+          "kind": "text",
+          "text": "drinking / chatting"
+        }
+      },
+      {
+        "id": "e26dbf31-2fe8-4524-b08c-af97500ca1b6",
+        "left": {
+          "kind": "text",
+          "text": "cocinando / comiendo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "cooking / eating"
+        }
+      },
+      {
+        "id": "35ecc331-1035-41ac-aa10-34706f11bbe2",
+        "left": {
+          "kind": "text",
+          "text": "escuchando (música) / hablando"
+        },
+        "right": {
+          "kind": "text",
+          "text": "listening (to music) / talking"
+        }
+      },
+      {
+        "id": "5094ae22-bdf1-43df-bdc9-2dd51c670135",
+        "left": {
+          "kind": "text",
+          "text": "haciendo / jugando"
+        },
+        "right": {
+          "kind": "text",
+          "text": "doing / playing"
+        }
+      },
+      {
+        "id": "d4540721-faee-4123-a5a7-820403b966d6",
+        "left": {
+          "kind": "text",
+          "text": "leyendo / mandando (un mensaje)"
+        },
+        "right": {
+          "kind": "text",
+          "text": "reading / sending (a message)"
+        }
+      },
+      {
+        "id": "8db4ddc0-0f63-4243-9605-208c7c4dbe53",
+        "left": {
+          "kind": "text",
+          "text": "sacando (fotos) / sonriendo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "taking (photos) / smiling"
+        }
+      },
+      {
+        "id": "9b26e412-3cf9-4df3-ab10-303cfc5652cd",
+        "left": {
+          "kind": "text",
+          "text": "trabajando / viendo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "working / watching"
+        }
+      },
+      {
+        "id": "cf5c719c-7e86-4acf-8ada-a4ea301255cc",
+        "left": {
+          "kind": "text",
+          "text": "¿A quién te pareces?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Who are you like?"
+        }
+      },
+      {
+        "id": "520dd38d-04ac-43b7-a46d-04e9d051bf43",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo eres?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What are you like?"
+        }
+      },
+      {
+        "id": "d77e75f7-9c0f-4046-90c5-e15a2b160e53",
+        "left": {
+          "kind": "text",
+          "text": "Soy / Es ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am / He/She is ..."
+        }
+      },
+      {
+        "id": "a88e6825-b0a2-4dc1-bce8-15cecc2efdee",
+        "left": {
+          "kind": "text",
+          "text": "(bastante) alto/a / bajo/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "(quite) tall / short"
+        }
+      },
+      {
+        "id": "967ca67c-474e-415b-ac29-5cb32c75e1a9",
+        "left": {
+          "kind": "text",
+          "text": "moreno/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "dark-haired, tanned"
+        }
+      },
+      {
+        "id": "faa0a39e-f9ec-4f9d-88c2-ea88dbbb5838",
+        "left": {
+          "kind": "text",
+          "text": "rubio/a"
+        },
+        "right": {
+          "kind": "text",
+          "text": "blonde"
+        }
+      },
+      {
+        "id": "693a0601-178d-42e8-853c-030cf9a0e97b",
+        "left": {
+          "kind": "text",
+          "text": "más alto/a que yo"
+        },
+        "right": {
+          "kind": "text",
+          "text": "taller than me"
+        }
+      },
+      {
+        "id": "c7a7a6e4-a890-40da-a04a-e3614ce6ba23",
+        "left": {
+          "kind": "text",
+          "text": "más bajo/a que él/ella"
+        },
+        "right": {
+          "kind": "text",
+          "text": "shorter than him/her"
+        }
+      },
+      {
+        "id": "16f2471e-0a67-4179-8437-9c73aa291926",
+        "left": {
+          "kind": "text",
+          "text": "Somos / Son ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "We are / They are ..."
+        }
+      },
+      {
+        "id": "e70db540-e7b4-4f05-80ea-b578abcd8f5e",
+        "left": {
+          "kind": "text",
+          "text": "bajos/as"
+        },
+        "right": {
+          "kind": "text",
+          "text": "short"
+        }
+      },
+      {
+        "id": "f9cf5bb5-9e39-4c00-9c74-45b4dfca6d00",
+        "left": {
+          "kind": "text",
+          "text": "pelirrojos/as"
+        },
+        "right": {
+          "kind": "text",
+          "text": "redheads"
+        }
+      },
+      {
+        "id": "794c4b0a-6eff-4104-9f45-35fadfb0d5c4",
+        "left": {
+          "kind": "text",
+          "text": "¿De qué color tienes los ojos?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What colour are your eyes?"
+        }
+      },
+      {
+        "id": "da360474-6d48-4763-be31-d8b96c95e7c8",
+        "left": {
+          "kind": "text",
+          "text": "¿Cómo tienes el pelo?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "What is your hair like?"
+        }
+      },
+      {
+        "id": "c07c596e-5b16-41b4-81e3-9ca93ce73498",
+        "left": {
+          "kind": "text",
+          "text": "Tengo / Tenemos ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I have / We have ..."
+        }
+      },
+      {
+        "id": "c6541055-c7d1-46a2-af31-7c215f51a2af",
+        "left": {
+          "kind": "text",
+          "text": "Tiene(n) ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "He/She has / They have ..."
+        }
+      },
+      {
+        "id": "93d15a15-0706-416b-9a32-f6cf275fe31e",
+        "left": {
+          "kind": "text",
+          "text": "el pelo ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "... hair"
+        }
+      },
+      {
+        "id": "2b9acecc-071d-48a0-a2ab-69438cd25702",
+        "left": {
+          "kind": "text",
+          "text": "castaño / negro"
+        },
+        "right": {
+          "kind": "text",
+          "text": "brown / black"
+        }
+      },
+      {
+        "id": "a984d565-631e-4108-a3b3-a62eb4c859ec",
+        "left": {
+          "kind": "text",
+          "text": "pelirrojo / rubio"
+        },
+        "right": {
+          "kind": "text",
+          "text": "red / blonde"
+        }
+      },
+      {
+        "id": "872da1ee-4750-436c-98cd-8cbcc03dbcf9",
+        "left": {
+          "kind": "text",
+          "text": "largo / corto"
+        },
+        "right": {
+          "kind": "text",
+          "text": "long / short"
+        }
+      },
+      {
+        "id": "65f8771e-d79a-49a6-b9ca-155bf6a6ece2",
+        "left": {
+          "kind": "text",
+          "text": "los ojos ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "... eyes"
+        }
+      },
+      {
+        "id": "f2e98e8c-8bf5-424c-b95c-0dd6bd36d569",
+        "left": {
+          "kind": "text",
+          "text": "azules / marrones / verdes"
+        },
+        "right": {
+          "kind": "text",
+          "text": "blue / brown / green"
+        }
+      },
+      {
+        "id": "1625c056-79b1-4f70-823b-dd04a5e327ae",
+        "left": {
+          "kind": "text",
+          "text": "la misma nariz"
+        },
+        "right": {
+          "kind": "text",
+          "text": "the same nose"
+        }
+      },
+      {
+        "id": "30ea7730-a61c-4328-b3fe-2fdc54c7ff9e",
+        "left": {
+          "kind": "text",
+          "text": "Llevo / Lleva gafas."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I wear / He/She wears glasses."
+        }
+      },
+      {
+        "id": "26849ca2-234c-4645-819f-3af33b507f86",
+        "left": {
+          "kind": "text",
+          "text": "¿A quién te pareces de tu familia?"
+        },
+        "right": {
+          "kind": "text",
+          "text": "Who are you like in your family?"
+        }
+      },
+      {
+        "id": "5063e761-de55-4e28-9f79-838d68a85e8b",
+        "left": {
+          "kind": "text",
+          "text": "(No) Me parezco (nada) a ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "I am (not at all) like ..."
+        }
+      },
+      {
+        "id": "3174a916-efef-4b5c-a445-f8f516e5bba5",
+        "left": {
+          "kind": "text",
+          "text": "(No) Se parece a ..."
+        },
+        "right": {
+          "kind": "text",
+          "text": "He/She is (not) like ..."
+        }
+      },
+      {
+        "id": "671f7517-b25c-4eef-af1c-ecc55fdb8611",
+        "left": {
+          "kind": "text",
+          "text": "nadie de mi/su familia"
+        },
+        "right": {
+          "kind": "text",
+          "text": "anyone in my/his/her family"
+        }
+      },
+      {
+        "id": "ed270d9d-2448-4987-bfe6-2db9ed695c31",
+        "left": {
+          "kind": "text",
+          "text": "mis dos hermanos"
+        },
+        "right": {
+          "kind": "text",
+          "text": "my two siblings"
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}

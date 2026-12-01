@@ -1,5 +1,7 @@
 import { useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
+import { LibraryBrowser } from "../components/LibraryBrowser";
+import { matchesQuery, summarise } from "../lib/summary";
 import {
   MATCH_TEMPLATE_KINDS,
   createGridSet,
@@ -11,8 +13,6 @@ import {
   importMdl3Files,
   importSet,
   listSets,
-  loadEdexcelUnit1Sets,
-  loadExampleSets,
 } from "../storage/sets";
 import type { AnySet, MatchTemplate } from "../types";
 
@@ -41,32 +41,6 @@ const OTHER_TEMPLATES: Record<OtherTemplate, { name: string; blurb: string }> = 
 
 function isMatchTemplate(t: TemplateChoice): t is MatchTemplate {
   return t in MATCH_TEMPLATE_KINDS;
-}
-
-/** One-line description of a set for the list on the home screen. */
-function summarise(set: AnySet): string {
-  switch (set.kind) {
-    case "match": {
-      const n = set.pairs.length;
-      return `${MATCH_TEMPLATE_KINDS[set.template].name} · ${n} pair${
-        n === 1 ? "" : "s"
-      } · ${set.leftLabel} ↔ ${set.rightLabel}`;
-    }
-    case "grid":
-      return `Grid Match · ${set.rowHeaders.length} × ${set.colHeaders.length}`;
-    case "multichoice": {
-      const n = set.questions.length;
-      return `Multi-Choice · ${n} question${n === 1 ? "" : "s"}`;
-    }
-    case "mixgap": {
-      const n = set.text.trim() ? set.text.trim().split(/\s+/).length : 0;
-      return `Mix & Gap · ${n} word${n === 1 ? "" : "s"} · ${set.gaps.length} gap${
-        set.gaps.length === 1 ? "" : "s"
-      }`;
-    }
-    default:
-      return "";
-  }
 }
 
 function TemplateCard({
@@ -114,7 +88,13 @@ export function Home() {
   const [rightLabel, setRightLabel] = useState(DEFAULT_LABELS["text-match"][1]);
   const [error, setError] = useState<string | null>(null);
   const [message, setMessage] = useState<string | null>(null);
+  /** Filters the library and My sets together. */
+  const [query, setQuery] = useState("");
   const fileInput = useRef<HTMLInputElement>(null);
+
+  const mySets = sets.filter((set) =>
+    matchesQuery(query, [set.title, set.kind === "match" ? `${set.leftLabel} ${set.rightLabel}` : ""]),
+  );
 
   function refresh() {
     setSets(listSets());
@@ -127,18 +107,6 @@ export function Home() {
       setLeftLabel(l);
       setRightLabel(r);
     }
-  }
-
-  function loadCollection(
-    loader: () => { added: number; skipped: number },
-    label: string,
-  ) {
-    const { added, skipped } = loader();
-    refresh();
-    setError(null);
-    if (added === 0) setMessage(`${label} are already loaded.`);
-    else if (skipped === 0) setMessage(`Added ${added} ${label}.`);
-    else setMessage(`Added ${added} new ${label} — ${skipped} were already loaded.`);
   }
 
   function handleCreate(e: React.FormEvent) {
@@ -218,7 +186,23 @@ export function Home() {
         <p className="text-slate-300 text-sm">MFL classroom activities</p>
       </header>
 
-      <main className="max-w-3xl mx-auto p-6 flex flex-col gap-6">
+      <main className="max-w-5xl mx-auto p-6 flex flex-col gap-6">
+        <input
+          type="search"
+          value={query}
+          onChange={(e) => setQuery(e.target.value)}
+          placeholder="Search all sets, e.g. “Year 9 Spanish” or “family”"
+          aria-label="Search sets"
+          className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-lg shadow-sm"
+        />
+
+        <section className="flex flex-col gap-3">
+          <h2 className="text-xl font-bold text-cga-900">Vocabulary library</h2>
+          <LibraryBrowser query={query} />
+        </section>
+
+        <section className="flex flex-col gap-4">
+        <h2 className="text-xl font-bold text-cga-900">My sets</h2>
         <div className="flex gap-3 flex-wrap">
           <button
             onClick={() => setShowCreate(true)}
@@ -231,25 +215,6 @@ export function Home() {
             className="rounded-lg bg-white hover:bg-slate-50 border border-slate-300 font-medium px-5 py-2.5"
           >
             Import files
-          </button>
-          <button
-            onClick={() =>
-              loadCollection(
-                loadExampleSets,
-                "example sets (Year 7/9/11 × French/Italian/Spanish)",
-              )
-            }
-            className="rounded-lg bg-white hover:bg-slate-50 border border-slate-300 font-medium px-5 py-2.5"
-          >
-            Load example sets
-          </button>
-          <button
-            onClick={() =>
-              loadCollection(loadEdexcelUnit1Sets, "A Level Spanish sets (Edexcel Unit 1)")
-            }
-            className="rounded-lg bg-white hover:bg-slate-50 border border-slate-300 font-medium px-5 py-2.5"
-          >
-            Load A Level Spanish (Edexcel Unit 1)
           </button>
           <input
             ref={fileInput}
@@ -349,11 +314,14 @@ export function Home() {
 
         <div className="flex flex-col gap-3">
           {sets.length === 0 && !showCreate && (
-            <p className="text-slate-400 text-center py-12">
-              No sets yet — create your first set to get started.
+            <p className="text-slate-400 text-center py-8">
+              Sets you make, import or copy from the library appear here.
             </p>
           )}
-          {sets.map((set) => (
+          {sets.length > 0 && mySets.length === 0 && (
+            <p className="text-slate-500 text-sm">None of your sets match "{query.trim()}".</p>
+          )}
+          {mySets.map((set) => (
             <div
               key={set.id}
               className="bg-white rounded-xl shadow p-4 flex items-center justify-between gap-4"
@@ -391,6 +359,7 @@ export function Home() {
             </div>
           ))}
         </div>
+        </section>
       </main>
     </div>
   );

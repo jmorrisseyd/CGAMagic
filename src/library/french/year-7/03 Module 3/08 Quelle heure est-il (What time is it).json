@@ -1,0 +1,105 @@
+{
+  "set": {
+    "id": "981dd734-d62f-44bb-88ed-d93dcf6d4805",
+    "kind": "match",
+    "template": "text-match",
+    "title": "French Year 7 Module 3: Quelle heure est-il? (What time is it?)",
+    "leftLabel": "French",
+    "rightLabel": "English",
+    "leftKind": "text",
+    "rightKind": "text",
+    "pairs": [
+      {
+        "id": "723f6a03-af9d-449e-9c78-9201d883bcde",
+        "left": {
+          "kind": "text",
+          "text": "Il est sept heures."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's seven o'clock."
+        }
+      },
+      {
+        "id": "23f0e702-c88e-4d5f-b5d2-db018e543e94",
+        "left": {
+          "kind": "text",
+          "text": "Il est sept heures dix."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's ten past seven."
+        }
+      },
+      {
+        "id": "932a660a-0f10-45f5-b2f4-e55f9626ba5e",
+        "left": {
+          "kind": "text",
+          "text": "Il est sept heures et quart."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's quarter past seven."
+        }
+      },
+      {
+        "id": "eb2017e4-a1a6-4599-8bc2-f184399da9b1",
+        "left": {
+          "kind": "text",
+          "text": "Il est sept heures et demie."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's half past seven."
+        }
+      },
+      {
+        "id": "b3d704f7-6be3-448c-b499-c60db9877dc5",
+        "left": {
+          "kind": "text",
+          "text": "Il est huit heures moins le quart."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's quarter to eight."
+        }
+      },
+      {
+        "id": "fa85c609-fb36-473b-b352-58dea736c17a",
+        "left": {
+          "kind": "text",
+          "text": "Il est huit heures moins dix."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's ten to eight."
+        }
+      },
+      {
+        "id": "0513c64c-98cf-454b-8c86-5d8ef7131e16",
+        "left": {
+          "kind": "text",
+          "text": "Il est midi."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's midday."
+        }
+      },
+      {
+        "id": "4fea2c19-6f36-425a-9df9-0350612cbf31",
+        "left": {
+          "kind": "text",
+          "text": "Il est minuit."
+        },
+        "right": {
+          "kind": "text",
+          "text": "It's midnight."
+        }
+      }
+    ],
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "media": {}
+}
