@@ -1,171 +1,154 @@
 {
-  "set": {
-    "id": "3c29e515-8158-4348-a815-8b2afabc74c5",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 8 Module 2: Prefiero las comedias (I prefer comedies)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "fdfd1acc-5111-44d7-94a4-408ed83d58d8",
-        "left": {
-          "kind": "text",
-          "text": "un programa de deportes"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a sports programme"
-        }
-      },
-      {
-        "id": "60133b9b-ad63-4da3-956d-a49663584675",
-        "left": {
-          "kind": "text",
-          "text": "un concurso"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a game show"
-        }
-      },
-      {
-        "id": "73304d6c-b5bd-4672-a0fa-1885c1e13456",
-        "left": {
-          "kind": "text",
-          "text": "un documental"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a documentary"
-        }
-      },
-      {
-        "id": "979dee57-2efc-4b79-9298-7df98cd3033d",
-        "left": {
-          "kind": "text",
-          "text": "un reality"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a reality show"
-        }
-      },
-      {
-        "id": "fc9b665c-88de-4ad6-ba69-1a0b7920a3f4",
-        "left": {
-          "kind": "text",
-          "text": "una comedia"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a comedy"
-        }
-      },
-      {
-        "id": "b90336a2-2a09-4b3e-bba6-057543a79f79",
-        "left": {
-          "kind": "text",
-          "text": "una serie policíaca"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a police series"
-        }
-      },
-      {
-        "id": "9f34a7cc-e836-4e9d-9bbe-7cb4f7f4b599",
-        "left": {
-          "kind": "text",
-          "text": "una telenovela"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a soap opera"
-        }
-      },
-      {
-        "id": "dd72a9a6-3e8c-4272-adea-67ce1d83c5a0",
-        "left": {
-          "kind": "text",
-          "text": "el telediario"
-        },
-        "right": {
-          "kind": "text",
-          "text": "the news"
-        }
-      },
-      {
-        "id": "1c1c682c-0b41-4027-88b0-2016fd88f615",
-        "left": {
-          "kind": "text",
-          "text": "más... que..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "more... than..."
-        }
-      },
-      {
-        "id": "7d1831aa-29ae-4df6-8df5-aa71230f1d3d",
-        "left": {
-          "kind": "text",
-          "text": "divertido/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "funny"
-        }
-      },
-      {
-        "id": "08b41809-acbe-469e-a66b-e819df242027",
-        "left": {
-          "kind": "text",
-          "text": "informativo/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "informative"
-        }
-      },
-      {
-        "id": "532bc1c4-93b9-4652-b65b-6f8f65c64241",
-        "left": {
-          "kind": "text",
-          "text": "interesante"
-        },
-        "right": {
-          "kind": "text",
-          "text": "interesting"
-        }
-      },
-      {
-        "id": "ffd4c40a-1a86-49f4-a0bf-6d1e882b0fab",
-        "left": {
-          "kind": "text",
-          "text": "aburrido/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "boring"
-        }
-      },
-      {
-        "id": "48304884-28b9-4f34-b192-26eba6c0f777",
-        "left": {
-          "kind": "text",
-          "text": "emocionante"
-        },
-        "right": {
-          "kind": "text",
-          "text": "exciting"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 8 Module 2: Prefiero las comedias (I prefer comedies)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "un programa de deportes"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a sports programme"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un concurso"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a game show"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un documental"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a documentary"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un reality"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a reality show"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "una comedia"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a comedy"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "una serie policíaca"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a police series"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "una telenovela"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a soap opera"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el telediario"
+    },
+    "right": {
+     "kind": "text",
+     "text": "the news"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "más... que..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "more... than..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "divertido/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "funny"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "informativo/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "informative"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "interesante"
+    },
+    "right": {
+     "kind": "text",
+     "text": "interesting"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "aburrido/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "boring"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "emocionante"
+    },
+    "right": {
+     "kind": "text",
+     "text": "exciting"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

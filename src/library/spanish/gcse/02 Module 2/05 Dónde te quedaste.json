@@ -1,358 +1,324 @@
 {
-  "set": {
-    "id": "9e1149ea-6586-48a4-8491-12e89556f516",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish GCSE Module 2: ¿Dónde te quedaste?",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "eb432465-2d03-4ca0-97ae-018f7fcd216a",
-        "left": {
-          "kind": "text",
-          "text": "El alojamiento"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Accommodation"
-        }
-      },
-      {
-        "id": "d2b01511-aa56-4c41-ad5b-537296ed6de3",
-        "left": {
-          "kind": "text",
-          "text": "¿Dónde te alojaste?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Where did you stay?"
-        }
-      },
-      {
-        "id": "34b67ccc-5d8e-425e-86af-94ffde2460d6",
-        "left": {
-          "kind": "text",
-          "text": "Me alojé / Me quedé en ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I stayed in ..."
-        }
-      },
-      {
-        "id": "602c60c6-e1b5-4f0e-8149-c8a1cfef5377",
-        "left": {
-          "kind": "text",
-          "text": "Nos alojamos / Nos quedamos en ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "We stayed in ..."
-        }
-      },
-      {
-        "id": "d7269b99-1e7f-4b58-9b3f-11cb5feff419",
-        "left": {
-          "kind": "text",
-          "text": "Alquilé / Alquilamos ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I / We rented ..."
-        }
-      },
-      {
-        "id": "39ef5017-1071-41c2-8e56-1b7b59c2f030",
-        "left": {
-          "kind": "text",
-          "text": "un apartamento / una casa"
-        },
-        "right": {
-          "kind": "text",
-          "text": "an apartment / a house"
-        }
-      },
-      {
-        "id": "e766911f-fb9d-42d3-b6fc-f0c46754122a",
-        "left": {
-          "kind": "text",
-          "text": "una habitación / un coche"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a room / a car"
-        }
-      },
-      {
-        "id": "45477e52-d2de-42ce-a658-096468cc02c9",
-        "left": {
-          "kind": "text",
-          "text": "Tenía / No tenía ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It had / It didn't have ..."
-        }
-      },
-      {
-        "id": "e9f22868-8f68-4097-9995-265c4bad50d7",
-        "left": {
-          "kind": "text",
-          "text": "Había / No había ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "There was/were / There wasn't/ weren't ..."
-        }
-      },
-      {
-        "id": "6a5670a3-1fcc-4fa3-adf4-33bf99dd734e",
-        "left": {
-          "kind": "text",
-          "text": "No tenía ni ... ni ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It didn't have either ... or ..."
-        }
-      },
-      {
-        "id": "1ae907c8-a5e5-41be-b378-75e561b43e86",
-        "left": {
-          "kind": "text",
-          "text": "(un) baño / jardín"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a bathroom / garden"
-        }
-      },
-      {
-        "id": "9f87a9fd-307b-4963-9e64-eb1b0180701e",
-        "left": {
-          "kind": "text",
-          "text": "(un) restaurante"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a restaurant"
-        }
-      },
-      {
-        "id": "edf9554e-b288-4d45-926a-5a0ae59a377c",
-        "left": {
-          "kind": "text",
-          "text": "(una) cocina / piscina"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a kitchen / pool"
-        }
-      },
-      {
-        "id": "be51d64e-6dac-444a-b799-2d3b0bbe0e24",
-        "left": {
-          "kind": "text",
-          "text": "vistas al mar / mucho ruido"
-        },
-        "right": {
-          "kind": "text",
-          "text": "sea views / lots of noise"
-        }
-      },
-      {
-        "id": "529147b9-0f6e-44a6-b61f-a55677412acc",
-        "left": {
-          "kind": "text",
-          "text": "El ascensor / La ducha / La luz ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "The lift / shower / light ..."
-        }
-      },
-      {
-        "id": "10e5efa6-fd0f-4223-ac11-efae6ef1057b",
-        "left": {
-          "kind": "text",
-          "text": "La televisión / La ventana ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "The TV / window ..."
-        }
-      },
-      {
-        "id": "e684c74f-34c4-4d1b-87b3-e1fb962e0177",
-        "left": {
-          "kind": "text",
-          "text": "estaba roto/a."
-        },
-        "right": {
-          "kind": "text",
-          "text": "was broken."
-        }
-      },
-      {
-        "id": "35aab19a-79f8-4c5a-971d-3258c805e20b",
-        "left": {
-          "kind": "text",
-          "text": "Era (muy/bastante) ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It was (very/quite) ..."
-        }
-      },
-      {
-        "id": "c3c5105f-7c22-40c0-a342-321c61774e8b",
-        "left": {
-          "kind": "text",
-          "text": "agradable / decepcionante"
-        },
-        "right": {
-          "kind": "text",
-          "text": "pleasant / disappointing"
-        }
-      },
-      {
-        "id": "3003712d-493e-4892-b4f5-744ddd1d0f63",
-        "left": {
-          "kind": "text",
-          "text": "gratuito/a (para los clientes)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "free (for customers)"
-        }
-      },
-      {
-        "id": "267f26ea-68fc-47cb-b269-90447872b773",
-        "left": {
-          "kind": "text",
-          "text": "Estaba ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It was ..."
-        }
-      },
-      {
-        "id": "3f5942a6-8437-43d0-ae45-ac1da2138a90",
-        "left": {
-          "kind": "text",
-          "text": "cerca de / lejos de"
-        },
-        "right": {
-          "kind": "text",
-          "text": "near (to) / far from"
-        }
-      },
-      {
-        "id": "e3a66137-a254-41cc-9e5d-cd9f87e34d0d",
-        "left": {
-          "kind": "text",
-          "text": "limpio/a / sucio/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "clean / dirty"
-        }
-      },
-      {
-        "id": "769d10c5-7c65-4955-ba9a-103bdfd4628e",
-        "left": {
-          "kind": "text",
-          "text": "Por un lado... Por otro lado..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "On one hand... On the other hand"
-        }
-      },
-      {
-        "id": "14c2eb12-62d9-47e2-96af-e358416db377",
-        "left": {
-          "kind": "text",
-          "text": "(No) Me gustó porque ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I (didn't like) liked it because ..."
-        }
-      },
-      {
-        "id": "f6b02f6f-c773-4bc2-9b4f-e49b26b5fb21",
-        "left": {
-          "kind": "text",
-          "text": "el dueño (no) era (nada) agradable"
-        },
-        "right": {
-          "kind": "text",
-          "text": "the owner was (not) pleasant (at all)"
-        }
-      },
-      {
-        "id": "756a7195-fa25-44d4-9e29-548ab1ec3132",
-        "left": {
-          "kind": "text",
-          "text": "Quisiera ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I would like ..."
-        }
-      },
-      {
-        "id": "c15a977f-840e-4f6f-a811-b795d659df50",
-        "left": {
-          "kind": "text",
-          "text": "una habitación individual/ doble"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a single/double room"
-        }
-      },
-      {
-        "id": "938ad350-149c-464b-829c-c97fd1c9dbac",
-        "left": {
-          "kind": "text",
-          "text": "una habitación con dos camas"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a room with two beds"
-        }
-      },
-      {
-        "id": "6fe01f3c-4d53-4465-bf66-9e35e04e9883",
-        "left": {
-          "kind": "text",
-          "text": "¿Cuánto es?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "How much is it?"
-        }
-      },
-      {
-        "id": "7d90c383-718b-461e-b4c4-797458b79b0b",
-        "left": {
-          "kind": "text",
-          "text": "Son ... euros por noche."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It is ... euros per night."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish GCSE Module 2: ¿Dónde te quedaste?",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "El alojamiento"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Accommodation"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Dónde te alojaste?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Where did you stay?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Me alojé / Me quedé en ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I stayed in ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Nos alojamos / Nos quedamos en ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "We stayed in ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Alquilé / Alquilamos ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I / We rented ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un apartamento / una casa"
+    },
+    "right": {
+     "kind": "text",
+     "text": "an apartment / a house"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "una habitación / un coche"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a room / a car"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Tenía / No tenía ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It had / It didn't have ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Había / No había ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "There was/were / There wasn't/ weren't ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "No tenía ni ... ni ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It didn't have either ... or ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(un) baño / jardín"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a bathroom / garden"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(un) restaurante"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a restaurant"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(una) cocina / piscina"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a kitchen / pool"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "vistas al mar / mucho ruido"
+    },
+    "right": {
+     "kind": "text",
+     "text": "sea views / lots of noise"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "El ascensor / La ducha / La luz ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "The lift / shower / light ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "La televisión / La ventana ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "The TV / window ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "estaba roto/a."
+    },
+    "right": {
+     "kind": "text",
+     "text": "was broken."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Era (muy/bastante) ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It was (very/quite) ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "agradable / decepcionante"
+    },
+    "right": {
+     "kind": "text",
+     "text": "pleasant / disappointing"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "gratuito/a (para los clientes)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "free (for customers)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Estaba ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It was ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "cerca de / lejos de"
+    },
+    "right": {
+     "kind": "text",
+     "text": "near (to) / far from"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "limpio/a / sucio/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "clean / dirty"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Por un lado... Por otro lado..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "On one hand... On the other hand"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(No) Me gustó porque ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I (didn't like) liked it because ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el dueño (no) era (nada) agradable"
+    },
+    "right": {
+     "kind": "text",
+     "text": "the owner was (not) pleasant (at all)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Quisiera ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I would like ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "una habitación individual/ doble"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a single/double room"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "una habitación con dos camas"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a room with two beds"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Cuánto es?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "How much is it?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Son ... euros por noche."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It is ... euros per night."
+    }
+   }
+  ]
+ },
+ "media": {}
 }

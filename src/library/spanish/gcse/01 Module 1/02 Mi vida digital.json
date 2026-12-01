@@ -1,380 +1,344 @@
 {
-  "set": {
-    "id": "a74fe66d-f3f2-41f8-8129-c06bb06df34c",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish GCSE Module 1: Mi vida digital",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "1d01c6f6-1024-4134-8729-d0b0a3746744",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué haces con tu móvil?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What do you do on your phone?"
-        }
-      },
-      {
-        "id": "002b535a-ec3c-4034-a304-f063096da718",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué haces con tu ordenador/portátil?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What do you do on your computer/laptop?"
-        }
-      },
-      {
-        "id": "d1e3eefd-10ab-47e3-806b-eb83c27b3efb",
-        "left": {
-          "kind": "text",
-          "text": "Escucho música"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I listen to music"
-        }
-      },
-      {
-        "id": "4451c0be-aaf9-4059-aa30-675b40110aa6",
-        "left": {
-          "kind": "text",
-          "text": "Mando / Recibo mensajes"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I send / receive messages"
-        }
-      },
-      {
-        "id": "f1385bbd-7523-4e23-9ccd-58aaf144a7f2",
-        "left": {
-          "kind": "text",
-          "text": "Leo las noticias"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I read the news"
-        }
-      },
-      {
-        "id": "b6a946d6-262d-4f75-b73b-e0eb6301f262",
-        "left": {
-          "kind": "text",
-          "text": "Envío correos electrónicos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I send emails"
-        }
-      },
-      {
-        "id": "12b538fc-0611-425f-9fa7-43759c8dcb18",
-        "left": {
-          "kind": "text",
-          "text": "Saco fotos / Grabo vídeos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I take photos / record videos"
-        }
-      },
-      {
-        "id": "66fc73b6-2622-4be1-b286-6f1e307fb7b7",
-        "left": {
-          "kind": "text",
-          "text": "Uso aplicaciones como ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I use apps like ..."
-        }
-      },
-      {
-        "id": "e4847ba5-79fb-4f48-8e00-f14d64b1399c",
-        "left": {
-          "kind": "text",
-          "text": "Utilizo las redes sociales"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I use social media"
-        }
-      },
-      {
-        "id": "fc837ce3-7c80-4f4f-b012-f67eeae04c14",
-        "left": {
-          "kind": "text",
-          "text": "No tengo ordenador"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I don't have a computer"
-        }
-      },
-      {
-        "id": "b4eee404-f498-4b02-b627-80c01ff8c46a",
-        "left": {
-          "kind": "text",
-          "text": "Chateo en línea/con mis amigos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I chat online/to my friends"
-        }
-      },
-      {
-        "id": "5aca90e9-32fb-42b2-983f-bbbed467fc95",
-        "left": {
-          "kind": "text",
-          "text": "Hago compras / llamadas"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I shop / I make calls"
-        }
-      },
-      {
-        "id": "1aa45c8d-7bbf-46ec-aea5-95e5669dba6e",
-        "left": {
-          "kind": "text",
-          "text": "Soy adicto/a a ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I am addicted to ..."
-        }
-      },
-      {
-        "id": "70c4cc9e-a800-4eea-a541-712c2a85bf7a",
-        "left": {
-          "kind": "text",
-          "text": "Mis amigos y yo ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "My friends and I ..."
-        }
-      },
-      {
-        "id": "c43075b7-3c93-43ed-a98a-3a13d3be396e",
-        "left": {
-          "kind": "text",
-          "text": "sacamos fotos / subimos vídeos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "take photos / upload videos"
-        }
-      },
-      {
-        "id": "09822f7a-5b0e-4711-9d2b-e6dea6a533c8",
-        "left": {
-          "kind": "text",
-          "text": "no jugamos mucho a los videojuegos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "don't play videogames much"
-        }
-      },
-      {
-        "id": "bb296788-9f62-4956-941a-c4bff5f35db0",
-        "left": {
-          "kind": "text",
-          "text": "Prefiero / Preferimos / Prefieren ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I / We / They prefer (to) ..."
-        }
-      },
-      {
-        "id": "1baff1e5-d5b8-402a-9261-dcc55f6d0f7e",
-        "left": {
-          "kind": "text",
-          "text": "aplicaciones como ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "apps like ..."
-        }
-      },
-      {
-        "id": "2f149f46-0deb-4c4f-8141-990e693f572c",
-        "left": {
-          "kind": "text",
-          "text": "compartir/subir imágenes ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "share/upload images ..."
-        }
-      },
-      {
-        "id": "67ff7ae2-7c93-4d48-9ceb-66ce452914bb",
-        "left": {
-          "kind": "text",
-          "text": "enviar correos electrónicos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "send emails"
-        }
-      },
-      {
-        "id": "299df7d1-1c13-4c7f-a1bc-8176c9df9a99",
-        "left": {
-          "kind": "text",
-          "text": "hacer compras por Internet"
-        },
-        "right": {
-          "kind": "text",
-          "text": "shop on the Internet"
-        }
-      },
-      {
-        "id": "fb18c4c0-9169-4268-89a0-1b14a1a8f525",
-        "left": {
-          "kind": "text",
-          "text": "jugar en directo a ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "play ... live"
-        }
-      },
-      {
-        "id": "d9c1424b-6afd-4178-a0d7-5a72a9e65824",
-        "left": {
-          "kind": "text",
-          "text": "ver vídeos/programas"
-        },
-        "right": {
-          "kind": "text",
-          "text": "watch videos/programmes"
-        }
-      },
-      {
-        "id": "1ad3cd13-f1f0-4fa4-98d5-7d9dd55da25e",
-        "left": {
-          "kind": "text",
-          "text": "ver documentales/series"
-        },
-        "right": {
-          "kind": "text",
-          "text": "watch documentaries/series"
-        }
-      },
-      {
-        "id": "301427dd-cd2b-479a-ab8c-9bbcc29f5442",
-        "left": {
-          "kind": "text",
-          "text": "¿Cuánto tiempo pasas ...?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "How much time do you spend ...?"
-        }
-      },
-      {
-        "id": "014f1101-e5d2-42ce-b5fa-0675ff9447fb",
-        "left": {
-          "kind": "text",
-          "text": "Paso ... horas al día"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I spend ... hours per day"
-        }
-      },
-      {
-        "id": "2d00bd85-f807-4d88-851e-c42d2bc50cf7",
-        "left": {
-          "kind": "text",
-          "text": "Siempre / Todo el tiempo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Always / All the time"
-        }
-      },
-      {
-        "id": "5a0283d3-a52c-4751-916a-24de3f01620c",
-        "left": {
-          "kind": "text",
-          "text": "Todos los días / A menudo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Every day / Often"
-        }
-      },
-      {
-        "id": "a84acd41-f97c-43f0-bcae-c5f12241d5fb",
-        "left": {
-          "kind": "text",
-          "text": "De vez en cuando"
-        },
-        "right": {
-          "kind": "text",
-          "text": "From time to time"
-        }
-      },
-      {
-        "id": "a27c81c2-6796-4296-ba7f-fca3d08192ae",
-        "left": {
-          "kind": "text",
-          "text": "A veces"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Sometimes"
-        }
-      },
-      {
-        "id": "2b26bfd7-4e52-491f-bf3b-dfa2337395a3",
-        "left": {
-          "kind": "text",
-          "text": "(Casi) Nunca"
-        },
-        "right": {
-          "kind": "text",
-          "text": "(Almost) Never"
-        }
-      },
-      {
-        "id": "29df0183-c720-4108-bbf4-c1fc1bd60b19",
-        "left": {
-          "kind": "text",
-          "text": "Una vez / dos veces a la semana"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Once / twice a week"
-        }
-      },
-      {
-        "id": "e7c36109-02cb-49ab-92d8-5a7ab8bcdbbd",
-        "left": {
-          "kind": "text",
-          "text": "Los fines de semana"
-        },
-        "right": {
-          "kind": "text",
-          "text": "At the weekends"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish GCSE Module 1: Mi vida digital",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué haces con tu móvil?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What do you do on your phone?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué haces con tu ordenador/portátil?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What do you do on your computer/laptop?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Escucho música"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I listen to music"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Mando / Recibo mensajes"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I send / receive messages"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Leo las noticias"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I read the news"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Envío correos electrónicos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I send emails"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Saco fotos / Grabo vídeos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I take photos / record videos"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Uso aplicaciones como ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I use apps like ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Utilizo las redes sociales"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I use social media"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "No tengo ordenador"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I don't have a computer"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Chateo en línea/con mis amigos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I chat online/to my friends"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Hago compras / llamadas"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I shop / I make calls"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Soy adicto/a a ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I am addicted to ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Mis amigos y yo ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "My friends and I ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sacamos fotos / subimos vídeos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "take photos / upload videos"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "no jugamos mucho a los videojuegos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "don't play videogames much"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Prefiero / Preferimos / Prefieren ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I / We / They prefer (to) ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "aplicaciones como ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "apps like ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "compartir/subir imágenes ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "share/upload images ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "enviar correos electrónicos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "send emails"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hacer compras por Internet"
+    },
+    "right": {
+     "kind": "text",
+     "text": "shop on the Internet"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "jugar en directo a ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "play ... live"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ver vídeos/programas"
+    },
+    "right": {
+     "kind": "text",
+     "text": "watch videos/programmes"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ver documentales/series"
+    },
+    "right": {
+     "kind": "text",
+     "text": "watch documentaries/series"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Cuánto tiempo pasas ...?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "How much time do you spend ...?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Paso ... horas al día"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I spend ... hours per day"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Siempre / Todo el tiempo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Always / All the time"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Todos los días / A menudo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Every day / Often"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "De vez en cuando"
+    },
+    "right": {
+     "kind": "text",
+     "text": "From time to time"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "A veces"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Sometimes"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(Casi) Nunca"
+    },
+    "right": {
+     "kind": "text",
+     "text": "(Almost) Never"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Una vez / dos veces a la semana"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Once / twice a week"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Los fines de semana"
+    },
+    "right": {
+     "kind": "text",
+     "text": "At the weekends"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

@@ -1,457 +1,414 @@
 {
-  "set": {
-    "id": "050b3154-b07a-4294-a16b-d053ca38734e",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish GCSE Module 8: ¡A trabajar!",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "b24c77b2-11f9-4bd2-ab69-6057a07d2934",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué haces para ganar dinero?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What do you do to earn money?"
-        }
-      },
-      {
-        "id": "baf4c2d4-2f2d-4255-aab4-283c494fb734",
-        "left": {
-          "kind": "text",
-          "text": "Para ganar dinero ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "To earn money ..."
-        }
-      },
-      {
-        "id": "ada53566-ce3b-4cdc-8cc5-0da2bb015c42",
-        "left": {
-          "kind": "text",
-          "text": "hago cosas y las vendo en línea"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I make things and sell them online"
-        }
-      },
-      {
-        "id": "4721b410-e0fd-45c4-b692-5f85f508012e",
-        "left": {
-          "kind": "text",
-          "text": "trabajo en ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I work in/at ..."
-        }
-      },
-      {
-        "id": "d91a2170-98c4-4206-9068-bfada6affb1b",
-        "left": {
-          "kind": "text",
-          "text": "cuido a los niños de mis vecinos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I look after my neighbours' children"
-        }
-      },
-      {
-        "id": "7767bd8c-cad1-4fdd-b4ba-f7d274ffb226",
-        "left": {
-          "kind": "text",
-          "text": "¿Cuánto dinero ganas?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "How much money do you earn?"
-        }
-      },
-      {
-        "id": "a525f73e-8f5e-4782-af12-a7bbe51493c4",
-        "left": {
-          "kind": "text",
-          "text": "Gano ... euros/pesos/libras"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I earn ... euros/pesos/pounds"
-        }
-      },
-      {
-        "id": "95eceacf-2e03-4fc6-86d2-6053bafcd0f2",
-        "left": {
-          "kind": "text",
-          "text": "por hora/día/semana"
-        },
-        "right": {
-          "kind": "text",
-          "text": "per hour/day/week"
-        }
-      },
-      {
-        "id": "78fd3883-9909-4c09-a336-df38d14c2ed4",
-        "left": {
-          "kind": "text",
-          "text": "Gano poco, pero no me importa."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I don't earn much, but I don't mind."
-        }
-      },
-      {
-        "id": "ffd1a37d-1f3f-404f-aef3-01bfd79b6458",
-        "left": {
-          "kind": "text",
-          "text": "¿Cuándo lo haces?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "When do you do it?"
-        }
-      },
-      {
-        "id": "1e5179be-bc1c-46a7-99fe-ef1008289e0f",
-        "left": {
-          "kind": "text",
-          "text": "Lo hago ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I do it ..."
-        }
-      },
-      {
-        "id": "b80d1639-91e4-4a6c-a86e-980390596ee0",
-        "left": {
-          "kind": "text",
-          "text": "los fines de semana"
-        },
-        "right": {
-          "kind": "text",
-          "text": "at weekends"
-        }
-      },
-      {
-        "id": "66347e4c-1dc4-4f55-bb76-5e2b685a2d04",
-        "left": {
-          "kind": "text",
-          "text": "cuando necesito dinero"
-        },
-        "right": {
-          "kind": "text",
-          "text": "when I need money"
-        }
-      },
-      {
-        "id": "090a7e1e-c039-4de3-b88e-18b66b89bc9f",
-        "left": {
-          "kind": "text",
-          "text": "cuando me necesitan"
-        },
-        "right": {
-          "kind": "text",
-          "text": "when they need me"
-        }
-      },
-      {
-        "id": "d7c047e0-81c1-490f-a94a-e439995458ff",
-        "left": {
-          "kind": "text",
-          "text": "en las vacaciones"
-        },
-        "right": {
-          "kind": "text",
-          "text": "during holidays"
-        }
-      },
-      {
-        "id": "83ddbbb6-3c61-427a-951c-ca75989be09a",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué tal tu trabajo?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "How is your job?"
-        }
-      },
-      {
-        "id": "270c0495-748b-428f-8449-57a0dbd810c8",
-        "left": {
-          "kind": "text",
-          "text": "Me llevo bien con mi jefe."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I get on (well) with my boss."
-        }
-      },
-      {
-        "id": "7ebc6c72-cc7e-48bb-b016-5a98fbb787cd",
-        "left": {
-          "kind": "text",
-          "text": "Mis compañeros son agradables."
-        },
-        "right": {
-          "kind": "text",
-          "text": "My colleagues are nice."
-        }
-      },
-      {
-        "id": "f3763524-3d9a-48f8-abff-0902d9311b11",
-        "left": {
-          "kind": "text",
-          "text": "Lo odio y quiero dejarlo."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I hate it and I want to leave it."
-        }
-      },
-      {
-        "id": "3ebfcdf5-a2ec-4a36-a0c9-3fd7d6cc511b",
-        "left": {
-          "kind": "text",
-          "text": "¿Por qué le interesa este puesto?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Why are you interested in this position?"
-        }
-      },
-      {
-        "id": "1a8d6cbf-dbc5-455f-9110-a560d56ea633",
-        "left": {
-          "kind": "text",
-          "text": "Me interesa este trabajo porque me encanta ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I am interested in this job me because I love ..."
-        }
-      },
-      {
-        "id": "fc02b82d-91fc-4ea1-83b1-c96de674dba5",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué experiencia laboral tiene?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What work experience do you have?"
-        }
-      },
-      {
-        "id": "1bfe07a4-52cf-4f3e-9b74-81ea307215ab",
-        "left": {
-          "kind": "text",
-          "text": "Llevo (un año) trabajando en ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I have been working in/at ... (for a year)"
-        }
-      },
-      {
-        "id": "4cc9c5a1-e95a-4735-b73d-baa48f2f76ec",
-        "left": {
-          "kind": "text",
-          "text": "He trabajado en ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I have worked in/at ..."
-        }
-      },
-      {
-        "id": "cdd9d163-ab92-4f63-aad7-82b5e2967afd",
-        "left": {
-          "kind": "text",
-          "text": "una tienda/fábrica"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a shop/factory"
-        }
-      },
-      {
-        "id": "7f7b01af-fcbf-47b5-998e-ab7be833cc55",
-        "left": {
-          "kind": "text",
-          "text": "un café/gimnasio"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a café/gym"
-        }
-      },
-      {
-        "id": "fba7ab96-7393-4f99-9c41-4a99540c0627",
-        "left": {
-          "kind": "text",
-          "text": "¿Cuáles son sus características positivas?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What are your good qualities?"
-        }
-      },
-      {
-        "id": "a26b4c9d-fef5-4d1f-9be0-76373b62974b",
-        "left": {
-          "kind": "text",
-          "text": "Soy una persona ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I am a(n) ... person"
-        }
-      },
-      {
-        "id": "6188990a-7475-44b8-900e-bb63150e024d",
-        "left": {
-          "kind": "text",
-          "text": "activa / fuerte"
-        },
-        "right": {
-          "kind": "text",
-          "text": "active / strong"
-        }
-      },
-      {
-        "id": "26d65e30-2a42-4947-841d-9d29476883b7",
-        "left": {
-          "kind": "text",
-          "text": "organizada / responsable"
-        },
-        "right": {
-          "kind": "text",
-          "text": "organised / responsible"
-        }
-      },
-      {
-        "id": "de56f748-5013-42d6-b036-5b03db687043",
-        "left": {
-          "kind": "text",
-          "text": "trabajadora / artistica"
-        },
-        "right": {
-          "kind": "text",
-          "text": "hard-working / artistic"
-        }
-      },
-      {
-        "id": "b6d5418f-60c2-478a-8e46-da61815c6360",
-        "left": {
-          "kind": "text",
-          "text": "independiente / lista"
-        },
-        "right": {
-          "kind": "text",
-          "text": "independent / clever"
-        }
-      },
-      {
-        "id": "a29599e6-dba6-4644-9403-ba47954037eb",
-        "left": {
-          "kind": "text",
-          "text": "práctica / creativa"
-        },
-        "right": {
-          "kind": "text",
-          "text": "practical / creative"
-        }
-      },
-      {
-        "id": "22775646-529c-427a-9f44-ea381ee7340a",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué otras capacidades tiene?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What other skills do you have?"
-        }
-      },
-      {
-        "id": "ba4525a9-c7b4-4a34-acf4-42187eda6b45",
-        "left": {
-          "kind": "text",
-          "text": "Tengo ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I have ..."
-        }
-      },
-      {
-        "id": "b25cfe7e-7c33-405b-bd9f-ee7f63d10dfe",
-        "left": {
-          "kind": "text",
-          "text": "buen sentido del humor"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a good sense of humour"
-        }
-      },
-      {
-        "id": "2dd8ec02-f1a5-4815-bd4f-b9312b5b041e",
-        "left": {
-          "kind": "text",
-          "text": "buenos conocimientos de ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "good knowledge of ..."
-        }
-      },
-      {
-        "id": "dbd1329d-3e36-40d6-95ba-3018fbbecdae",
-        "left": {
-          "kind": "text",
-          "text": "buenas capacidades (de comunicación)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "good (communication) skills"
-        }
-      },
-      {
-        "id": "4cc9deb9-bb73-4ff7-b8c1-23c934f55e4c",
-        "left": {
-          "kind": "text",
-          "text": "antes de / después de"
-        },
-        "right": {
-          "kind": "text",
-          "text": "before / after"
-        }
-      },
-      {
-        "id": "aad98160-582a-448c-95b6-201eb0882934",
-        "left": {
-          "kind": "text",
-          "text": "para / sin"
-        },
-        "right": {
-          "kind": "text",
-          "text": "(in order) to / without"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish GCSE Module 8: ¡A trabajar!",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué haces para ganar dinero?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What do you do to earn money?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Para ganar dinero ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "To earn money ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hago cosas y las vendo en línea"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I make things and sell them online"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "trabajo en ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I work in/at ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "cuido a los niños de mis vecinos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I look after my neighbours' children"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Cuánto dinero ganas?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "How much money do you earn?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Gano ... euros/pesos/libras"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I earn ... euros/pesos/pounds"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "por hora/día/semana"
+    },
+    "right": {
+     "kind": "text",
+     "text": "per hour/day/week"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Gano poco, pero no me importa."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I don't earn much, but I don't mind."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Cuándo lo haces?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "When do you do it?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Lo hago ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I do it ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "los fines de semana"
+    },
+    "right": {
+     "kind": "text",
+     "text": "at weekends"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "cuando necesito dinero"
+    },
+    "right": {
+     "kind": "text",
+     "text": "when I need money"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "cuando me necesitan"
+    },
+    "right": {
+     "kind": "text",
+     "text": "when they need me"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "en las vacaciones"
+    },
+    "right": {
+     "kind": "text",
+     "text": "during holidays"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué tal tu trabajo?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "How is your job?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Me llevo bien con mi jefe."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I get on (well) with my boss."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Mis compañeros son agradables."
+    },
+    "right": {
+     "kind": "text",
+     "text": "My colleagues are nice."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Lo odio y quiero dejarlo."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I hate it and I want to leave it."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Por qué le interesa este puesto?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Why are you interested in this position?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Me interesa este trabajo porque me encanta ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I am interested in this job me because I love ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué experiencia laboral tiene?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What work experience do you have?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Llevo (un año) trabajando en ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I have been working in/at ... (for a year)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "He trabajado en ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I have worked in/at ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "una tienda/fábrica"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a shop/factory"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un café/gimnasio"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a café/gym"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Cuáles son sus características positivas?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What are your good qualities?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Soy una persona ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I am a(n) ... person"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "activa / fuerte"
+    },
+    "right": {
+     "kind": "text",
+     "text": "active / strong"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "organizada / responsable"
+    },
+    "right": {
+     "kind": "text",
+     "text": "organised / responsible"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "trabajadora / artistica"
+    },
+    "right": {
+     "kind": "text",
+     "text": "hard-working / artistic"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "independiente / lista"
+    },
+    "right": {
+     "kind": "text",
+     "text": "independent / clever"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "práctica / creativa"
+    },
+    "right": {
+     "kind": "text",
+     "text": "practical / creative"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué otras capacidades tiene?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What other skills do you have?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Tengo ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I have ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "buen sentido del humor"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a good sense of humour"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "buenos conocimientos de ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "good knowledge of ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "buenas capacidades (de comunicación)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "good (communication) skills"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "antes de / después de"
+    },
+    "right": {
+     "kind": "text",
+     "text": "before / after"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "para / sin"
+    },
+    "right": {
+     "kind": "text",
+     "text": "(in order) to / without"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

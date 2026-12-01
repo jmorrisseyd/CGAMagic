@@ -1,39 +1,34 @@
 {
-  "set": {
-    "id": "3c305c40-605d-4be4-9321-dd0823c52476",
-    "kind": "match",
-    "template": "text-match",
-    "title": "French Year 7 Module 1: L'alphabet (The alphabet)",
-    "leftLabel": "French",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "ac7cc541-f00b-4bcb-b567-b658aa6039eb",
-        "left": {
-          "kind": "text",
-          "text": "Comment ça s'écrit?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "How do you spell that?"
-        }
-      },
-      {
-        "id": "66fa89da-cc01-47e2-a333-e989a61cfb1d",
-        "left": {
-          "kind": "text",
-          "text": "Ça s'écrit ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "You spell it ..."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "French Year 7 Module 1: L'alphabet (The alphabet)",
+  "leftLabel": "French",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "Comment ça s'écrit?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "How do you spell that?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Ça s'écrit ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "You spell it ..."
+    }
+   }
+  ]
+ },
+ "media": {}
 }

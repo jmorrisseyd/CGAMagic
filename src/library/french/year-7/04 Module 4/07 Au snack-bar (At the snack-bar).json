@@ -1,39 +1,34 @@
 {
-  "set": {
-    "id": "db8ba5cf-36c5-4e11-81c7-091acc3b6faf",
-    "kind": "match",
-    "template": "text-match",
-    "title": "French Year 7 Module 4: Au snack-bar (At the snack-bar)",
-    "leftLabel": "French",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "1cbe5a0b-3cb9-405e-b315-1f6b5584899f",
-        "left": {
-          "kind": "text",
-          "text": "Je voudrais ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I would like ..."
-        }
-      },
-      {
-        "id": "8c8223b7-0f8f-4183-aacf-149ec0304fb5",
-        "left": {
-          "kind": "text",
-          "text": "C’est combien?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "How much is it?"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "French Year 7 Module 4: Au snack-bar (At the snack-bar)",
+  "leftLabel": "French",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "Je voudrais ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I would like ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "C’est combien?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "How much is it?"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

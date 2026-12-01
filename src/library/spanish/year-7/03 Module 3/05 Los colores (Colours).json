@@ -1,149 +1,134 @@
 {
-  "set": {
-    "id": "46559892-0b51-450a-b28d-1a55b6321e11",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 7 Module 3: Los colores (Colours)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "c1b47f89-43b9-46d1-a758-3f68db3ee2c1",
-        "left": {
-          "kind": "text",
-          "text": "amarillo/amarilla"
-        },
-        "right": {
-          "kind": "text",
-          "text": "yellow"
-        }
-      },
-      {
-        "id": "809406d6-5abe-4b8f-aad9-27cc2a413e0b",
-        "left": {
-          "kind": "text",
-          "text": "blanco/blanca"
-        },
-        "right": {
-          "kind": "text",
-          "text": "white"
-        }
-      },
-      {
-        "id": "172b5a47-7509-46c9-ab0f-1e70218611d4",
-        "left": {
-          "kind": "text",
-          "text": "negro/negra"
-        },
-        "right": {
-          "kind": "text",
-          "text": "black"
-        }
-      },
-      {
-        "id": "bf739ef3-d463-455f-a61e-825bd46e4be3",
-        "left": {
-          "kind": "text",
-          "text": "rojo/roja"
-        },
-        "right": {
-          "kind": "text",
-          "text": "red"
-        }
-      },
-      {
-        "id": "a1a39702-ab0f-44f5-80ab-337f81ba5a9d",
-        "left": {
-          "kind": "text",
-          "text": "azul"
-        },
-        "right": {
-          "kind": "text",
-          "text": "blue"
-        }
-      },
-      {
-        "id": "d9bb162d-69ff-4d4b-a223-1a32c8736186",
-        "left": {
-          "kind": "text",
-          "text": "gris"
-        },
-        "right": {
-          "kind": "text",
-          "text": "grey"
-        }
-      },
-      {
-        "id": "5e253243-e30a-425a-a3fd-c8b7464d84b6",
-        "left": {
-          "kind": "text",
-          "text": "marrón"
-        },
-        "right": {
-          "kind": "text",
-          "text": "brown"
-        }
-      },
-      {
-        "id": "b9d4c2cb-f89a-4507-a80a-e2d6bcd2d630",
-        "left": {
-          "kind": "text",
-          "text": "naranja"
-        },
-        "right": {
-          "kind": "text",
-          "text": "orange"
-        }
-      },
-      {
-        "id": "e5cdba6b-f408-4f2b-b80e-22f6feef7ac7",
-        "left": {
-          "kind": "text",
-          "text": "rosa"
-        },
-        "right": {
-          "kind": "text",
-          "text": "pink"
-        }
-      },
-      {
-        "id": "07411f34-b457-4cc3-87ad-71c3138883ff",
-        "left": {
-          "kind": "text",
-          "text": "verde"
-        },
-        "right": {
-          "kind": "text",
-          "text": "green"
-        }
-      },
-      {
-        "id": "2cf0e667-c2f1-4d0f-abfa-9ecc2e0807d7",
-        "left": {
-          "kind": "text",
-          "text": "El perro es blanco."
-        },
-        "right": {
-          "kind": "text",
-          "text": "The dog is white."
-        }
-      },
-      {
-        "id": "86fa6fa2-b842-485c-a6c2-b39dfa43a80f",
-        "left": {
-          "kind": "text",
-          "text": "La serpiente es amarilla."
-        },
-        "right": {
-          "kind": "text",
-          "text": "The snake is yellow."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 7 Module 3: Los colores (Colours)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "amarillo/amarilla"
+    },
+    "right": {
+     "kind": "text",
+     "text": "yellow"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "blanco/blanca"
+    },
+    "right": {
+     "kind": "text",
+     "text": "white"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "negro/negra"
+    },
+    "right": {
+     "kind": "text",
+     "text": "black"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "rojo/roja"
+    },
+    "right": {
+     "kind": "text",
+     "text": "red"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "azul"
+    },
+    "right": {
+     "kind": "text",
+     "text": "blue"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "gris"
+    },
+    "right": {
+     "kind": "text",
+     "text": "grey"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "marrón"
+    },
+    "right": {
+     "kind": "text",
+     "text": "brown"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "naranja"
+    },
+    "right": {
+     "kind": "text",
+     "text": "orange"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "rosa"
+    },
+    "right": {
+     "kind": "text",
+     "text": "pink"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "verde"
+    },
+    "right": {
+     "kind": "text",
+     "text": "green"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "El perro es blanco."
+    },
+    "right": {
+     "kind": "text",
+     "text": "The dog is white."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "La serpiente es amarilla."
+    },
+    "right": {
+     "kind": "text",
+     "text": "The snake is yellow."
+    }
+   }
+  ]
+ },
+ "media": {}
 }

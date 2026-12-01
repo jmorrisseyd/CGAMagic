@@ -1,94 +1,84 @@
 {
-  "set": {
-    "id": "2e6d49cc-a89e-4d0d-82c3-fed13829d941",
-    "kind": "match",
-    "template": "text-match",
-    "title": "French Year 7 Module 1: Les jours de la semaine (The days of the week)",
-    "leftLabel": "French",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "8dd66c92-0598-452e-a033-d7d33806c07b",
-        "left": {
-          "kind": "text",
-          "text": "lundi"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Monday"
-        }
-      },
-      {
-        "id": "71dbeb7d-55b8-4bf5-87c2-b8ba16dd7f36",
-        "left": {
-          "kind": "text",
-          "text": "mardi"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Tuesday"
-        }
-      },
-      {
-        "id": "43b3feb8-b867-4999-9d08-b85f3a5e5f82",
-        "left": {
-          "kind": "text",
-          "text": "mercredi"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Wednesday"
-        }
-      },
-      {
-        "id": "79cefe41-3e61-4149-a19f-6352e9cfc629",
-        "left": {
-          "kind": "text",
-          "text": "jeudi"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Thursday"
-        }
-      },
-      {
-        "id": "f2b51d35-bfd9-4c62-bbfb-f6430b28d98a",
-        "left": {
-          "kind": "text",
-          "text": "vendredi"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Friday"
-        }
-      },
-      {
-        "id": "d0cfa6e5-a222-4916-a7c7-f29546d84228",
-        "left": {
-          "kind": "text",
-          "text": "samedi"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Saturday"
-        }
-      },
-      {
-        "id": "c1b6cb5d-0223-4e80-b8c7-04b1f09bfff0",
-        "left": {
-          "kind": "text",
-          "text": "dimanche"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Sunday"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "French Year 7 Module 1: Les jours de la semaine (The days of the week)",
+  "leftLabel": "French",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "lundi"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Monday"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mardi"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Tuesday"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mercredi"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Wednesday"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "jeudi"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Thursday"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "vendredi"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Friday"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "samedi"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Saturday"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "dimanche"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Sunday"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

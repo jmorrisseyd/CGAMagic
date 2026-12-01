@@ -1,380 +1,344 @@
 {
-  "set": {
-    "id": "7119789e-2439-451d-8be3-0edb5a93104f",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish GCSE Module 3: ¿A quién sigues?",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "aa1b4e70-9d63-4273-80ba-ad9f3a99a5e5",
-        "left": {
-          "kind": "text",
-          "text": "¿A quién sigues en las redes sociales?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Who do you follow on social media?"
-        }
-      },
-      {
-        "id": "a7e1cc22-5c61-4a92-85ba-816d340fccfb",
-        "left": {
-          "kind": "text",
-          "text": "Sigo ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I follow ..."
-        }
-      },
-      {
-        "id": "201ce248-d526-4b1c-ac29-f5696e438779",
-        "left": {
-          "kind": "text",
-          "text": "a artistas / cantantes latinos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "artists / Latin singers"
-        }
-      },
-      {
-        "id": "027472c5-62cf-4a4d-afb2-776f6835529a",
-        "left": {
-          "kind": "text",
-          "text": "canales de cocina/videojuegos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "cooking/videogames channels"
-        }
-      },
-      {
-        "id": "34fe43d1-a560-4e88-ad80-f25a05742e9f",
-        "left": {
-          "kind": "text",
-          "text": "vlogs de ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "... vlogs"
-        }
-      },
-      {
-        "id": "d6bf9141-b3ac-4e82-a3c4-2298b95e1d58",
-        "left": {
-          "kind": "text",
-          "text": "rutinas / estilo de vida / moda"
-        },
-        "right": {
-          "kind": "text",
-          "text": "routines / lifestyle / fashion"
-        }
-      },
-      {
-        "id": "cc1e8cd5-cccd-4fbd-bb32-66cd6380826f",
-        "left": {
-          "kind": "text",
-          "text": "¿Desde hace cuánto tiempo?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "For how long?"
-        }
-      },
-      {
-        "id": "e1efbddb-ed93-47a6-acda-ec0eec9b0b1e",
-        "left": {
-          "kind": "text",
-          "text": "Desde hace ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "For ..."
-        }
-      },
-      {
-        "id": "e6f82511-6f13-4f16-a2ca-9eee39f6b0ed",
-        "left": {
-          "kind": "text",
-          "text": "un mes/año"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a month/year"
-        }
-      },
-      {
-        "id": "02db6fea-3f04-4f1c-9b5f-c407c757139a",
-        "left": {
-          "kind": "text",
-          "text": "meses / (mucho) tiempo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "months / a long time"
-        }
-      },
-      {
-        "id": "e24b9ca4-7480-4ef2-9d1c-81fcfb65ade0",
-        "left": {
-          "kind": "text",
-          "text": "¿Por qué te gusta?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Why do you like it?"
-        }
-      },
-      {
-        "id": "54c69fdb-8b68-4cba-921a-a790b1c9ace4",
-        "left": {
-          "kind": "text",
-          "text": "Me gusta porque ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I like it because ..."
-        }
-      },
-      {
-        "id": "d9a65073-ab77-4967-84e3-d983e1035a53",
-        "left": {
-          "kind": "text",
-          "text": "aprendo mucho"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I learn a lot"
-        }
-      },
-      {
-        "id": "a54840cb-95f7-407d-ad2c-d47390399640",
-        "left": {
-          "kind": "text",
-          "text": "quiero aprender más"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I want to learn more"
-        }
-      },
-      {
-        "id": "5e77e879-0234-4b11-ae16-1489eb8b7ecc",
-        "left": {
-          "kind": "text",
-          "text": "la música es mi vida"
-        },
-        "right": {
-          "kind": "text",
-          "text": "music is my life"
-        }
-      },
-      {
-        "id": "daafbb65-7648-41f2-bb75-cab2d06aa5b1",
-        "left": {
-          "kind": "text",
-          "text": "los vídeos son divertidos/útiles/virales"
-        },
-        "right": {
-          "kind": "text",
-          "text": "the videos are fun/useful/viral"
-        }
-      },
-      {
-        "id": "35d3672e-e134-40df-8434-834636b454b6",
-        "left": {
-          "kind": "text",
-          "text": "soy aficionado/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I am a fan ..."
-        }
-      },
-      {
-        "id": "8b7536e5-3367-4716-8b10-7c4575ac81c9",
-        "left": {
-          "kind": "text",
-          "text": "al deporte"
-        },
-        "right": {
-          "kind": "text",
-          "text": "of sport"
-        }
-      },
-      {
-        "id": "3ecedf5e-d583-42dd-99d4-8c8624845b0b",
-        "left": {
-          "kind": "text",
-          "text": "a la música latina"
-        },
-        "right": {
-          "kind": "text",
-          "text": "of Latin music"
-        }
-      },
-      {
-        "id": "8b09d7a0-ca3d-44aa-99f0-7d7a5db0e3ba",
-        "left": {
-          "kind": "text",
-          "text": "¿A quién admiras?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Who do you admire?"
-        }
-      },
-      {
-        "id": "86105514-bf0b-408f-874a-50a7bff8758e",
-        "left": {
-          "kind": "text",
-          "text": "Admiro a ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I admire ..."
-        }
-      },
-      {
-        "id": "09fa4080-758e-402d-b65f-95fcbac3c6a7",
-        "left": {
-          "kind": "text",
-          "text": "Lo/La sigo / admiro porque ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I follow / admire him/her because ..."
-        }
-      },
-      {
-        "id": "eb503617-0904-4494-8543-8372f674cf74",
-        "left": {
-          "kind": "text",
-          "text": "apoya a otras personas"
-        },
-        "right": {
-          "kind": "text",
-          "text": "he/she supports other people"
-        }
-      },
-      {
-        "id": "d0b64de4-9694-4609-b51d-a049fa4181ce",
-        "left": {
-          "kind": "text",
-          "text": "es un buen modelo de conducta"
-        },
-        "right": {
-          "kind": "text",
-          "text": "he/she is a good role model"
-        }
-      },
-      {
-        "id": "565bf9c5-40ca-4c0a-9030-3ec0ed857f8d",
-        "left": {
-          "kind": "text",
-          "text": "es una inspiración para otros"
-        },
-        "right": {
-          "kind": "text",
-          "text": "he/she is an inspiration to others"
-        }
-      },
-      {
-        "id": "2bca24f1-37e1-46f9-b70f-47eca185becd",
-        "left": {
-          "kind": "text",
-          "text": "Lucha / Luchó por ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "He/She fights/fought for ..."
-        }
-      },
-      {
-        "id": "97658be8-85d3-438e-bcd4-eaf943a77151",
-        "left": {
-          "kind": "text",
-          "text": "los derechos de las personas transgénero"
-        },
-        "right": {
-          "kind": "text",
-          "text": "transgender rights"
-        }
-      },
-      {
-        "id": "2c31c490-e345-4c19-b76b-8dfb789e1a62",
-        "left": {
-          "kind": "text",
-          "text": "la igualdad de oportunidades"
-        },
-        "right": {
-          "kind": "text",
-          "text": "equal opportunities"
-        }
-      },
-      {
-        "id": "30697642-88cc-41eb-b65f-aea4d6e7916b",
-        "left": {
-          "kind": "text",
-          "text": "Fue ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "He/She was ..."
-        }
-      },
-      {
-        "id": "6480b8ad-942b-4405-90cd-8517526d7815",
-        "left": {
-          "kind": "text",
-          "text": "la primera persona en ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "the first person to ..."
-        }
-      },
-      {
-        "id": "52e998ef-6777-409e-b789-fcef015f78c3",
-        "left": {
-          "kind": "text",
-          "text": "participar / ganar ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "participate / win ..."
-        }
-      },
-      {
-        "id": "fe6a2703-6c10-4d35-9f97-3f576e130a2c",
-        "left": {
-          "kind": "text",
-          "text": "El año pasado / Hace dos años ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "Last year / Two years ago ..."
-        }
-      },
-      {
-        "id": "98d87715-187d-4911-9a71-7d6847abd84a",
-        "left": {
-          "kind": "text",
-          "text": "participó en / ganó ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "he/she participated in / won ..."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish GCSE Module 3: ¿A quién sigues?",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿A quién sigues en las redes sociales?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Who do you follow on social media?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Sigo ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I follow ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "a artistas / cantantes latinos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "artists / Latin singers"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "canales de cocina/videojuegos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "cooking/videogames channels"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "vlogs de ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "... vlogs"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "rutinas / estilo de vida / moda"
+    },
+    "right": {
+     "kind": "text",
+     "text": "routines / lifestyle / fashion"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Desde hace cuánto tiempo?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "For how long?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Desde hace ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "For ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un mes/año"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a month/year"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "meses / (mucho) tiempo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "months / a long time"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Por qué te gusta?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Why do you like it?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Me gusta porque ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I like it because ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "aprendo mucho"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I learn a lot"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "quiero aprender más"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I want to learn more"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la música es mi vida"
+    },
+    "right": {
+     "kind": "text",
+     "text": "music is my life"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "los vídeos son divertidos/útiles/virales"
+    },
+    "right": {
+     "kind": "text",
+     "text": "the videos are fun/useful/viral"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "soy aficionado/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I am a fan ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "al deporte"
+    },
+    "right": {
+     "kind": "text",
+     "text": "of sport"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "a la música latina"
+    },
+    "right": {
+     "kind": "text",
+     "text": "of Latin music"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿A quién admiras?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Who do you admire?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Admiro a ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I admire ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Lo/La sigo / admiro porque ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I follow / admire him/her because ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "apoya a otras personas"
+    },
+    "right": {
+     "kind": "text",
+     "text": "he/she supports other people"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "es un buen modelo de conducta"
+    },
+    "right": {
+     "kind": "text",
+     "text": "he/she is a good role model"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "es una inspiración para otros"
+    },
+    "right": {
+     "kind": "text",
+     "text": "he/she is an inspiration to others"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Lucha / Luchó por ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "He/She fights/fought for ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "los derechos de las personas transgénero"
+    },
+    "right": {
+     "kind": "text",
+     "text": "transgender rights"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la igualdad de oportunidades"
+    },
+    "right": {
+     "kind": "text",
+     "text": "equal opportunities"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Fue ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "He/She was ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la primera persona en ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "the first person to ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "participar / ganar ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "participate / win ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "El año pasado / Hace dos años ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "Last year / Two years ago ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "participó en / ganó ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "he/she participated in / won ..."
+    }
+   }
+  ]
+ },
+ "media": {}
 }

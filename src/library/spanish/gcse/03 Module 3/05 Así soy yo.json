@@ -1,358 +1,324 @@
 {
-  "set": {
-    "id": "541c886a-301d-456f-9885-1bbe884529d6",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish GCSE Module 3: Así soy yo",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "99fa8dcd-b512-4d01-a118-418e641adce2",
-        "left": {
-          "kind": "text",
-          "text": "¿Cómo eres?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What are you like?"
-        }
-      },
-      {
-        "id": "5d198cd0-bee4-4ebb-8f33-50e36ac24f26",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué es lo más importante para ti?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What is the most import thing to you?"
-        }
-      },
-      {
-        "id": "0971413c-f7fb-4c40-9fe4-ed02482becda",
-        "left": {
-          "kind": "text",
-          "text": "Para mí, lo más importante es / son ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "For me, the most important thing is ..."
-        }
-      },
-      {
-        "id": "356a39af-b47d-40ed-9fc2-453edb6dd2c9",
-        "left": {
-          "kind": "text",
-          "text": "mi familia / mi educación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my family / my education"
-        }
-      },
-      {
-        "id": "b0f8fd09-b200-4a3a-8845-0c68c5414e4e",
-        "left": {
-          "kind": "text",
-          "text": "mi cultura / mis derechos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my culture / my rights"
-        }
-      },
-      {
-        "id": "ce0d8535-4308-48b2-b055-212eb901dd21",
-        "left": {
-          "kind": "text",
-          "text": "mis amigos / la amistad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my friends / friendship"
-        }
-      },
-      {
-        "id": "74926488-bd77-4e4a-bb0c-30f52fb3e85f",
-        "left": {
-          "kind": "text",
-          "text": "mi religión / mi fe"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my religión / my faith"
-        }
-      },
-      {
-        "id": "add7ecfa-0091-4cd4-a12e-283abaf023bb",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué cosas te interesan/preocupan?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What things interest/worry you?"
-        }
-      },
-      {
-        "id": "e3b5ee8a-432c-4a72-b7ff-1f4033ae50df",
-        "left": {
-          "kind": "text",
-          "text": "Las cosas que me interesan/preocupan son ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "The things that interest/worry me are ..."
-        }
-      },
-      {
-        "id": "936d46bd-d5f3-4b0e-be0b-cb01d9dfff3f",
-        "left": {
-          "kind": "text",
-          "text": "el amor / la paz / el planeta"
-        },
-        "right": {
-          "kind": "text",
-          "text": "love / peace / the planet"
-        }
-      },
-      {
-        "id": "4ac4e202-7a23-4293-b4bd-1fb057b41117",
-        "left": {
-          "kind": "text",
-          "text": "la justicia / el futuro del mundo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "justice / the future of the world"
-        }
-      },
-      {
-        "id": "474d35fc-423b-466e-affa-ef2064c3be58",
-        "left": {
-          "kind": "text",
-          "text": "¿Cuáles son tus sueños?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What are your dreams?"
-        }
-      },
-      {
-        "id": "6799962e-dc96-4893-9212-3d377d9e1ebc",
-        "left": {
-          "kind": "text",
-          "text": "Mi objetivo/sueño es ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "My objective/dream is to ..."
-        }
-      },
-      {
-        "id": "d7c03b98-7266-4920-9182-c84c06b3a555",
-        "left": {
-          "kind": "text",
-          "text": "En el futuro voy a ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "In the future I am going to ..."
-        }
-      },
-      {
-        "id": "3548bc07-ff60-4640-927c-19e9f702ed7d",
-        "left": {
-          "kind": "text",
-          "text": "ser jefe/a (de una compañía)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "be a/the boss (of a company)"
-        }
-      },
-      {
-        "id": "80dc91c4-0c76-4731-967f-b9ddc1a04b7f",
-        "left": {
-          "kind": "text",
-          "text": "ser rico/a / tener éxito"
-        },
-        "right": {
-          "kind": "text",
-          "text": "be wealthy / be successful"
-        }
-      },
-      {
-        "id": "7d9ff10a-6595-4723-8be4-e510b748f837",
-        "left": {
-          "kind": "text",
-          "text": "luchar por un mundo mejor"
-        },
-        "right": {
-          "kind": "text",
-          "text": "fight for a better world"
-        }
-      },
-      {
-        "id": "508fff04-b21c-4bcd-8c58-7fe1a13cf687",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué piensas de las redes sociales?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What do you think about social media?"
-        }
-      },
-      {
-        "id": "031d6b5c-aa06-470c-b2a7-b41bbc91110c",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué es lo bueno/lo malo de las redes sociales?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What is the good/bad thing about social media?"
-        }
-      },
-      {
-        "id": "341f0cba-39ae-4e25-83ed-e5bfbad0bf9b",
-        "left": {
-          "kind": "text",
-          "text": "Lo bueno/malo es que ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "The good/bad thing is that ..."
-        }
-      },
-      {
-        "id": "94b6c79f-8e43-47a7-8171-9994452ea4da",
-        "left": {
-          "kind": "text",
-          "text": "causan adicción/presión/acoso"
-        },
-        "right": {
-          "kind": "text",
-          "text": "it (social media) causes addiction/pressure/bullying"
-        }
-      },
-      {
-        "id": "028fd3d7-277c-4369-bda2-1c016292810f",
-        "left": {
-          "kind": "text",
-          "text": "causan problemas para dormir"
-        },
-        "right": {
-          "kind": "text",
-          "text": "it (social media) causes sleeping problems"
-        }
-      },
-      {
-        "id": "d110cdb7-75f5-49cf-aa8a-3c62279be939",
-        "left": {
-          "kind": "text",
-          "text": "son una gran distracción"
-        },
-        "right": {
-          "kind": "text",
-          "text": "it (social media) is a big distraction"
-        }
-      },
-      {
-        "id": "59b0e159-6857-4243-a98b-4e1ba4afd3bd",
-        "left": {
-          "kind": "text",
-          "text": "son buenas/útiles para ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "it (social media) is good/useful for..."
-        }
-      },
-      {
-        "id": "e76a5d85-ab21-48b4-a483-128041aef390",
-        "left": {
-          "kind": "text",
-          "text": "compartir fotos/vídeos/ideas"
-        },
-        "right": {
-          "kind": "text",
-          "text": "sharing photos/videos/ideas"
-        }
-      },
-      {
-        "id": "b68fdeb3-e25a-4bd4-bb3d-64a1e7b54ebc",
-        "left": {
-          "kind": "text",
-          "text": "buscar información sobre ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "searching for information about ..."
-        }
-      },
-      {
-        "id": "6bab2624-fb49-4575-9b3b-e06ec7144dee",
-        "left": {
-          "kind": "text",
-          "text": "estar en contacto con tus amigos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "being in touch with your friends"
-        }
-      },
-      {
-        "id": "684e3b57-8039-4f32-b4a5-d8998de6739b",
-        "left": {
-          "kind": "text",
-          "text": "participar en la comunidad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "participating in the community"
-        }
-      },
-      {
-        "id": "adcdca02-3166-43a2-95b1-b2aaaf81ddf2",
-        "left": {
-          "kind": "text",
-          "text": "expresarse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "expressing yourself"
-        }
-      },
-      {
-        "id": "3bd556a7-411f-4927-90dc-330054ea337f",
-        "left": {
-          "kind": "text",
-          "text": "chatear con ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "chatting with ..."
-        }
-      },
-      {
-        "id": "094e78f8-9d15-481f-972b-1b1e9df5d8df",
-        "left": {
-          "kind": "text",
-          "text": "escuchar / ver ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "listening to / watching ..."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish GCSE Module 3: Así soy yo",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Cómo eres?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What are you like?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué es lo más importante para ti?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What is the most import thing to you?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Para mí, lo más importante es / son ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "For me, the most important thing is ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mi familia / mi educación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my family / my education"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mi cultura / mis derechos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my culture / my rights"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mis amigos / la amistad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my friends / friendship"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mi religión / mi fe"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my religión / my faith"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué cosas te interesan/preocupan?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What things interest/worry you?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Las cosas que me interesan/preocupan son ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "The things that interest/worry me are ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el amor / la paz / el planeta"
+    },
+    "right": {
+     "kind": "text",
+     "text": "love / peace / the planet"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la justicia / el futuro del mundo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "justice / the future of the world"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Cuáles son tus sueños?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What are your dreams?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Mi objetivo/sueño es ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "My objective/dream is to ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "En el futuro voy a ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "In the future I am going to ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ser jefe/a (de una compañía)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "be a/the boss (of a company)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ser rico/a / tener éxito"
+    },
+    "right": {
+     "kind": "text",
+     "text": "be wealthy / be successful"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "luchar por un mundo mejor"
+    },
+    "right": {
+     "kind": "text",
+     "text": "fight for a better world"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué piensas de las redes sociales?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What do you think about social media?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué es lo bueno/lo malo de las redes sociales?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What is the good/bad thing about social media?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Lo bueno/malo es que ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "The good/bad thing is that ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "causan adicción/presión/acoso"
+    },
+    "right": {
+     "kind": "text",
+     "text": "it (social media) causes addiction/pressure/bullying"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "causan problemas para dormir"
+    },
+    "right": {
+     "kind": "text",
+     "text": "it (social media) causes sleeping problems"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "son una gran distracción"
+    },
+    "right": {
+     "kind": "text",
+     "text": "it (social media) is a big distraction"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "son buenas/útiles para ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "it (social media) is good/useful for..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "compartir fotos/vídeos/ideas"
+    },
+    "right": {
+     "kind": "text",
+     "text": "sharing photos/videos/ideas"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "buscar información sobre ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "searching for information about ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "estar en contacto con tus amigos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "being in touch with your friends"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "participar en la comunidad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "participating in the community"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "expresarse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "expressing yourself"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "chatear con ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "chatting with ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "escuchar / ver ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "listening to / watching ..."
+    }
+   }
+  ]
+ },
+ "media": {}
 }

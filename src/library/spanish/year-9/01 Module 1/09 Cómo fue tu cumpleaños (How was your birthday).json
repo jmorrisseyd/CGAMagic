@@ -1,105 +1,94 @@
 {
-  "set": {
-    "id": "04494386-6987-4d15-9f51-aaca0242c076",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 9 Module 1: ¿Cómo fue tu cumpleaños? (How was your birthday?)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "98d4f78a-729d-4474-a0ca-6c68547f0c17",
-        "left": {
-          "kind": "text",
-          "text": "Celebré mi cumpleaños con mi familia / mis amigos."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I celebrated my birthday with my family / friends."
-        }
-      },
-      {
-        "id": "495b42ac-1e1c-4490-b769-4f3046053f8c",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué hiciste?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What did you do?"
-        }
-      },
-      {
-        "id": "af8772b6-b153-45bb-8911-33a95851e994",
-        "left": {
-          "kind": "text",
-          "text": "Fui / Fuimos al parque de atracciones."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I / We went to the theme park."
-        }
-      },
-      {
-        "id": "608416ad-399b-4725-a1ef-375a69a9280e",
-        "left": {
-          "kind": "text",
-          "text": "Invité a mis amigos a pasar la noche en mi casa."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I invited my friends to sleep over at my house."
-        }
-      },
-      {
-        "id": "c1d9d6e3-f079-4590-a686-d41b962a6d03",
-        "left": {
-          "kind": "text",
-          "text": "Bebí / Bebimos refrescos."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I / We drank soft drinks."
-        }
-      },
-      {
-        "id": "f04a8e9f-53b1-4ca9-8414-07fae2f93547",
-        "left": {
-          "kind": "text",
-          "text": "Comí / Comimos tarta de cumpleaños."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I / We ate birthday cake."
-        }
-      },
-      {
-        "id": "0ba9ea83-45ad-4dbf-919e-16fb0dfed363",
-        "left": {
-          "kind": "text",
-          "text": "Recibí muchos regalos."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I received lots of presents."
-        }
-      },
-      {
-        "id": "bd6b77ce-aa05-4cad-a34e-caa1687165c5",
-        "left": {
-          "kind": "text",
-          "text": "Fue alucinante / increíble."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It was amazing / incredible."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 9 Module 1: ¿Cómo fue tu cumpleaños? (How was your birthday?)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "Celebré mi cumpleaños con mi familia / mis amigos."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I celebrated my birthday with my family / friends."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué hiciste?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What did you do?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Fui / Fuimos al parque de atracciones."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I / We went to the theme park."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Invité a mis amigos a pasar la noche en mi casa."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I invited my friends to sleep over at my house."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Bebí / Bebimos refrescos."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I / We drank soft drinks."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Comí / Comimos tarta de cumpleaños."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I / We ate birthday cake."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Recibí muchos regalos."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I received lots of presents."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Fue alucinante / increíble."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It was amazing / incredible."
+    }
+   }
+  ]
+ },
+ "media": {}
 }

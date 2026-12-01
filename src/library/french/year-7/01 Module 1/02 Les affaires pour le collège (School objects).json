@@ -1,171 +1,154 @@
 {
-  "set": {
-    "id": "ab9dba47-6ef0-4118-baac-3258b492829d",
-    "kind": "match",
-    "template": "text-match",
-    "title": "French Year 7 Module 1: Les affaires pour le collège (School objects)",
-    "leftLabel": "French",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "f3051b97-9256-4101-a122-128a14086891",
-        "left": {
-          "kind": "text",
-          "text": "Qu'est-ce que c'est?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What's this?"
-        }
-      },
-      {
-        "id": "a05712d2-3fff-45ee-9481-82a3101b76f5",
-        "left": {
-          "kind": "text",
-          "text": "C'est ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It's ..."
-        }
-      },
-      {
-        "id": "3c903644-a6c9-42eb-9ff3-34ffd2ea04ef",
-        "left": {
-          "kind": "text",
-          "text": "un cahier"
-        },
-        "right": {
-          "kind": "text",
-          "text": "an exercise book"
-        }
-      },
-      {
-        "id": "a7364e35-f194-495f-9ba9-34f28b3b8b51",
-        "left": {
-          "kind": "text",
-          "text": "une calculatrice"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a calculator"
-        }
-      },
-      {
-        "id": "c078215c-d9be-4aab-ab0a-b81b781f1ba0",
-        "left": {
-          "kind": "text",
-          "text": "un carnet de textes"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a homework diary"
-        }
-      },
-      {
-        "id": "bcf511b5-c1a7-4e85-8770-812ea8614ed7",
-        "left": {
-          "kind": "text",
-          "text": "un crayon"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a pencil"
-        }
-      },
-      {
-        "id": "8e7a6312-7c0d-4f66-8d68-3776368666b4",
-        "left": {
-          "kind": "text",
-          "text": "une gomme"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a rubber"
-        }
-      },
-      {
-        "id": "74c7694c-1906-4afb-a269-463a3a4bb1c1",
-        "left": {
-          "kind": "text",
-          "text": "un livre"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a book"
-        }
-      },
-      {
-        "id": "bfd6c611-a154-47c8-9d17-14c318012ad9",
-        "left": {
-          "kind": "text",
-          "text": "un portable"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a mobile phone"
-        }
-      },
-      {
-        "id": "053d5585-46a6-4008-a368-124b158915a4",
-        "left": {
-          "kind": "text",
-          "text": "un porte-monnaie"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a purse"
-        }
-      },
-      {
-        "id": "362c851c-506c-4df8-9536-cc9d1b5c6191",
-        "left": {
-          "kind": "text",
-          "text": "une règle"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a ruler"
-        }
-      },
-      {
-        "id": "85684397-2e30-42e4-8f7c-1fc2e7185d20",
-        "left": {
-          "kind": "text",
-          "text": "un sac"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a bag"
-        }
-      },
-      {
-        "id": "8309386e-f881-45fb-bd1f-9abf3e7031d1",
-        "left": {
-          "kind": "text",
-          "text": "un stylo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a pen"
-        }
-      },
-      {
-        "id": "fc1f26f4-2e00-4ac9-a4ff-44475cfd96b8",
-        "left": {
-          "kind": "text",
-          "text": "une trousse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a pencil case"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "French Year 7 Module 1: Les affaires pour le collège (School objects)",
+  "leftLabel": "French",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "Qu'est-ce que c'est?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What's this?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "C'est ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It's ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un cahier"
+    },
+    "right": {
+     "kind": "text",
+     "text": "an exercise book"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "une calculatrice"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a calculator"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un carnet de textes"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a homework diary"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un crayon"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a pencil"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "une gomme"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a rubber"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un livre"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a book"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un portable"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a mobile phone"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un porte-monnaie"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a purse"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "une règle"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a ruler"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un sac"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a bag"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un stylo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a pen"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "une trousse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a pencil case"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

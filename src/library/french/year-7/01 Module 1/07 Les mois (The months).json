@@ -1,149 +1,134 @@
 {
-  "set": {
-    "id": "8db5debf-fc6a-4f1d-8f92-e752a4f8aa4b",
-    "kind": "match",
-    "template": "text-match",
-    "title": "French Year 7 Module 1: Les mois (The months)",
-    "leftLabel": "French",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "e94a8009-bbd7-4792-9e43-2dcec895eb09",
-        "left": {
-          "kind": "text",
-          "text": "janvier"
-        },
-        "right": {
-          "kind": "text",
-          "text": "January"
-        }
-      },
-      {
-        "id": "debd3520-1407-416d-b1d8-2ba8eca90725",
-        "left": {
-          "kind": "text",
-          "text": "février"
-        },
-        "right": {
-          "kind": "text",
-          "text": "February"
-        }
-      },
-      {
-        "id": "8dc15122-2cbe-432e-9076-72661a76fc0d",
-        "left": {
-          "kind": "text",
-          "text": "mars"
-        },
-        "right": {
-          "kind": "text",
-          "text": "March"
-        }
-      },
-      {
-        "id": "59f26b21-8d92-4123-a510-df478d438715",
-        "left": {
-          "kind": "text",
-          "text": "avril"
-        },
-        "right": {
-          "kind": "text",
-          "text": "April"
-        }
-      },
-      {
-        "id": "c916f21c-79c4-4538-8dec-81ed919d1d6a",
-        "left": {
-          "kind": "text",
-          "text": "mai"
-        },
-        "right": {
-          "kind": "text",
-          "text": "May"
-        }
-      },
-      {
-        "id": "1c83c14a-6a07-4f81-8e54-15701ff84559",
-        "left": {
-          "kind": "text",
-          "text": "juin"
-        },
-        "right": {
-          "kind": "text",
-          "text": "June"
-        }
-      },
-      {
-        "id": "c3386b9f-2751-4e4b-8c89-9a0ae5050ea3",
-        "left": {
-          "kind": "text",
-          "text": "juillet"
-        },
-        "right": {
-          "kind": "text",
-          "text": "July"
-        }
-      },
-      {
-        "id": "d53edc57-d33f-4fff-b4f7-1d60fb523a59",
-        "left": {
-          "kind": "text",
-          "text": "août"
-        },
-        "right": {
-          "kind": "text",
-          "text": "August"
-        }
-      },
-      {
-        "id": "0bbc2a5c-8081-4397-9f42-ddbbb0eb31c7",
-        "left": {
-          "kind": "text",
-          "text": "septembre"
-        },
-        "right": {
-          "kind": "text",
-          "text": "September"
-        }
-      },
-      {
-        "id": "334276b5-bc30-4997-be57-58e505eaa85f",
-        "left": {
-          "kind": "text",
-          "text": "octobre"
-        },
-        "right": {
-          "kind": "text",
-          "text": "October"
-        }
-      },
-      {
-        "id": "4cd10653-ebe3-4993-bd65-20dcd5176e45",
-        "left": {
-          "kind": "text",
-          "text": "novembre"
-        },
-        "right": {
-          "kind": "text",
-          "text": "November"
-        }
-      },
-      {
-        "id": "39cfa673-2156-49de-bf05-6c943b372b1b",
-        "left": {
-          "kind": "text",
-          "text": "décembre"
-        },
-        "right": {
-          "kind": "text",
-          "text": "December"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "French Year 7 Module 1: Les mois (The months)",
+  "leftLabel": "French",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "janvier"
+    },
+    "right": {
+     "kind": "text",
+     "text": "January"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "février"
+    },
+    "right": {
+     "kind": "text",
+     "text": "February"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mars"
+    },
+    "right": {
+     "kind": "text",
+     "text": "March"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "avril"
+    },
+    "right": {
+     "kind": "text",
+     "text": "April"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mai"
+    },
+    "right": {
+     "kind": "text",
+     "text": "May"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "juin"
+    },
+    "right": {
+     "kind": "text",
+     "text": "June"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "juillet"
+    },
+    "right": {
+     "kind": "text",
+     "text": "July"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "août"
+    },
+    "right": {
+     "kind": "text",
+     "text": "August"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "septembre"
+    },
+    "right": {
+     "kind": "text",
+     "text": "September"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "octobre"
+    },
+    "right": {
+     "kind": "text",
+     "text": "October"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "novembre"
+    },
+    "right": {
+     "kind": "text",
+     "text": "November"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "décembre"
+    },
+    "right": {
+     "kind": "text",
+     "text": "December"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

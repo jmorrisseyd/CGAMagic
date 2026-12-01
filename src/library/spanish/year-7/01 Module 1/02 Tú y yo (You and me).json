@@ -1,193 +1,174 @@
 {
-  "set": {
-    "id": "3ac580e9-5a99-40be-a1f9-b00200877d98",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 7 Module 1: Tú y yo (You and me)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "db69d62d-d93b-4d8c-9d7a-30fe25effa1c",
-        "left": {
-          "kind": "text",
-          "text": "¿Cómo te llamas?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What are you called?"
-        }
-      },
-      {
-        "id": "22f1c52f-7b43-47cb-85bb-56b867617436",
-        "left": {
-          "kind": "text",
-          "text": "Me llamo Juan."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I’m called Juan."
-        }
-      },
-      {
-        "id": "c0e42517-5c1b-4266-8bbf-cb1202200538",
-        "left": {
-          "kind": "text",
-          "text": "¿Dónde vives?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Where do you live?"
-        }
-      },
-      {
-        "id": "84eb5ee3-cad8-4ecd-9ab0-688583c124e3",
-        "left": {
-          "kind": "text",
-          "text": "Vivo en Madrid."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I live in Madrid."
-        }
-      },
-      {
-        "id": "94bf1b3f-6449-488b-9fd1-58e43d6defb3",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué tal?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "How are you?"
-        }
-      },
-      {
-        "id": "05493170-db1b-400a-a14a-394d56721a84",
-        "left": {
-          "kind": "text",
-          "text": "¿Cómo estás?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "How are you?"
-        }
-      },
-      {
-        "id": "ce014c94-d670-4b99-89fd-2edb0e66eb9c",
-        "left": {
-          "kind": "text",
-          "text": "Bien, gracias."
-        },
-        "right": {
-          "kind": "text",
-          "text": "Fine, thanks."
-        }
-      },
-      {
-        "id": "cb7c2212-7da0-48f2-98e4-bafa38791518",
-        "left": {
-          "kind": "text",
-          "text": "fenomenal"
-        },
-        "right": {
-          "kind": "text",
-          "text": "great"
-        }
-      },
-      {
-        "id": "463b9b61-5082-4add-87bb-e3c1d3ccfd5e",
-        "left": {
-          "kind": "text",
-          "text": "regular"
-        },
-        "right": {
-          "kind": "text",
-          "text": "not bad"
-        }
-      },
-      {
-        "id": "e1117340-f461-4142-a58a-f1f68e62f609",
-        "left": {
-          "kind": "text",
-          "text": "fatal"
-        },
-        "right": {
-          "kind": "text",
-          "text": "awful"
-        }
-      },
-      {
-        "id": "cc4cd5b9-4298-42f4-9044-6b78882343fc",
-        "left": {
-          "kind": "text",
-          "text": "¿Y tú?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "And you?"
-        }
-      },
-      {
-        "id": "f1886f6a-b3ac-4488-b6c4-fa19bc7bcf32",
-        "left": {
-          "kind": "text",
-          "text": "¿Cuántos años tienes?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "How old are you?"
-        }
-      },
-      {
-        "id": "75a06eae-d88d-408f-a936-52d8ff170d87",
-        "left": {
-          "kind": "text",
-          "text": "Tengo 13 años."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I’m 13 years old."
-        }
-      },
-      {
-        "id": "120a7dd5-4f6a-4870-b78a-fb357965db12",
-        "left": {
-          "kind": "text",
-          "text": "¿Cuándo es tu cumpleaños?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "When is your birthday?"
-        }
-      },
-      {
-        "id": "fc6ae671-1384-46b0-8fae-3d04f0f0cb7a",
-        "left": {
-          "kind": "text",
-          "text": "Mi cumpleaños es el uno de enero."
-        },
-        "right": {
-          "kind": "text",
-          "text": "My birthday is 1st January."
-        }
-      },
-      {
-        "id": "4da627e8-d014-440e-8d60-595064e52340",
-        "left": {
-          "kind": "text",
-          "text": "¡Feliz cumpleaños!"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Happy birthday!"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 7 Module 1: Tú y yo (You and me)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Cómo te llamas?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What are you called?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Me llamo Juan."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I’m called Juan."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Dónde vives?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Where do you live?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Vivo en Madrid."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I live in Madrid."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué tal?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "How are you?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Cómo estás?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "How are you?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Bien, gracias."
+    },
+    "right": {
+     "kind": "text",
+     "text": "Fine, thanks."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "fenomenal"
+    },
+    "right": {
+     "kind": "text",
+     "text": "great"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "regular"
+    },
+    "right": {
+     "kind": "text",
+     "text": "not bad"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "fatal"
+    },
+    "right": {
+     "kind": "text",
+     "text": "awful"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Y tú?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "And you?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Cuántos años tienes?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "How old are you?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Tengo 13 años."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I’m 13 years old."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Cuándo es tu cumpleaños?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "When is your birthday?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Mi cumpleaños es el uno de enero."
+    },
+    "right": {
+     "kind": "text",
+     "text": "My birthday is 1st January."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¡Feliz cumpleaños!"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Happy birthday!"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

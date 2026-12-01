@@ -1,204 +1,184 @@
 {
-  "set": {
-    "id": "4f0ace99-8d9a-48f4-a29b-908987479ea4",
-    "kind": "match",
-    "template": "text-match",
-    "title": "French Year 7 Module 3: Dans la chambre (In the bedroom)",
-    "leftLabel": "French",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "0471f4d1-3c69-4c91-9efb-d76f5ca4be88",
-        "left": {
-          "kind": "text",
-          "text": "Il y a ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "There is/are ..."
-        }
-      },
-      {
-        "id": "7e8618be-d788-457d-90d9-09e6f3649729",
-        "left": {
-          "kind": "text",
-          "text": "beaucoup de ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "lots of ..."
-        }
-      },
-      {
-        "id": "9d4efee8-753d-44ae-bb16-e3d81dfb26bd",
-        "left": {
-          "kind": "text",
-          "text": "une armoire"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a wardrobe"
-        }
-      },
-      {
-        "id": "7d4f351e-d1fc-400e-b80c-4825f25ebdd3",
-        "left": {
-          "kind": "text",
-          "text": "un bureau"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a desk"
-        }
-      },
-      {
-        "id": "ab15ea2a-05a1-40b8-b7dc-3f3fd04834d2",
-        "left": {
-          "kind": "text",
-          "text": "une chaise"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a chair"
-        }
-      },
-      {
-        "id": "bb701b08-d5b2-480b-8fdd-3643ca5d75cc",
-        "left": {
-          "kind": "text",
-          "text": "un chien en peluche"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a cuddly toy dog"
-        }
-      },
-      {
-        "id": "f426f7b6-8ba0-48a1-b235-9d82136ed0f5",
-        "left": {
-          "kind": "text",
-          "text": "une commode"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a chest of drawers"
-        }
-      },
-      {
-        "id": "3fdcd437-c4fd-44ba-b7bf-e72575b62a3a",
-        "left": {
-          "kind": "text",
-          "text": "une étagère"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a bookshelf"
-        }
-      },
-      {
-        "id": "48e680c3-eeda-4b95-b0ad-39e929d6af45",
-        "left": {
-          "kind": "text",
-          "text": "une lampe"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a lamp"
-        }
-      },
-      {
-        "id": "aa3aba83-6599-4a32-a264-648effdd6a1b",
-        "left": {
-          "kind": "text",
-          "text": "un lit"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a bed"
-        }
-      },
-      {
-        "id": "4459ad04-1035-4159-a5b5-c8946bb7ee71",
-        "left": {
-          "kind": "text",
-          "text": "la moquette"
-        },
-        "right": {
-          "kind": "text",
-          "text": "the carpet"
-        }
-      },
-      {
-        "id": "416c513b-4afa-40e4-a294-b2eb586c2c1b",
-        "left": {
-          "kind": "text",
-          "text": "le mur"
-        },
-        "right": {
-          "kind": "text",
-          "text": "the wall"
-        }
-      },
-      {
-        "id": "ce968b41-2bc9-4b16-a169-0b665e8f2a68",
-        "left": {
-          "kind": "text",
-          "text": "un ordinateur"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a computer"
-        }
-      },
-      {
-        "id": "3acbc25f-3adf-4dcc-9355-2567400f354f",
-        "left": {
-          "kind": "text",
-          "text": "un poster de ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "a poster of ..."
-        }
-      },
-      {
-        "id": "a12322c5-09d6-4c31-a20e-636eee774841",
-        "left": {
-          "kind": "text",
-          "text": "les rideaux"
-        },
-        "right": {
-          "kind": "text",
-          "text": "the curtains"
-        }
-      },
-      {
-        "id": "f1d5c844-44a0-410c-af4b-203dd5b854dd",
-        "left": {
-          "kind": "text",
-          "text": "une table"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a table"
-        }
-      },
-      {
-        "id": "4a024845-b059-40a5-91c5-f6163d91d951",
-        "left": {
-          "kind": "text",
-          "text": "une télé"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a TV"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "French Year 7 Module 3: Dans la chambre (In the bedroom)",
+  "leftLabel": "French",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "Il y a ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "There is/are ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "beaucoup de ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "lots of ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "une armoire"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a wardrobe"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un bureau"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a desk"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "une chaise"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a chair"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un chien en peluche"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a cuddly toy dog"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "une commode"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a chest of drawers"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "une étagère"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a bookshelf"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "une lampe"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a lamp"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un lit"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a bed"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la moquette"
+    },
+    "right": {
+     "kind": "text",
+     "text": "the carpet"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "le mur"
+    },
+    "right": {
+     "kind": "text",
+     "text": "the wall"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un ordinateur"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a computer"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un poster de ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "a poster of ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "les rideaux"
+    },
+    "right": {
+     "kind": "text",
+     "text": "the curtains"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "une table"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a table"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "une télé"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a TV"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

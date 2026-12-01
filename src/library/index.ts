@@ -16,7 +16,7 @@
  * library can grow to hundreds of sets without touching each teacher's
  * storage quota. A teacher who wants to change one makes their own copy.
  */
-import type { AnySet, Side } from "../types";
+import type { AnySet, Pair, Side } from "../types";
 
 export const LANGUAGES = [
   { id: "french", name: "French" },
@@ -42,6 +42,8 @@ export interface LibrarySet {
   stage: StageId;
   /** Module name as shown in the menu (folder name, minus any order number). */
   module: string;
+  /** The module's folder name as filed, which keeps its order number. */
+  moduleFolder: string;
   /** Set name as shown in the menu. */
   title: string;
   set: AnySet;
@@ -211,12 +213,15 @@ export function buildLibrary(files: Record<string, unknown>): {
     const fileSet = envelope.set as AnySet;
     const media = envelope.media ?? {};
     const title = setDisplayTitle(fileSet.title ?? "", fallbackTitle);
+    // Pair IDs are made here rather than stored: random IDs in the files
+    // were three-quarters of the library's download, as they don't
+    // compress. They only need to tell the pairs of one set apart.
     const set: AnySet =
       fileSet.kind === "match"
         ? {
             ...fileSet,
-            pairs: fileSet.pairs.map((p) => ({
-              ...p,
+            pairs: fileSet.pairs.map((p, i) => ({
+              id: `${id}:${i}`,
               left: remapMedia(p.left, id, media),
               right: remapMedia(p.right, id, media),
             })),
@@ -228,12 +233,69 @@ export function buildLibrary(files: Record<string, unknown>): {
       language: language as LanguageId,
       stage: stage as StageId,
       module: displayName(moduleFolder),
+      moduleFolder,
       title,
-      set: { ...set, id, title },
+      set: { ...set, id, title, createdAt: 0, updatedAt: 0 },
     });
   }
 
-  return { sets, problems };
+  return { sets: withAllVocab(sets, seenIds), problems };
+}
+
+/**
+ * Adds an "All vocab" set to the end of every module with more than one
+ * word-pair set, combining its sets without repeats. Built here rather
+ * than stored, as a stored copy repeated every word in the module and
+ * doubled the library's size. A module that has its own all-vocab file
+ * keeps that instead.
+ */
+function withAllVocab(sets: LibrarySet[], seenIds: Map<string, string>): LibrarySet[] {
+  const out: LibrarySet[] = [];
+  let i = 0;
+  while (i < sets.length) {
+    const first = sets[i];
+    let j = i;
+    while (
+      j < sets.length &&
+      sets[j].language === first.language &&
+      sets[j].stage === first.stage &&
+      sets[j].moduleFolder === first.moduleFolder
+    ) {
+      out.push(sets[j]);
+      j++;
+    }
+    const matches = sets.slice(i, j).flatMap((e) => (e.set.kind === "match" ? [e.set] : []));
+    const id = libraryIdFor(`${first.language}/${first.stage}/${first.moduleFolder}/99 All vocab.json`);
+    if (matches.length > 1 && !seenIds.has(id)) {
+      const seen = new Set<string>();
+      const pairs: Pair[] = [];
+      for (const set of matches) {
+        for (const p of set.pairs) {
+          const key = `${pairKey(p.left)}\u0000${pairKey(p.right)}`;
+          if (seen.has(key)) continue;
+          seen.add(key);
+          pairs.push({ ...p, id: `${id}:${pairs.length}` });
+        }
+      }
+      const base = matches[0];
+      out.push({
+        id,
+        language: first.language,
+        stage: first.stage,
+        module: first.module,
+        moduleFolder: first.moduleFolder,
+        title: "All vocab",
+        set: { ...base, id, title: "All vocab", pairs, createdAt: 0, updatedAt: 0 },
+      });
+    }
+    i = j;
+  }
+  return out;
+}
+
+/** Text compared without case, so "Hola" and "hola" count as one entry. */
+function pairKey(side: Side): string {
+  return side.kind === "text" ? `t:${side.text.trim().toLocaleLowerCase()}` : `${side.kind}:${side.mediaId}`;
 }
 
 // Vite bundles every JSON file under this folder at build time.

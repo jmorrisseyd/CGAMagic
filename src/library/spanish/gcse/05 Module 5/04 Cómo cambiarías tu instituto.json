@@ -1,303 +1,274 @@
 {
-  "set": {
-    "id": "a4c81274-6041-4e74-b1f9-8067fc6bb30f",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish GCSE Module 5: ¿Cómo cambiarías tu instituto?",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "4e4207e0-0efd-42b9-9268-a90650f171ec",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué harías para mejorar tu instituto?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What would you do to improve your school?"
-        }
-      },
-      {
-        "id": "729234b9-0829-4bf9-af55-13310083187c",
-        "left": {
-          "kind": "text",
-          "text": "Mejoraría la calidad de la comida."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I would improve the quality of the food."
-        }
-      },
-      {
-        "id": "fe75738e-261d-49e3-a109-d99c507a1136",
-        "left": {
-          "kind": "text",
-          "text": "Reduciría el precio del uniforme."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I would reduce the price of the uniform."
-        }
-      },
-      {
-        "id": "280768f3-2da4-4fe9-b428-21a7a7a0a13e",
-        "left": {
-          "kind": "text",
-          "text": "Permitiría el uso de los móviles en clase."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I would allow the use of mobiles in class."
-        }
-      },
-      {
-        "id": "0a77c0c4-2432-4c48-a136-117dca3f27ba",
-        "left": {
-          "kind": "text",
-          "text": "Construiría un nuevo gimnasio."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I would build a new gym."
-        }
-      },
-      {
-        "id": "70e4884e-d4bf-4e87-9c38-cae197cb825d",
-        "left": {
-          "kind": "text",
-          "text": "Ofrecería más actividades extraescolares."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I would offer more extracurricular activities."
-        }
-      },
-      {
-        "id": "04989c1a-82e3-4c11-b175-6e995c312e4f",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué es lo malo de tu instituto?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What is the bad thing about your school?"
-        }
-      },
-      {
-        "id": "6aa0bd40-4b88-41d7-a1f1-65edc06ceaa8",
-        "left": {
-          "kind": "text",
-          "text": "Lo malo de mi instituto es que ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "The bad thing about my school is that ..."
-        }
-      },
-      {
-        "id": "3ef94138-77c9-4ffa-8760-04b81e20f9ba",
-        "left": {
-          "kind": "text",
-          "text": "las instalaciones deportivas son viejas / están en mal estado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "the sports facilities are old / are in a bad state"
-        }
-      },
-      {
-        "id": "373e6dba-6548-45d1-a3b7-36266e9bd84d",
-        "left": {
-          "kind": "text",
-          "text": "las reglas son demasiado estrictas"
-        },
-        "right": {
-          "kind": "text",
-          "text": "the rules are too strict"
-        }
-      },
-      {
-        "id": "aa0147f0-b8d0-499a-9671-b55d363c9de4",
-        "left": {
-          "kind": "text",
-          "text": "los teléfonos están prohibidos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "telephones are prohibited"
-        }
-      },
-      {
-        "id": "c4f92c8b-0e0f-4676-a6e6-130fb965df86",
-        "left": {
-          "kind": "text",
-          "text": "tenemos que gastar dinero en ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "we have to spend money on ..."
-        }
-      },
-      {
-        "id": "924bea96-65cc-4dca-8480-33cb0f0ed3c0",
-        "left": {
-          "kind": "text",
-          "text": "muchos alumnos ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "many students ..."
-        }
-      },
-      {
-        "id": "0539a4f6-efb0-4812-a7fb-047b1ce2b4b3",
-        "left": {
-          "kind": "text",
-          "text": "tienen miedo / sufren amenazas."
-        },
-        "right": {
-          "kind": "text",
-          "text": "are scared / suffer threats."
-        }
-      },
-      {
-        "id": "6e4c3934-6a14-4de6-af93-d74993ccb480",
-        "left": {
-          "kind": "text",
-          "text": "Hay que ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "You have to ..."
-        }
-      },
-      {
-        "id": "64c8b535-2149-49a8-bf25-b4b264955697",
-        "left": {
-          "kind": "text",
-          "text": "llegar a tiempo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "arrive on time"
-        }
-      },
-      {
-        "id": "5292f563-3073-4891-9921-802066d2f017",
-        "left": {
-          "kind": "text",
-          "text": "respetar a los alumnos/profesores"
-        },
-        "right": {
-          "kind": "text",
-          "text": "respect students/teachers"
-        }
-      },
-      {
-        "id": "2cee91f8-6d4f-4fa4-9aee-31fba24a6f95",
-        "left": {
-          "kind": "text",
-          "text": "mantener limpio el patio"
-        },
-        "right": {
-          "kind": "text",
-          "text": "keep the playground clean"
-        }
-      },
-      {
-        "id": "7987eef5-9622-4d8e-8711-29343e48c0ed",
-        "left": {
-          "kind": "text",
-          "text": "quedarse sentado durante la clase"
-        },
-        "right": {
-          "kind": "text",
-          "text": "stay seated during class"
-        }
-      },
-      {
-        "id": "8403c01b-6ae7-4ab9-81eb-1f315e36413c",
-        "left": {
-          "kind": "text",
-          "text": "No se debe ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "You must (not) ..."
-        }
-      },
-      {
-        "id": "4a356515-e6e6-420f-afcb-142004420340",
-        "left": {
-          "kind": "text",
-          "text": "No se permite / Está prohibido ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "You are (not) allowed to ..."
-        }
-      },
-      {
-        "id": "670ddc44-4362-4bc0-8f6f-1436fde3997c",
-        "left": {
-          "kind": "text",
-          "text": "traer aparatos electrónicos personales"
-        },
-        "right": {
-          "kind": "text",
-          "text": "bring personal electronic devices"
-        }
-      },
-      {
-        "id": "55b6febc-9f5e-450f-9140-f9d84ae686d0",
-        "left": {
-          "kind": "text",
-          "text": "tirar basura al suelo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "throw rubbish on the floor"
-        }
-      },
-      {
-        "id": "1ec3dfdc-9ccd-4e6d-a120-00e887be4f02",
-        "left": {
-          "kind": "text",
-          "text": "comer/beber en las aulas"
-        },
-        "right": {
-          "kind": "text",
-          "text": "eat/drink in classrooms"
-        }
-      },
-      {
-        "id": "6f740515-c0dd-4cb2-8cf8-e4fa01b31441",
-        "left": {
-          "kind": "text",
-          "text": "ir al servicio sin el permiso del profesor"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go to the toilet without the teacher's permission"
-        }
-      },
-      {
-        "id": "6bb65cb4-39a7-4bda-9dd1-3a9a56c04c02",
-        "left": {
-          "kind": "text",
-          "text": "(No) Estoy de acuerdo con esta norma porque ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I (don't) agree with this rule because ..."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish GCSE Module 5: ¿Cómo cambiarías tu instituto?",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué harías para mejorar tu instituto?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What would you do to improve your school?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Mejoraría la calidad de la comida."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I would improve the quality of the food."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Reduciría el precio del uniforme."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I would reduce the price of the uniform."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Permitiría el uso de los móviles en clase."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I would allow the use of mobiles in class."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Construiría un nuevo gimnasio."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I would build a new gym."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Ofrecería más actividades extraescolares."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I would offer more extracurricular activities."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué es lo malo de tu instituto?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What is the bad thing about your school?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Lo malo de mi instituto es que ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "The bad thing about my school is that ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "las instalaciones deportivas son viejas / están en mal estado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "the sports facilities are old / are in a bad state"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "las reglas son demasiado estrictas"
+    },
+    "right": {
+     "kind": "text",
+     "text": "the rules are too strict"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "los teléfonos están prohibidos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "telephones are prohibited"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tenemos que gastar dinero en ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "we have to spend money on ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "muchos alumnos ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "many students ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tienen miedo / sufren amenazas."
+    },
+    "right": {
+     "kind": "text",
+     "text": "are scared / suffer threats."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Hay que ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "You have to ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "llegar a tiempo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "arrive on time"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "respetar a los alumnos/profesores"
+    },
+    "right": {
+     "kind": "text",
+     "text": "respect students/teachers"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mantener limpio el patio"
+    },
+    "right": {
+     "kind": "text",
+     "text": "keep the playground clean"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "quedarse sentado durante la clase"
+    },
+    "right": {
+     "kind": "text",
+     "text": "stay seated during class"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "No se debe ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "You must (not) ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "No se permite / Está prohibido ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "You are (not) allowed to ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "traer aparatos electrónicos personales"
+    },
+    "right": {
+     "kind": "text",
+     "text": "bring personal electronic devices"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tirar basura al suelo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "throw rubbish on the floor"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "comer/beber en las aulas"
+    },
+    "right": {
+     "kind": "text",
+     "text": "eat/drink in classrooms"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ir al servicio sin el permiso del profesor"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go to the toilet without the teacher's permission"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(No) Estoy de acuerdo con esta norma porque ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I (don't) agree with this rule because ..."
+    }
+   }
+  ]
+ },
+ "media": {}
 }

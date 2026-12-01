@@ -1,160 +1,144 @@
 {
-  "set": {
-    "id": "58dee068-1e0f-42f9-869c-a588004e771b",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish GCSE Module 8: Pioneros latinos",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "59022426-c55c-4eae-acc8-0d90486c72ca",
-        "left": {
-          "kind": "text",
-          "text": "Pioneros en su campo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Pioneers in their field"
-        }
-      },
-      {
-        "id": "cbc2db15-9d70-4860-8b1c-8b112c3ec357",
-        "left": {
-          "kind": "text",
-          "text": "el/la bailarín(a)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "dancer"
-        }
-      },
-      {
-        "id": "d038d62f-5962-49c8-896f-26354d6ac28b",
-        "left": {
-          "kind": "text",
-          "text": "el/la empresario/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "entrepreneur"
-        }
-      },
-      {
-        "id": "bba4e142-132d-4196-85fd-d380f1510ea5",
-        "left": {
-          "kind": "text",
-          "text": "el/la médico/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "doctor"
-        }
-      },
-      {
-        "id": "7478061f-c024-4dfd-8b76-69187615e305",
-        "left": {
-          "kind": "text",
-          "text": "a la edad de ... años"
-        },
-        "right": {
-          "kind": "text",
-          "text": "at the age of ... years old"
-        }
-      },
-      {
-        "id": "898ca141-c9ca-40a7-ab91-b017cd8d0a71",
-        "left": {
-          "kind": "text",
-          "text": "nació en ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "he/she was born in ..."
-        }
-      },
-      {
-        "id": "e698cc25-d187-4be2-9e2c-86a963532e52",
-        "left": {
-          "kind": "text",
-          "text": "es conocido/a por ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "he/she is known for ..."
-        }
-      },
-      {
-        "id": "0eecabc0-a551-4c6e-b844-8e3d853ad1a4",
-        "left": {
-          "kind": "text",
-          "text": "cuando era niño/a / más joven ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "when he/she was a child / younger ..."
-        }
-      },
-      {
-        "id": "e22afc4f-dbba-4d3b-8e97-e745dfa910c9",
-        "left": {
-          "kind": "text",
-          "text": "llegar a ser"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to become"
-        }
-      },
-      {
-        "id": "a033e3d4-1a07-49a1-a039-9ecb0d257403",
-        "left": {
-          "kind": "text",
-          "text": "encontrar (un trabajo/empleo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to find (a job)"
-        }
-      },
-      {
-        "id": "ce4a67ee-ac7d-4cbe-a930-d95b4295ca3e",
-        "left": {
-          "kind": "text",
-          "text": "apoyar / mantener"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to support / to maintain"
-        }
-      },
-      {
-        "id": "516d7bdf-f62f-482f-a565-68b6ff7ebbc4",
-        "left": {
-          "kind": "text",
-          "text": "crear / desarrollar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to create / to develop"
-        }
-      },
-      {
-        "id": "33ea4a38-620c-4bc3-8dab-117f270f02ef",
-        "left": {
-          "kind": "text",
-          "text": "marcharse de"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to leave"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish GCSE Module 8: Pioneros latinos",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "Pioneros en su campo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Pioneers in their field"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el/la bailarín(a)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "dancer"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el/la empresario/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "entrepreneur"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el/la médico/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "doctor"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "a la edad de ... años"
+    },
+    "right": {
+     "kind": "text",
+     "text": "at the age of ... years old"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "nació en ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "he/she was born in ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "es conocido/a por ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "he/she is known for ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "cuando era niño/a / más joven ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "when he/she was a child / younger ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "llegar a ser"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to become"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "encontrar (un trabajo/empleo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to find (a job)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "apoyar / mantener"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to support / to maintain"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "crear / desarrollar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to create / to develop"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "marcharse de"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to leave"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

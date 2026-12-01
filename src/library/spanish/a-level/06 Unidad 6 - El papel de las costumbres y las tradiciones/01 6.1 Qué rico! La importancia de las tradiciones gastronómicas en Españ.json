@@ -1,963 +1,874 @@
 {
-  "set": {
-    "id": "7902d9b5-af56-4250-83e7-869abef3f926",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish A Level Unidad 6 - El papel de las costumbres y las tradiciones: 6.1 ¡Qué rico! La importancia de las tradiciones gastronómicas en España",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "8bb50899-422d-40b0-bf19-7c9130827f57",
-        "left": {
-          "kind": "text",
-          "text": "el aceite"
-        },
-        "right": {
-          "kind": "text",
-          "text": "oil"
-        }
-      },
-      {
-        "id": "387ee50e-0907-4521-9cc0-3e9bbaa2b25a",
-        "left": {
-          "kind": "text",
-          "text": "acostarse (me acuesto)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to go to bed"
-        }
-      },
-      {
-        "id": "77ba3590-fa13-43df-bb29-c4b9b97f4653",
-        "left": {
-          "kind": "text",
-          "text": "además"
-        },
-        "right": {
-          "kind": "text",
-          "text": "moreover, in addition"
-        }
-      },
-      {
-        "id": "a1ac6f22-4637-4e20-b61f-4d7e6f3d2f73",
-        "left": {
-          "kind": "text",
-          "text": "al cabo de unos minutos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "after a few minutes"
-        }
-      },
-      {
-        "id": "75d7173c-b3f6-42b0-bf96-3540f21254dd",
-        "left": {
-          "kind": "text",
-          "text": "añadir"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to add"
-        }
-      },
-      {
-        "id": "02393927-2c98-40de-8a45-b4d5f006de5f",
-        "left": {
-          "kind": "text",
-          "text": "apagar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to extinguish, put out, switch off"
-        }
-      },
-      {
-        "id": "1cb5c7f6-e398-4f51-bf26-a6334a5bff00",
-        "left": {
-          "kind": "text",
-          "text": "el arroz"
-        },
-        "right": {
-          "kind": "text",
-          "text": "rice"
-        }
-      },
-      {
-        "id": "49bd62e0-b49f-45a0-b40b-94266bd48559",
-        "left": {
-          "kind": "text",
-          "text": "atreverse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to dare"
-        }
-      },
-      {
-        "id": "332c7923-6c2c-4666-b970-d42e31bd115c",
-        "left": {
-          "kind": "text",
-          "text": "el azúcar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "sugar"
-        }
-      },
-      {
-        "id": "d53355ab-0c09-4e92-92c5-4b3f20afbb59",
-        "left": {
-          "kind": "text",
-          "text": "borrar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to erase, to remove"
-        }
-      },
-      {
-        "id": "00741dac-d720-434e-900a-8937067e82f9",
-        "left": {
-          "kind": "text",
-          "text": "la caloría"
-        },
-        "right": {
-          "kind": "text",
-          "text": "calorie"
-        }
-      },
-      {
-        "id": "45d8320d-a81a-457a-b2e2-194e09b936d4",
-        "left": {
-          "kind": "text",
-          "text": "casero"
-        },
-        "right": {
-          "kind": "text",
-          "text": "home-made"
-        }
-      },
-      {
-        "id": "82bc49d7-ea51-4e99-98ad-888505c786fe",
-        "left": {
-          "kind": "text",
-          "text": "la cebolla"
-        },
-        "right": {
-          "kind": "text",
-          "text": "onion"
-        }
-      },
-      {
-        "id": "bc2567f4-74ef-4d58-8fd5-4a691e993277",
-        "left": {
-          "kind": "text",
-          "text": "cerrado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "closed"
-        }
-      },
-      {
-        "id": "66c29ccc-df59-4805-9f8c-6eea499924f8",
-        "left": {
-          "kind": "text",
-          "text": "la cifra"
-        },
-        "right": {
-          "kind": "text",
-          "text": "figure"
-        }
-      },
-      {
-        "id": "c2e53652-2e75-4f8b-9244-7928e35959dd",
-        "left": {
-          "kind": "text",
-          "text": "clave"
-        },
-        "right": {
-          "kind": "text",
-          "text": "key"
-        }
-      },
-      {
-        "id": "1d567bd4-c7ef-4dde-b442-0b2bbc3ffbc7",
-        "left": {
-          "kind": "text",
-          "text": "comprobar (compruebo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to check, to have confirmed"
-        }
-      },
-      {
-        "id": "0922135f-3b62-43e4-9df5-0fc624099bb0",
-        "left": {
-          "kind": "text",
-          "text": "conservar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to retain"
-        }
-      },
-      {
-        "id": "3d0911ae-abe5-425e-a819-70ed5df451e4",
-        "left": {
-          "kind": "text",
-          "text": "la consumición"
-        },
-        "right": {
-          "kind": "text",
-          "text": "drink, order"
-        }
-      },
-      {
-        "id": "0202aa88-98d2-4c97-bf1d-1704143b9d1c",
-        "left": {
-          "kind": "text",
-          "text": "consumir"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to consume"
-        }
-      },
-      {
-        "id": "dd3b69fc-4b8a-4aee-be30-5b8c10f72839",
-        "left": {
-          "kind": "text",
-          "text": "a continuación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "next"
-        }
-      },
-      {
-        "id": "f68f31ac-21c7-46e9-85e7-2169647670d5",
-        "left": {
-          "kind": "text",
-          "text": "la culminación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "culmination"
-        }
-      },
-      {
-        "id": "caa3ff8c-e539-4e49-a244-baaa8c47a175",
-        "left": {
-          "kind": "text",
-          "text": "demasiados"
-        },
-        "right": {
-          "kind": "text",
-          "text": "too many"
-        }
-      },
-      {
-        "id": "68f8ad8b-48c3-40fa-b2ed-b43c64dff90b",
-        "left": {
-          "kind": "text",
-          "text": "desaparecer (desaparezco)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to disappear"
-        }
-      },
-      {
-        "id": "370e3d37-0344-498a-8356-ee49aeb1f1c4",
-        "left": {
-          "kind": "text",
-          "text": "descubrir"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to discover"
-        }
-      },
-      {
-        "id": "2aed4f69-fe0f-4d88-a7b4-8f3a6051f511",
-        "left": {
-          "kind": "text",
-          "text": "distinto"
-        },
-        "right": {
-          "kind": "text",
-          "text": "different"
-        }
-      },
-      {
-        "id": "8cfc7bfc-7857-4cef-baa3-0dca4ecad910",
-        "left": {
-          "kind": "text",
-          "text": "efectivamente"
-        },
-        "right": {
-          "kind": "text",
-          "text": "indeed"
-        }
-      },
-      {
-        "id": "94d90a2d-dc98-461c-b6c4-755d0e73fd86",
-        "left": {
-          "kind": "text",
-          "text": "elaborar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to prepare"
-        }
-      },
-      {
-        "id": "e939d88c-bbfc-4664-bc73-88f0b966fedf",
-        "left": {
-          "kind": "text",
-          "text": "engañar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to trick"
-        }
-      },
-      {
-        "id": "1e44abbb-a66d-479e-bc23-bb87ab73a669",
-        "left": {
-          "kind": "text",
-          "text": "enseñar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to show"
-        }
-      },
-      {
-        "id": "375dd3d3-ed22-4b81-a66f-eb0e6972829a",
-        "left": {
-          "kind": "text",
-          "text": "estar (estoy) buenísimo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be really tasty"
-        }
-      },
-      {
-        "id": "54f7050a-738c-40ce-bcc8-4892ee1013bb",
-        "left": {
-          "kind": "text",
-          "text": "estar (estoy) de moda"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be fashionable"
-        }
-      },
-      {
-        "id": "5df522b2-7070-4093-a250-f379e9236ccf",
-        "left": {
-          "kind": "text",
-          "text": "estar (estoy) rico"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be tasty"
-        }
-      },
-      {
-        "id": "3393f4c1-47e1-4ebc-b341-3da8a4532c03",
-        "left": {
-          "kind": "text",
-          "text": "el estilo de vida"
-        },
-        "right": {
-          "kind": "text",
-          "text": "life style"
-        }
-      },
-      {
-        "id": "2be5f94f-4d8c-4164-9caa-45573cdd3d0b",
-        "left": {
-          "kind": "text",
-          "text": "evolucionar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to develop, evolve"
-        }
-      },
-      {
-        "id": "a9b736f1-8b57-4974-bca7-f519cb480ef7",
-        "left": {
-          "kind": "text",
-          "text": "el éxito"
-        },
-        "right": {
-          "kind": "text",
-          "text": "success"
-        }
-      },
-      {
-        "id": "a5bf737d-2949-40ab-9869-68b452dbe195",
-        "left": {
-          "kind": "text",
-          "text": "en el extranjero"
-        },
-        "right": {
-          "kind": "text",
-          "text": "abroad"
-        }
-      },
-      {
-        "id": "529599fa-6382-4150-bba3-5e17dd7e45b2",
-        "left": {
-          "kind": "text",
-          "text": "la frase"
-        },
-        "right": {
-          "kind": "text",
-          "text": "sentence, phrase"
-        }
-      },
-      {
-        "id": "bd3624dc-4342-4b22-bc18-9d44c9875ee5",
-        "left": {
-          "kind": "text",
-          "text": "fregar (friego)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to wash up"
-        }
-      },
-      {
-        "id": "91303458-53eb-4a85-9cbb-cd2cca12c296",
-        "left": {
-          "kind": "text",
-          "text": "freír (frío)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to fry"
-        }
-      },
-      {
-        "id": "1f7c0600-8ec5-4f54-9788-d5a9cbd9efe5",
-        "left": {
-          "kind": "text",
-          "text": "las grandes superficies"
-        },
-        "right": {
-          "kind": "text",
-          "text": "superstore"
-        }
-      },
-      {
-        "id": "24b4c17b-7625-44c3-b880-d074c2008658",
-        "left": {
-          "kind": "text",
-          "text": "gratis"
-        },
-        "right": {
-          "kind": "text",
-          "text": "free"
-        }
-      },
-      {
-        "id": "63112929-a77e-4262-af6c-88da62bc7746",
-        "left": {
-          "kind": "text",
-          "text": "el gusto"
-        },
-        "right": {
-          "kind": "text",
-          "text": "taste"
-        }
-      },
-      {
-        "id": "80813905-5ada-43d3-933f-a98cbe893b9f",
-        "left": {
-          "kind": "text",
-          "text": "hacerse (me hago) popular"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to become popular"
-        }
-      },
-      {
-        "id": "dc0816b5-5ba3-4cc3-b464-125ce729807b",
-        "left": {
-          "kind": "text",
-          "text": "la harina"
-        },
-        "right": {
-          "kind": "text",
-          "text": "flour"
-        }
-      },
-      {
-        "id": "3d1c7f4e-8dc8-4598-9d4d-28b52aa05b0d",
-        "left": {
-          "kind": "text",
-          "text": "la hora punta"
-        },
-        "right": {
-          "kind": "text",
-          "text": "prime time, rush hour"
-        }
-      },
-      {
-        "id": "f4ddfa83-07d3-449a-8f68-d88deb2ab535",
-        "left": {
-          "kind": "text",
-          "text": "el huevo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "egg"
-        }
-      },
-      {
-        "id": "81b14bcd-9880-4550-abcf-cb7a2202c9b4",
-        "left": {
-          "kind": "text",
-          "text": "incluso"
-        },
-        "right": {
-          "kind": "text",
-          "text": "even"
-        }
-      },
-      {
-        "id": "54aaa667-78b0-4e6e-8560-85fae5e4ee8c",
-        "left": {
-          "kind": "text",
-          "text": "la jornada (laboral)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "working day"
-        }
-      },
-      {
-        "id": "0bfe93d7-eadf-4998-83b2-c29efbfbd0c2",
-        "left": {
-          "kind": "text",
-          "text": "la manera de ser"
-        },
-        "right": {
-          "kind": "text",
-          "text": "character"
-        }
-      },
-      {
-        "id": "686c26d7-75cf-4487-a2f4-61b27c01a497",
-        "left": {
-          "kind": "text",
-          "text": "el marisco"
-        },
-        "right": {
-          "kind": "text",
-          "text": "shellfish"
-        }
-      },
-      {
-        "id": "f41482d3-05b8-4f6b-82e5-b4d4377bab9d",
-        "left": {
-          "kind": "text",
-          "text": "me parece que"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I think that"
-        }
-      },
-      {
-        "id": "fccfe5b3-a83c-4daf-979e-1bd2b716d0d9",
-        "left": {
-          "kind": "text",
-          "text": "la mezcla"
-        },
-        "right": {
-          "kind": "text",
-          "text": "mixture"
-        }
-      },
-      {
-        "id": "8042c2c0-0b5b-4b52-842a-3af8adc204f8",
-        "left": {
-          "kind": "text",
-          "text": "la pantalla"
-        },
-        "right": {
-          "kind": "text",
-          "text": "screen"
-        }
-      },
-      {
-        "id": "580c1540-4b3c-4bc1-80b3-72fb4a24f456",
-        "left": {
-          "kind": "text",
-          "text": "el paseo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "stroll"
-        }
-      },
-      {
-        "id": "8501a1a8-c086-438a-8deb-b6253f65dc2e",
-        "left": {
-          "kind": "text",
-          "text": "el paso"
-        },
-        "right": {
-          "kind": "text",
-          "text": "step"
-        }
-      },
-      {
-        "id": "a414922b-f0c8-44d4-b61b-b47e995207c6",
-        "left": {
-          "kind": "text",
-          "text": "el pescado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "fish"
-        }
-      },
-      {
-        "id": "92050a62-012c-4bbb-bdad-beb9b7814a9e",
-        "left": {
-          "kind": "text",
-          "text": "picar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to chop finely"
-        }
-      },
-      {
-        "id": "b23ef9c9-8cdd-47c2-9318-2be27d7559ad",
-        "left": {
-          "kind": "text",
-          "text": "el plato estrella"
-        },
-        "right": {
-          "kind": "text",
-          "text": "star dish"
-        }
-      },
-      {
-        "id": "0465c54b-4913-4a0d-b6af-73d96b957793",
-        "left": {
-          "kind": "text",
-          "text": "el premio"
-        },
-        "right": {
-          "kind": "text",
-          "text": "prize"
-        }
-      },
-      {
-        "id": "2968b9af-9e3e-443f-a099-1f8415de11d6",
-        "left": {
-          "kind": "text",
-          "text": "preocuparse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to worry"
-        }
-      },
-      {
-        "id": "3d603566-ae5d-47d2-af30-728753a5c48d",
-        "left": {
-          "kind": "text",
-          "text": "el pollo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "chicken"
-        }
-      },
-      {
-        "id": "249495f4-72d8-426c-adc9-d883f775f2b5",
-        "left": {
-          "kind": "text",
-          "text": "promocionar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to market"
-        }
-      },
-      {
-        "id": "c4ee125a-2d52-42dc-8f12-ed5eb528ff16",
-        "left": {
-          "kind": "text",
-          "text": "el puente"
-        },
-        "right": {
-          "kind": "text",
-          "text": "long week-end"
-        }
-      },
-      {
-        "id": "2ac52d5d-cf03-441d-b903-ffacd0d906ab",
-        "left": {
-          "kind": "text",
-          "text": "la ración"
-        },
-        "right": {
-          "kind": "text",
-          "text": "serving, portion"
-        }
-      },
-      {
-        "id": "d2f76cb0-181e-45dd-82de-96e53112af53",
-        "left": {
-          "kind": "text",
-          "text": "la receta"
-        },
-        "right": {
-          "kind": "text",
-          "text": "recipe"
-        }
-      },
-      {
-        "id": "aef42689-96a8-47b4-84b8-663d9a214c04",
-        "left": {
-          "kind": "text",
-          "text": "repasar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to review, to revise"
-        }
-      },
-      {
-        "id": "baa014ff-1a5a-450f-b262-7e5bf4a87642",
-        "left": {
-          "kind": "text",
-          "text": "retirar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to remove"
-        }
-      },
-      {
-        "id": "320a2245-ea67-4963-b4bc-b71fe60f057e",
-        "left": {
-          "kind": "text",
-          "text": "al revés"
-        },
-        "right": {
-          "kind": "text",
-          "text": "the exact opposite"
-        }
-      },
-      {
-        "id": "476d7f27-0f37-4532-adb9-f7cd7042ab54",
-        "left": {
-          "kind": "text",
-          "text": "la revista"
-        },
-        "right": {
-          "kind": "text",
-          "text": "magazine"
-        }
-      },
-      {
-        "id": "5835d719-eecd-413e-af70-7396e09907cd",
-        "left": {
-          "kind": "text",
-          "text": "a la romana"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in batter"
-        }
-      },
-      {
-        "id": "5aac981d-9995-4be6-ba13-b26ad5dcae66",
-        "left": {
-          "kind": "text",
-          "text": "sabroso"
-        },
-        "right": {
-          "kind": "text",
-          "text": "tasty"
-        }
-      },
-      {
-        "id": "a7296863-c119-4e15-879b-e8c6a240c0d8",
-        "left": {
-          "kind": "text",
-          "text": "la sal"
-        },
-        "right": {
-          "kind": "text",
-          "text": "salt"
-        }
-      },
-      {
-        "id": "e6415b53-5dff-4ea5-bf00-293a19fdd863",
-        "left": {
-          "kind": "text",
-          "text": "salir (salgo) barato"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to work out cheap"
-        }
-      },
-      {
-        "id": "36aabcde-132e-4f2b-9555-080920738f8e",
-        "left": {
-          "kind": "text",
-          "text": "sencillamente"
-        },
-        "right": {
-          "kind": "text",
-          "text": "simply"
-        }
-      },
-      {
-        "id": "d7a3c287-a2f9-4a60-9653-e4b26a837072",
-        "left": {
-          "kind": "text",
-          "text": "la sorpresa"
-        },
-        "right": {
-          "kind": "text",
-          "text": "surprise"
-        }
-      },
-      {
-        "id": "93dcd2e1-6423-4c94-8087-3c568a901b06",
-        "left": {
-          "kind": "text",
-          "text": "surgir (surjo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to stem from"
-        }
-      },
-      {
-        "id": "0073e6d0-70fe-436f-b1ed-102109b56f09",
-        "left": {
-          "kind": "text",
-          "text": "la técnica"
-        },
-        "right": {
-          "kind": "text",
-          "text": "technique"
-        }
-      },
-      {
-        "id": "5fc414c1-0891-4fe0-846a-fcca25c8f033",
-        "left": {
-          "kind": "text",
-          "text": "el tema"
-        },
-        "right": {
-          "kind": "text",
-          "text": "topic"
-        }
-      },
-      {
-        "id": "722b6f81-e8eb-4b24-bcea-644713ed9a3a",
-        "left": {
-          "kind": "text",
-          "text": "tener (tengo) éxito"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be successful"
-        }
-      },
-      {
-        "id": "31ae9af0-9b1a-45ff-9d8c-7c72caea2f7b",
-        "left": {
-          "kind": "text",
-          "text": "tortilla de patata"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Spanish omelette"
-        }
-      },
-      {
-        "id": "48b95330-54a6-40b8-bfcd-b155e022b290",
-        "left": {
-          "kind": "text",
-          "text": "triunfar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to succeed"
-        }
-      },
-      {
-        "id": "b7e7bdc8-421f-4be5-a109-bb2d64a59e03",
-        "left": {
-          "kind": "text",
-          "text": "untar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to spread"
-        }
-      },
-      {
-        "id": "8275f09f-d3fc-43d6-971e-cd06f085c06d",
-        "left": {
-          "kind": "text",
-          "text": "valer (valgo) la pena"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be worth it"
-        }
-      },
-      {
-        "id": "98cde6ed-ee74-4203-ba95-4a2d6bde4386",
-        "left": {
-          "kind": "text",
-          "text": "variar (varío)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to change, to vary"
-        }
-      },
-      {
-        "id": "1e371e82-88e8-4787-9987-9086dc1aa809",
-        "left": {
-          "kind": "text",
-          "text": "la verdura"
-        },
-        "right": {
-          "kind": "text",
-          "text": "vegetable"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish A Level Unidad 6 - El papel de las costumbres y las tradiciones: 6.1 ¡Qué rico! La importancia de las tradiciones gastronómicas en España",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "el aceite"
+    },
+    "right": {
+     "kind": "text",
+     "text": "oil"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "acostarse (me acuesto)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to go to bed"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "además"
+    },
+    "right": {
+     "kind": "text",
+     "text": "moreover, in addition"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "al cabo de unos minutos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "after a few minutes"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "añadir"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to add"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "apagar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to extinguish, put out, switch off"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el arroz"
+    },
+    "right": {
+     "kind": "text",
+     "text": "rice"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "atreverse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to dare"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el azúcar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "sugar"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "borrar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to erase, to remove"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la caloría"
+    },
+    "right": {
+     "kind": "text",
+     "text": "calorie"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "casero"
+    },
+    "right": {
+     "kind": "text",
+     "text": "home-made"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la cebolla"
+    },
+    "right": {
+     "kind": "text",
+     "text": "onion"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "cerrado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "closed"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la cifra"
+    },
+    "right": {
+     "kind": "text",
+     "text": "figure"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "clave"
+    },
+    "right": {
+     "kind": "text",
+     "text": "key"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "comprobar (compruebo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to check, to have confirmed"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "conservar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to retain"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la consumición"
+    },
+    "right": {
+     "kind": "text",
+     "text": "drink, order"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "consumir"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to consume"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "a continuación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "next"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la culminación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "culmination"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "demasiados"
+    },
+    "right": {
+     "kind": "text",
+     "text": "too many"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "desaparecer (desaparezco)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to disappear"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "descubrir"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to discover"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "distinto"
+    },
+    "right": {
+     "kind": "text",
+     "text": "different"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "efectivamente"
+    },
+    "right": {
+     "kind": "text",
+     "text": "indeed"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "elaborar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to prepare"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "engañar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to trick"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "enseñar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to show"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "estar (estoy) buenísimo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be really tasty"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "estar (estoy) de moda"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be fashionable"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "estar (estoy) rico"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be tasty"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el estilo de vida"
+    },
+    "right": {
+     "kind": "text",
+     "text": "life style"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "evolucionar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to develop, evolve"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el éxito"
+    },
+    "right": {
+     "kind": "text",
+     "text": "success"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "en el extranjero"
+    },
+    "right": {
+     "kind": "text",
+     "text": "abroad"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la frase"
+    },
+    "right": {
+     "kind": "text",
+     "text": "sentence, phrase"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "fregar (friego)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to wash up"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "freír (frío)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to fry"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "las grandes superficies"
+    },
+    "right": {
+     "kind": "text",
+     "text": "superstore"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "gratis"
+    },
+    "right": {
+     "kind": "text",
+     "text": "free"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el gusto"
+    },
+    "right": {
+     "kind": "text",
+     "text": "taste"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hacerse (me hago) popular"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to become popular"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la harina"
+    },
+    "right": {
+     "kind": "text",
+     "text": "flour"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la hora punta"
+    },
+    "right": {
+     "kind": "text",
+     "text": "prime time, rush hour"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el huevo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "egg"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "incluso"
+    },
+    "right": {
+     "kind": "text",
+     "text": "even"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la jornada (laboral)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "working day"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la manera de ser"
+    },
+    "right": {
+     "kind": "text",
+     "text": "character"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el marisco"
+    },
+    "right": {
+     "kind": "text",
+     "text": "shellfish"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "me parece que"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I think that"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la mezcla"
+    },
+    "right": {
+     "kind": "text",
+     "text": "mixture"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la pantalla"
+    },
+    "right": {
+     "kind": "text",
+     "text": "screen"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el paseo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "stroll"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el paso"
+    },
+    "right": {
+     "kind": "text",
+     "text": "step"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el pescado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "fish"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "picar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to chop finely"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el plato estrella"
+    },
+    "right": {
+     "kind": "text",
+     "text": "star dish"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el premio"
+    },
+    "right": {
+     "kind": "text",
+     "text": "prize"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "preocuparse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to worry"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el pollo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "chicken"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "promocionar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to market"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el puente"
+    },
+    "right": {
+     "kind": "text",
+     "text": "long week-end"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la ración"
+    },
+    "right": {
+     "kind": "text",
+     "text": "serving, portion"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la receta"
+    },
+    "right": {
+     "kind": "text",
+     "text": "recipe"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "repasar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to review, to revise"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "retirar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to remove"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "al revés"
+    },
+    "right": {
+     "kind": "text",
+     "text": "the exact opposite"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la revista"
+    },
+    "right": {
+     "kind": "text",
+     "text": "magazine"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "a la romana"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in batter"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sabroso"
+    },
+    "right": {
+     "kind": "text",
+     "text": "tasty"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la sal"
+    },
+    "right": {
+     "kind": "text",
+     "text": "salt"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "salir (salgo) barato"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to work out cheap"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sencillamente"
+    },
+    "right": {
+     "kind": "text",
+     "text": "simply"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la sorpresa"
+    },
+    "right": {
+     "kind": "text",
+     "text": "surprise"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "surgir (surjo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to stem from"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la técnica"
+    },
+    "right": {
+     "kind": "text",
+     "text": "technique"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el tema"
+    },
+    "right": {
+     "kind": "text",
+     "text": "topic"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tener (tengo) éxito"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be successful"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tortilla de patata"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Spanish omelette"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "triunfar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to succeed"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "untar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to spread"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "valer (valgo) la pena"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be worth it"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "variar (varío)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to change, to vary"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la verdura"
+    },
+    "right": {
+     "kind": "text",
+     "text": "vegetable"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

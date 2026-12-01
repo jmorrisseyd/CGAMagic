@@ -1,435 +1,394 @@
 {
-  "set": {
-    "id": "c4c59c91-8d82-42bc-a2e4-b81e8bbafd8d",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish GCSE Module 7: Nuestro mundo, nuestra responsabilidad",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "21aaf7ba-fa41-4990-a2b7-0dbc4cc95396",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué problema(s) te preocupa(n) más?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Which problem(s) worry/ worries you the most?"
-        }
-      },
-      {
-        "id": "f61d16fe-f0e7-423f-bb72-640109d5ae7b",
-        "left": {
-          "kind": "text",
-          "text": "(A mí) me preocupa(n) ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I worry about ..."
-        }
-      },
-      {
-        "id": "f3210355-40e5-4aaf-a825-0cdd588acad3",
-        "left": {
-          "kind": "text",
-          "text": "el racismo/sexismo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "racismo/sexism"
-        }
-      },
-      {
-        "id": "55f0d062-dafe-4349-a4c0-ee1b62f6e506",
-        "left": {
-          "kind": "text",
-          "text": "la discriminación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "discrimination"
-        }
-      },
-      {
-        "id": "41e5ca57-2256-417c-a731-f46e13cffeb7",
-        "left": {
-          "kind": "text",
-          "text": "la polución de los bosques/ mares"
-        },
-        "right": {
-          "kind": "text",
-          "text": "pollution of forests/seas"
-        }
-      },
-      {
-        "id": "f0f4f9a6-f5f4-4cae-8177-5951002cf54a",
-        "left": {
-          "kind": "text",
-          "text": "la violencia contra ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "violence against ..."
-        }
-      },
-      {
-        "id": "c9f67e62-3044-4f70-a0a4-65003e7f5ba0",
-        "left": {
-          "kind": "text",
-          "text": "las mujeres"
-        },
-        "right": {
-          "kind": "text",
-          "text": "women"
-        }
-      },
-      {
-        "id": "61256a16-aeb3-4769-9e56-2246e14879ed",
-        "left": {
-          "kind": "text",
-          "text": "las personas transgénero"
-        },
-        "right": {
-          "kind": "text",
-          "text": "transgender people"
-        }
-      },
-      {
-        "id": "b4f61871-5a44-4e74-b5cf-b89dc2b4f3fa",
-        "left": {
-          "kind": "text",
-          "text": "la falta de agua"
-        },
-        "right": {
-          "kind": "text",
-          "text": "lack of water"
-        }
-      },
-      {
-        "id": "15bfe29d-9bb1-47bb-8349-c043a4a8f634",
-        "left": {
-          "kind": "text",
-          "text": "porque / ya que ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "because ..."
-        }
-      },
-      {
-        "id": "ceda3efd-4379-4c53-8f86-2d370c12993f",
-        "left": {
-          "kind": "text",
-          "text": "debido a que ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "due to (the fact that) ..."
-        }
-      },
-      {
-        "id": "a7f7aa27-ab56-4c90-b669-4fce14735d9c",
-        "left": {
-          "kind": "text",
-          "text": "muchos animales ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "many / lots of animals ..."
-        }
-      },
-      {
-        "id": "cece2c94-b91c-4e52-83ae-da26528980f7",
-        "left": {
-          "kind": "text",
-          "text": "muchas personas ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "many / lots of people ..."
-        }
-      },
-      {
-        "id": "9bbaaa3b-f088-4120-acdc-dad00b5113f1",
-        "left": {
-          "kind": "text",
-          "text": "no tienen suficiente comida"
-        },
-        "right": {
-          "kind": "text",
-          "text": "don't have enough food"
-        }
-      },
-      {
-        "id": "99868e91-95ca-4f3f-83d5-c73240eee12f",
-        "left": {
-          "kind": "text",
-          "text": "son afectados/as"
-        },
-        "right": {
-          "kind": "text",
-          "text": "are affected"
-        }
-      },
-      {
-        "id": "99003a96-152b-4a7f-a64b-5d93fa47561e",
-        "left": {
-          "kind": "text",
-          "text": "sufren"
-        },
-        "right": {
-          "kind": "text",
-          "text": "suffer"
-        }
-      },
-      {
-        "id": "c577153b-4c3b-4cca-a7c3-bfd706c88e58",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué acción quieres ver?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What action do you want to see?"
-        }
-      },
-      {
-        "id": "a92511b0-056d-43f8-89e5-b61655a90dac",
-        "left": {
-          "kind": "text",
-          "text": "Quiero/Espero que ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I want/hope (that) ..."
-        }
-      },
-      {
-        "id": "7866c233-e02d-483f-935c-078f2042c200",
-        "left": {
-          "kind": "text",
-          "text": "Recomiendo que ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I recommend (that) ..."
-        }
-      },
-      {
-        "id": "e8fac39f-cf6c-4068-97fe-825cc3640412",
-        "left": {
-          "kind": "text",
-          "text": "el gobierno ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "government ..."
-        }
-      },
-      {
-        "id": "461c2088-27ac-4821-bd04-f46aeb1bf534",
-        "left": {
-          "kind": "text",
-          "text": "la gente/juventud/sociedad..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "people/youths/society..."
-        }
-      },
-      {
-        "id": "eebdfb5a-ed43-47bb-82ee-b006d8c422e8",
-        "left": {
-          "kind": "text",
-          "text": "haga acciones positivas ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "do(es) positive actions"
-        }
-      },
-      {
-        "id": "4a83f737-6709-4ae3-a93d-56fc67c26c2c",
-        "left": {
-          "kind": "text",
-          "text": "haga campañas contra ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "do(es) campaigns against"
-        }
-      },
-      {
-        "id": "9afa1fa4-76ff-4e78-b0fb-5c115e1729d3",
-        "left": {
-          "kind": "text",
-          "text": "sea responsable"
-        },
-        "right": {
-          "kind": "text",
-          "text": "be responsible"
-        }
-      },
-      {
-        "id": "46144297-b343-46c2-8754-97c74c63cd8a",
-        "left": {
-          "kind": "text",
-          "text": "tenga cuidado con ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "be careful with ..."
-        }
-      },
-      {
-        "id": "47db6024-7d7e-459e-8d06-1a94be76430c",
-        "left": {
-          "kind": "text",
-          "text": "vaya a manifestaciones contra ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "go(es) to demonstrations against ..."
-        }
-      },
-      {
-        "id": "c662429d-971d-4bc7-ae3d-7a3b31e8d107",
-        "left": {
-          "kind": "text",
-          "text": "Odio que ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I hate that ..."
-        }
-      },
-      {
-        "id": "5c2380ac-e49f-43a0-ba44-170b11103fca",
-        "left": {
-          "kind": "text",
-          "text": "Me pone triste que ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It makes me sad that ..."
-        }
-      },
-      {
-        "id": "d6247c3f-fad6-43f3-8229-e7a39974a2b8",
-        "left": {
-          "kind": "text",
-          "text": "el gobierno"
-        },
-        "right": {
-          "kind": "text",
-          "text": "government ..."
-        }
-      },
-      {
-        "id": "39534daf-e57e-4102-a7ad-d296b7753aa4",
-        "left": {
-          "kind": "text",
-          "text": "la gente/juventud/sociedad ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "people/youths/society ..."
-        }
-      },
-      {
-        "id": "d7fabe54-a66f-4bc8-b715-02f553317ee1",
-        "left": {
-          "kind": "text",
-          "text": "no haga acciones positivas"
-        },
-        "right": {
-          "kind": "text",
-          "text": "do(es) not do positive actions"
-        }
-      },
-      {
-        "id": "e4e3e6c3-cca1-4bf5-b115-ad9a8b73ebf4",
-        "left": {
-          "kind": "text",
-          "text": "no haga campañas"
-        },
-        "right": {
-          "kind": "text",
-          "text": "do(es) not do campaigns"
-        }
-      },
-      {
-        "id": "9b005bda-377f-41d6-8f36-480d5fd7d383",
-        "left": {
-          "kind": "text",
-          "text": "no sea responsable"
-        },
-        "right": {
-          "kind": "text",
-          "text": "is/are not responsible"
-        }
-      },
-      {
-        "id": "50daf2e9-db77-4f41-9bce-db931f8b6736",
-        "left": {
-          "kind": "text",
-          "text": "no tenga cuidado con ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "is/are not careful with ..."
-        }
-      },
-      {
-        "id": "5756f7f7-58e8-4725-b880-2c8516e77b56",
-        "left": {
-          "kind": "text",
-          "text": "hacer un esfuerzo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to make an effort"
-        }
-      },
-      {
-        "id": "bdbb642c-edaf-4e9c-b671-424d7517fb88",
-        "left": {
-          "kind": "text",
-          "text": "proteger / cuidar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to protect / to look after"
-        }
-      },
-      {
-        "id": "3087391b-3a34-48b7-9d5b-f220545325c0",
-        "left": {
-          "kind": "text",
-          "text": "preocuparse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to worry"
-        }
-      },
-      {
-        "id": "e7b5e96b-319d-4633-81d1-65e0e78ad06d",
-        "left": {
-          "kind": "text",
-          "text": "tener cuidado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be careful"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish GCSE Module 7: Nuestro mundo, nuestra responsabilidad",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué problema(s) te preocupa(n) más?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Which problem(s) worry/ worries you the most?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(A mí) me preocupa(n) ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I worry about ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el racismo/sexismo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "racismo/sexism"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la discriminación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "discrimination"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la polución de los bosques/ mares"
+    },
+    "right": {
+     "kind": "text",
+     "text": "pollution of forests/seas"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la violencia contra ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "violence against ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "las mujeres"
+    },
+    "right": {
+     "kind": "text",
+     "text": "women"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "las personas transgénero"
+    },
+    "right": {
+     "kind": "text",
+     "text": "transgender people"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la falta de agua"
+    },
+    "right": {
+     "kind": "text",
+     "text": "lack of water"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "porque / ya que ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "because ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "debido a que ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "due to (the fact that) ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "muchos animales ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "many / lots of animals ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "muchas personas ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "many / lots of people ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "no tienen suficiente comida"
+    },
+    "right": {
+     "kind": "text",
+     "text": "don't have enough food"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "son afectados/as"
+    },
+    "right": {
+     "kind": "text",
+     "text": "are affected"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sufren"
+    },
+    "right": {
+     "kind": "text",
+     "text": "suffer"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué acción quieres ver?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What action do you want to see?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Quiero/Espero que ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I want/hope (that) ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Recomiendo que ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I recommend (that) ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el gobierno ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "government ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la gente/juventud/sociedad..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "people/youths/society..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "haga acciones positivas ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "do(es) positive actions"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "haga campañas contra ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "do(es) campaigns against"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sea responsable"
+    },
+    "right": {
+     "kind": "text",
+     "text": "be responsible"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tenga cuidado con ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "be careful with ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "vaya a manifestaciones contra ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "go(es) to demonstrations against ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Odio que ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I hate that ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Me pone triste que ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It makes me sad that ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el gobierno"
+    },
+    "right": {
+     "kind": "text",
+     "text": "government ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la gente/juventud/sociedad ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "people/youths/society ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "no haga acciones positivas"
+    },
+    "right": {
+     "kind": "text",
+     "text": "do(es) not do positive actions"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "no haga campañas"
+    },
+    "right": {
+     "kind": "text",
+     "text": "do(es) not do campaigns"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "no sea responsable"
+    },
+    "right": {
+     "kind": "text",
+     "text": "is/are not responsible"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "no tenga cuidado con ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "is/are not careful with ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hacer un esfuerzo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to make an effort"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "proteger / cuidar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to protect / to look after"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "preocuparse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to worry"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tener cuidado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be careful"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

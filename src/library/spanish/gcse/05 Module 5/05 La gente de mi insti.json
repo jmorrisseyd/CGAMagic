@@ -1,336 +1,304 @@
 {
-  "set": {
-    "id": "75ad12a3-c4f4-4db2-aab5-aa777e512ee8",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish GCSE Module 5: La gente de mi insti",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "bb6afa4f-dd70-43f7-b78f-ec1ab2402c5d",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué tipo de alumno eres?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What type of student are you?"
-        }
-      },
-      {
-        "id": "fd2aec16-9914-466d-99ae-ef1b6588f512",
-        "left": {
-          "kind": "text",
-          "text": "Soy muy/bastante/demasiado ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I am very/quite/too ..."
-        }
-      },
-      {
-        "id": "5e05242a-2068-490e-8f75-1ad216746bae",
-        "left": {
-          "kind": "text",
-          "text": "responsable / trabajador(a)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "responsible / hard-working"
-        }
-      },
-      {
-        "id": "b3f8bec5-145b-4d5b-8498-7fb78a590c60",
-        "left": {
-          "kind": "text",
-          "text": "independiente / perezoso/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "independent / lazy"
-        }
-      },
-      {
-        "id": "d5278f5b-8987-4cf2-b19b-66d966cf254b",
-        "left": {
-          "kind": "text",
-          "text": "Tengo ganas de tener éxito."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I am keen to be successful."
-        }
-      },
-      {
-        "id": "9880fda9-5d0e-4562-801b-4bd3f1c51c31",
-        "left": {
-          "kind": "text",
-          "text": "(No) Quiero / (No) Me gusta ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I (don't) want / I (don't) like ..."
-        }
-      },
-      {
-        "id": "d12bb771-52df-431a-a9f0-32149457e092",
-        "left": {
-          "kind": "text",
-          "text": "aprender / aprobar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to learn / to pass"
-        }
-      },
-      {
-        "id": "0bc74191-a309-4ed2-a631-a3b6c38f42cc",
-        "left": {
-          "kind": "text",
-          "text": "estudiar / repasar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to study / to revise"
-        }
-      },
-      {
-        "id": "5b56286b-e39d-48d2-890f-40970c51c24c",
-        "left": {
-          "kind": "text",
-          "text": "¿Cómo te preparas para el día escolar?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "How do you prepare for a school day?"
-        }
-      },
-      {
-        "id": "5292052a-6116-4d77-9c07-147a678b4173",
-        "left": {
-          "kind": "text",
-          "text": "(No/Nunca) Llego temprano / a tiempo."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I (don't/never) arrive early / on time."
-        }
-      },
-      {
-        "id": "4321e27e-9b35-45e8-b614-d2af0c329e92",
-        "left": {
-          "kind": "text",
-          "text": "¿Dónde sueles hacer los deberes?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Where do you usually do your homework?"
-        }
-      },
-      {
-        "id": "1dad2cbe-412b-46e8-b8d8-f9737fe596a2",
-        "left": {
-          "kind": "text",
-          "text": "Los hago en casa o en la biblioteca."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I do it at home or in the library."
-        }
-      },
-      {
-        "id": "3abd2eff-9d6e-4063-a59e-5ac24f38981d",
-        "left": {
-          "kind": "text",
-          "text": "No los hago jamás."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I never do it."
-        }
-      },
-      {
-        "id": "d7f9974c-f8e7-43ca-aa1d-d29f4d62a871",
-        "left": {
-          "kind": "text",
-          "text": "¿Aprendes mucho en clase?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Do you learn a lot in class?"
-        }
-      },
-      {
-        "id": "1476d742-3903-4edf-b1de-8611ae170461",
-        "left": {
-          "kind": "text",
-          "text": "(No) Escucho al profe / a nadie."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I (don't) listen to the teacher / to anyone."
-        }
-      },
-      {
-        "id": "96147b65-dc63-45a2-aac9-427d7290e3cb",
-        "left": {
-          "kind": "text",
-          "text": "(No) Hago todas las tareas."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I (don't) do all the homework."
-        }
-      },
-      {
-        "id": "47de3a7c-0007-4d3d-a9a1-2f28f596aaaf",
-        "left": {
-          "kind": "text",
-          "text": "Suelo ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I usually ..."
-        }
-      },
-      {
-        "id": "2db66f01-f12d-4c21-a1d0-5af84ae6025e",
-        "left": {
-          "kind": "text",
-          "text": "sacar buenas notas"
-        },
-        "right": {
-          "kind": "text",
-          "text": "get good marks"
-        }
-      },
-      {
-        "id": "16d474e8-2315-4121-b84c-3e66206a3df8",
-        "left": {
-          "kind": "text",
-          "text": "recordar lo que necesito"
-        },
-        "right": {
-          "kind": "text",
-          "text": "remember what I need"
-        }
-      },
-      {
-        "id": "79e5b25a-9ba8-4bd9-923a-4e8465e44c25",
-        "left": {
-          "kind": "text",
-          "text": "¿Cómo sería tu profesor(a) ideal?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What would your ideal teacher be like?"
-        }
-      },
-      {
-        "id": "92aa6610-41d7-4913-9980-8e3ebd09f4e0",
-        "left": {
-          "kind": "text",
-          "text": "Mi profesor(a) ideal ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "My ideal teacher ..."
-        }
-      },
-      {
-        "id": "f2dd6c8b-d412-4dac-968c-338912bdb57a",
-        "left": {
-          "kind": "text",
-          "text": "haría mucho esfuerzo para ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "would make a lot of effort to ..."
-        }
-      },
-      {
-        "id": "889b13b7-ff95-4bf7-94b0-ea21ed825efe",
-        "left": {
-          "kind": "text",
-          "text": "no gritaría nada"
-        },
-        "right": {
-          "kind": "text",
-          "text": "wouldn't shout at all"
-        }
-      },
-      {
-        "id": "0b0362c0-c5ec-4fb6-9014-bca9b02b962a",
-        "left": {
-          "kind": "text",
-          "text": "no nos pondría demasiados deberes"
-        },
-        "right": {
-          "kind": "text",
-          "text": "wouldn't give us too much homework"
-        }
-      },
-      {
-        "id": "2f6fde0b-f81c-485c-9f6d-33282f4d2aac",
-        "left": {
-          "kind": "text",
-          "text": "no sería demasiado estricto/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "wouldn't be too strict"
-        }
-      },
-      {
-        "id": "4b245b27-eabf-403f-be8f-7b059cc685aa",
-        "left": {
-          "kind": "text",
-          "text": "nos dejaría usar el móvil"
-        },
-        "right": {
-          "kind": "text",
-          "text": "would let up use our mobile"
-        }
-      },
-      {
-        "id": "f04b67bd-8e38-4a57-8600-55e290448e49",
-        "left": {
-          "kind": "text",
-          "text": "nunca llegaría tarde a clase"
-        },
-        "right": {
-          "kind": "text",
-          "text": "would never arrive late to class"
-        }
-      },
-      {
-        "id": "f92917ae-d486-4380-bb8c-fb4663aa7883",
-        "left": {
-          "kind": "text",
-          "text": "tendría un buen sentido del humor"
-        },
-        "right": {
-          "kind": "text",
-          "text": "would have a good sense of humour"
-        }
-      },
-      {
-        "id": "59e45d25-7362-434b-80ec-c01630a3677a",
-        "left": {
-          "kind": "text",
-          "text": "sería comprensivo/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "would be understanding"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish GCSE Module 5: La gente de mi insti",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué tipo de alumno eres?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What type of student are you?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Soy muy/bastante/demasiado ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I am very/quite/too ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "responsable / trabajador(a)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "responsible / hard-working"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "independiente / perezoso/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "independent / lazy"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Tengo ganas de tener éxito."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I am keen to be successful."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(No) Quiero / (No) Me gusta ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I (don't) want / I (don't) like ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "aprender / aprobar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to learn / to pass"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "estudiar / repasar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to study / to revise"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Cómo te preparas para el día escolar?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "How do you prepare for a school day?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(No/Nunca) Llego temprano / a tiempo."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I (don't/never) arrive early / on time."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Dónde sueles hacer los deberes?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Where do you usually do your homework?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Los hago en casa o en la biblioteca."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I do it at home or in the library."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "No los hago jamás."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I never do it."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Aprendes mucho en clase?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Do you learn a lot in class?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(No) Escucho al profe / a nadie."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I (don't) listen to the teacher / to anyone."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(No) Hago todas las tareas."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I (don't) do all the homework."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Suelo ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I usually ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sacar buenas notas"
+    },
+    "right": {
+     "kind": "text",
+     "text": "get good marks"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "recordar lo que necesito"
+    },
+    "right": {
+     "kind": "text",
+     "text": "remember what I need"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Cómo sería tu profesor(a) ideal?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What would your ideal teacher be like?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Mi profesor(a) ideal ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "My ideal teacher ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "haría mucho esfuerzo para ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "would make a lot of effort to ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "no gritaría nada"
+    },
+    "right": {
+     "kind": "text",
+     "text": "wouldn't shout at all"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "no nos pondría demasiados deberes"
+    },
+    "right": {
+     "kind": "text",
+     "text": "wouldn't give us too much homework"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "no sería demasiado estricto/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "wouldn't be too strict"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "nos dejaría usar el móvil"
+    },
+    "right": {
+     "kind": "text",
+     "text": "would let up use our mobile"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "nunca llegaría tarde a clase"
+    },
+    "right": {
+     "kind": "text",
+     "text": "would never arrive late to class"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tendría un buen sentido del humor"
+    },
+    "right": {
+     "kind": "text",
+     "text": "would have a good sense of humour"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sería comprensivo/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "would be understanding"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

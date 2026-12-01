@@ -1,182 +1,164 @@
 {
-  "set": {
-    "id": "fe3428b5-64a8-489c-bec7-4230b9b5cd01",
-    "kind": "match",
-    "template": "text-match",
-    "title": "French Year 7 Module 2: Les yeux et les cheveux (Eyes and hair)",
-    "leftLabel": "French",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "0640e377-abd5-4b54-8492-63b8419fc522",
-        "left": {
-          "kind": "text",
-          "text": "J'ai ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I have ..."
-        }
-      },
-      {
-        "id": "bec1b6d9-a548-4d0c-90ea-01e576da6a85",
-        "left": {
-          "kind": "text",
-          "text": "Tu as ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "You have ..."
-        }
-      },
-      {
-        "id": "c1c03460-6cb4-4cf6-934e-f55ff7679ec3",
-        "left": {
-          "kind": "text",
-          "text": "As-tu ...?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Do you have ...?"
-        }
-      },
-      {
-        "id": "69153d42-e791-4f35-ad20-d55b636f4ba2",
-        "left": {
-          "kind": "text",
-          "text": "Il a ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "He has ..."
-        }
-      },
-      {
-        "id": "91782172-98f0-4db1-8459-5cfc3502b9db",
-        "left": {
-          "kind": "text",
-          "text": "Elle a ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "She has ..."
-        }
-      },
-      {
-        "id": "5612c67e-bdc3-4e92-805a-abe614d9b3b3",
-        "left": {
-          "kind": "text",
-          "text": "les yeux bleus/ gris/marron/verts"
-        },
-        "right": {
-          "kind": "text",
-          "text": "blue/brown/grey/ green eyes"
-        }
-      },
-      {
-        "id": "05aba213-375f-4498-a392-bcf899fae2dd",
-        "left": {
-          "kind": "text",
-          "text": "les cheveux blonds"
-        },
-        "right": {
-          "kind": "text",
-          "text": "fair hair"
-        }
-      },
-      {
-        "id": "287f5be5-b507-48c2-9b81-05fceab65023",
-        "left": {
-          "kind": "text",
-          "text": "les cheveux bruns"
-        },
-        "right": {
-          "kind": "text",
-          "text": "brown hair"
-        }
-      },
-      {
-        "id": "200690c5-eff3-42d5-a3bf-e42aad5a5417",
-        "left": {
-          "kind": "text",
-          "text": "les cheveux noirs"
-        },
-        "right": {
-          "kind": "text",
-          "text": "dark hair"
-        }
-      },
-      {
-        "id": "d6c7208e-3ee1-42de-b720-bbe8c938078f",
-        "left": {
-          "kind": "text",
-          "text": "les cheveux roux"
-        },
-        "right": {
-          "kind": "text",
-          "text": "red hair"
-        }
-      },
-      {
-        "id": "98cc5de4-1856-4a6c-b2f3-debd10cde411",
-        "left": {
-          "kind": "text",
-          "text": "les cheveux courts"
-        },
-        "right": {
-          "kind": "text",
-          "text": "short hair"
-        }
-      },
-      {
-        "id": "a58b1326-6ca0-4eaa-b280-95e6459d7f21",
-        "left": {
-          "kind": "text",
-          "text": "les cheveux longs"
-        },
-        "right": {
-          "kind": "text",
-          "text": "long hair"
-        }
-      },
-      {
-        "id": "728f832c-474c-4ee5-a151-008169d1ff14",
-        "left": {
-          "kind": "text",
-          "text": "les cheveux mi-longs"
-        },
-        "right": {
-          "kind": "text",
-          "text": "medium-length hair"
-        }
-      },
-      {
-        "id": "b9e2852e-e79e-4e4d-bd24-799113b5eb0c",
-        "left": {
-          "kind": "text",
-          "text": "les cheveux frisés"
-        },
-        "right": {
-          "kind": "text",
-          "text": "curly hair"
-        }
-      },
-      {
-        "id": "95e3665c-e378-4de7-a675-a813282ce4f6",
-        "left": {
-          "kind": "text",
-          "text": "Je n'ai pas de cheveux."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I don't have any hair."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "French Year 7 Module 2: Les yeux et les cheveux (Eyes and hair)",
+  "leftLabel": "French",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "J'ai ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I have ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Tu as ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "You have ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "As-tu ...?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Do you have ...?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Il a ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "He has ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Elle a ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "She has ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "les yeux bleus/ gris/marron/verts"
+    },
+    "right": {
+     "kind": "text",
+     "text": "blue/brown/grey/ green eyes"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "les cheveux blonds"
+    },
+    "right": {
+     "kind": "text",
+     "text": "fair hair"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "les cheveux bruns"
+    },
+    "right": {
+     "kind": "text",
+     "text": "brown hair"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "les cheveux noirs"
+    },
+    "right": {
+     "kind": "text",
+     "text": "dark hair"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "les cheveux roux"
+    },
+    "right": {
+     "kind": "text",
+     "text": "red hair"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "les cheveux courts"
+    },
+    "right": {
+     "kind": "text",
+     "text": "short hair"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "les cheveux longs"
+    },
+    "right": {
+     "kind": "text",
+     "text": "long hair"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "les cheveux mi-longs"
+    },
+    "right": {
+     "kind": "text",
+     "text": "medium-length hair"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "les cheveux frisés"
+    },
+    "right": {
+     "kind": "text",
+     "text": "curly hair"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Je n'ai pas de cheveux."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I don't have any hair."
+    }
+   }
+  ]
+ },
+ "media": {}
 }

@@ -1,28 +1,24 @@
 {
-  "set": {
-    "id": "d44a15e2-7f14-4941-8e8e-0584b65f5646",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 7 Module 5: Palabras muy útiles (Very useful words)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "ca2856d1-efaf-4201-bf81-fff6b6836244",
-        "left": {
-          "kind": "text",
-          "text": "sobre todo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "above all"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 7 Module 5: Palabras muy útiles (Very useful words)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "sobre todo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "above all"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

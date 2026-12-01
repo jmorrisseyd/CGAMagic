@@ -1,545 +1,494 @@
 {
-  "set": {
-    "id": "22bfb8ae-ab80-4eb2-8c64-8f4629f7b682",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish A Level Unidad 4 - La música: 4.3 ‘Tiene olor a vida... tiene gusto a muerte’: la evolución del tango en Argentina y Uruguay",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "2dab0369-f591-423f-8a74-bd464a53a2c0",
-        "left": {
-          "kind": "text",
-          "text": "la amargura"
-        },
-        "right": {
-          "kind": "text",
-          "text": "bitterness"
-        }
-      },
-      {
-        "id": "bd93e58c-62da-4dce-b1e2-aba7c73b1c34",
-        "left": {
-          "kind": "text",
-          "text": "ardiente"
-        },
-        "right": {
-          "kind": "text",
-          "text": "hot, burning, passionate"
-        }
-      },
-      {
-        "id": "0dde9f5a-d5c4-4c1f-b69a-531d7633e9e3",
-        "left": {
-          "kind": "text",
-          "text": "el bandoneón"
-        },
-        "right": {
-          "kind": "text",
-          "text": "large accordeon"
-        }
-      },
-      {
-        "id": "6c1412f7-35f7-4508-8308-0d86f7ebcb67",
-        "left": {
-          "kind": "text",
-          "text": "caluroso"
-        },
-        "right": {
-          "kind": "text",
-          "text": "hot, sweltering"
-        }
-      },
-      {
-        "id": "cfd85847-5c79-4c8a-8d13-ce8bd9692e45",
-        "left": {
-          "kind": "text",
-          "text": "la canción"
-        },
-        "right": {
-          "kind": "text",
-          "text": "song"
-        }
-      },
-      {
-        "id": "efbc04b3-f47d-4e1c-98e1-3ade7840e008",
-        "left": {
-          "kind": "text",
-          "text": "carnal"
-        },
-        "right": {
-          "kind": "text",
-          "text": "of the flesh"
-        }
-      },
-      {
-        "id": "44831308-082f-4e8b-be29-51d07b07b7c9",
-        "left": {
-          "kind": "text",
-          "text": "el caso"
-        },
-        "right": {
-          "kind": "text",
-          "text": "case"
-        }
-      },
-      {
-        "id": "eb590aba-23ad-4a5e-8d39-d611eb9bb70b",
-        "left": {
-          "kind": "text",
-          "text": "conducir (conduzco)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to drive"
-        }
-      },
-      {
-        "id": "a14b98e9-d4eb-4cd9-92fb-2c268fe08764",
-        "left": {
-          "kind": "text",
-          "text": "el conjunto"
-        },
-        "right": {
-          "kind": "text",
-          "text": "group, band"
-        }
-      },
-      {
-        "id": "054ce9e3-15e2-44c6-a2cb-2c5c77a1c0ae",
-        "left": {
-          "kind": "text",
-          "text": "convertirse (me convierto)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to become, to turn into"
-        }
-      },
-      {
-        "id": "7b11caa3-83fd-4ae6-86f2-af4d92b949c1",
-        "left": {
-          "kind": "text",
-          "text": "corriente"
-        },
-        "right": {
-          "kind": "text",
-          "text": "normal"
-        }
-      },
-      {
-        "id": "4522fe16-53bb-4d12-adff-58545b7a307b",
-        "left": {
-          "kind": "text",
-          "text": "detener (detengo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to stop, to arrest"
-        }
-      },
-      {
-        "id": "0fdd1404-d12b-4039-9eca-d5765ba2ff95",
-        "left": {
-          "kind": "text",
-          "text": "el emblema"
-        },
-        "right": {
-          "kind": "text",
-          "text": "emblem"
-        }
-      },
-      {
-        "id": "2ada9e78-53e7-42c7-aad8-ff2bb9cddb74",
-        "left": {
-          "kind": "text",
-          "text": "el encuentro"
-        },
-        "right": {
-          "kind": "text",
-          "text": "meeting"
-        }
-      },
-      {
-        "id": "2063c6ef-cf52-4313-8067-d0d36c1860f7",
-        "left": {
-          "kind": "text",
-          "text": "engañar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to trick"
-        }
-      },
-      {
-        "id": "b6646749-2558-4299-91ad-c1e0ce078446",
-        "left": {
-          "kind": "text",
-          "text": "en seguida"
-        },
-        "right": {
-          "kind": "text",
-          "text": "immediately"
-        }
-      },
-      {
-        "id": "f9c7a8d0-7a15-47bb-9de8-d388235b2048",
-        "left": {
-          "kind": "text",
-          "text": "estar (estoy) de moda"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be fashionable"
-        }
-      },
-      {
-        "id": "0a80726e-5856-42e5-bd38-c769ef3edeb8",
-        "left": {
-          "kind": "text",
-          "text": "la etapa"
-        },
-        "right": {
-          "kind": "text",
-          "text": "stage, period"
-        }
-      },
-      {
-        "id": "672db76a-cc73-4168-a565-e12cc89bcdfc",
-        "left": {
-          "kind": "text",
-          "text": "fuerte"
-        },
-        "right": {
-          "kind": "text",
-          "text": "strong"
-        }
-      },
-      {
-        "id": "deed416d-d6d4-40a3-9e0b-6f9adee938e9",
-        "left": {
-          "kind": "text",
-          "text": "el gaucho"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Argentine cowboy"
-        }
-      },
-      {
-        "id": "764ba3a0-a393-4f2e-b3b3-0f2b2002f5e7",
-        "left": {
-          "kind": "text",
-          "text": "el icono"
-        },
-        "right": {
-          "kind": "text",
-          "text": "icon"
-        }
-      },
-      {
-        "id": "5e33a816-7a08-4823-84e4-cda93f1b9659",
-        "left": {
-          "kind": "text",
-          "text": "la identidad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "identity"
-        }
-      },
-      {
-        "id": "141e9ab4-77b6-4e5c-b716-f3ce3eae0983",
-        "left": {
-          "kind": "text",
-          "text": "insípido"
-        },
-        "right": {
-          "kind": "text",
-          "text": "bland"
-        }
-      },
-      {
-        "id": "6f80849d-ea96-4bbb-adcb-8dbfaebac8e0",
-        "left": {
-          "kind": "text",
-          "text": "lascivo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "lecherous, lewd"
-        }
-      },
-      {
-        "id": "002b8e95-d4d7-4ce4-822c-959452ea7b45",
-        "left": {
-          "kind": "text",
-          "text": "lindo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "lovely, nice"
-        }
-      },
-      {
-        "id": "30ff3b6b-8bf4-4738-b980-e3d45f4b6c09",
-        "left": {
-          "kind": "text",
-          "text": "macho"
-        },
-        "right": {
-          "kind": "text",
-          "text": "male, tough"
-        }
-      },
-      {
-        "id": "550d1557-b0b2-4e9c-952b-40cb02fb8319",
-        "left": {
-          "kind": "text",
-          "text": "mantener (mantengo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to maintain"
-        }
-      },
-      {
-        "id": "7e25d62d-a3e2-492d-9a9c-7e2757d76c79",
-        "left": {
-          "kind": "text",
-          "text": "la mezcla"
-        },
-        "right": {
-          "kind": "text",
-          "text": "mixture"
-        }
-      },
-      {
-        "id": "997762d5-3e80-4bec-8ec7-4a659218fb9b",
-        "left": {
-          "kind": "text",
-          "text": "la mitad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "half"
-        }
-      },
-      {
-        "id": "16f81b2b-b2c5-455a-a3cc-1953d494a6f3",
-        "left": {
-          "kind": "text",
-          "text": "el mito"
-        },
-        "right": {
-          "kind": "text",
-          "text": "myth"
-        }
-      },
-      {
-        "id": "71d76778-d869-4159-b39d-ebacfe9d4404",
-        "left": {
-          "kind": "text",
-          "text": "la muerte"
-        },
-        "right": {
-          "kind": "text",
-          "text": "death"
-        }
-      },
-      {
-        "id": "9e523100-06c0-4145-a514-ced4548ccf98",
-        "left": {
-          "kind": "text",
-          "text": "la novedad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "novelty"
-        }
-      },
-      {
-        "id": "7b4b186b-f745-4676-a535-8db701771b4a",
-        "left": {
-          "kind": "text",
-          "text": "obtener (obtengo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to obtain"
-        }
-      },
-      {
-        "id": "475624c1-131d-4d44-8177-6d4997ae949b",
-        "left": {
-          "kind": "text",
-          "text": "el olor a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "smell of"
-        }
-      },
-      {
-        "id": "4629e0e1-4fbc-46cf-9737-d57add036540",
-        "left": {
-          "kind": "text",
-          "text": "la orilla"
-        },
-        "right": {
-          "kind": "text",
-          "text": "river bank, sea shore"
-        }
-      },
-      {
-        "id": "8f2f956d-bc5b-48b9-902e-df8c2eb6dca3",
-        "left": {
-          "kind": "text",
-          "text": "el peligro"
-        },
-        "right": {
-          "kind": "text",
-          "text": "danger"
-        }
-      },
-      {
-        "id": "0440a06e-89ea-4812-8329-ed3fb0472d0a",
-        "left": {
-          "kind": "text",
-          "text": "picaresco"
-        },
-        "right": {
-          "kind": "text",
-          "text": "rascally, wicked, crooked"
-        }
-      },
-      {
-        "id": "a600bf26-074b-4496-9aa2-b6dee8d16755",
-        "left": {
-          "kind": "text",
-          "text": "la pobreza"
-        },
-        "right": {
-          "kind": "text",
-          "text": "poverty"
-        }
-      },
-      {
-        "id": "8ba4082a-45ef-45a2-891c-3e788b9c598d",
-        "left": {
-          "kind": "text",
-          "text": "popularizar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to popularise"
-        }
-      },
-      {
-        "id": "176df1ae-f6aa-4683-b892-94e12c14cb9d",
-        "left": {
-          "kind": "text",
-          "text": "prohibir (prohíbo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to ban, forbid"
-        }
-      },
-      {
-        "id": "b742f07e-594d-4528-b6f0-9be1f1c8cf5e",
-        "left": {
-          "kind": "text",
-          "text": "proteger (protejo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to protect"
-        }
-      },
-      {
-        "id": "84de2414-bc75-436f-b911-69ce1d330f67",
-        "left": {
-          "kind": "text",
-          "text": "la raíz"
-        },
-        "right": {
-          "kind": "text",
-          "text": "root"
-        }
-      },
-      {
-        "id": "2e7048ef-7b66-4407-87aa-8e7b109c4ed5",
-        "left": {
-          "kind": "text",
-          "text": "reconocible"
-        },
-        "right": {
-          "kind": "text",
-          "text": "recognisable"
-        }
-      },
-      {
-        "id": "03111722-5982-4101-a38d-7b855ef4e0ed",
-        "left": {
-          "kind": "text",
-          "text": "representar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to represent"
-        }
-      },
-      {
-        "id": "e1d13d28-6c3e-465b-9676-3f4b2d646cdc",
-        "left": {
-          "kind": "text",
-          "text": "sentirse (me siento) engañado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to feel tricked"
-        }
-      },
-      {
-        "id": "c804cc72-de11-4ca2-8e8b-603889601537",
-        "left": {
-          "kind": "text",
-          "text": "el siglo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "century"
-        }
-      },
-      {
-        "id": "eb71ef9f-5c0d-49f3-9333-7015d8e59004",
-        "left": {
-          "kind": "text",
-          "text": "tener (tengo) gusto... a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to taste of"
-        }
-      },
-      {
-        "id": "ff1ef805-d5ec-4f2a-b87b-eb4fab910507",
-        "left": {
-          "kind": "text",
-          "text": "tranquilo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "calm"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish A Level Unidad 4 - La música: 4.3 ‘Tiene olor a vida... tiene gusto a muerte’: la evolución del tango en Argentina y Uruguay",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "la amargura"
+    },
+    "right": {
+     "kind": "text",
+     "text": "bitterness"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ardiente"
+    },
+    "right": {
+     "kind": "text",
+     "text": "hot, burning, passionate"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el bandoneón"
+    },
+    "right": {
+     "kind": "text",
+     "text": "large accordeon"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "caluroso"
+    },
+    "right": {
+     "kind": "text",
+     "text": "hot, sweltering"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la canción"
+    },
+    "right": {
+     "kind": "text",
+     "text": "song"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "carnal"
+    },
+    "right": {
+     "kind": "text",
+     "text": "of the flesh"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el caso"
+    },
+    "right": {
+     "kind": "text",
+     "text": "case"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "conducir (conduzco)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to drive"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el conjunto"
+    },
+    "right": {
+     "kind": "text",
+     "text": "group, band"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "convertirse (me convierto)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to become, to turn into"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "corriente"
+    },
+    "right": {
+     "kind": "text",
+     "text": "normal"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "detener (detengo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to stop, to arrest"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el emblema"
+    },
+    "right": {
+     "kind": "text",
+     "text": "emblem"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el encuentro"
+    },
+    "right": {
+     "kind": "text",
+     "text": "meeting"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "engañar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to trick"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "en seguida"
+    },
+    "right": {
+     "kind": "text",
+     "text": "immediately"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "estar (estoy) de moda"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be fashionable"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la etapa"
+    },
+    "right": {
+     "kind": "text",
+     "text": "stage, period"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "fuerte"
+    },
+    "right": {
+     "kind": "text",
+     "text": "strong"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el gaucho"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Argentine cowboy"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el icono"
+    },
+    "right": {
+     "kind": "text",
+     "text": "icon"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la identidad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "identity"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "insípido"
+    },
+    "right": {
+     "kind": "text",
+     "text": "bland"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "lascivo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "lecherous, lewd"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "lindo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "lovely, nice"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "macho"
+    },
+    "right": {
+     "kind": "text",
+     "text": "male, tough"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mantener (mantengo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to maintain"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la mezcla"
+    },
+    "right": {
+     "kind": "text",
+     "text": "mixture"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la mitad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "half"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el mito"
+    },
+    "right": {
+     "kind": "text",
+     "text": "myth"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la muerte"
+    },
+    "right": {
+     "kind": "text",
+     "text": "death"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la novedad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "novelty"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "obtener (obtengo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to obtain"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el olor a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "smell of"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la orilla"
+    },
+    "right": {
+     "kind": "text",
+     "text": "river bank, sea shore"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el peligro"
+    },
+    "right": {
+     "kind": "text",
+     "text": "danger"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "picaresco"
+    },
+    "right": {
+     "kind": "text",
+     "text": "rascally, wicked, crooked"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la pobreza"
+    },
+    "right": {
+     "kind": "text",
+     "text": "poverty"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "popularizar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to popularise"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "prohibir (prohíbo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to ban, forbid"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "proteger (protejo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to protect"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la raíz"
+    },
+    "right": {
+     "kind": "text",
+     "text": "root"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "reconocible"
+    },
+    "right": {
+     "kind": "text",
+     "text": "recognisable"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "representar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to represent"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sentirse (me siento) engañado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to feel tricked"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el siglo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "century"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tener (tengo) gusto... a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to taste of"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tranquilo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "calm"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

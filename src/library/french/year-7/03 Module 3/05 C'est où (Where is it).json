@@ -1,94 +1,84 @@
 {
-  "set": {
-    "id": "f49133b0-170d-40de-8b74-febf21364536",
-    "kind": "match",
-    "template": "text-match",
-    "title": "French Year 7 Module 3: C'est où? (Where is it?)",
-    "leftLabel": "French",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "c23c5f81-89b9-4d8f-b544-d4bb4c4829cc",
-        "left": {
-          "kind": "text",
-          "text": "Où est ...?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Where is ...?"
-        }
-      },
-      {
-        "id": "590c43d2-eab1-4278-93b0-ee2c5ebe1da1",
-        "left": {
-          "kind": "text",
-          "text": "Où sont ...?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Where are ...?"
-        }
-      },
-      {
-        "id": "e8c5c29c-54e3-4024-9989-dd70e8bc816c",
-        "left": {
-          "kind": "text",
-          "text": "dans"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in"
-        }
-      },
-      {
-        "id": "ab35ca30-995c-41c3-a2ed-697e39b62a42",
-        "left": {
-          "kind": "text",
-          "text": "derrière"
-        },
-        "right": {
-          "kind": "text",
-          "text": "behind"
-        }
-      },
-      {
-        "id": "db0eb3fc-1441-4fd4-84a8-72f91819d703",
-        "left": {
-          "kind": "text",
-          "text": "devant"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in front of"
-        }
-      },
-      {
-        "id": "668a6ec8-5f06-4e93-93f0-ff286f596384",
-        "left": {
-          "kind": "text",
-          "text": "sous"
-        },
-        "right": {
-          "kind": "text",
-          "text": "under"
-        }
-      },
-      {
-        "id": "75dad170-3435-4a71-a149-ce44722e810c",
-        "left": {
-          "kind": "text",
-          "text": "sur"
-        },
-        "right": {
-          "kind": "text",
-          "text": "on"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "French Year 7 Module 3: C'est où? (Where is it?)",
+  "leftLabel": "French",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "Où est ...?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Where is ...?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Où sont ...?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Where are ...?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "dans"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "derrière"
+    },
+    "right": {
+     "kind": "text",
+     "text": "behind"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "devant"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in front of"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sous"
+    },
+    "right": {
+     "kind": "text",
+     "text": "under"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sur"
+    },
+    "right": {
+     "kind": "text",
+     "text": "on"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

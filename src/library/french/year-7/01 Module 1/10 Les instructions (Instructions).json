@@ -1,83 +1,74 @@
 {
-  "set": {
-    "id": "8ccdd681-5f49-440e-89cd-8febc3d03487",
-    "kind": "match",
-    "template": "text-match",
-    "title": "French Year 7 Module 1: Les instructions (Instructions)",
-    "leftLabel": "French",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "a9b4c3ce-9b65-4763-93ef-405e6fa980c5",
-        "left": {
-          "kind": "text",
-          "text": "Écoutez ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "Listen to ..."
-        }
-      },
-      {
-        "id": "d21f2bbf-ca8d-4c41-bd74-9086f700ddc6",
-        "left": {
-          "kind": "text",
-          "text": "Fermez ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "Close ..."
-        }
-      },
-      {
-        "id": "9ebccb73-4589-42bd-bf18-d472d69c158b",
-        "left": {
-          "kind": "text",
-          "text": "Ouvrez ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "Open ..."
-        }
-      },
-      {
-        "id": "c90a0196-54c4-4b52-95d6-9d85cfaf6b8f",
-        "left": {
-          "kind": "text",
-          "text": "Prenez ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "Take ..."
-        }
-      },
-      {
-        "id": "642a101e-0c0e-4483-9c1b-e56b5de486c2",
-        "left": {
-          "kind": "text",
-          "text": "Regardez ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "Look at ..."
-        }
-      },
-      {
-        "id": "7dad0d65-9e3a-4a3f-b43b-8b16c90abbc9",
-        "left": {
-          "kind": "text",
-          "text": "Travaillez à deux."
-        },
-        "right": {
-          "kind": "text",
-          "text": "Work in pairs."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "French Year 7 Module 1: Les instructions (Instructions)",
+  "leftLabel": "French",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "Écoutez ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "Listen to ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Fermez ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "Close ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Ouvrez ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "Open ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Prenez ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "Take ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Regardez ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "Look at ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Travaillez à deux."
+    },
+    "right": {
+     "kind": "text",
+     "text": "Work in pairs."
+    }
+   }
+  ]
+ },
+ "media": {}
 }

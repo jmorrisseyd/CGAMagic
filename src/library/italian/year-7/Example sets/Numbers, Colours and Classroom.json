@@ -1,237 +1,214 @@
 {
-  "set": {
-    "id": "27996776-1217-4a1f-bbf6-ab207a71a0f6",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Italian Year 7: Numbers, Colours & Classroom",
-    "leftLabel": "Italian",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "cc647114-492f-473f-ba73-ccdd09c5e6f6",
-        "left": {
-          "kind": "text",
-          "text": "uno"
-        },
-        "right": {
-          "kind": "text",
-          "text": "one"
-        }
-      },
-      {
-        "id": "419acc5b-147f-42c6-9dde-536c9f606d74",
-        "left": {
-          "kind": "text",
-          "text": "due"
-        },
-        "right": {
-          "kind": "text",
-          "text": "two"
-        }
-      },
-      {
-        "id": "8c82dcc6-cf26-43d1-b010-dc08c10bbeee",
-        "left": {
-          "kind": "text",
-          "text": "tre"
-        },
-        "right": {
-          "kind": "text",
-          "text": "three"
-        }
-      },
-      {
-        "id": "962a8e38-a10f-47a0-a20e-1bde92dd5946",
-        "left": {
-          "kind": "text",
-          "text": "quattro"
-        },
-        "right": {
-          "kind": "text",
-          "text": "four"
-        }
-      },
-      {
-        "id": "a3c35e30-0ad5-4a38-91fe-1eef5220d9fb",
-        "left": {
-          "kind": "text",
-          "text": "cinque"
-        },
-        "right": {
-          "kind": "text",
-          "text": "five"
-        }
-      },
-      {
-        "id": "bcb85aee-7784-47d0-8457-b4ed91119a6a",
-        "left": {
-          "kind": "text",
-          "text": "sei"
-        },
-        "right": {
-          "kind": "text",
-          "text": "six"
-        }
-      },
-      {
-        "id": "a6e609b4-6d21-46ca-8fce-67ce51326603",
-        "left": {
-          "kind": "text",
-          "text": "sette"
-        },
-        "right": {
-          "kind": "text",
-          "text": "seven"
-        }
-      },
-      {
-        "id": "480e1d97-0396-4d11-bf91-0ce6bcd38613",
-        "left": {
-          "kind": "text",
-          "text": "otto"
-        },
-        "right": {
-          "kind": "text",
-          "text": "eight"
-        }
-      },
-      {
-        "id": "2ced5415-4a26-4c82-846c-21ae9949c0ae",
-        "left": {
-          "kind": "text",
-          "text": "nove"
-        },
-        "right": {
-          "kind": "text",
-          "text": "nine"
-        }
-      },
-      {
-        "id": "7831ff06-3228-43bb-b9b1-8f7ffeaa7154",
-        "left": {
-          "kind": "text",
-          "text": "dieci"
-        },
-        "right": {
-          "kind": "text",
-          "text": "ten"
-        }
-      },
-      {
-        "id": "f253d052-a111-4af0-8e48-f0244e93a47f",
-        "left": {
-          "kind": "text",
-          "text": "rosso"
-        },
-        "right": {
-          "kind": "text",
-          "text": "red"
-        }
-      },
-      {
-        "id": "a5f95972-ad5e-45bd-bdd0-24e2893ee9aa",
-        "left": {
-          "kind": "text",
-          "text": "blu"
-        },
-        "right": {
-          "kind": "text",
-          "text": "blue"
-        }
-      },
-      {
-        "id": "2f8b4451-9fba-4e16-83a6-6b49c9b627a8",
-        "left": {
-          "kind": "text",
-          "text": "verde"
-        },
-        "right": {
-          "kind": "text",
-          "text": "green"
-        }
-      },
-      {
-        "id": "1c68746e-28d0-45ab-8f52-2a0ff529db87",
-        "left": {
-          "kind": "text",
-          "text": "giallo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "yellow"
-        }
-      },
-      {
-        "id": "4d485d3f-0df0-4916-a1f5-91b211c6286b",
-        "left": {
-          "kind": "text",
-          "text": "nero"
-        },
-        "right": {
-          "kind": "text",
-          "text": "black"
-        }
-      },
-      {
-        "id": "4058aa08-d41d-402f-9b3b-0c0eed3ec0e1",
-        "left": {
-          "kind": "text",
-          "text": "bianco"
-        },
-        "right": {
-          "kind": "text",
-          "text": "white"
-        }
-      },
-      {
-        "id": "8c961654-79cd-4464-8545-306fe87dd31a",
-        "left": {
-          "kind": "text",
-          "text": "una penna"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a pen"
-        }
-      },
-      {
-        "id": "f64a0373-49c7-4a7a-8028-5e275dc7644b",
-        "left": {
-          "kind": "text",
-          "text": "un libro"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a book"
-        }
-      },
-      {
-        "id": "e9660bac-326f-4947-8eb7-88de1e65fe23",
-        "left": {
-          "kind": "text",
-          "text": "un tavolo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a table"
-        }
-      },
-      {
-        "id": "fbe4c689-3d75-42f3-bbc2-77d45b5cf64f",
-        "left": {
-          "kind": "text",
-          "text": "un insegnante"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a teacher"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Italian Year 7: Numbers, Colours & Classroom",
+  "leftLabel": "Italian",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "uno"
+    },
+    "right": {
+     "kind": "text",
+     "text": "one"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "due"
+    },
+    "right": {
+     "kind": "text",
+     "text": "two"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tre"
+    },
+    "right": {
+     "kind": "text",
+     "text": "three"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "quattro"
+    },
+    "right": {
+     "kind": "text",
+     "text": "four"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "cinque"
+    },
+    "right": {
+     "kind": "text",
+     "text": "five"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sei"
+    },
+    "right": {
+     "kind": "text",
+     "text": "six"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sette"
+    },
+    "right": {
+     "kind": "text",
+     "text": "seven"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "otto"
+    },
+    "right": {
+     "kind": "text",
+     "text": "eight"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "nove"
+    },
+    "right": {
+     "kind": "text",
+     "text": "nine"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "dieci"
+    },
+    "right": {
+     "kind": "text",
+     "text": "ten"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "rosso"
+    },
+    "right": {
+     "kind": "text",
+     "text": "red"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "blu"
+    },
+    "right": {
+     "kind": "text",
+     "text": "blue"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "verde"
+    },
+    "right": {
+     "kind": "text",
+     "text": "green"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "giallo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "yellow"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "nero"
+    },
+    "right": {
+     "kind": "text",
+     "text": "black"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "bianco"
+    },
+    "right": {
+     "kind": "text",
+     "text": "white"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "una penna"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a pen"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un libro"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a book"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un tavolo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a table"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un insegnante"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a teacher"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

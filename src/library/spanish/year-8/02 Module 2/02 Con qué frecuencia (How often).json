@@ -1,72 +1,64 @@
 {
-  "set": {
-    "id": "7c38cffe-d9c1-4b10-96c2-81d34a0f4d31",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 8 Module 2: ¿Con qué frecuencia? (How often?)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "cc680357-e9ce-409d-8e91-9bf99f2a957b",
-        "left": {
-          "kind": "text",
-          "text": "todos los días"
-        },
-        "right": {
-          "kind": "text",
-          "text": "every day"
-        }
-      },
-      {
-        "id": "d9cc1431-5629-49af-8193-5cd214cfe4f3",
-        "left": {
-          "kind": "text",
-          "text": "dos o tres veces a la semana"
-        },
-        "right": {
-          "kind": "text",
-          "text": "two or three times a week"
-        }
-      },
-      {
-        "id": "8a1af9bf-4c25-42ad-b5e7-c559589cf18b",
-        "left": {
-          "kind": "text",
-          "text": "a veces"
-        },
-        "right": {
-          "kind": "text",
-          "text": "sometimes"
-        }
-      },
-      {
-        "id": "6f8dfe03-4236-4ae5-aada-8728cfcf8b6d",
-        "left": {
-          "kind": "text",
-          "text": "de vez en cuando"
-        },
-        "right": {
-          "kind": "text",
-          "text": "from time to time"
-        }
-      },
-      {
-        "id": "2b47455a-04df-43a6-882a-fca18bcbaf66",
-        "left": {
-          "kind": "text",
-          "text": "nunca"
-        },
-        "right": {
-          "kind": "text",
-          "text": "never"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 8 Module 2: ¿Con qué frecuencia? (How often?)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "todos los días"
+    },
+    "right": {
+     "kind": "text",
+     "text": "every day"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "dos o tres veces a la semana"
+    },
+    "right": {
+     "kind": "text",
+     "text": "two or three times a week"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "a veces"
+    },
+    "right": {
+     "kind": "text",
+     "text": "sometimes"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "de vez en cuando"
+    },
+    "right": {
+     "kind": "text",
+     "text": "from time to time"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "nunca"
+    },
+    "right": {
+     "kind": "text",
+     "text": "never"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

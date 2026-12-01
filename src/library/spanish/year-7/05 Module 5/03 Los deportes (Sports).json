@@ -1,160 +1,144 @@
 {
-  "set": {
-    "id": "b8601c84-e369-4af8-b476-6898555b0ecf",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 7 Module 5: Los deportes (Sports)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "20388090-98be-46f3-a5fc-36fefd1aa7a2",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué deportes haces?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What sports do you do?"
-        }
-      },
-      {
-        "id": "7d4784eb-8949-4b1b-90fd-77c9ec5fba93",
-        "left": {
-          "kind": "text",
-          "text": "Hago atletismo."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I do athletics."
-        }
-      },
-      {
-        "id": "57bf0b37-a323-43fc-bbea-0191f02d7613",
-        "left": {
-          "kind": "text",
-          "text": "Hago ciclismo."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I do/go cycling."
-        }
-      },
-      {
-        "id": "b714614d-24af-4697-b5c3-c68bec2c4861",
-        "left": {
-          "kind": "text",
-          "text": "Hago equitación."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I do/go riding."
-        }
-      },
-      {
-        "id": "6580506f-4726-414e-8639-fb9a7b505e7b",
-        "left": {
-          "kind": "text",
-          "text": "Hago esquí."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I do/go skiing."
-        }
-      },
-      {
-        "id": "3c866f69-32d6-417e-817f-13c0724bc6fb",
-        "left": {
-          "kind": "text",
-          "text": "Hago natación."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I do/go swimming."
-        }
-      },
-      {
-        "id": "74efadb3-bf49-49bb-b60a-5f4f8c349bd6",
-        "left": {
-          "kind": "text",
-          "text": "Hago patinaje."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I do/go skating."
-        }
-      },
-      {
-        "id": "d0f45e8c-3d1d-4eeb-9e17-4227c9d629d6",
-        "left": {
-          "kind": "text",
-          "text": "Juego al baloncesto."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I play basketball."
-        }
-      },
-      {
-        "id": "5679feb2-2fd0-4000-9448-c7d5b28a084b",
-        "left": {
-          "kind": "text",
-          "text": "Juego al fútbol."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I play football."
-        }
-      },
-      {
-        "id": "32c7b5ec-d8a1-438e-8c94-0ab9336e5238",
-        "left": {
-          "kind": "text",
-          "text": "Juego al hockey."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I play hockey."
-        }
-      },
-      {
-        "id": "793f658e-f4f7-4635-af58-595cc3462da6",
-        "left": {
-          "kind": "text",
-          "text": "Juego al tenis."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I play tennis."
-        }
-      },
-      {
-        "id": "e1e2d8ac-35e5-4480-8243-7b3485d1a30d",
-        "left": {
-          "kind": "text",
-          "text": "Juego al voleibol."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I play volleyball."
-        }
-      },
-      {
-        "id": "3d59d892-8871-419f-a7ed-be48c4c6fdca",
-        "left": {
-          "kind": "text",
-          "text": "No hago deporte."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I don't do any sports."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 7 Module 5: Los deportes (Sports)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué deportes haces?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What sports do you do?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Hago atletismo."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I do athletics."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Hago ciclismo."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I do/go cycling."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Hago equitación."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I do/go riding."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Hago esquí."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I do/go skiing."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Hago natación."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I do/go swimming."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Hago patinaje."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I do/go skating."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Juego al baloncesto."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I play basketball."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Juego al fútbol."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I play football."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Juego al hockey."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I play hockey."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Juego al tenis."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I play tennis."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Juego al voleibol."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I play volleyball."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "No hago deporte."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I don't do any sports."
+    }
+   }
+  ]
+ },
+ "media": {}
 }

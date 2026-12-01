@@ -1,809 +1,734 @@
 {
-  "set": {
-    "id": "13e65b10-fae1-4b71-ad22-acbe17512eb7",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish A Level Unidad 6 - El papel de las costumbres y las tradiciones: 6.3 Tradiciones gastronómicas y fiestas en Hispanoamérica: ¡a chuparse los dedos!",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "63b345e0-bf77-4715-8cd3-a84ea4c0114f",
-        "left": {
-          "kind": "text",
-          "text": "el acontecimiento"
-        },
-        "right": {
-          "kind": "text",
-          "text": "event"
-        }
-      },
-      {
-        "id": "f2d0678a-f5bf-44cb-a021-195472b69247",
-        "left": {
-          "kind": "text",
-          "text": "aderezar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to season, garnish"
-        }
-      },
-      {
-        "id": "01eda5b4-9e92-4ec7-b9e1-0e73fd706b0d",
-        "left": {
-          "kind": "text",
-          "text": "el aguacate"
-        },
-        "right": {
-          "kind": "text",
-          "text": "avocado pear"
-        }
-      },
-      {
-        "id": "f849d1a5-fa3c-4943-aad8-d2b1b7c4282e",
-        "left": {
-          "kind": "text",
-          "text": "el/la ahijado/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "godson/goddaughter"
-        }
-      },
-      {
-        "id": "e7c82061-e140-440a-b7ae-1e612e5a86aa",
-        "left": {
-          "kind": "text",
-          "text": "la arepa"
-        },
-        "right": {
-          "kind": "text",
-          "text": "type of corn pancake"
-        }
-      },
-      {
-        "id": "52313c1d-5e50-4b8d-9247-57f5af8b363e",
-        "left": {
-          "kind": "text",
-          "text": "asar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to roast"
-        }
-      },
-      {
-        "id": "fa30c5cc-eb49-4d6a-ad5e-a772cbbf053b",
-        "left": {
-          "kind": "text",
-          "text": "el bistec (de res)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "steak"
-        }
-      },
-      {
-        "id": "92f5dacc-2310-4719-897f-693b1d644196",
-        "left": {
-          "kind": "text",
-          "text": "el burrito"
-        },
-        "right": {
-          "kind": "text",
-          "text": "type of wrap"
-        }
-      },
-      {
-        "id": "377cc44d-eb2b-41c0-8018-b0003d691808",
-        "left": {
-          "kind": "text",
-          "text": "la cebolla morada"
-        },
-        "right": {
-          "kind": "text",
-          "text": "red (lit purple) onion"
-        }
-      },
-      {
-        "id": "c760a734-7f26-4c6a-a616-8ce82dc65c29",
-        "left": {
-          "kind": "text",
-          "text": "el chambelán"
-        },
-        "right": {
-          "kind": "text",
-          "text": "“(court) chamberlain”, escort"
-        }
-      },
-      {
-        "id": "6495e2fd-12d9-48bd-b154-bd278365b961",
-        "left": {
-          "kind": "text",
-          "text": "el chile"
-        },
-        "right": {
-          "kind": "text",
-          "text": "chilli"
-        }
-      },
-      {
-        "id": "3282d30e-4276-4121-9be1-24148bda569b",
-        "left": {
-          "kind": "text",
-          "text": "el churrasco"
-        },
-        "right": {
-          "kind": "text",
-          "text": "barbecued meat"
-        }
-      },
-      {
-        "id": "cb8367ca-8562-4142-a8b3-a97b158ccb00",
-        "left": {
-          "kind": "text",
-          "text": "la cocina"
-        },
-        "right": {
-          "kind": "text",
-          "text": "cooking, kitchen"
-        }
-      },
-      {
-        "id": "5a227cd4-26ca-44d8-9d79-eadd45bcc05b",
-        "left": {
-          "kind": "text",
-          "text": "el coco"
-        },
-        "right": {
-          "kind": "text",
-          "text": "coconut"
-        }
-      },
-      {
-        "id": "eb00eca6-1690-41c6-bc12-01c25dcdd12e",
-        "left": {
-          "kind": "text",
-          "text": "el/la colonizador/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "coloniser"
-        }
-      },
-      {
-        "id": "30e5e60f-4062-423f-b4ee-f19e4f4274f6",
-        "left": {
-          "kind": "text",
-          "text": "criar (crío)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to bring up"
-        }
-      },
-      {
-        "id": "cfcb5dee-fda0-4de3-a67d-1ef69d053eb2",
-        "left": {
-          "kind": "text",
-          "text": "cuidar de"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to look after"
-        }
-      },
-      {
-        "id": "97d032e6-e5cb-4543-86b4-b4b2a207b8e0",
-        "left": {
-          "kind": "text",
-          "text": "cultivar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to grow, cultivate"
-        }
-      },
-      {
-        "id": "c14953f3-1ca3-45b2-9275-c1961660a091",
-        "left": {
-          "kind": "text",
-          "text": "el cultivo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "crop"
-        }
-      },
-      {
-        "id": "6b13bb84-a50b-4abf-93f9-cdd9a01d0d71",
-        "left": {
-          "kind": "text",
-          "text": "degustar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to taste, try (food)"
-        }
-      },
-      {
-        "id": "0d92bc95-fcae-4240-b922-6713d0a74224",
-        "left": {
-          "kind": "text",
-          "text": "desarrollarse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to develop"
-        }
-      },
-      {
-        "id": "524b159b-5be8-418a-8b18-cfeab91a739c",
-        "left": {
-          "kind": "text",
-          "text": "desempeñar un papel"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to play a part"
-        }
-      },
-      {
-        "id": "4cb961f2-c12b-4a67-9e14-a117585cc5c5",
-        "left": {
-          "kind": "text",
-          "text": "la dieta mediterránea"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Mediterranean diet"
-        }
-      },
-      {
-        "id": "aed71898-409e-45f9-99b7-8b034a5cbb30",
-        "left": {
-          "kind": "text",
-          "text": "disfrutar (de)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to enjoy"
-        }
-      },
-      {
-        "id": "682c5e8f-8ce8-417a-89e0-e1e8fa581889",
-        "left": {
-          "kind": "text",
-          "text": "dominar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to take first place, dominate"
-        }
-      },
-      {
-        "id": "52cbbaab-aadb-4b76-931c-804dd255e72e",
-        "left": {
-          "kind": "text",
-          "text": "emblemático"
-        },
-        "right": {
-          "kind": "text",
-          "text": "representative, symbolic"
-        }
-      },
-      {
-        "id": "c97c2dd9-702d-4e4c-a902-c05992d48209",
-        "left": {
-          "kind": "text",
-          "text": "la enchilada"
-        },
-        "right": {
-          "kind": "text",
-          "text": "type of Mexican tortilla, folded and filled"
-        }
-      },
-      {
-        "id": "bb7d947e-1a58-4b2b-aa78-10ac2528f1d6",
-        "left": {
-          "kind": "text",
-          "text": "la ensaimada"
-        },
-        "right": {
-          "kind": "text",
-          "text": "spiral-shaped pastry (typical of Mallorca)"
-        }
-      },
-      {
-        "id": "45413b7a-c30c-4ab2-b529-afd401e83b5a",
-        "left": {
-          "kind": "text",
-          "text": "el escón"
-        },
-        "right": {
-          "kind": "text",
-          "text": "scone"
-        }
-      },
-      {
-        "id": "50f1ca62-af32-43ab-ae08-b77ac591998a",
-        "left": {
-          "kind": "text",
-          "text": "la fajita"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Mexican tortilla served with strips of meat"
-        }
-      },
-      {
-        "id": "9283898b-a44a-4043-a7bc-fd63fb0cb129",
-        "left": {
-          "kind": "text",
-          "text": "la falda completa"
-        },
-        "right": {
-          "kind": "text",
-          "text": "full skirt"
-        }
-      },
-      {
-        "id": "0a116cb9-a5be-476d-a51e-b9af7c47bcbe",
-        "left": {
-          "kind": "text",
-          "text": "la falta de respeto"
-        },
-        "right": {
-          "kind": "text",
-          "text": "lack of respect"
-        }
-      },
-      {
-        "id": "f0e9b2ef-e27f-4b3e-932a-7295dde4ade1",
-        "left": {
-          "kind": "text",
-          "text": "festejar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to celebrate"
-        }
-      },
-      {
-        "id": "2cecc2c0-f2cb-4591-a879-67dbf83300ae",
-        "left": {
-          "kind": "text",
-          "text": "el frijol"
-        },
-        "right": {
-          "kind": "text",
-          "text": "bean (pinto, black, kidney and others)"
-        }
-      },
-      {
-        "id": "6cf166ac-b9fb-4e33-af6c-735e079445d0",
-        "left": {
-          "kind": "text",
-          "text": "la fusión"
-        },
-        "right": {
-          "kind": "text",
-          "text": "combination"
-        }
-      },
-      {
-        "id": "a6114b24-460c-48f6-8714-c0daf3b94f84",
-        "left": {
-          "kind": "text",
-          "text": "la generación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "generation"
-        }
-      },
-      {
-        "id": "47dbc786-4c4f-42a3-81b9-fbccf53b838b",
-        "left": {
-          "kind": "text",
-          "text": "el homenaje"
-        },
-        "right": {
-          "kind": "text",
-          "text": "homage, tribute"
-        }
-      },
-      {
-        "id": "73bbf0ce-8d63-4ad1-a9e9-b0e48de2ceaa",
-        "left": {
-          "kind": "text",
-          "text": "independizarse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to become independent"
-        }
-      },
-      {
-        "id": "8e9351c7-30fb-4071-8638-408ffad45844",
-        "left": {
-          "kind": "text",
-          "text": "el ingrediente"
-        },
-        "right": {
-          "kind": "text",
-          "text": "ingredient"
-        }
-      },
-      {
-        "id": "f83c9ad4-eb76-4a8e-b7f0-b883d394e9a8",
-        "left": {
-          "kind": "text",
-          "text": "inmaduro"
-        },
-        "right": {
-          "kind": "text",
-          "text": "immature"
-        }
-      },
-      {
-        "id": "71fcbe11-b546-4e25-be38-efb7f0a782cc",
-        "left": {
-          "kind": "text",
-          "text": "la madurez"
-        },
-        "right": {
-          "kind": "text",
-          "text": "maturity"
-        }
-      },
-      {
-        "id": "a8c66fba-2b26-417f-849d-13d4bf97e2c4",
-        "left": {
-          "kind": "text",
-          "text": "el maquillaje"
-        },
-        "right": {
-          "kind": "text",
-          "text": "make-up"
-        }
-      },
-      {
-        "id": "ac461e76-64ef-4cd8-80ee-992aa37e51ef",
-        "left": {
-          "kind": "text",
-          "text": "maquillarse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to get made up"
-        }
-      },
-      {
-        "id": "20bb056a-dad0-40a9-b52e-c1335bb771d3",
-        "left": {
-          "kind": "text",
-          "text": "la milanesa"
-        },
-        "right": {
-          "kind": "text",
-          "text": "(veal) escalope; schnitzel"
-        }
-      },
-      {
-        "id": "8a1456b6-4c41-4b9b-b2e2-3ac2c52f46c1",
-        "left": {
-          "kind": "text",
-          "text": "modesto"
-        },
-        "right": {
-          "kind": "text",
-          "text": "modest"
-        }
-      },
-      {
-        "id": "c9a1063d-4981-4555-ac6d-e32c363e1592",
-        "left": {
-          "kind": "text",
-          "text": "la muñeca"
-        },
-        "right": {
-          "kind": "text",
-          "text": "doll"
-        }
-      },
-      {
-        "id": "9d39e609-c189-4ac0-99f4-279f6661cb9a",
-        "left": {
-          "kind": "text",
-          "text": "la niñez"
-        },
-        "right": {
-          "kind": "text",
-          "text": "childhood"
-        }
-      },
-      {
-        "id": "c697cb2f-3e32-41fd-91f1-0d97fd8289ed",
-        "left": {
-          "kind": "text",
-          "text": "ostentoso"
-        },
-        "right": {
-          "kind": "text",
-          "text": "showy, extravagant"
-        }
-      },
-      {
-        "id": "6673fe11-fe16-4a0d-8ee2-bf7d234769f3",
-        "left": {
-          "kind": "text",
-          "text": "los padrinos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "godparents"
-        }
-      },
-      {
-        "id": "88c903dd-2846-45a9-a4a2-c5fae8b1860c",
-        "left": {
-          "kind": "text",
-          "text": "el panqueque"
-        },
-        "right": {
-          "kind": "text",
-          "text": "pancake"
-        }
-      },
-      {
-        "id": "d7b3e2f2-1029-429c-a46a-510b4fddd53c",
-        "left": {
-          "kind": "text",
-          "text": "el parentesco"
-        },
-        "right": {
-          "kind": "text",
-          "text": "relationship"
-        }
-      },
-      {
-        "id": "bcedd2f7-65ec-4931-b60e-d57603f72542",
-        "left": {
-          "kind": "text",
-          "text": "los parientes"
-        },
-        "right": {
-          "kind": "text",
-          "text": "relatives"
-        }
-      },
-      {
-        "id": "a026b328-b3c0-44c5-896f-eba7300894ad",
-        "left": {
-          "kind": "text",
-          "text": "picante"
-        },
-        "right": {
-          "kind": "text",
-          "text": "spicy, hot"
-        }
-      },
-      {
-        "id": "8cc964a9-cc6d-4a58-8c73-3f99ec6c9512",
-        "left": {
-          "kind": "text",
-          "text": "el pimiento"
-        },
-        "right": {
-          "kind": "text",
-          "text": "pepper"
-        }
-      },
-      {
-        "id": "2a4fc3a1-737a-4e26-b12e-28eb645e9d4b",
-        "left": {
-          "kind": "text",
-          "text": "pre-colombino"
-        },
-        "right": {
-          "kind": "text",
-          "text": "before Columbus"
-        }
-      },
-      {
-        "id": "82816bcd-b4a5-49f8-a403-8ce503cb91af",
-        "left": {
-          "kind": "text",
-          "text": "preparar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to prepare, cook"
-        }
-      },
-      {
-        "id": "a3c57cd9-4ba7-4fa0-a707-58590cc6ece8",
-        "left": {
-          "kind": "text",
-          "text": "probar (pruebo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to taste, try (food etc)"
-        }
-      },
-      {
-        "id": "ee126fd1-680d-44dc-892e-84acf0f7db49",
-        "left": {
-          "kind": "text",
-          "text": "proteger (protejo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to protect"
-        }
-      },
-      {
-        "id": "3f4293e5-7656-435e-85f2-26fbd9defd00",
-        "left": {
-          "kind": "text",
-          "text": "la quinceañera"
-        },
-        "right": {
-          "kind": "text",
-          "text": "15 year old girl"
-        }
-      },
-      {
-        "id": "e28d4e40-4367-4220-9a67-84545b422165",
-        "left": {
-          "kind": "text",
-          "text": "el ramo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "bunch (of flowers), bouquet"
-        }
-      },
-      {
-        "id": "d4da85c4-0f4d-42a7-96ae-bbe942d97068",
-        "left": {
-          "kind": "text",
-          "text": "relleno de"
-        },
-        "right": {
-          "kind": "text",
-          "text": "filled with"
-        }
-      },
-      {
-        "id": "5ff278dc-a335-4f89-80eb-13023e9b4f44",
-        "left": {
-          "kind": "text",
-          "text": "la reunión familiar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "family get-together, reunion"
-        }
-      },
-      {
-        "id": "26aa5bc0-8cd9-476d-9314-263108f05de4",
-        "left": {
-          "kind": "text",
-          "text": "el sabor"
-        },
-        "right": {
-          "kind": "text",
-          "text": "taste"
-        }
-      },
-      {
-        "id": "e71f5560-ef0b-4cb1-965b-fc4d877c9713",
-        "left": {
-          "kind": "text",
-          "text": "la salsa"
-        },
-        "right": {
-          "kind": "text",
-          "text": "sauce"
-        }
-      },
-      {
-        "id": "09dc2fc9-f196-4eb4-b755-32598e074b9d",
-        "left": {
-          "kind": "text",
-          "text": "ser mayor de edad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to come of age"
-        }
-      },
-      {
-        "id": "5e91af40-c6a6-4873-9ad0-7c5d84b57ec8",
-        "left": {
-          "kind": "text",
-          "text": "soplar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to blow (out)"
-        }
-      },
-      {
-        "id": "dd75b7d2-8451-4cd9-9b44-ea5d054c5f5e",
-        "left": {
-          "kind": "text",
-          "text": "las tapas"
-        },
-        "right": {
-          "kind": "text",
-          "text": "bar snacks"
-        }
-      },
-      {
-        "id": "f74e63b8-21da-450f-8eac-c9b5a7a72b28",
-        "left": {
-          "kind": "text",
-          "text": "el vals"
-        },
-        "right": {
-          "kind": "text",
-          "text": "waltz"
-        }
-      },
-      {
-        "id": "02cd2480-90a3-4931-93ba-d7c1b89f803b",
-        "left": {
-          "kind": "text",
-          "text": "la velita"
-        },
-        "right": {
-          "kind": "text",
-          "text": "small candle (e.g. on cake)"
-        }
-      },
-      {
-        "id": "777cbde2-2fe2-4556-a2f2-d58f01d74313",
-        "left": {
-          "kind": "text",
-          "text": "las verduras"
-        },
-        "right": {
-          "kind": "text",
-          "text": "(green) vegetables"
-        }
-      },
-      {
-        "id": "6d4c2154-398e-45ae-ab4c-dd9a63c25b6b",
-        "left": {
-          "kind": "text",
-          "text": "volar (vuelo) del nido"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to fly the nest"
-        }
-      },
-      {
-        "id": "913bcab3-8af8-4455-b7f1-acb262254f5e",
-        "left": {
-          "kind": "text",
-          "text": "la yuca"
-        },
-        "right": {
-          "kind": "text",
-          "text": "cassava, yucca"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish A Level Unidad 6 - El papel de las costumbres y las tradiciones: 6.3 Tradiciones gastronómicas y fiestas en Hispanoamérica: ¡a chuparse los dedos!",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "el acontecimiento"
+    },
+    "right": {
+     "kind": "text",
+     "text": "event"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "aderezar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to season, garnish"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el aguacate"
+    },
+    "right": {
+     "kind": "text",
+     "text": "avocado pear"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el/la ahijado/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "godson/goddaughter"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la arepa"
+    },
+    "right": {
+     "kind": "text",
+     "text": "type of corn pancake"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "asar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to roast"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el bistec (de res)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "steak"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el burrito"
+    },
+    "right": {
+     "kind": "text",
+     "text": "type of wrap"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la cebolla morada"
+    },
+    "right": {
+     "kind": "text",
+     "text": "red (lit purple) onion"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el chambelán"
+    },
+    "right": {
+     "kind": "text",
+     "text": "“(court) chamberlain”, escort"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el chile"
+    },
+    "right": {
+     "kind": "text",
+     "text": "chilli"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el churrasco"
+    },
+    "right": {
+     "kind": "text",
+     "text": "barbecued meat"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la cocina"
+    },
+    "right": {
+     "kind": "text",
+     "text": "cooking, kitchen"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el coco"
+    },
+    "right": {
+     "kind": "text",
+     "text": "coconut"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el/la colonizador/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "coloniser"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "criar (crío)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to bring up"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "cuidar de"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to look after"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "cultivar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to grow, cultivate"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el cultivo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "crop"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "degustar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to taste, try (food)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "desarrollarse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to develop"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "desempeñar un papel"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to play a part"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la dieta mediterránea"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Mediterranean diet"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "disfrutar (de)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to enjoy"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "dominar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to take first place, dominate"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "emblemático"
+    },
+    "right": {
+     "kind": "text",
+     "text": "representative, symbolic"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la enchilada"
+    },
+    "right": {
+     "kind": "text",
+     "text": "type of Mexican tortilla, folded and filled"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la ensaimada"
+    },
+    "right": {
+     "kind": "text",
+     "text": "spiral-shaped pastry (typical of Mallorca)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el escón"
+    },
+    "right": {
+     "kind": "text",
+     "text": "scone"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la fajita"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Mexican tortilla served with strips of meat"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la falda completa"
+    },
+    "right": {
+     "kind": "text",
+     "text": "full skirt"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la falta de respeto"
+    },
+    "right": {
+     "kind": "text",
+     "text": "lack of respect"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "festejar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to celebrate"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el frijol"
+    },
+    "right": {
+     "kind": "text",
+     "text": "bean (pinto, black, kidney and others)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la fusión"
+    },
+    "right": {
+     "kind": "text",
+     "text": "combination"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la generación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "generation"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el homenaje"
+    },
+    "right": {
+     "kind": "text",
+     "text": "homage, tribute"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "independizarse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to become independent"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el ingrediente"
+    },
+    "right": {
+     "kind": "text",
+     "text": "ingredient"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "inmaduro"
+    },
+    "right": {
+     "kind": "text",
+     "text": "immature"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la madurez"
+    },
+    "right": {
+     "kind": "text",
+     "text": "maturity"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el maquillaje"
+    },
+    "right": {
+     "kind": "text",
+     "text": "make-up"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "maquillarse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to get made up"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la milanesa"
+    },
+    "right": {
+     "kind": "text",
+     "text": "(veal) escalope; schnitzel"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "modesto"
+    },
+    "right": {
+     "kind": "text",
+     "text": "modest"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la muñeca"
+    },
+    "right": {
+     "kind": "text",
+     "text": "doll"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la niñez"
+    },
+    "right": {
+     "kind": "text",
+     "text": "childhood"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ostentoso"
+    },
+    "right": {
+     "kind": "text",
+     "text": "showy, extravagant"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "los padrinos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "godparents"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el panqueque"
+    },
+    "right": {
+     "kind": "text",
+     "text": "pancake"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el parentesco"
+    },
+    "right": {
+     "kind": "text",
+     "text": "relationship"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "los parientes"
+    },
+    "right": {
+     "kind": "text",
+     "text": "relatives"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "picante"
+    },
+    "right": {
+     "kind": "text",
+     "text": "spicy, hot"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el pimiento"
+    },
+    "right": {
+     "kind": "text",
+     "text": "pepper"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "pre-colombino"
+    },
+    "right": {
+     "kind": "text",
+     "text": "before Columbus"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "preparar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to prepare, cook"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "probar (pruebo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to taste, try (food etc)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "proteger (protejo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to protect"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la quinceañera"
+    },
+    "right": {
+     "kind": "text",
+     "text": "15 year old girl"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el ramo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "bunch (of flowers), bouquet"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "relleno de"
+    },
+    "right": {
+     "kind": "text",
+     "text": "filled with"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la reunión familiar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "family get-together, reunion"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el sabor"
+    },
+    "right": {
+     "kind": "text",
+     "text": "taste"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la salsa"
+    },
+    "right": {
+     "kind": "text",
+     "text": "sauce"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ser mayor de edad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to come of age"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "soplar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to blow (out)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "las tapas"
+    },
+    "right": {
+     "kind": "text",
+     "text": "bar snacks"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el vals"
+    },
+    "right": {
+     "kind": "text",
+     "text": "waltz"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la velita"
+    },
+    "right": {
+     "kind": "text",
+     "text": "small candle (e.g. on cake)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "las verduras"
+    },
+    "right": {
+     "kind": "text",
+     "text": "(green) vegetables"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "volar (vuelo) del nido"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to fly the nest"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la yuca"
+    },
+    "right": {
+     "kind": "text",
+     "text": "cassava, yucca"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

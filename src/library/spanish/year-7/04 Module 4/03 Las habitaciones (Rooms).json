@@ -1,204 +1,184 @@
 {
-  "set": {
-    "id": "3e032b79-a669-4cb3-8ba8-88bbcb56949e",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 7 Module 4: Las habitaciones (Rooms)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "6909b4b7-6c7f-4db4-b685-2dc85ceb5c4c",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué hay en tu casa/piso?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What is there in your house/flat?"
-        }
-      },
-      {
-        "id": "93906558-7857-4d5a-921a-e4108f791783",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué hay abajo?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What is there downstairs?"
-        }
-      },
-      {
-        "id": "7662f9ab-8ec1-4fde-8906-7ffab2a772d2",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué hay arriba?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What is there upstairs?"
-        }
-      },
-      {
-        "id": "0c8ce9d3-4b26-43b0-adfd-589609470c4e",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué hay fuera?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What is there outside?"
-        }
-      },
-      {
-        "id": "3b516570-c2d2-4edc-be54-8c2d6140d3f9",
-        "left": {
-          "kind": "text",
-          "text": "Hay ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "There's ..."
-        }
-      },
-      {
-        "id": "406e2b07-ac49-40a4-8627-3dad867fe5eb",
-        "left": {
-          "kind": "text",
-          "text": "un comedor"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a dining room"
-        }
-      },
-      {
-        "id": "e1b9b50a-a6a4-44d6-8bff-f73343b0f56e",
-        "left": {
-          "kind": "text",
-          "text": "un cuarto de baño"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a bathroom"
-        }
-      },
-      {
-        "id": "76fa78c3-309c-46ab-a8fb-5a9a5451225e",
-        "left": {
-          "kind": "text",
-          "text": "un aseo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a toilet"
-        }
-      },
-      {
-        "id": "03fb3c8e-474b-471e-8378-138739c431b1",
-        "left": {
-          "kind": "text",
-          "text": "un pasillo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a corridor"
-        }
-      },
-      {
-        "id": "b729504a-0867-4e2e-b288-72f426c1f5d4",
-        "left": {
-          "kind": "text",
-          "text": "un salón"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a living room"
-        }
-      },
-      {
-        "id": "7845cfcf-4443-4e1c-b765-7397339b8d1b",
-        "left": {
-          "kind": "text",
-          "text": "una cocina"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a kitchen"
-        }
-      },
-      {
-        "id": "362af8d9-026b-4ccb-a6ed-f2c3a6469a09",
-        "left": {
-          "kind": "text",
-          "text": "un dormitorio"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a bedroom"
-        }
-      },
-      {
-        "id": "a3ab4d44-944b-4143-bd20-e5e93f72a041",
-        "left": {
-          "kind": "text",
-          "text": "un garaje"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a garage"
-        }
-      },
-      {
-        "id": "bdff92c3-e38b-4f48-8643-4930b4c47784",
-        "left": {
-          "kind": "text",
-          "text": "un jardín"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a garden"
-        }
-      },
-      {
-        "id": "5f5892fc-aac9-4c5f-95bb-af3145f07212",
-        "left": {
-          "kind": "text",
-          "text": "una terraza"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a terrace"
-        }
-      },
-      {
-        "id": "a4f45f22-ef1e-4059-9227-cbcfdf666179",
-        "left": {
-          "kind": "text",
-          "text": "el dormitorio de mis padres"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my parents' bedroom"
-        }
-      },
-      {
-        "id": "3dea4dda-e921-4a3c-a889-534e3b520706",
-        "left": {
-          "kind": "text",
-          "text": "el dormitorio de mi hermano"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my brother's bedroom"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 7 Module 4: Las habitaciones (Rooms)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué hay en tu casa/piso?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What is there in your house/flat?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué hay abajo?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What is there downstairs?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué hay arriba?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What is there upstairs?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué hay fuera?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What is there outside?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Hay ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "There's ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un comedor"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a dining room"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un cuarto de baño"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a bathroom"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un aseo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a toilet"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un pasillo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a corridor"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un salón"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a living room"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "una cocina"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a kitchen"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un dormitorio"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a bedroom"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un garaje"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a garage"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un jardín"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a garden"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "una terraza"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a terrace"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el dormitorio de mis padres"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my parents' bedroom"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el dormitorio de mi hermano"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my brother's bedroom"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

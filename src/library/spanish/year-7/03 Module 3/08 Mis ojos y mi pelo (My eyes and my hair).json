@@ -1,259 +1,234 @@
 {
-  "set": {
-    "id": "669500ac-6296-4ace-825d-335a30211689",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 7 Module 3: Mis ojos y mi pelo (My eyes and my hair)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "ebb061e5-66a5-4bb5-bb15-74c45b831791",
-        "left": {
-          "kind": "text",
-          "text": "¿De qué color son tus ojos?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What colour are your eyes?"
-        }
-      },
-      {
-        "id": "8b3d6df2-e740-4f8d-9af9-034370280c75",
-        "left": {
-          "kind": "text",
-          "text": "Tengo los ojos ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I have ... eyes."
-        }
-      },
-      {
-        "id": "59e3f6ea-5af4-48b2-912a-0fdd844d9bff",
-        "left": {
-          "kind": "text",
-          "text": "azules"
-        },
-        "right": {
-          "kind": "text",
-          "text": "blue"
-        }
-      },
-      {
-        "id": "7d6dbad0-9109-4736-90d4-3e42760a3189",
-        "left": {
-          "kind": "text",
-          "text": "grises"
-        },
-        "right": {
-          "kind": "text",
-          "text": "grey"
-        }
-      },
-      {
-        "id": "e7c7dcc7-9e44-4e0a-bb0b-a9f51502c00e",
-        "left": {
-          "kind": "text",
-          "text": "marrones"
-        },
-        "right": {
-          "kind": "text",
-          "text": "brown"
-        }
-      },
-      {
-        "id": "604f500b-f5a7-4e9f-a7a2-5f7a3aa68089",
-        "left": {
-          "kind": "text",
-          "text": "verdes"
-        },
-        "right": {
-          "kind": "text",
-          "text": "green"
-        }
-      },
-      {
-        "id": "ffa95d95-33a4-4ce8-9d47-495cd7c0b136",
-        "left": {
-          "kind": "text",
-          "text": "¿Cómo es tu pelo?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What's your hair like?"
-        }
-      },
-      {
-        "id": "5d996b21-63f5-48b8-aa55-1fca8d033214",
-        "left": {
-          "kind": "text",
-          "text": "Tengo el pelo ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I have ... hair."
-        }
-      },
-      {
-        "id": "2ba6c5d3-a2b1-4aff-8736-c3c66410ce37",
-        "left": {
-          "kind": "text",
-          "text": "blanco"
-        },
-        "right": {
-          "kind": "text",
-          "text": "white"
-        }
-      },
-      {
-        "id": "8e92d09b-56de-4419-91ca-53e2445d7d68",
-        "left": {
-          "kind": "text",
-          "text": "castaño"
-        },
-        "right": {
-          "kind": "text",
-          "text": "brown"
-        }
-      },
-      {
-        "id": "13ac3f16-e7f0-4eaf-95e1-085eab2752c9",
-        "left": {
-          "kind": "text",
-          "text": "gris"
-        },
-        "right": {
-          "kind": "text",
-          "text": "grey"
-        }
-      },
-      {
-        "id": "00602e6c-1f62-471a-ba24-13335df7c0dd",
-        "left": {
-          "kind": "text",
-          "text": "negro"
-        },
-        "right": {
-          "kind": "text",
-          "text": "black"
-        }
-      },
-      {
-        "id": "0bf9b9f9-7068-4c2e-a0cd-533b5d30bd9f",
-        "left": {
-          "kind": "text",
-          "text": "pelirrojo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "red/ginger"
-        }
-      },
-      {
-        "id": "6e422a73-1f4b-437a-a580-3c38b8a9f2af",
-        "left": {
-          "kind": "text",
-          "text": "rubio"
-        },
-        "right": {
-          "kind": "text",
-          "text": "blond"
-        }
-      },
-      {
-        "id": "d66626c3-8cc1-4468-a248-6ecb9f2fd98b",
-        "left": {
-          "kind": "text",
-          "text": "liso"
-        },
-        "right": {
-          "kind": "text",
-          "text": "straight"
-        }
-      },
-      {
-        "id": "820adab6-c005-48f6-aa91-0e7423032e09",
-        "left": {
-          "kind": "text",
-          "text": "largo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "long"
-        }
-      },
-      {
-        "id": "1d242026-83f8-43d4-a388-995513309887",
-        "left": {
-          "kind": "text",
-          "text": "corto"
-        },
-        "right": {
-          "kind": "text",
-          "text": "short"
-        }
-      },
-      {
-        "id": "144fb49a-7d50-4bbe-868f-08083ed0854d",
-        "left": {
-          "kind": "text",
-          "text": "rizado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "curly"
-        }
-      },
-      {
-        "id": "6cfefd54-261c-4848-b49e-ee9c4b83688a",
-        "left": {
-          "kind": "text",
-          "text": "ondulado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "wavy"
-        }
-      },
-      {
-        "id": "1c6e0c2f-d6d6-4b27-949b-be659521afc2",
-        "left": {
-          "kind": "text",
-          "text": "Tengo barba."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I have a beard."
-        }
-      },
-      {
-        "id": "c620f22e-62b3-4aa5-929d-23d688b1b2fb",
-        "left": {
-          "kind": "text",
-          "text": "Tengo bigote."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I have a moustache."
-        }
-      },
-      {
-        "id": "7132b071-bd4f-4a16-a8e9-22dc12086bb6",
-        "left": {
-          "kind": "text",
-          "text": "Tengo gafas."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I have glasses."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 7 Module 3: Mis ojos y mi pelo (My eyes and my hair)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿De qué color son tus ojos?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What colour are your eyes?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Tengo los ojos ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I have ... eyes."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "azules"
+    },
+    "right": {
+     "kind": "text",
+     "text": "blue"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "grises"
+    },
+    "right": {
+     "kind": "text",
+     "text": "grey"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "marrones"
+    },
+    "right": {
+     "kind": "text",
+     "text": "brown"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "verdes"
+    },
+    "right": {
+     "kind": "text",
+     "text": "green"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Cómo es tu pelo?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What's your hair like?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Tengo el pelo ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I have ... hair."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "blanco"
+    },
+    "right": {
+     "kind": "text",
+     "text": "white"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "castaño"
+    },
+    "right": {
+     "kind": "text",
+     "text": "brown"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "gris"
+    },
+    "right": {
+     "kind": "text",
+     "text": "grey"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "negro"
+    },
+    "right": {
+     "kind": "text",
+     "text": "black"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "pelirrojo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "red/ginger"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "rubio"
+    },
+    "right": {
+     "kind": "text",
+     "text": "blond"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "liso"
+    },
+    "right": {
+     "kind": "text",
+     "text": "straight"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "largo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "long"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "corto"
+    },
+    "right": {
+     "kind": "text",
+     "text": "short"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "rizado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "curly"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ondulado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "wavy"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Tengo barba."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I have a beard."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Tengo bigote."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I have a moustache."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Tengo gafas."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I have glasses."
+    }
+   }
+  ]
+ },
+ "media": {}
 }

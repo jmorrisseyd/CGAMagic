@@ -1,248 +1,224 @@
 {
-  "set": {
-    "id": "e470c7d2-308b-4cf1-8ca8-2be9ce8f8f82",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 7 Module 5: Untitled section 3 (heading cut off in scan)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "b3a078ad-4443-4758-b4fd-8e4218dc2c75",
-        "left": {
-          "kind": "text",
-          "text": "Prefiero ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I prefer ..."
-        }
-      },
-      {
-        "id": "d0a57e0e-8bf3-458a-931b-679d789050ea",
-        "left": {
-          "kind": "text",
-          "text": "jugar al fútbol"
-        },
-        "right": {
-          "kind": "text",
-          "text": "playing football"
-        }
-      },
-      {
-        "id": "4a9b8cb2-91f1-4cbb-aef3-d8cb53ad0094",
-        "left": {
-          "kind": "text",
-          "text": "hacer atletismo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "doing athletics"
-        }
-      },
-      {
-        "id": "592217dd-726c-4f6c-a4b8-7d587f218792",
-        "left": {
-          "kind": "text",
-          "text": "navegar por internet"
-        },
-        "right": {
-          "kind": "text",
-          "text": "surfing the internet"
-        }
-      },
-      {
-        "id": "d5c8381a-f390-4c2d-aa4c-c35a2632d161",
-        "left": {
-          "kind": "text",
-          "text": "ir al cine"
-        },
-        "right": {
-          "kind": "text",
-          "text": "going to the cinema"
-        }
-      },
-      {
-        "id": "52254453-7269-4e06-99cb-944b46da4e98",
-        "left": {
-          "kind": "text",
-          "text": "salir con mis amigos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "going out with my friends"
-        }
-      },
-      {
-        "id": "f57d75e6-3653-449a-b6b3-217310682aac",
-        "left": {
-          "kind": "text",
-          "text": "ver la televisión"
-        },
-        "right": {
-          "kind": "text",
-          "text": "watching television"
-        }
-      },
-      {
-        "id": "b84ec92a-45a8-40dc-bb60-4828f735e7f6",
-        "left": {
-          "kind": "text",
-          "text": "hacer mis deberes"
-        },
-        "right": {
-          "kind": "text",
-          "text": "doing my homework"
-        }
-      },
-      {
-        "id": "09e3474f-9613-4843-a4b2-087555fcddc6",
-        "left": {
-          "kind": "text",
-          "text": "escuchar música"
-        },
-        "right": {
-          "kind": "text",
-          "text": "listening to music"
-        }
-      },
-      {
-        "id": "e346d7d3-2935-4a3a-bda5-df1a2a73709c",
-        "left": {
-          "kind": "text",
-          "text": "ir de compras"
-        },
-        "right": {
-          "kind": "text",
-          "text": "going shopping"
-        }
-      },
-      {
-        "id": "38108f26-5de2-46df-a96f-52cef3c0fcfc",
-        "left": {
-          "kind": "text",
-          "text": "hacer natación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "going swimming"
-        }
-      },
-      {
-        "id": "0401e678-a8f9-4126-a68b-121488797db2",
-        "left": {
-          "kind": "text",
-          "text": "¿Por qué?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Why?"
-        }
-      },
-      {
-        "id": "f64a60d7-e922-4c74-a33d-4c1615da61c2",
-        "left": {
-          "kind": "text",
-          "text": "Porque es ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "Because it's ..."
-        }
-      },
-      {
-        "id": "ba3cb55d-0ed5-40f5-96f9-e98800377cb6",
-        "left": {
-          "kind": "text",
-          "text": "aburrido"
-        },
-        "right": {
-          "kind": "text",
-          "text": "boring"
-        }
-      },
-      {
-        "id": "4adddaf9-2d79-47d0-8467-1a25b326acae",
-        "left": {
-          "kind": "text",
-          "text": "barato"
-        },
-        "right": {
-          "kind": "text",
-          "text": "cheap"
-        }
-      },
-      {
-        "id": "04c6cc3d-3aee-447c-a493-693ad1ad233b",
-        "left": {
-          "kind": "text",
-          "text": "bueno"
-        },
-        "right": {
-          "kind": "text",
-          "text": "good"
-        }
-      },
-      {
-        "id": "a8e5c6d6-3389-4dfd-b8d5-fc2043fa3c32",
-        "left": {
-          "kind": "text",
-          "text": "caro"
-        },
-        "right": {
-          "kind": "text",
-          "text": "expensive"
-        }
-      },
-      {
-        "id": "42e3c187-119d-43e5-8eff-0830d2c52b19",
-        "left": {
-          "kind": "text",
-          "text": "divertido"
-        },
-        "right": {
-          "kind": "text",
-          "text": "amusing"
-        }
-      },
-      {
-        "id": "edfca719-3250-403e-96dd-c128ee19c073",
-        "left": {
-          "kind": "text",
-          "text": "fácil"
-        },
-        "right": {
-          "kind": "text",
-          "text": "easy"
-        }
-      },
-      {
-        "id": "0bbcec03-dcda-4776-a537-ce3aceff074e",
-        "left": {
-          "kind": "text",
-          "text": "interesante"
-        },
-        "right": {
-          "kind": "text",
-          "text": "interesting"
-        }
-      },
-      {
-        "id": "96119206-e3d2-4caf-87db-c12978132a37",
-        "left": {
-          "kind": "text",
-          "text": "sano"
-        },
-        "right": {
-          "kind": "text",
-          "text": "healthy"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 7 Module 5: Untitled section 3 (heading cut off in scan)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "Prefiero ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I prefer ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "jugar al fútbol"
+    },
+    "right": {
+     "kind": "text",
+     "text": "playing football"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hacer atletismo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "doing athletics"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "navegar por internet"
+    },
+    "right": {
+     "kind": "text",
+     "text": "surfing the internet"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ir al cine"
+    },
+    "right": {
+     "kind": "text",
+     "text": "going to the cinema"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "salir con mis amigos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "going out with my friends"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ver la televisión"
+    },
+    "right": {
+     "kind": "text",
+     "text": "watching television"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hacer mis deberes"
+    },
+    "right": {
+     "kind": "text",
+     "text": "doing my homework"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "escuchar música"
+    },
+    "right": {
+     "kind": "text",
+     "text": "listening to music"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ir de compras"
+    },
+    "right": {
+     "kind": "text",
+     "text": "going shopping"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hacer natación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "going swimming"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Por qué?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Why?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Porque es ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "Because it's ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "aburrido"
+    },
+    "right": {
+     "kind": "text",
+     "text": "boring"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "barato"
+    },
+    "right": {
+     "kind": "text",
+     "text": "cheap"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "bueno"
+    },
+    "right": {
+     "kind": "text",
+     "text": "good"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "caro"
+    },
+    "right": {
+     "kind": "text",
+     "text": "expensive"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "divertido"
+    },
+    "right": {
+     "kind": "text",
+     "text": "amusing"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "fácil"
+    },
+    "right": {
+     "kind": "text",
+     "text": "easy"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "interesante"
+    },
+    "right": {
+     "kind": "text",
+     "text": "interesting"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sano"
+    },
+    "right": {
+     "kind": "text",
+     "text": "healthy"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

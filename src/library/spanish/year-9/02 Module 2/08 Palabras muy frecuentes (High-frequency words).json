@@ -1,138 +1,124 @@
 {
-  "set": {
-    "id": "31a90619-4730-4559-a0bb-dcad7c21cb71",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 9 Module 2: Palabras muy frecuentes (High-frequency words)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "873ff1ca-17b9-46c3-8df3-7ec78f5c3b99",
-        "left": {
-          "kind": "text",
-          "text": "mi/mis"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my"
-        }
-      },
-      {
-        "id": "4abefd23-3957-4489-bed1-eef2bd801781",
-        "left": {
-          "kind": "text",
-          "text": "tu/tus"
-        },
-        "right": {
-          "kind": "text",
-          "text": "your"
-        }
-      },
-      {
-        "id": "14f8f251-a43e-4bb4-a98f-a4e14f765f6b",
-        "left": {
-          "kind": "text",
-          "text": "además"
-        },
-        "right": {
-          "kind": "text",
-          "text": "what's more"
-        }
-      },
-      {
-        "id": "10e6b0ee-a35d-4c26-bc92-b34e86f44891",
-        "left": {
-          "kind": "text",
-          "text": "más"
-        },
-        "right": {
-          "kind": "text",
-          "text": "more"
-        }
-      },
-      {
-        "id": "a6dc2c38-5d43-41c6-9e39-25be313ea599",
-        "left": {
-          "kind": "text",
-          "text": "a veces"
-        },
-        "right": {
-          "kind": "text",
-          "text": "at times"
-        }
-      },
-      {
-        "id": "80923be7-e86d-4243-adc2-d7ba7865bb2e",
-        "left": {
-          "kind": "text",
-          "text": "también"
-        },
-        "right": {
-          "kind": "text",
-          "text": "also"
-        }
-      },
-      {
-        "id": "2e289c8e-cf47-423a-91c2-4380363d7b5d",
-        "left": {
-          "kind": "text",
-          "text": "a ver / bueno / pues"
-        },
-        "right": {
-          "kind": "text",
-          "text": "well"
-        }
-      },
-      {
-        "id": "432bee3e-78b7-42bc-a900-e5a867390e37",
-        "left": {
-          "kind": "text",
-          "text": "por eso"
-        },
-        "right": {
-          "kind": "text",
-          "text": "so / therefore"
-        }
-      },
-      {
-        "id": "6bc22eb2-9e9b-486c-8498-3a491ad6a13d",
-        "left": {
-          "kind": "text",
-          "text": "así que"
-        },
-        "right": {
-          "kind": "text",
-          "text": "so / therefore"
-        }
-      },
-      {
-        "id": "8a09fb58-f1f7-4cf2-9d85-3ba4e05ab61f",
-        "left": {
-          "kind": "text",
-          "text": "primero"
-        },
-        "right": {
-          "kind": "text",
-          "text": "first"
-        }
-      },
-      {
-        "id": "8ba9a1ef-2b17-4bc0-aaeb-1041f41eb6c7",
-        "left": {
-          "kind": "text",
-          "text": "luego"
-        },
-        "right": {
-          "kind": "text",
-          "text": "then"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 9 Module 2: Palabras muy frecuentes (High-frequency words)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "mi/mis"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tu/tus"
+    },
+    "right": {
+     "kind": "text",
+     "text": "your"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "además"
+    },
+    "right": {
+     "kind": "text",
+     "text": "what's more"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "más"
+    },
+    "right": {
+     "kind": "text",
+     "text": "more"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "a veces"
+    },
+    "right": {
+     "kind": "text",
+     "text": "at times"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "también"
+    },
+    "right": {
+     "kind": "text",
+     "text": "also"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "a ver / bueno / pues"
+    },
+    "right": {
+     "kind": "text",
+     "text": "well"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "por eso"
+    },
+    "right": {
+     "kind": "text",
+     "text": "so / therefore"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "así que"
+    },
+    "right": {
+     "kind": "text",
+     "text": "so / therefore"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "primero"
+    },
+    "right": {
+     "kind": "text",
+     "text": "first"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "luego"
+    },
+    "right": {
+     "kind": "text",
+     "text": "then"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

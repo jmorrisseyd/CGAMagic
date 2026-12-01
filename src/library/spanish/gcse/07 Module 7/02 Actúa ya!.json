@@ -1,358 +1,324 @@
 {
-  "set": {
-    "id": "1ff85d7c-e41e-4286-a0f9-9a456d2d518e",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish GCSE Module 7: ¡Actúa ya!",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "f4a9570e-dc9a-4a7b-a5ae-ecf65580c11e",
-        "left": {
-          "kind": "text",
-          "text": "¿Cómo ayudas en la sociedad?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "How do you help in society?"
-        }
-      },
-      {
-        "id": "ca0f00ed-6f43-4f62-b4a9-22d7d030243a",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué haces para ayudar ... ?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What do you do to help ...?"
-        }
-      },
-      {
-        "id": "94502bd8-74d0-4cfa-b726-fe8268c73751",
-        "left": {
-          "kind": "text",
-          "text": "en tu comunidad / la sociedad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in your community / society"
-        }
-      },
-      {
-        "id": "69d6fdc8-b8cf-476f-8ae7-3bacc6359f80",
-        "left": {
-          "kind": "text",
-          "text": "Para ayudar en mi comunidad / la sociedad,"
-        },
-        "right": {
-          "kind": "text",
-          "text": "To help in my community / society,"
-        }
-      },
-      {
-        "id": "cb05451c-3432-4a2e-b98c-87355669f7c1",
-        "left": {
-          "kind": "text",
-          "text": "compro ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I buy ..."
-        }
-      },
-      {
-        "id": "60b42a9a-70c1-4369-a021-1e14b70625ad",
-        "left": {
-          "kind": "text",
-          "text": "ropa de segunda mano"
-        },
-        "right": {
-          "kind": "text",
-          "text": "secondhand clothes"
-        }
-      },
-      {
-        "id": "e06fd4f8-786e-489b-bed3-346ea5e82005",
-        "left": {
-          "kind": "text",
-          "text": "productos de comercio justo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "fairtrade products"
-        }
-      },
-      {
-        "id": "3087df8a-f118-432a-923b-9a788531880e",
-        "left": {
-          "kind": "text",
-          "text": "ayudo/participo en proyectos sociales"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I help/participate in social projects"
-        }
-      },
-      {
-        "id": "ecefe70c-eaf7-4847-b976-92ee3a1480e0",
-        "left": {
-          "kind": "text",
-          "text": "doy/llevo comida a los bancos de alimentos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I give/take food to food banks"
-        }
-      },
-      {
-        "id": "9b15273c-d559-464e-9c28-77ff8af07a23",
-        "left": {
-          "kind": "text",
-          "text": "hago campañas para apoyar a las personas sin hogar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I do campaigns to support homeless people"
-        }
-      },
-      {
-        "id": "cd49dbc8-5de9-41de-8a7d-1f105a59a959",
-        "left": {
-          "kind": "text",
-          "text": "¿Por qué lo haces?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Why do you do it?"
-        }
-      },
-      {
-        "id": "77e5f762-4041-4ffe-ac6a-92c7f806457f",
-        "left": {
-          "kind": "text",
-          "text": "Es importante hacerlo porque ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It is important to do it because ..."
-        }
-      },
-      {
-        "id": "9897fa92-dd01-40e2-8385-9312372b7496",
-        "left": {
-          "kind": "text",
-          "text": "vale la pena apoyar buenas causas"
-        },
-        "right": {
-          "kind": "text",
-          "text": "it is worth supporting good causes"
-        }
-      },
-      {
-        "id": "fa8548f6-dc16-4f5f-86b4-0bddf1d13d05",
-        "left": {
-          "kind": "text",
-          "text": "hace falta ayudar / ser responsable"
-        },
-        "right": {
-          "kind": "text",
-          "text": "it is necessary to help / be responsible"
-        }
-      },
-      {
-        "id": "5e4f98a4-d01b-45e0-ac26-537e893b327f",
-        "left": {
-          "kind": "text",
-          "text": "¿Y qué hiciste en el pasado para ayudar a otras personas?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What did you do in the past to help other people?"
-        }
-      },
-      {
-        "id": "0850ee56-af06-4ac8-99de-9ef7d979fa42",
-        "left": {
-          "kind": "text",
-          "text": "El mes/año/verano pasado ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "Last month/year/summer ..."
-        }
-      },
-      {
-        "id": "e4d7a101-32ba-4ab3-b4ef-a04d989826a5",
-        "left": {
-          "kind": "text",
-          "text": "El fin de semana pasado ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "Last weekend ..."
-        }
-      },
-      {
-        "id": "e01eff2b-c0d0-4bf8-95aa-32a945913461",
-        "left": {
-          "kind": "text",
-          "text": "di dinero a ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I gave money to ..."
-        }
-      },
-      {
-        "id": "b48851c2-69d3-4e36-833f-08b21755b5d0",
-        "left": {
-          "kind": "text",
-          "text": "organicé / compré / hice ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I organised / I bought / I did/ made ..."
-        }
-      },
-      {
-        "id": "6a449c0d-0f1c-4c24-99f4-40930452bd2d",
-        "left": {
-          "kind": "text",
-          "text": "ayudé en un hogar de ancianos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I helped in a care home"
-        }
-      },
-      {
-        "id": "c77f140f-663c-4cf3-85a5-2ababdbd9d5c",
-        "left": {
-          "kind": "text",
-          "text": "ayudé a personas sin hogar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I helped homeless people"
-        }
-      },
-      {
-        "id": "0ced22e5-1df7-4f57-933c-6e863d18e696",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué más te gustaría hacer en el futuro?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What else would you like to do in the future?"
-        }
-      },
-      {
-        "id": "1055f304-f4f0-4e06-9d31-a59b9b930f9a",
-        "left": {
-          "kind": "text",
-          "text": "El próximo verano/año ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "Next summer/year ..."
-        }
-      },
-      {
-        "id": "06c94912-037f-48dd-a90e-72c33c76755f",
-        "left": {
-          "kind": "text",
-          "text": "haré / daré ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I will do/make / I will give ..."
-        }
-      },
-      {
-        "id": "70a2f61e-41ec-4df3-ae29-712228ea4e94",
-        "left": {
-          "kind": "text",
-          "text": "ayudaré / participaré en ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I will help / participate in ..."
-        }
-      },
-      {
-        "id": "458660d7-0bec-4dd6-834c-50ccabf7265a",
-        "left": {
-          "kind": "text",
-          "text": "un proyecto de conservación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a conservation project"
-        }
-      },
-      {
-        "id": "27143bd3-33af-45eb-b952-d37c946053bb",
-        "left": {
-          "kind": "text",
-          "text": "una campaña para ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "a campaign to ..."
-        }
-      },
-      {
-        "id": "a0ddd106-b824-4fd3-8f5b-d99818359473",
-        "left": {
-          "kind": "text",
-          "text": "compraré productos de comercio justo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I will buy fairtrade products"
-        }
-      },
-      {
-        "id": "32d8d54e-5810-4878-b10a-8b386ac6c02e",
-        "left": {
-          "kind": "text",
-          "text": "me gustaría ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I would like to ..."
-        }
-      },
-      {
-        "id": "99103e29-4f4d-4f23-8f21-08fa98d7394c",
-        "left": {
-          "kind": "text",
-          "text": "ayudar / participar en ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "help / participate in ..."
-        }
-      },
-      {
-        "id": "01b77b92-3b4a-49c3-b6f0-9d8a784657b9",
-        "left": {
-          "kind": "text",
-          "text": "dar/recoger ropa y zapatos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "give/collect clothes and shoes"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish GCSE Module 7: ¡Actúa ya!",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Cómo ayudas en la sociedad?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "How do you help in society?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué haces para ayudar ... ?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What do you do to help ...?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "en tu comunidad / la sociedad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in your community / society"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Para ayudar en mi comunidad / la sociedad,"
+    },
+    "right": {
+     "kind": "text",
+     "text": "To help in my community / society,"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "compro ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I buy ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ropa de segunda mano"
+    },
+    "right": {
+     "kind": "text",
+     "text": "secondhand clothes"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "productos de comercio justo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "fairtrade products"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ayudo/participo en proyectos sociales"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I help/participate in social projects"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "doy/llevo comida a los bancos de alimentos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I give/take food to food banks"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hago campañas para apoyar a las personas sin hogar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I do campaigns to support homeless people"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Por qué lo haces?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Why do you do it?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Es importante hacerlo porque ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It is important to do it because ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "vale la pena apoyar buenas causas"
+    },
+    "right": {
+     "kind": "text",
+     "text": "it is worth supporting good causes"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hace falta ayudar / ser responsable"
+    },
+    "right": {
+     "kind": "text",
+     "text": "it is necessary to help / be responsible"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Y qué hiciste en el pasado para ayudar a otras personas?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What did you do in the past to help other people?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "El mes/año/verano pasado ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "Last month/year/summer ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "El fin de semana pasado ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "Last weekend ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "di dinero a ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I gave money to ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "organicé / compré / hice ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I organised / I bought / I did/ made ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ayudé en un hogar de ancianos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I helped in a care home"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ayudé a personas sin hogar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I helped homeless people"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué más te gustaría hacer en el futuro?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What else would you like to do in the future?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "El próximo verano/año ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "Next summer/year ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "haré / daré ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I will do/make / I will give ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ayudaré / participaré en ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I will help / participate in ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un proyecto de conservación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a conservation project"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "una campaña para ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "a campaign to ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "compraré productos de comercio justo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I will buy fairtrade products"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "me gustaría ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I would like to ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ayudar / participar en ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "help / participate in ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "dar/recoger ropa y zapatos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "give/collect clothes and shoes"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

@@ -1,1359 +1,1234 @@
 {
-  "set": {
-    "id": "795df890-fd1b-4e13-98e2-6be1d515fbae",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish A Level Unidad 2 - El mundo laboral: 2.1 Jóvenes con ganas de trabajar",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "4631d6f0-a4f0-4e2f-840a-1aa255a08a3c",
-        "left": {
-          "kind": "text",
-          "text": "el abandono"
-        },
-        "right": {
-          "kind": "text",
-          "text": "abandonment"
-        }
-      },
-      {
-        "id": "7f380fcc-aa34-44f8-9807-bb6f1e5577c7",
-        "left": {
-          "kind": "text",
-          "text": "el abecedario"
-        },
-        "right": {
-          "kind": "text",
-          "text": "alphabet"
-        }
-      },
-      {
-        "id": "d1254cd8-eb2f-4e36-9fed-744d3f37eb4a",
-        "left": {
-          "kind": "text",
-          "text": "alcanzar un puesto directivo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to reach a senior rank"
-        }
-      },
-      {
-        "id": "0735d01b-d9dc-44bb-bfdb-7f6aa767b0dc",
-        "left": {
-          "kind": "text",
-          "text": "allá cada cual (adage)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "it’s up to them."
-        }
-      },
-      {
-        "id": "4f07c164-fe8d-4307-9645-4efb63baf9aa",
-        "left": {
-          "kind": "text",
-          "text": "animar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to encourage"
-        }
-      },
-      {
-        "id": "d1e64bdc-e408-41ef-9a4e-ba0c457198f6",
-        "left": {
-          "kind": "text",
-          "text": "ante"
-        },
-        "right": {
-          "kind": "text",
-          "text": "faced with"
-        }
-      },
-      {
-        "id": "cf745f78-21f0-43d7-86fb-9e6431a37eff",
-        "left": {
-          "kind": "text",
-          "text": "aprender"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to learn"
-        }
-      },
-      {
-        "id": "8a13a2d0-ed66-4900-84ae-cefdc8a5a1bb",
-        "left": {
-          "kind": "text",
-          "text": "aprobar (apruebo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to pass (e.g. exams)"
-        }
-      },
-      {
-        "id": "0bd69b09-d0e2-4c71-9f67-3ae7066e9a46",
-        "left": {
-          "kind": "text",
-          "text": "apuntarse al paro"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to sign on (the dole)"
-        }
-      },
-      {
-        "id": "a31edd07-4d1a-4132-8e51-c3db90fa9d07",
-        "left": {
-          "kind": "text",
-          "text": "arruinar su vida"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to ruin their life"
-        }
-      },
-      {
-        "id": "2fd01f36-0ad5-4845-ad2e-e0eb5c15f360",
-        "left": {
-          "kind": "text",
-          "text": "el asalariado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "salaried employee"
-        }
-      },
-      {
-        "id": "a265039a-a315-415b-9729-711faf3194c2",
-        "left": {
-          "kind": "text",
-          "text": "asumir la responsibilidad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to take responsibility for"
-        }
-      },
-      {
-        "id": "cf599d82-edb9-43d9-866b-5ba3e8a9cfe7",
-        "left": {
-          "kind": "text",
-          "text": "la beca"
-        },
-        "right": {
-          "kind": "text",
-          "text": "grant"
-        }
-      },
-      {
-        "id": "1a448bb1-80d9-4291-b373-977e388d846b",
-        "left": {
-          "kind": "text",
-          "text": "el buen dominio"
-        },
-        "right": {
-          "kind": "text",
-          "text": "good command"
-        }
-      },
-      {
-        "id": "952d08da-8498-4e70-8560-0e5e2e3fa494",
-        "left": {
-          "kind": "text",
-          "text": "la burbuja inmobiliaria"
-        },
-        "right": {
-          "kind": "text",
-          "text": "the property bubble"
-        }
-      },
-      {
-        "id": "416c3e97-b3d9-48ca-ae97-3c5bb5054fbd",
-        "left": {
-          "kind": "text",
-          "text": "buscar alianzas"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to look for partners"
-        }
-      },
-      {
-        "id": "fa72caf7-60cd-4815-ae62-e60d1531bcb4",
-        "left": {
-          "kind": "text",
-          "text": "capacitado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "qualified"
-        }
-      },
-      {
-        "id": "4f7e94a5-d646-4b99-81d7-32eb9ab108cb",
-        "left": {
-          "kind": "text",
-          "text": "las cifras"
-        },
-        "right": {
-          "kind": "text",
-          "text": "figures, statistics"
-        }
-      },
-      {
-        "id": "1f33995a-ff18-4863-8dad-8944283e9670",
-        "left": {
-          "kind": "text",
-          "text": "la clave"
-        },
-        "right": {
-          "kind": "text",
-          "text": "key"
-        }
-      },
-      {
-        "id": "5b77d523-400f-46fe-858a-491eaba07950",
-        "left": {
-          "kind": "text",
-          "text": "cobrar el paro"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to claim unemployment benefit"
-        }
-      },
-      {
-        "id": "ee0d92b9-531c-45cb-bbf9-29aa0f23dcfa",
-        "left": {
-          "kind": "text",
-          "text": "carecer (carezco) de"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to lack"
-        }
-      },
-      {
-        "id": "62e3a3ca-3f9e-4ae9-bc41-eb546101a57e",
-        "left": {
-          "kind": "text",
-          "text": "la carencia"
-        },
-        "right": {
-          "kind": "text",
-          "text": "shortcoming, lack"
-        }
-      },
-      {
-        "id": "b9a560ab-266c-4ed4-9aa2-d400a3e0fdb1",
-        "left": {
-          "kind": "text",
-          "text": "centrarse (en)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be based on"
-        }
-      },
-      {
-        "id": "48c64448-edec-48bd-9ef8-f05fa0afff3d",
-        "left": {
-          "kind": "text",
-          "text": "el compañero"
-        },
-        "right": {
-          "kind": "text",
-          "text": "colleague"
-        }
-      },
-      {
-        "id": "55e246dc-1188-43c0-8e13-24c21b29204d",
-        "left": {
-          "kind": "text",
-          "text": "compartir piso"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to share a flat"
-        }
-      },
-      {
-        "id": "1329048f-4a91-46ad-85db-d5f132b6bd15",
-        "left": {
-          "kind": "text",
-          "text": "competir (compito)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to compete"
-        }
-      },
-      {
-        "id": "6bdd7706-68d1-4552-970a-210d58a8846c",
-        "left": {
-          "kind": "text",
-          "text": "comunicarse bien"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to communicate smoothly"
-        }
-      },
-      {
-        "id": "491a9911-4894-4ab6-ae02-b4d44f6364a8",
-        "left": {
-          "kind": "text",
-          "text": "el consejo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "advice"
-        }
-      },
-      {
-        "id": "9d2f94e1-e308-4343-bc96-2a66d30a57e3",
-        "left": {
-          "kind": "text",
-          "text": "la construcción"
-        },
-        "right": {
-          "kind": "text",
-          "text": "construction (sector)"
-        }
-      },
-      {
-        "id": "1550ab31-3f69-4d69-b6ca-790ca08b00b4",
-        "left": {
-          "kind": "text",
-          "text": "contar (cuento) con"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to possess, rely on"
-        }
-      },
-      {
-        "id": "0198f69b-d7d1-4aa7-832f-f7d92424aa02",
-        "left": {
-          "kind": "text",
-          "text": "el contrato basura"
-        },
-        "right": {
-          "kind": "text",
-          "text": "poorly-paid short-term contract"
-        }
-      },
-      {
-        "id": "dd31f07d-59a4-45ca-963a-e1f8ad6a8ab1",
-        "left": {
-          "kind": "text",
-          "text": "crear tu propia empresa"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to start your own business"
-        }
-      },
-      {
-        "id": "1564beee-b61f-4b2c-8de8-a5f728eb7458",
-        "left": {
-          "kind": "text",
-          "text": "la culpa"
-        },
-        "right": {
-          "kind": "text",
-          "text": "fault"
-        }
-      },
-      {
-        "id": "2962a3c5-7eb3-40d0-ba67-e551338a2af9",
-        "left": {
-          "kind": "text",
-          "text": "decepcionado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "disappointed"
-        }
-      },
-      {
-        "id": "94bcdd2d-3d7a-4900-8269-33e7f9d4b76e",
-        "left": {
-          "kind": "text",
-          "text": "dejar mucho que desear"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to leave much to be desired"
-        }
-      },
-      {
-        "id": "a06e7de4-13fb-4ba5-bbe0-840cca4e8745",
-        "left": {
-          "kind": "text",
-          "text": "la manifestación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "demonstration"
-        }
-      },
-      {
-        "id": "79acb56b-4dae-4744-84e5-069066575bfa",
-        "left": {
-          "kind": "text",
-          "text": "darlo todo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to give your all"
-        }
-      },
-      {
-        "id": "05f64048-49e5-4f7e-a88e-d0effa0f1fc1",
-        "left": {
-          "kind": "text",
-          "text": "los demás"
-        },
-        "right": {
-          "kind": "text",
-          "text": "the rest, everyone else"
-        }
-      },
-      {
-        "id": "a2f775ed-8152-4ac8-95b9-ef8a9e618668",
-        "left": {
-          "kind": "text",
-          "text": "la destreza"
-        },
-        "right": {
-          "kind": "text",
-          "text": "skill"
-        }
-      },
-      {
-        "id": "7fcd9466-7773-4fe7-91d3-55e9e85c97f9",
-        "left": {
-          "kind": "text",
-          "text": "la deuda"
-        },
-        "right": {
-          "kind": "text",
-          "text": "debt"
-        }
-      },
-      {
-        "id": "1e2bd51f-1fa8-4130-88c3-5aa68c73b84a",
-        "left": {
-          "kind": "text",
-          "text": "disputarse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to dispute"
-        }
-      },
-      {
-        "id": "4a6741da-f207-4a64-996c-515aa62e2139",
-        "left": {
-          "kind": "text",
-          "text": "echar la culpa a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to blame someone for"
-        }
-      },
-      {
-        "id": "42c40073-cc85-48dc-911d-027e9e7c6d21",
-        "left": {
-          "kind": "text",
-          "text": "emanciparse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to become independent"
-        }
-      },
-      {
-        "id": "84ef4aef-cb1b-4ff8-9242-b540707ede80",
-        "left": {
-          "kind": "text",
-          "text": "el emprendimiento"
-        },
-        "right": {
-          "kind": "text",
-          "text": "entrepreneurship"
-        }
-      },
-      {
-        "id": "d6f2281d-deb5-4f5f-9c4d-4d3972ad5f65",
-        "left": {
-          "kind": "text",
-          "text": "la empresa"
-        },
-        "right": {
-          "kind": "text",
-          "text": "company"
-        }
-      },
-      {
-        "id": "0a5512f6-d5c8-4b9d-bed7-40dec257db79",
-        "left": {
-          "kind": "text",
-          "text": "el/la empresario/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "entrepreneur, businessman/woman"
-        }
-      },
-      {
-        "id": "355042ac-bc1e-4ece-bd52-9c0d0f0daa21",
-        "left": {
-          "kind": "text",
-          "text": "encantado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "delighted"
-        }
-      },
-      {
-        "id": "f024ea3a-74bb-4be2-8d0c-cb6cf3d6d6fa",
-        "left": {
-          "kind": "text",
-          "text": "encontrar (encuentro) la manera de"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to find the way to"
-        }
-      },
-      {
-        "id": "e54e5414-1fb6-4503-b19e-365503d1d65e",
-        "left": {
-          "kind": "text",
-          "text": "endeudarse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to get into debt"
-        }
-      },
-      {
-        "id": "288c355a-59dd-4019-8d2e-a42a908156a1",
-        "left": {
-          "kind": "text",
-          "text": "la entrada"
-        },
-        "right": {
-          "kind": "text",
-          "text": "post (in a blog, etc)"
-        }
-      },
-      {
-        "id": "00fdec58-04e8-40b2-be55-b6d7c7ef3b95",
-        "left": {
-          "kind": "text",
-          "text": "equiparse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to equip oneself"
-        }
-      },
-      {
-        "id": "6f926dc9-1f8a-43aa-aac7-74f93d931319",
-        "left": {
-          "kind": "text",
-          "text": "el esfuerzo personal"
-        },
-        "right": {
-          "kind": "text",
-          "text": "personal commitment"
-        }
-      },
-      {
-        "id": "ffcaf661-2c45-4076-a5f4-6310e1d51ba3",
-        "left": {
-          "kind": "text",
-          "text": "espabilar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to wise up"
-        }
-      },
-      {
-        "id": "967ff8dd-b416-415c-b53c-f42ae9f49214",
-        "left": {
-          "kind": "text",
-          "text": "la esperanza"
-        },
-        "right": {
-          "kind": "text",
-          "text": "hope"
-        }
-      },
-      {
-        "id": "899a8ed7-f160-4b5b-8889-e9b92ebf1e6d",
-        "left": {
-          "kind": "text",
-          "text": "el exilio"
-        },
-        "right": {
-          "kind": "text",
-          "text": "exile"
-        }
-      },
-      {
-        "id": "13bea0ab-9977-40cd-8c97-3ccab373f8f6",
-        "left": {
-          "kind": "text",
-          "text": "facilitar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to enable"
-        }
-      },
-      {
-        "id": "cbf8466d-43c1-4443-a8df-bbc0794eee95",
-        "left": {
-          "kind": "text",
-          "text": "la factura"
-        },
-        "right": {
-          "kind": "text",
-          "text": "bill"
-        }
-      },
-      {
-        "id": "ed6b3ec6-ac95-4bbe-9a94-b2a2d8676da2",
-        "left": {
-          "kind": "text",
-          "text": "fomentar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to promote"
-        }
-      },
-      {
-        "id": "768c220b-daed-4edf-a9fb-1b345ad4c952",
-        "left": {
-          "kind": "text",
-          "text": "la formación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "training"
-        }
-      },
-      {
-        "id": "e291e1f4-750b-4de8-a532-b1b2bc5091b7",
-        "left": {
-          "kind": "text",
-          "text": "la formación profesional"
-        },
-        "right": {
-          "kind": "text",
-          "text": "professional training"
-        }
-      },
-      {
-        "id": "989adaaa-bee8-415c-8787-939c656b5eac",
-        "left": {
-          "kind": "text",
-          "text": "formarse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to train"
-        }
-      },
-      {
-        "id": "9d6f9c6b-a460-42d9-84b9-0a8b28ebfe98",
-        "left": {
-          "kind": "text",
-          "text": "el fracaso escolar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "dropping out of school"
-        }
-      },
-      {
-        "id": "448ac6cf-0260-4719-a71c-2dd397923c1a",
-        "left": {
-          "kind": "text",
-          "text": "el/la funcionario/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "civil servant"
-        }
-      },
-      {
-        "id": "5086cf48-b4af-4698-83cd-be53b5fdf278",
-        "left": {
-          "kind": "text",
-          "text": "un futuro digno"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a worthy future"
-        }
-      },
-      {
-        "id": "753d30c3-8b44-431b-8063-c1aedc3a66a1",
-        "left": {
-          "kind": "text",
-          "text": "ganarse la vida"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to make a living"
-        }
-      },
-      {
-        "id": "2bc4d375-27e9-413f-ab4e-4f22a5eeeed9",
-        "left": {
-          "kind": "text",
-          "text": "las grandes empresas"
-        },
-        "right": {
-          "kind": "text",
-          "text": "big business"
-        }
-      },
-      {
-        "id": "1179c98f-2252-4256-8e00-2089df1404ec",
-        "left": {
-          "kind": "text",
-          "text": "haber hecho (algo) mal"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to have done something wrong"
-        }
-      },
-      {
-        "id": "f726d54a-a520-4e18-b519-c7685b64e6ca",
-        "left": {
-          "kind": "text",
-          "text": "la habilidad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "skill"
-        }
-      },
-      {
-        "id": "99c9cd80-7220-47e5-aac0-82ad994c3ff8",
-        "left": {
-          "kind": "text",
-          "text": "hacer (hago) falta"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be necessary"
-        }
-      },
-      {
-        "id": "7f6f69b9-c515-4738-9cd8-4e52fc5757d6",
-        "left": {
-          "kind": "text",
-          "text": "hacer (hago) negocio con"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to do business with"
-        }
-      },
-      {
-        "id": "e514e4a9-22fc-4eb5-a0c0-8618ad298f52",
-        "left": {
-          "kind": "text",
-          "text": "hacer (hago) un esfuerzo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to make an effort"
-        }
-      },
-      {
-        "id": "7da160f8-128f-4152-831c-a4af9032e8e0",
-        "left": {
-          "kind": "text",
-          "text": "la harmonía"
-        },
-        "right": {
-          "kind": "text",
-          "text": "harmony"
-        }
-      },
-      {
-        "id": "2dc57876-6d5c-443c-a217-79fded6f9ed0",
-        "left": {
-          "kind": "text",
-          "text": "la iniciativa"
-        },
-        "right": {
-          "kind": "text",
-          "text": "initiative"
-        }
-      },
-      {
-        "id": "cb6b2238-ad69-4d1a-9af2-1f20ca4cf8bb",
-        "left": {
-          "kind": "text",
-          "text": "lo fácil"
-        },
-        "right": {
-          "kind": "text",
-          "text": "what is easy"
-        }
-      },
-      {
-        "id": "b0da86e6-c983-41b8-9181-e9a23efc766d",
-        "left": {
-          "kind": "text",
-          "text": "el idioma"
-        },
-        "right": {
-          "kind": "text",
-          "text": "language"
-        }
-      },
-      {
-        "id": "193440e4-4590-4104-924c-13b421b6bb93",
-        "left": {
-          "kind": "text",
-          "text": "los impuestos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "taxes"
-        }
-      },
-      {
-        "id": "b2205f21-c91c-4fb9-9844-e634248cf15f",
-        "left": {
-          "kind": "text",
-          "text": "la inquietud"
-        },
-        "right": {
-          "kind": "text",
-          "text": "curiosity, inquisitiveness"
-        }
-      },
-      {
-        "id": "4f7c7874-d03e-4234-8623-9a68316a9536",
-        "left": {
-          "kind": "text",
-          "text": "el interés (en)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "interest (in)"
-        }
-      },
-      {
-        "id": "9a203aca-de6a-4241-8f0d-36ab7dc61b4a",
-        "left": {
-          "kind": "text",
-          "text": "el/la joven"
-        },
-        "right": {
-          "kind": "text",
-          "text": "young person"
-        }
-      },
-      {
-        "id": "09389b56-5643-40a2-9cdc-72d48e411be8",
-        "left": {
-          "kind": "text",
-          "text": "llegar a fin de mes"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to make it to the end of the month"
-        }
-      },
-      {
-        "id": "62444d3a-4131-430b-a1a9-d5c73d0cea1a",
-        "left": {
-          "kind": "text",
-          "text": "marcharse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to leave/go away"
-        }
-      },
-      {
-        "id": "c463e978-64bb-4697-8787-4ad74d92f711",
-        "left": {
-          "kind": "text",
-          "text": "más vale que"
-        },
-        "right": {
-          "kind": "text",
-          "text": "it would be better if"
-        }
-      },
-      {
-        "id": "6e8c41bd-b090-4516-b545-4e35f36615cc",
-        "left": {
-          "kind": "text",
-          "text": "el mileurista"
-        },
-        "right": {
-          "kind": "text",
-          "text": "person with a salary no higher than €1.000"
-        }
-      },
-      {
-        "id": "d4acce1d-a58c-49e8-a77e-d230d016589c",
-        "left": {
-          "kind": "text",
-          "text": "el/la nini (ni trabaja ni estudia)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "NEET"
-        }
-      },
-      {
-        "id": "8cb9db48-f345-4373-a32c-4257f8c13de8",
-        "left": {
-          "kind": "text",
-          "text": "el niño mimado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "spoilt kid"
-        }
-      },
-      {
-        "id": "89fcb71f-ab0c-4cb8-81a3-2fe2c10b1443",
-        "left": {
-          "kind": "text",
-          "text": "la nota"
-        },
-        "right": {
-          "kind": "text",
-          "text": "mark, result"
-        }
-      },
-      {
-        "id": "c4ec5ac2-acec-4b5d-a4ad-578515a16f76",
-        "left": {
-          "kind": "text",
-          "text": "la ONG (organización no gubernamental)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "NGO"
-        }
-      },
-      {
-        "id": "83a43ea5-ad62-4840-bc41-5c1d7bd8e103",
-        "left": {
-          "kind": "text",
-          "text": "la oposición"
-        },
-        "right": {
-          "kind": "text",
-          "text": "state-organised exam for state sector posts"
-        }
-      },
-      {
-        "id": "91882f7c-d398-44ab-9bb2-7762c77b7876",
-        "left": {
-          "kind": "text",
-          "text": "oriented towards"
-        },
-        "right": {
-          "kind": "text",
-          "text": "orientado a"
-        }
-      },
-      {
-        "id": "1c7b69e1-44db-43cc-a144-fc66eaeca1da",
-        "left": {
-          "kind": "text",
-          "text": "el paro"
-        },
-        "right": {
-          "kind": "text",
-          "text": "unemployment (benefit)"
-        }
-      },
-      {
-        "id": "33c4cedf-c303-48ba-8b0a-72d6c1d56c6b",
-        "left": {
-          "kind": "text",
-          "text": "pedir (pido) un préstamo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to ask for a loan"
-        }
-      },
-      {
-        "id": "ec830b1a-97a4-4d62-9d2a-9f84beec8a84",
-        "left": {
-          "kind": "text",
-          "text": "perder (pierdo) ilusión"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to lose enthusiasm"
-        }
-      },
-      {
-        "id": "3d43af26-2796-4176-bccb-e11874c3f27e",
-        "left": {
-          "kind": "text",
-          "text": "prepararse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to prepare oneself"
-        }
-      },
-      {
-        "id": "56908dd3-1e2b-49d3-9511-d0465bb0c257",
-        "left": {
-          "kind": "text",
-          "text": "un puesto de trabajo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "work position"
-        }
-      },
-      {
-        "id": "cc969c5e-920c-4a66-9285-9d76ac793c5f",
-        "left": {
-          "kind": "text",
-          "text": "un/a perezoso/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a lazy person"
-        }
-      },
-      {
-        "id": "b3b90bd0-228c-4c75-8085-f9ff51ac2be5",
-        "left": {
-          "kind": "text",
-          "text": "promover (promuevo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to promote"
-        }
-      },
-      {
-        "id": "f5db1709-f5c0-4d50-8cd9-1aa96f7cbaa8",
-        "left": {
-          "kind": "text",
-          "text": "prosperar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to do well"
-        }
-      },
-      {
-        "id": "99d5becf-077e-4010-9ffa-4a1e9bab460c",
-        "left": {
-          "kind": "text",
-          "text": "el punto de vista"
-        },
-        "right": {
-          "kind": "text",
-          "text": "point of view"
-        }
-      },
-      {
-        "id": "893e03d4-9ed7-48ad-b8bd-08ed46c9ff95",
-        "left": {
-          "kind": "text",
-          "text": "quedarse sin trabajo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be out of work"
-        }
-      },
-      {
-        "id": "7f0ac2bc-d5f1-4190-9370-e9cfe9af3829",
-        "left": {
-          "kind": "text",
-          "text": "reciclarse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to re-train, bring yourself up to date"
-        }
-      },
-      {
-        "id": "1a1bf902-c1a5-411a-8858-b52e176fea1d",
-        "left": {
-          "kind": "text",
-          "text": "reconocer (reconozco)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to recognise"
-        }
-      },
-      {
-        "id": "19a68ce5-115c-47b4-9d90-3cae25c39fac",
-        "left": {
-          "kind": "text",
-          "text": "recurrir (a)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to resort to"
-        }
-      },
-      {
-        "id": "5f5df80b-79e7-448b-a012-e1dc5e8fd00f",
-        "left": {
-          "kind": "text",
-          "text": "la reforma laboral"
-        },
-        "right": {
-          "kind": "text",
-          "text": "labour reform"
-        }
-      },
-      {
-        "id": "46b482b1-46a0-44ff-814e-f1a1cc6f47f4",
-        "left": {
-          "kind": "text",
-          "text": "reinventarse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to reinvent oneself"
-        }
-      },
-      {
-        "id": "c3954877-b3ce-49dd-99fb-ac516b405623",
-        "left": {
-          "kind": "text",
-          "text": "resignarse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to resign oneself"
-        }
-      },
-      {
-        "id": "618483a3-08ea-4ce9-a95b-94a1bb6f0016",
-        "left": {
-          "kind": "text",
-          "text": "un/a responsable"
-        },
-        "right": {
-          "kind": "text",
-          "text": "person responsible (for)"
-        }
-      },
-      {
-        "id": "407d707a-3ae9-454c-9c74-8403fdb9d2ff",
-        "left": {
-          "kind": "text",
-          "text": "resolver (resuelvo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to resolve"
-        }
-      },
-      {
-        "id": "abeb00f2-4951-410a-81ac-e967e3f9d3c0",
-        "left": {
-          "kind": "text",
-          "text": "el resto de la vida"
-        },
-        "right": {
-          "kind": "text",
-          "text": "the rest of your life"
-        }
-      },
-      {
-        "id": "f0a05d78-c7d1-4392-a5c8-fbf11dc5d20b",
-        "left": {
-          "kind": "text",
-          "text": "sacrificar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to sacrifice, to give up"
-        }
-      },
-      {
-        "id": "68cdbe07-0d2b-46ac-b100-e188034b57f2",
-        "left": {
-          "kind": "text",
-          "text": "sentirse (me siento) frustrado/útil"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to feel frustrated/útil"
-        }
-      },
-      {
-        "id": "747aca52-f0aa-4368-9bea-cad984e15531",
-        "left": {
-          "kind": "text",
-          "text": "ser (soy) práctico/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be practical"
-        }
-      },
-      {
-        "id": "146b0124-2daa-4b2a-adc6-db266b52183b",
-        "left": {
-          "kind": "text",
-          "text": "el sistema educativo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "education system"
-        }
-      },
-      {
-        "id": "dc1e80cb-d9f3-410b-9e9c-4c27f146d060",
-        "left": {
-          "kind": "text",
-          "text": "sobreproteger (sobreprotejo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to over-protect"
-        }
-      },
-      {
-        "id": "b66dd48e-b03b-45d6-b373-8f230bea0001",
-        "left": {
-          "kind": "text",
-          "text": "el sueldo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "wages"
-        }
-      },
-      {
-        "id": "c1cce1f0-99bd-42d7-bfc4-8aa4e78592d7",
-        "left": {
-          "kind": "text",
-          "text": "superar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to exceed"
-        }
-      },
-      {
-        "id": "7b25cc8a-4f18-4016-9173-68e8932f5534",
-        "left": {
-          "kind": "text",
-          "text": "el sustento"
-        },
-        "right": {
-          "kind": "text",
-          "text": "sustenance, food"
-        }
-      },
-      {
-        "id": "2c07579b-9cd8-4d2f-b911-ad1dd6c95fa1",
-        "left": {
-          "kind": "text",
-          "text": "el talento"
-        },
-        "right": {
-          "kind": "text",
-          "text": "talent"
-        }
-      },
-      {
-        "id": "bfef4e19-3f64-4b4f-b4b1-4e04662b0b39",
-        "left": {
-          "kind": "text",
-          "text": "la temporalidad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "lack of permanence"
-        }
-      },
-      {
-        "id": "b4f5543c-e5c1-4c93-ae37-e00f62e462c4",
-        "left": {
-          "kind": "text",
-          "text": "tener (tengo) ganas (de)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to feel like"
-        }
-      },
-      {
-        "id": "a130c4d5-5aa8-49f0-a596-5741eb949c03",
-        "left": {
-          "kind": "text",
-          "text": "tener (tengo) un futuro negro"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to have a bleak future ahead"
-        }
-      },
-      {
-        "id": "05569d1b-1850-4fcd-b083-b815a75e88f2",
-        "left": {
-          "kind": "text",
-          "text": "un vago"
-        },
-        "right": {
-          "kind": "text",
-          "text": "layabout"
-        }
-      },
-      {
-        "id": "6fba53e1-8df9-40c4-9850-6b31e4340290",
-        "left": {
-          "kind": "text",
-          "text": "la vivienda"
-        },
-        "right": {
-          "kind": "text",
-          "text": "housing"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish A Level Unidad 2 - El mundo laboral: 2.1 Jóvenes con ganas de trabajar",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "el abandono"
+    },
+    "right": {
+     "kind": "text",
+     "text": "abandonment"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el abecedario"
+    },
+    "right": {
+     "kind": "text",
+     "text": "alphabet"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "alcanzar un puesto directivo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to reach a senior rank"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "allá cada cual (adage)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "it’s up to them."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "animar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to encourage"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ante"
+    },
+    "right": {
+     "kind": "text",
+     "text": "faced with"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "aprender"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to learn"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "aprobar (apruebo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to pass (e.g. exams)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "apuntarse al paro"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to sign on (the dole)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "arruinar su vida"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to ruin their life"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el asalariado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "salaried employee"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "asumir la responsibilidad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to take responsibility for"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la beca"
+    },
+    "right": {
+     "kind": "text",
+     "text": "grant"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el buen dominio"
+    },
+    "right": {
+     "kind": "text",
+     "text": "good command"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la burbuja inmobiliaria"
+    },
+    "right": {
+     "kind": "text",
+     "text": "the property bubble"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "buscar alianzas"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to look for partners"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "capacitado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "qualified"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "las cifras"
+    },
+    "right": {
+     "kind": "text",
+     "text": "figures, statistics"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la clave"
+    },
+    "right": {
+     "kind": "text",
+     "text": "key"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "cobrar el paro"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to claim unemployment benefit"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "carecer (carezco) de"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to lack"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la carencia"
+    },
+    "right": {
+     "kind": "text",
+     "text": "shortcoming, lack"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "centrarse (en)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be based on"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el compañero"
+    },
+    "right": {
+     "kind": "text",
+     "text": "colleague"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "compartir piso"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to share a flat"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "competir (compito)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to compete"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "comunicarse bien"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to communicate smoothly"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el consejo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "advice"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la construcción"
+    },
+    "right": {
+     "kind": "text",
+     "text": "construction (sector)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "contar (cuento) con"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to possess, rely on"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el contrato basura"
+    },
+    "right": {
+     "kind": "text",
+     "text": "poorly-paid short-term contract"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "crear tu propia empresa"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to start your own business"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la culpa"
+    },
+    "right": {
+     "kind": "text",
+     "text": "fault"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "decepcionado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "disappointed"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "dejar mucho que desear"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to leave much to be desired"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la manifestación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "demonstration"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "darlo todo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to give your all"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "los demás"
+    },
+    "right": {
+     "kind": "text",
+     "text": "the rest, everyone else"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la destreza"
+    },
+    "right": {
+     "kind": "text",
+     "text": "skill"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la deuda"
+    },
+    "right": {
+     "kind": "text",
+     "text": "debt"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "disputarse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to dispute"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "echar la culpa a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to blame someone for"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "emanciparse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to become independent"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el emprendimiento"
+    },
+    "right": {
+     "kind": "text",
+     "text": "entrepreneurship"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la empresa"
+    },
+    "right": {
+     "kind": "text",
+     "text": "company"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el/la empresario/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "entrepreneur, businessman/woman"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "encantado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "delighted"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "encontrar (encuentro) la manera de"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to find the way to"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "endeudarse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to get into debt"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la entrada"
+    },
+    "right": {
+     "kind": "text",
+     "text": "post (in a blog, etc)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "equiparse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to equip oneself"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el esfuerzo personal"
+    },
+    "right": {
+     "kind": "text",
+     "text": "personal commitment"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "espabilar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to wise up"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la esperanza"
+    },
+    "right": {
+     "kind": "text",
+     "text": "hope"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el exilio"
+    },
+    "right": {
+     "kind": "text",
+     "text": "exile"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "facilitar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to enable"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la factura"
+    },
+    "right": {
+     "kind": "text",
+     "text": "bill"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "fomentar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to promote"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la formación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "training"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la formación profesional"
+    },
+    "right": {
+     "kind": "text",
+     "text": "professional training"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "formarse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to train"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el fracaso escolar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "dropping out of school"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el/la funcionario/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "civil servant"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un futuro digno"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a worthy future"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ganarse la vida"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to make a living"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "las grandes empresas"
+    },
+    "right": {
+     "kind": "text",
+     "text": "big business"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "haber hecho (algo) mal"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to have done something wrong"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la habilidad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "skill"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hacer (hago) falta"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be necessary"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hacer (hago) negocio con"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to do business with"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hacer (hago) un esfuerzo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to make an effort"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la harmonía"
+    },
+    "right": {
+     "kind": "text",
+     "text": "harmony"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la iniciativa"
+    },
+    "right": {
+     "kind": "text",
+     "text": "initiative"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "lo fácil"
+    },
+    "right": {
+     "kind": "text",
+     "text": "what is easy"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el idioma"
+    },
+    "right": {
+     "kind": "text",
+     "text": "language"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "los impuestos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "taxes"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la inquietud"
+    },
+    "right": {
+     "kind": "text",
+     "text": "curiosity, inquisitiveness"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el interés (en)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "interest (in)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el/la joven"
+    },
+    "right": {
+     "kind": "text",
+     "text": "young person"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "llegar a fin de mes"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to make it to the end of the month"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "marcharse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to leave/go away"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "más vale que"
+    },
+    "right": {
+     "kind": "text",
+     "text": "it would be better if"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el mileurista"
+    },
+    "right": {
+     "kind": "text",
+     "text": "person with a salary no higher than €1.000"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el/la nini (ni trabaja ni estudia)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "NEET"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el niño mimado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "spoilt kid"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la nota"
+    },
+    "right": {
+     "kind": "text",
+     "text": "mark, result"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la ONG (organización no gubernamental)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "NGO"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la oposición"
+    },
+    "right": {
+     "kind": "text",
+     "text": "state-organised exam for state sector posts"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "oriented towards"
+    },
+    "right": {
+     "kind": "text",
+     "text": "orientado a"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el paro"
+    },
+    "right": {
+     "kind": "text",
+     "text": "unemployment (benefit)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "pedir (pido) un préstamo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to ask for a loan"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "perder (pierdo) ilusión"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to lose enthusiasm"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "prepararse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to prepare oneself"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un puesto de trabajo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "work position"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un/a perezoso/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a lazy person"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "promover (promuevo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to promote"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "prosperar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to do well"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el punto de vista"
+    },
+    "right": {
+     "kind": "text",
+     "text": "point of view"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "quedarse sin trabajo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be out of work"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "reciclarse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to re-train, bring yourself up to date"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "reconocer (reconozco)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to recognise"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "recurrir (a)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to resort to"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la reforma laboral"
+    },
+    "right": {
+     "kind": "text",
+     "text": "labour reform"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "reinventarse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to reinvent oneself"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "resignarse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to resign oneself"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un/a responsable"
+    },
+    "right": {
+     "kind": "text",
+     "text": "person responsible (for)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "resolver (resuelvo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to resolve"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el resto de la vida"
+    },
+    "right": {
+     "kind": "text",
+     "text": "the rest of your life"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sacrificar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to sacrifice, to give up"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sentirse (me siento) frustrado/útil"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to feel frustrated/útil"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ser (soy) práctico/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be practical"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el sistema educativo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "education system"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sobreproteger (sobreprotejo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to over-protect"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el sueldo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "wages"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "superar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to exceed"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el sustento"
+    },
+    "right": {
+     "kind": "text",
+     "text": "sustenance, food"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el talento"
+    },
+    "right": {
+     "kind": "text",
+     "text": "talent"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la temporalidad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "lack of permanence"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tener (tengo) ganas (de)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to feel like"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tener (tengo) un futuro negro"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to have a bleak future ahead"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un vago"
+    },
+    "right": {
+     "kind": "text",
+     "text": "layabout"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la vivienda"
+    },
+    "right": {
+     "kind": "text",
+     "text": "housing"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

@@ -1,127 +1,114 @@
 {
-  "set": {
-    "id": "052e1581-0153-4e4f-8265-bc79378cf4a1",
-    "kind": "match",
-    "template": "text-match",
-    "title": "French Year 7 Module 6: Les sports (Sports)",
-    "leftLabel": "French",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "e669a0a1-9618-4c66-93d8-20fb04239a03",
-        "left": {
-          "kind": "text",
-          "text": "le basket"
-        },
-        "right": {
-          "kind": "text",
-          "text": "basketball"
-        }
-      },
-      {
-        "id": "a81253f1-90eb-4d7c-911e-d93d6d8403a3",
-        "left": {
-          "kind": "text",
-          "text": "le billard"
-        },
-        "right": {
-          "kind": "text",
-          "text": "snooker"
-        }
-      },
-      {
-        "id": "872a989c-0a84-444d-a501-3fcb5b613bea",
-        "left": {
-          "kind": "text",
-          "text": "les cartes"
-        },
-        "right": {
-          "kind": "text",
-          "text": "cards"
-        }
-      },
-      {
-        "id": "263401d9-9ecf-46ff-bb25-0dd9f6850908",
-        "left": {
-          "kind": "text",
-          "text": "les échecs"
-        },
-        "right": {
-          "kind": "text",
-          "text": "chess"
-        }
-      },
-      {
-        "id": "4ab56971-7946-43e8-a200-9c1338fc3b58",
-        "left": {
-          "kind": "text",
-          "text": "le football"
-        },
-        "right": {
-          "kind": "text",
-          "text": "football"
-        }
-      },
-      {
-        "id": "bc7df4da-fc38-4902-bc5a-f16e872fe59b",
-        "left": {
-          "kind": "text",
-          "text": "le hockey sur glace"
-        },
-        "right": {
-          "kind": "text",
-          "text": "ice-hockey"
-        }
-      },
-      {
-        "id": "9922e30b-b458-4800-b5bd-115f11fb0446",
-        "left": {
-          "kind": "text",
-          "text": "le rugby"
-        },
-        "right": {
-          "kind": "text",
-          "text": "rugby"
-        }
-      },
-      {
-        "id": "61e308fc-a037-4279-9f0c-5eed91aa5ee6",
-        "left": {
-          "kind": "text",
-          "text": "le tennis"
-        },
-        "right": {
-          "kind": "text",
-          "text": "tennis"
-        }
-      },
-      {
-        "id": "8b6b0a0f-d6e3-4e08-ace2-2d9109eedfca",
-        "left": {
-          "kind": "text",
-          "text": "le tennis de table/ le ping-pong"
-        },
-        "right": {
-          "kind": "text",
-          "text": "table-tennis"
-        }
-      },
-      {
-        "id": "b8e2e723-a3b1-42a5-b7f9-04fb74597fbe",
-        "left": {
-          "kind": "text",
-          "text": "le volley-ball"
-        },
-        "right": {
-          "kind": "text",
-          "text": "volleyball"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "French Year 7 Module 6: Les sports (Sports)",
+  "leftLabel": "French",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "le basket"
+    },
+    "right": {
+     "kind": "text",
+     "text": "basketball"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "le billard"
+    },
+    "right": {
+     "kind": "text",
+     "text": "snooker"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "les cartes"
+    },
+    "right": {
+     "kind": "text",
+     "text": "cards"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "les échecs"
+    },
+    "right": {
+     "kind": "text",
+     "text": "chess"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "le football"
+    },
+    "right": {
+     "kind": "text",
+     "text": "football"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "le hockey sur glace"
+    },
+    "right": {
+     "kind": "text",
+     "text": "ice-hockey"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "le rugby"
+    },
+    "right": {
+     "kind": "text",
+     "text": "rugby"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "le tennis"
+    },
+    "right": {
+     "kind": "text",
+     "text": "tennis"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "le tennis de table/ le ping-pong"
+    },
+    "right": {
+     "kind": "text",
+     "text": "table-tennis"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "le volley-ball"
+    },
+    "right": {
+     "kind": "text",
+     "text": "volleyball"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

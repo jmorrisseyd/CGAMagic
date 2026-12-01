@@ -1,809 +1,734 @@
 {
-  "set": {
-    "id": "eb60074b-16ac-405b-aa74-81d4baa69a32",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish A Level Unidad 12 - El paso de la dictadura a la democracia: 12.3 Año 1977: primeras elecciones democráticas desde 1936",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "52c7e422-16d5-4a5f-99c7-50d92b9c3eb4",
-        "left": {
-          "kind": "text",
-          "text": "acometer"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to undertake"
-        }
-      },
-      {
-        "id": "65a0cbe1-29d1-45c2-964c-70dc03aac9b2",
-        "left": {
-          "kind": "text",
-          "text": "aflorar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to appear, to surface"
-        }
-      },
-      {
-        "id": "1424bc17-366f-4c13-881c-4e8365d6927b",
-        "left": {
-          "kind": "text",
-          "text": "aguantar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to put up with"
-        }
-      },
-      {
-        "id": "ff290197-0e84-4608-b34a-32d1f155fe8f",
-        "left": {
-          "kind": "text",
-          "text": "a largo plazo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in the long run"
-        }
-      },
-      {
-        "id": "d7dae440-252e-4c14-99b1-26234b6f49ca",
-        "left": {
-          "kind": "text",
-          "text": "amnistiar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to pardon"
-        }
-      },
-      {
-        "id": "22970d69-b79f-483f-9415-71b88267f1cc",
-        "left": {
-          "kind": "text",
-          "text": "aperturista"
-        },
-        "right": {
-          "kind": "text",
-          "text": "liberal, liberalising"
-        }
-      },
-      {
-        "id": "4b61ecbe-69ad-4463-8e3c-a7319a2f4b34",
-        "left": {
-          "kind": "text",
-          "text": "el apoyo popular"
-        },
-        "right": {
-          "kind": "text",
-          "text": "public support"
-        }
-      },
-      {
-        "id": "e8993af9-1a64-47d2-9a7e-1aae942c6d4f",
-        "left": {
-          "kind": "text",
-          "text": "atender (atiendo) órdenes"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to obey orders"
-        }
-      },
-      {
-        "id": "60b90844-000d-4c74-aac9-897da535065d",
-        "left": {
-          "kind": "text",
-          "text": "el atentado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "attack"
-        }
-      },
-      {
-        "id": "d585b182-bbcd-4ea8-8b9f-7b50bc01917e",
-        "left": {
-          "kind": "text",
-          "text": "el bando nacionalista"
-        },
-        "right": {
-          "kind": "text",
-          "text": "nationalists"
-        }
-      },
-      {
-        "id": "04200b20-0d43-46e0-9d9c-d3ce50258e61",
-        "left": {
-          "kind": "text",
-          "text": "el bando republicano"
-        },
-        "right": {
-          "kind": "text",
-          "text": "republicans"
-        }
-      },
-      {
-        "id": "b7404110-d60b-4884-9021-15e2271eec0d",
-        "left": {
-          "kind": "text",
-          "text": "la carestía"
-        },
-        "right": {
-          "kind": "text",
-          "text": "shortage, lack"
-        }
-      },
-      {
-        "id": "0603bfbd-092e-4396-b2da-8c3e14a8d7c7",
-        "left": {
-          "kind": "text",
-          "text": "cautela"
-        },
-        "right": {
-          "kind": "text",
-          "text": "caution, prudence"
-        }
-      },
-      {
-        "id": "98fb241e-bacf-45c5-9a96-12040f79d9e4",
-        "left": {
-          "kind": "text",
-          "text": "centrarse en"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to focus on"
-        }
-      },
-      {
-        "id": "f104e2ad-50f8-4114-a8f8-77aaec970fe3",
-        "left": {
-          "kind": "text",
-          "text": "con miras a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "with a view to"
-        }
-      },
-      {
-        "id": "8f5b9b7a-dbcf-45b5-87b5-3b0bbd061988",
-        "left": {
-          "kind": "text",
-          "text": "consensuar (consensúo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to reach an agreement"
-        }
-      },
-      {
-        "id": "b95454b2-8b8e-4677-ae95-a14e72ee0dcd",
-        "left": {
-          "kind": "text",
-          "text": "convocar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to call"
-        }
-      },
-      {
-        "id": "44afaffe-c257-4bcc-8698-990c06372d48",
-        "left": {
-          "kind": "text",
-          "text": "el derrocamiento"
-        },
-        "right": {
-          "kind": "text",
-          "text": "overthrow"
-        }
-      },
-      {
-        "id": "af92838e-1580-4f36-9041-93ec92d38584",
-        "left": {
-          "kind": "text",
-          "text": "destacar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to stand out"
-        }
-      },
-      {
-        "id": "408578b5-7416-4664-8ff9-5143b8a03b0b",
-        "left": {
-          "kind": "text",
-          "text": "la dictadura"
-        },
-        "right": {
-          "kind": "text",
-          "text": "dictatorship"
-        }
-      },
-      {
-        "id": "a3e54717-679c-4e43-88aa-4d9f27d6a28e",
-        "left": {
-          "kind": "text",
-          "text": "dimitir"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to resign"
-        }
-      },
-      {
-        "id": "44440bd9-7f7c-4517-9dee-d9ebc32fbe16",
-        "left": {
-          "kind": "text",
-          "text": "la dinastía"
-        },
-        "right": {
-          "kind": "text",
-          "text": "dynasty"
-        }
-      },
-      {
-        "id": "5cd1f994-8208-4c52-aa1e-081300b42102",
-        "left": {
-          "kind": "text",
-          "text": "dotar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to equip"
-        }
-      },
-      {
-        "id": "bb3911f5-fdd1-44bb-9da4-ca523888aafb",
-        "left": {
-          "kind": "text",
-          "text": "embrollar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to complicate"
-        }
-      },
-      {
-        "id": "301203b5-79e7-4b33-a870-4905cf7c3e2b",
-        "left": {
-          "kind": "text",
-          "text": "emprender"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to start, undertake"
-        }
-      },
-      {
-        "id": "8539dcf8-4642-4df9-b7a4-ccdf61cc0094",
-        "left": {
-          "kind": "text",
-          "text": "en el seno del partido"
-        },
-        "right": {
-          "kind": "text",
-          "text": "within the party"
-        }
-      },
-      {
-        "id": "81c6cba4-6e01-4095-8a85-713b423adca7",
-        "left": {
-          "kind": "text",
-          "text": "en vigor"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in force"
-        }
-      },
-      {
-        "id": "aee2bf20-d808-4e6c-8c4f-f4a9a7da56ce",
-        "left": {
-          "kind": "text",
-          "text": "esperanzado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "hopeful"
-        }
-      },
-      {
-        "id": "883332ab-d9fa-4d29-9fa1-f2bbf0f03048",
-        "left": {
-          "kind": "text",
-          "text": "estar por la labor (estoy)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be prepared to"
-        }
-      },
-      {
-        "id": "38a23a7f-15aa-434d-8441-33c113310c13",
-        "left": {
-          "kind": "text",
-          "text": "la fidelidad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "loyalty"
-        }
-      },
-      {
-        "id": "ae4a4c33-8733-44f2-8178-5ce701a73405",
-        "left": {
-          "kind": "text",
-          "text": "la fuente de conflictos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "source of conflict"
-        }
-      },
-      {
-        "id": "db5c20ff-0f39-4c3c-8d34-547124391844",
-        "left": {
-          "kind": "text",
-          "text": "ganar terreno a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to gain ground"
-        }
-      },
-      {
-        "id": "887968f2-210b-4dcf-b18f-4807d5f1e28e",
-        "left": {
-          "kind": "text",
-          "text": "el golpe de estado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "coup d’état"
-        }
-      },
-      {
-        "id": "676fb821-87b0-4aa9-9caf-8cb4f524ce56",
-        "left": {
-          "kind": "text",
-          "text": "los grises"
-        },
-        "right": {
-          "kind": "text",
-          "text": "(grey uniform) national police under Franco"
-        }
-      },
-      {
-        "id": "27d50641-cf57-488f-b63f-83e5caf18ab0",
-        "left": {
-          "kind": "text",
-          "text": "heredar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to inherit"
-        }
-      },
-      {
-        "id": "9f8ab257-7cdc-4f33-b5ae-1c899a1095e3",
-        "left": {
-          "kind": "text",
-          "text": "el hito"
-        },
-        "right": {
-          "kind": "text",
-          "text": "milestone"
-        }
-      },
-      {
-        "id": "c2e5e8cc-4c3d-4c3c-bab7-d573f898e406",
-        "left": {
-          "kind": "text",
-          "text": "el impulso"
-        },
-        "right": {
-          "kind": "text",
-          "text": "boost"
-        }
-      },
-      {
-        "id": "47c90458-9cd3-4f21-9f6c-bedad31a5415",
-        "left": {
-          "kind": "text",
-          "text": "la incertidumbre"
-        },
-        "right": {
-          "kind": "text",
-          "text": "uncertainty"
-        }
-      },
-      {
-        "id": "1a65d3c6-7c06-4aa6-b376-37e760695fef",
-        "left": {
-          "kind": "text",
-          "text": "instaurar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to establish"
-        }
-      },
-      {
-        "id": "25b1e303-7370-4b11-a90f-99c8f1ce32dc",
-        "left": {
-          "kind": "text",
-          "text": "jugar (juego) un papel primordial"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to play a key role"
-        }
-      },
-      {
-        "id": "ff16d241-3643-45d5-b928-d7826cf34fbf",
-        "left": {
-          "kind": "text",
-          "text": "la legislatura"
-        },
-        "right": {
-          "kind": "text",
-          "text": "term (in office)"
-        }
-      },
-      {
-        "id": "bd34f27d-0037-430f-bcd2-bc2920730e79",
-        "left": {
-          "kind": "text",
-          "text": "la magistratura"
-        },
-        "right": {
-          "kind": "text",
-          "text": "judiciary"
-        }
-      },
-      {
-        "id": "252db086-ed21-4dd5-b9f0-ac3cd3f76abc",
-        "left": {
-          "kind": "text",
-          "text": "el malestar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "uneasiness, discomfort"
-        }
-      },
-      {
-        "id": "2267120d-0621-4c92-909b-8b43c744403a",
-        "left": {
-          "kind": "text",
-          "text": "el mandato"
-        },
-        "right": {
-          "kind": "text",
-          "text": "term, mandate"
-        }
-      },
-      {
-        "id": "b1ef7326-dfe4-46d1-a6c6-ad704882f91b",
-        "left": {
-          "kind": "text",
-          "text": "la manifestación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "demonstration"
-        }
-      },
-      {
-        "id": "149cc419-a59a-4974-8cb2-87f4b5cfffad",
-        "left": {
-          "kind": "text",
-          "text": "la matanza"
-        },
-        "right": {
-          "kind": "text",
-          "text": "slaughter"
-        }
-      },
-      {
-        "id": "087b496b-a751-426e-a75f-d057dfddf12f",
-        "left": {
-          "kind": "text",
-          "text": "la monarquía parlamentaria"
-        },
-        "right": {
-          "kind": "text",
-          "text": "parliamentary monarchy"
-        }
-      },
-      {
-        "id": "91300f2d-28bd-4d96-b029-217452f6caa4",
-        "left": {
-          "kind": "text",
-          "text": "la oleada de huelgas"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a series of strikes"
-        }
-      },
-      {
-        "id": "6b45faab-1818-480c-a3c9-e260817736c4",
-        "left": {
-          "kind": "text",
-          "text": "paliar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to alleviate"
-        }
-      },
-      {
-        "id": "47ac3320-5b84-4e6b-8dff-7784deed9180",
-        "left": {
-          "kind": "text",
-          "text": "pedir (pido) disculpas"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to apologise"
-        }
-      },
-      {
-        "id": "285eecc9-955f-444c-b540-ff4d773bcc3b",
-        "left": {
-          "kind": "text",
-          "text": "la pena de muerte"
-        },
-        "right": {
-          "kind": "text",
-          "text": "death penalty"
-        }
-      },
-      {
-        "id": "3c85e829-0a9e-4c3a-9e41-735f2d0b978c",
-        "left": {
-          "kind": "text",
-          "text": "poner en marcha"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to set in motion"
-        }
-      },
-      {
-        "id": "74c97f5e-9f99-4d52-ad4b-694b02188340",
-        "left": {
-          "kind": "text",
-          "text": "la prensa"
-        },
-        "right": {
-          "kind": "text",
-          "text": "press"
-        }
-      },
-      {
-        "id": "5463e620-9eef-4d30-a5c7-1062f9691c1f",
-        "left": {
-          "kind": "text",
-          "text": "el recelo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "mistrust"
-        }
-      },
-      {
-        "id": "6226a939-11dc-469d-b4cc-774e67a2ef0a",
-        "left": {
-          "kind": "text",
-          "text": "redactar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to draw up"
-        }
-      },
-      {
-        "id": "fa00003c-175d-49d0-8e50-4c157d3067c4",
-        "left": {
-          "kind": "text",
-          "text": "refrendar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to endorse"
-        }
-      },
-      {
-        "id": "e5ab505c-d7e9-4ddd-8982-0a741c11219a",
-        "left": {
-          "kind": "text",
-          "text": "renegar (reniego)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to reject"
-        }
-      },
-      {
-        "id": "09aae1ff-f98a-4345-bed2-95601366023a",
-        "left": {
-          "kind": "text",
-          "text": "respaldar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to back (up)"
-        }
-      },
-      {
-        "id": "37e77940-4e8f-4097-a15b-7d8057b79828",
-        "left": {
-          "kind": "text",
-          "text": "respondón (inf)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "mouthy, rebellious"
-        }
-      },
-      {
-        "id": "d7c10721-cff1-4ab4-8701-02b57d1d470e",
-        "left": {
-          "kind": "text",
-          "text": "restablecer (restablezco) la democracia"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to restore democracy"
-        }
-      },
-      {
-        "id": "34d58a3a-c081-4d26-8c91-26fdd757982a",
-        "left": {
-          "kind": "text",
-          "text": "romper tajantemente"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to break radically from"
-        }
-      },
-      {
-        "id": "460d0f51-b02f-4398-ad84-739c0fe65149",
-        "left": {
-          "kind": "text",
-          "text": "sanear"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to clean up"
-        }
-      },
-      {
-        "id": "7e42245d-f7d0-4560-b6e8-91cc23d12714",
-        "left": {
-          "kind": "text",
-          "text": "el secuestro"
-        },
-        "right": {
-          "kind": "text",
-          "text": "kidnapping"
-        }
-      },
-      {
-        "id": "0df05028-ebda-4030-8e82-b7afd7ec492a",
-        "left": {
-          "kind": "text",
-          "text": "secundar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to support"
-        }
-      },
-      {
-        "id": "b054b80a-b694-4911-b603-426d0bf62f56",
-        "left": {
-          "kind": "text",
-          "text": "señalar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to point to"
-        }
-      },
-      {
-        "id": "9324133c-995a-4d10-a6c5-ddbae361c4c0",
-        "left": {
-          "kind": "text",
-          "text": "la traición"
-        },
-        "right": {
-          "kind": "text",
-          "text": "betrayal"
-        }
-      },
-      {
-        "id": "54b31f50-4303-410f-b1cc-aa6f977c2ec0",
-        "left": {
-          "kind": "text",
-          "text": "el trato"
-        },
-        "right": {
-          "kind": "text",
-          "text": "deal, agreement"
-        }
-      },
-      {
-        "id": "56b515dc-214a-4902-b7d5-e747db07928f",
-        "left": {
-          "kind": "text",
-          "text": "velar por"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to protect, to safeguard"
-        }
-      },
-      {
-        "id": "ed3680d1-29ae-46ce-b6c0-71ea5cea4411",
-        "left": {
-          "kind": "text",
-          "text": "verse atado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to have your hands tied"
-        }
-      },
-      {
-        "id": "d007a8b3-c914-4baa-b0e0-a2cffb6d5691",
-        "left": {
-          "kind": "text",
-          "text": "el vínculo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "link"
-        }
-      },
-      {
-        "id": "429ca122-f101-4663-8ff3-1125e7ef93dc",
-        "left": {
-          "kind": "text",
-          "text": "la voluntad de diálogo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "desire for dialogue"
-        }
-      },
-      {
-        "id": "6cd5f81c-244b-48d9-8798-a512b90c3456",
-        "left": {
-          "kind": "text",
-          "text": "vulnerar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to infringe, to break"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish A Level Unidad 12 - El paso de la dictadura a la democracia: 12.3 Año 1977: primeras elecciones democráticas desde 1936",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "acometer"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to undertake"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "aflorar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to appear, to surface"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "aguantar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to put up with"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "a largo plazo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in the long run"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "amnistiar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to pardon"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "aperturista"
+    },
+    "right": {
+     "kind": "text",
+     "text": "liberal, liberalising"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el apoyo popular"
+    },
+    "right": {
+     "kind": "text",
+     "text": "public support"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "atender (atiendo) órdenes"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to obey orders"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el atentado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "attack"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el bando nacionalista"
+    },
+    "right": {
+     "kind": "text",
+     "text": "nationalists"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el bando republicano"
+    },
+    "right": {
+     "kind": "text",
+     "text": "republicans"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la carestía"
+    },
+    "right": {
+     "kind": "text",
+     "text": "shortage, lack"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "cautela"
+    },
+    "right": {
+     "kind": "text",
+     "text": "caution, prudence"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "centrarse en"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to focus on"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "con miras a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "with a view to"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "consensuar (consensúo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to reach an agreement"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "convocar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to call"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el derrocamiento"
+    },
+    "right": {
+     "kind": "text",
+     "text": "overthrow"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "destacar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to stand out"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la dictadura"
+    },
+    "right": {
+     "kind": "text",
+     "text": "dictatorship"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "dimitir"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to resign"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la dinastía"
+    },
+    "right": {
+     "kind": "text",
+     "text": "dynasty"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "dotar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to equip"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "embrollar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to complicate"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "emprender"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to start, undertake"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "en el seno del partido"
+    },
+    "right": {
+     "kind": "text",
+     "text": "within the party"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "en vigor"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in force"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "esperanzado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "hopeful"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "estar por la labor (estoy)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be prepared to"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la fidelidad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "loyalty"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la fuente de conflictos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "source of conflict"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ganar terreno a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to gain ground"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el golpe de estado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "coup d’état"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "los grises"
+    },
+    "right": {
+     "kind": "text",
+     "text": "(grey uniform) national police under Franco"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "heredar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to inherit"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el hito"
+    },
+    "right": {
+     "kind": "text",
+     "text": "milestone"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el impulso"
+    },
+    "right": {
+     "kind": "text",
+     "text": "boost"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la incertidumbre"
+    },
+    "right": {
+     "kind": "text",
+     "text": "uncertainty"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "instaurar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to establish"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "jugar (juego) un papel primordial"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to play a key role"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la legislatura"
+    },
+    "right": {
+     "kind": "text",
+     "text": "term (in office)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la magistratura"
+    },
+    "right": {
+     "kind": "text",
+     "text": "judiciary"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el malestar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "uneasiness, discomfort"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el mandato"
+    },
+    "right": {
+     "kind": "text",
+     "text": "term, mandate"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la manifestación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "demonstration"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la matanza"
+    },
+    "right": {
+     "kind": "text",
+     "text": "slaughter"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la monarquía parlamentaria"
+    },
+    "right": {
+     "kind": "text",
+     "text": "parliamentary monarchy"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la oleada de huelgas"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a series of strikes"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "paliar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to alleviate"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "pedir (pido) disculpas"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to apologise"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la pena de muerte"
+    },
+    "right": {
+     "kind": "text",
+     "text": "death penalty"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "poner en marcha"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to set in motion"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la prensa"
+    },
+    "right": {
+     "kind": "text",
+     "text": "press"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el recelo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "mistrust"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "redactar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to draw up"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "refrendar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to endorse"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "renegar (reniego)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to reject"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "respaldar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to back (up)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "respondón (inf)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "mouthy, rebellious"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "restablecer (restablezco) la democracia"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to restore democracy"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "romper tajantemente"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to break radically from"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sanear"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to clean up"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el secuestro"
+    },
+    "right": {
+     "kind": "text",
+     "text": "kidnapping"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "secundar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to support"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "señalar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to point to"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la traición"
+    },
+    "right": {
+     "kind": "text",
+     "text": "betrayal"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el trato"
+    },
+    "right": {
+     "kind": "text",
+     "text": "deal, agreement"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "velar por"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to protect, to safeguard"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "verse atado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to have your hands tied"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el vínculo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "link"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la voluntad de diálogo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "desire for dialogue"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "vulnerar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to infringe, to break"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

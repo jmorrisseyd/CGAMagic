@@ -1,138 +1,124 @@
 {
-  "set": {
-    "id": "107788e4-3908-4c69-a8df-efad8389bebd",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 9 Module 2: ¿Cómo va a ser tu futuro? (What is your future going to be like?)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "d18f377a-b1e1-46fb-a8ac-d8a40c0fed06",
-        "left": {
-          "kind": "text",
-          "text": "En el futuro..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "In the future..."
-        }
-      },
-      {
-        "id": "0daa0df0-2cf4-4a80-a142-3d907eeb8ed8",
-        "left": {
-          "kind": "text",
-          "text": "Voy a..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I am going to..."
-        }
-      },
-      {
-        "id": "6090e309-02fb-4e63-bcd1-fee8a74e4733",
-        "left": {
-          "kind": "text",
-          "text": "ganar mucho dinero"
-        },
-        "right": {
-          "kind": "text",
-          "text": "earn lots of money"
-        }
-      },
-      {
-        "id": "ef10a188-3550-41fd-820f-7c5ff6829e00",
-        "left": {
-          "kind": "text",
-          "text": "hacer un trabajo interesante"
-        },
-        "right": {
-          "kind": "text",
-          "text": "do an interesting job"
-        }
-      },
-      {
-        "id": "ae769e87-04af-452f-bd4d-b1b07acb1e3e",
-        "left": {
-          "kind": "text",
-          "text": "ir a la universidad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go to university"
-        }
-      },
-      {
-        "id": "01e6c9ce-ca24-4e92-a0a6-f421ba80c55c",
-        "left": {
-          "kind": "text",
-          "text": "ser famoso/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "be famous"
-        }
-      },
-      {
-        "id": "1072d3e8-3f96-404b-aaa6-5bc999f582f9",
-        "left": {
-          "kind": "text",
-          "text": "ser voluntario/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "be a volunteer"
-        }
-      },
-      {
-        "id": "ba84fa18-37a3-4991-999b-cf44981795a1",
-        "left": {
-          "kind": "text",
-          "text": "tener hijos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "have children"
-        }
-      },
-      {
-        "id": "eb24f7b6-e285-4cfe-9592-64d98d9debf2",
-        "left": {
-          "kind": "text",
-          "text": "viajar (mucho)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "travel (a lot)"
-        }
-      },
-      {
-        "id": "e65de225-76ae-4c08-bd81-93aed3661f96",
-        "left": {
-          "kind": "text",
-          "text": "vivir en el extranjero"
-        },
-        "right": {
-          "kind": "text",
-          "text": "live abroad"
-        }
-      },
-      {
-        "id": "5ec6ea9c-2e7b-42ab-b79c-e882e1a9b693",
-        "left": {
-          "kind": "text",
-          "text": "Va a ser (muy) interesante."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It is going to be (very) interesting."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 9 Module 2: ¿Cómo va a ser tu futuro? (What is your future going to be like?)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "En el futuro..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "In the future..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Voy a..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I am going to..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ganar mucho dinero"
+    },
+    "right": {
+     "kind": "text",
+     "text": "earn lots of money"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hacer un trabajo interesante"
+    },
+    "right": {
+     "kind": "text",
+     "text": "do an interesting job"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ir a la universidad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go to university"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ser famoso/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "be famous"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ser voluntario/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "be a volunteer"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tener hijos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "have children"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "viajar (mucho)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "travel (a lot)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "vivir en el extranjero"
+    },
+    "right": {
+     "kind": "text",
+     "text": "live abroad"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Va a ser (muy) interesante."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It is going to be (very) interesting."
+    }
+   }
+  ]
+ },
+ "media": {}
 }

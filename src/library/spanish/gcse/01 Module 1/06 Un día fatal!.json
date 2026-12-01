@@ -1,380 +1,344 @@
 {
-  "set": {
-    "id": "89346c69-9bc0-41c9-b98b-80bfef31defa",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish GCSE Module 1: ¡Un día fatal!",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "3bc7303d-f263-4e11-91b5-da4099acb586",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué pasó el fin de semana pasado?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What happened last weekend?"
-        }
-      },
-      {
-        "id": "e25f8b15-97ab-4a93-bd29-5e1e50ae3eea",
-        "left": {
-          "kind": "text",
-          "text": "Tuve un día ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I had a(n) ... day"
-        }
-      },
-      {
-        "id": "08568f87-21ee-4bd0-94fc-c6c26c5f4a9a",
-        "left": {
-          "kind": "text",
-          "text": "difícil / estresante / fatal"
-        },
-        "right": {
-          "kind": "text",
-          "text": "difficult / stressful / awful"
-        }
-      },
-      {
-        "id": "48a933ce-90a5-4d6a-9629-6774ea507c88",
-        "left": {
-          "kind": "text",
-          "text": "horroroso / malo / terrible"
-        },
-        "right": {
-          "kind": "text",
-          "text": "horrific / bad / terrible"
-        }
-      },
-      {
-        "id": "f4552656-c660-4926-a172-fc3178d72947",
-        "left": {
-          "kind": "text",
-          "text": "porque ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "because ..."
-        }
-      },
-      {
-        "id": "c49c21e6-478d-48d6-9e65-cdb63c319b66",
-        "left": {
-          "kind": "text",
-          "text": "comí ... / no comí (nada)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I ate ... / I didn't eat (anything)"
-        }
-      },
-      {
-        "id": "40734736-d0e4-4d6c-88e2-07ab2ca957f3",
-        "left": {
-          "kind": "text",
-          "text": "llegué muy tarde"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I arrived very late"
-        }
-      },
-      {
-        "id": "5dce872b-5ee0-442a-b260-bc1a69ae679e",
-        "left": {
-          "kind": "text",
-          "text": "no hice los deberes"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I didn't do my homework"
-        }
-      },
-      {
-        "id": "a9381197-5db9-45e3-8314-681dfd4aa19e",
-        "left": {
-          "kind": "text",
-          "text": "pasé todo el día enfrente de la televisión"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I spent all day in front of the television"
-        }
-      },
-      {
-        "id": "ad902500-26f0-411e-8c94-408cbee035e4",
-        "left": {
-          "kind": "text",
-          "text": "me caí"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I fell"
-        }
-      },
-      {
-        "id": "25d64980-ee8f-4b72-a49d-bfc03849c1bd",
-        "left": {
-          "kind": "text",
-          "text": "Fui/Fuimos a ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I/We went to ..."
-        }
-      },
-      {
-        "id": "5da62f11-305c-4b62-bf26-89a09eaa5b22",
-        "left": {
-          "kind": "text",
-          "text": "un concierto / un partido"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a concert / a match"
-        }
-      },
-      {
-        "id": "d0a39146-da76-4292-9231-27ae98ce5aba",
-        "left": {
-          "kind": "text",
-          "text": "ver una película de ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "watch a ... film"
-        }
-      },
-      {
-        "id": "8b678b2d-573c-4cf1-a006-c0100682f85e",
-        "left": {
-          "kind": "text",
-          "text": "y ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "and ..."
-        }
-      },
-      {
-        "id": "fd9387d6-1979-49ca-b2ad-aab9c361148a",
-        "left": {
-          "kind": "text",
-          "text": "la voz del cantante fue terrible"
-        },
-        "right": {
-          "kind": "text",
-          "text": "the singer's voice was terrible"
-        }
-      },
-      {
-        "id": "ee82df72-5a4e-4723-ad72-1165ef1c5672",
-        "left": {
-          "kind": "text",
-          "text": "el grupo / la banda fue horroroso/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "the group / band were horrific"
-        }
-      },
-      {
-        "id": "eba83aa9-70ac-4dcb-8bbb-c59164d37c63",
-        "left": {
-          "kind": "text",
-          "text": "mi equipo perdió"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my team lost"
-        }
-      },
-      {
-        "id": "11aeff14-3bd8-4659-a930-4ba98b81376f",
-        "left": {
-          "kind": "text",
-          "text": "el sonido no funcionó"
-        },
-        "right": {
-          "kind": "text",
-          "text": "the sound didn't work"
-        }
-      },
-      {
-        "id": "4f73113f-a3d4-4491-9ddb-277fbc85ea57",
-        "left": {
-          "kind": "text",
-          "text": "Perdí ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I lost ..."
-        }
-      },
-      {
-        "id": "1f324a6d-32fc-4f41-8a24-47cb7fcd214d",
-        "left": {
-          "kind": "text",
-          "text": "el móvil / al perro / a mis amigos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my mobile / dog / friends"
-        }
-      },
-      {
-        "id": "10c5a428-6483-4d76-8349-84ddb94fcd3b",
-        "left": {
-          "kind": "text",
-          "text": "Lo/La/Los/Las perdí en ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I lost it/them in/at ..."
-        }
-      },
-      {
-        "id": "2c000762-9b55-43a7-8b0c-ac64f2d9de5a",
-        "left": {
-          "kind": "text",
-          "text": "Lo/La/Los/Las encontré en ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I found it/them in/at ..."
-        }
-      },
-      {
-        "id": "0d26f1ad-0145-47e1-874b-8ff8b9c6b277",
-        "left": {
-          "kind": "text",
-          "text": "casa / la ciudad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "home / the city"
-        }
-      },
-      {
-        "id": "cf5e1044-21cd-4584-b80c-0faf74d4117f",
-        "left": {
-          "kind": "text",
-          "text": "el coche / el tren"
-        },
-        "right": {
-          "kind": "text",
-          "text": "the car / the train"
-        }
-      },
-      {
-        "id": "a7a035bc-17b7-4f71-90cc-8bde25cde510",
-        "left": {
-          "kind": "text",
-          "text": "el estadio / el metro"
-        },
-        "right": {
-          "kind": "text",
-          "text": "the stadium / the metro/ underground"
-        }
-      },
-      {
-        "id": "8d84d473-27dd-46bf-be8c-765743426a8b",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué vas a hacer el fin de semana próximo?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What are you going to do next weekend?"
-        }
-      },
-      {
-        "id": "ab26f4cf-29b4-4898-a3e5-5e12d58ad736",
-        "left": {
-          "kind": "text",
-          "text": "El fin de semana próximo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Next weekend"
-        }
-      },
-      {
-        "id": "0aa7d93a-7f4c-487e-a351-8e1093ce3d68",
-        "left": {
-          "kind": "text",
-          "text": "El sábado próximo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Next Saturday"
-        }
-      },
-      {
-        "id": "c222bebb-62b1-4252-8f1b-9ed8ad44f7a3",
-        "left": {
-          "kind": "text",
-          "text": "La próxima vez"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Next time"
-        }
-      },
-      {
-        "id": "5566cabe-45bd-4dbe-a3ac-86d37c6a5e62",
-        "left": {
-          "kind": "text",
-          "text": "(no) voy a ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I am (not) going to ..."
-        }
-      },
-      {
-        "id": "34b54332-10f2-4e0a-8dc5-5fd728108c79",
-        "left": {
-          "kind": "text",
-          "text": "ir al estadio"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go to the stadium"
-        }
-      },
-      {
-        "id": "39834200-7f39-4bb6-a416-7bb290871833",
-        "left": {
-          "kind": "text",
-          "text": "ver otra película de terror"
-        },
-        "right": {
-          "kind": "text",
-          "text": "watch another horror film"
-        }
-      },
-      {
-        "id": "7e7d81d5-c07e-4459-abce-51b11bd503b7",
-        "left": {
-          "kind": "text",
-          "text": "viajar en ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "travel by ..."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish GCSE Module 1: ¡Un día fatal!",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué pasó el fin de semana pasado?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What happened last weekend?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Tuve un día ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I had a(n) ... day"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "difícil / estresante / fatal"
+    },
+    "right": {
+     "kind": "text",
+     "text": "difficult / stressful / awful"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "horroroso / malo / terrible"
+    },
+    "right": {
+     "kind": "text",
+     "text": "horrific / bad / terrible"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "porque ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "because ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "comí ... / no comí (nada)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I ate ... / I didn't eat (anything)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "llegué muy tarde"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I arrived very late"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "no hice los deberes"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I didn't do my homework"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "pasé todo el día enfrente de la televisión"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I spent all day in front of the television"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "me caí"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I fell"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Fui/Fuimos a ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I/We went to ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un concierto / un partido"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a concert / a match"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ver una película de ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "watch a ... film"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "y ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "and ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la voz del cantante fue terrible"
+    },
+    "right": {
+     "kind": "text",
+     "text": "the singer's voice was terrible"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el grupo / la banda fue horroroso/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "the group / band were horrific"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mi equipo perdió"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my team lost"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el sonido no funcionó"
+    },
+    "right": {
+     "kind": "text",
+     "text": "the sound didn't work"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Perdí ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I lost ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el móvil / al perro / a mis amigos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my mobile / dog / friends"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Lo/La/Los/Las perdí en ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I lost it/them in/at ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Lo/La/Los/Las encontré en ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I found it/them in/at ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "casa / la ciudad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "home / the city"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el coche / el tren"
+    },
+    "right": {
+     "kind": "text",
+     "text": "the car / the train"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el estadio / el metro"
+    },
+    "right": {
+     "kind": "text",
+     "text": "the stadium / the metro/ underground"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué vas a hacer el fin de semana próximo?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What are you going to do next weekend?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "El fin de semana próximo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Next weekend"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "El sábado próximo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Next Saturday"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "La próxima vez"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Next time"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(no) voy a ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I am (not) going to ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ir al estadio"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go to the stadium"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ver otra película de terror"
+    },
+    "right": {
+     "kind": "text",
+     "text": "watch another horror film"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "viajar en ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "travel by ..."
+    }
+   }
+  ]
+ },
+ "media": {}
 }

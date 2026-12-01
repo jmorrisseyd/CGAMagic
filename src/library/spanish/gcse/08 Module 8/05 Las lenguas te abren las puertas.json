@@ -1,413 +1,374 @@
 {
-  "set": {
-    "id": "00b98062-951c-46a2-bb00-5bf46f905ae8",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish GCSE Module 8: Las lenguas te abren las puertas",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "ba90927f-6d58-431b-934b-931d7f1287d2",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué idiomas hablas?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What languages do you speak?"
-        }
-      },
-      {
-        "id": "75de937a-3107-4c3d-8f75-e20309950ef7",
-        "left": {
-          "kind": "text",
-          "text": "Hablo ... y llevo ... estudiando ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I speak ... and I have been studying ... for ..."
-        }
-      },
-      {
-        "id": "8be23324-35bd-4065-8804-adf14f1917ed",
-        "left": {
-          "kind": "text",
-          "text": "También he aprendido ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I have also learned ..."
-        }
-      },
-      {
-        "id": "68fdbddb-9d74-4666-86f2-9e63b261b790",
-        "left": {
-          "kind": "text",
-          "text": "¿Por qué es importante aprender otras lenguas, en tu opinión?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Why is it important to learn other languages, in your opinion?"
-        }
-      },
-      {
-        "id": "903e51bf-f16f-4632-b9b6-ddc6cc07b910",
-        "left": {
-          "kind": "text",
-          "text": "Si sabes hablar otro idioma, ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "If you know how to speak another language, ..."
-        }
-      },
-      {
-        "id": "bf07c901-35e7-4900-8952-46500546fb4c",
-        "left": {
-          "kind": "text",
-          "text": "puedes estudiar o trabajar en el extranjero"
-        },
-        "right": {
-          "kind": "text",
-          "text": "you can study or work abroad"
-        }
-      },
-      {
-        "id": "c5a59ff3-65b1-43af-821d-ef5fc223f0d3",
-        "left": {
-          "kind": "text",
-          "text": "puedes descubrir otros países"
-        },
-        "right": {
-          "kind": "text",
-          "text": "you can discover other countries"
-        }
-      },
-      {
-        "id": "126e821b-81f9-4e18-a7bb-f997490649a1",
-        "left": {
-          "kind": "text",
-          "text": "te permite descubrir otras culturas"
-        },
-        "right": {
-          "kind": "text",
-          "text": "it allows you to discover other cultures"
-        }
-      },
-      {
-        "id": "b4d3fc71-6d3b-4887-b988-c01c297ba165",
-        "left": {
-          "kind": "text",
-          "text": "mejora tus oportunidades laborales"
-        },
-        "right": {
-          "kind": "text",
-          "text": "it improves your job opportunities"
-        }
-      },
-      {
-        "id": "e901c841-39cf-4000-93af-f1eeb63c44be",
-        "left": {
-          "kind": "text",
-          "text": "te abre la mente"
-        },
-        "right": {
-          "kind": "text",
-          "text": "it opens your mind"
-        }
-      },
-      {
-        "id": "eda7632f-07b2-4227-8627-127f46c9d19e",
-        "left": {
-          "kind": "text",
-          "text": "En el futuro me gustaría aprender ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "In the future I would like to learn ..."
-        }
-      },
-      {
-        "id": "67b08df4-7833-4367-8d8d-264f2095efb9",
-        "left": {
-          "kind": "text",
-          "text": "español / francés / inglés"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Spanish / French / English"
-        }
-      },
-      {
-        "id": "1bad75c5-13f7-4172-87e3-61017528c602",
-        "left": {
-          "kind": "text",
-          "text": "castellano"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Castilian"
-        }
-      },
-      {
-        "id": "81e78a06-77af-4b3e-b016-5e4e0f1277da",
-        "left": {
-          "kind": "text",
-          "text": "catalán / euskera / gallego"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Catalan / Basque / Galician"
-        }
-      },
-      {
-        "id": "80658035-35b9-4d69-8d61-9f0c1454a583",
-        "left": {
-          "kind": "text",
-          "text": "¿Cómo puedo ayudarle?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "How can I help you?"
-        }
-      },
-      {
-        "id": "e2ed59cb-fca8-4050-bc7f-aaf1082cee85",
-        "left": {
-          "kind": "text",
-          "text": "Quisiera dos billetes a (Madrid), por favor."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I would like two tickets to (Madrid), please."
-        }
-      },
-      {
-        "id": "59dcd43b-9307-4d51-9c13-a80a9e6453df",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué tipo de billetes quiere?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What kind of tickets do you want?"
-        }
-      },
-      {
-        "id": "ac8137e6-9fd8-42a8-8de1-0c26f3f9ac0d",
-        "left": {
-          "kind": "text",
-          "text": "un billete de ida y vuelta"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a return ticket"
-        }
-      },
-      {
-        "id": "99aa9730-5778-4276-8c23-8ebec7b1d00b",
-        "left": {
-          "kind": "text",
-          "text": "un billete de ida"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a one-way/single ticket"
-        }
-      },
-      {
-        "id": "66e7a2ff-8f87-43f1-b43b-6cdccdb8fb80",
-        "left": {
-          "kind": "text",
-          "text": "¿Cuándo quiere viajar?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "When do you want to travel?"
-        }
-      },
-      {
-        "id": "fab3ada9-94f0-429d-bdec-481876651a3a",
-        "left": {
-          "kind": "text",
-          "text": "Queremos viajar ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "We want to travel ..."
-        }
-      },
-      {
-        "id": "b080e9b9-3325-493b-bf4a-18e9ce6e4a7e",
-        "left": {
-          "kind": "text",
-          "text": "esta tarde"
-        },
-        "right": {
-          "kind": "text",
-          "text": "this afternoon/evening"
-        }
-      },
-      {
-        "id": "567bcf49-f92d-40b0-b299-0dc6d7df1e86",
-        "left": {
-          "kind": "text",
-          "text": "mañana por la mañana"
-        },
-        "right": {
-          "kind": "text",
-          "text": "tomorrow morning"
-        }
-      },
-      {
-        "id": "63fa4013-6135-4772-94b6-4b90bc70b38a",
-        "left": {
-          "kind": "text",
-          "text": "el martes por la tarde"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Tuesday afternoon/evening"
-        }
-      },
-      {
-        "id": "5984b8f8-b4b3-4722-9b25-1c99831bc0e4",
-        "left": {
-          "kind": "text",
-          "text": "Hay un tren que sale a ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "There is a train that leaves at ..."
-        }
-      },
-      {
-        "id": "d624b98d-2893-4869-9b48-01f80883c2e3",
-        "left": {
-          "kind": "text",
-          "text": "¿A qué hora llega?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "At what time does it arrive?"
-        }
-      },
-      {
-        "id": "273cb1e6-3e2f-4e11-a05c-5fb5d3ce943f",
-        "left": {
-          "kind": "text",
-          "text": "Llega (a las nueve dieciséis)."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It arrives (at nine sixteen)."
-        }
-      },
-      {
-        "id": "6b75965c-6627-4f2b-9e85-a67be9b90619",
-        "left": {
-          "kind": "text",
-          "text": "¿Es directo o hay que cambiar?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Is it direct or must you change?"
-        }
-      },
-      {
-        "id": "f225a929-2497-4ab0-bb7e-d6bd2aa06f70",
-        "left": {
-          "kind": "text",
-          "text": "saber"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to know (how to)"
-        }
-      },
-      {
-        "id": "f00228c0-8b4d-4e24-ac38-c4b156ec578c",
-        "left": {
-          "kind": "text",
-          "text": "conocer"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to know, meet"
-        }
-      },
-      {
-        "id": "d212245f-21c5-458d-ac4f-9bcd116ed52f",
-        "left": {
-          "kind": "text",
-          "text": "elegir"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to choose"
-        }
-      },
-      {
-        "id": "016b1a04-23ef-4a7c-b528-221f02430957",
-        "left": {
-          "kind": "text",
-          "text": "acordarse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to remember"
-        }
-      },
-      {
-        "id": "a31d9e96-e658-40bf-a5b2-51bdcdbb1a01",
-        "left": {
-          "kind": "text",
-          "text": "atreverse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to dare"
-        }
-      },
-      {
-        "id": "6537d2a3-2276-43a9-8d55-7580c8722f84",
-        "left": {
-          "kind": "text",
-          "text": "sorprender"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to surprise"
-        }
-      },
-      {
-        "id": "9100ee0e-684a-4dd0-af63-c300b753f3ed",
-        "left": {
-          "kind": "text",
-          "text": "equivocarse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be wrong / make a mistake"
-        }
-      },
-      {
-        "id": "b75f1723-958e-4388-8549-2b297e42bb90",
-        "left": {
-          "kind": "text",
-          "text": "traducir"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to translate"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish GCSE Module 8: Las lenguas te abren las puertas",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué idiomas hablas?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What languages do you speak?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Hablo ... y llevo ... estudiando ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I speak ... and I have been studying ... for ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "También he aprendido ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I have also learned ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Por qué es importante aprender otras lenguas, en tu opinión?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Why is it important to learn other languages, in your opinion?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Si sabes hablar otro idioma, ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "If you know how to speak another language, ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "puedes estudiar o trabajar en el extranjero"
+    },
+    "right": {
+     "kind": "text",
+     "text": "you can study or work abroad"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "puedes descubrir otros países"
+    },
+    "right": {
+     "kind": "text",
+     "text": "you can discover other countries"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "te permite descubrir otras culturas"
+    },
+    "right": {
+     "kind": "text",
+     "text": "it allows you to discover other cultures"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mejora tus oportunidades laborales"
+    },
+    "right": {
+     "kind": "text",
+     "text": "it improves your job opportunities"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "te abre la mente"
+    },
+    "right": {
+     "kind": "text",
+     "text": "it opens your mind"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "En el futuro me gustaría aprender ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "In the future I would like to learn ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "español / francés / inglés"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Spanish / French / English"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "castellano"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Castilian"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "catalán / euskera / gallego"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Catalan / Basque / Galician"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Cómo puedo ayudarle?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "How can I help you?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Quisiera dos billetes a (Madrid), por favor."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I would like two tickets to (Madrid), please."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué tipo de billetes quiere?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What kind of tickets do you want?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un billete de ida y vuelta"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a return ticket"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un billete de ida"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a one-way/single ticket"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Cuándo quiere viajar?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "When do you want to travel?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Queremos viajar ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "We want to travel ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "esta tarde"
+    },
+    "right": {
+     "kind": "text",
+     "text": "this afternoon/evening"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mañana por la mañana"
+    },
+    "right": {
+     "kind": "text",
+     "text": "tomorrow morning"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el martes por la tarde"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Tuesday afternoon/evening"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Hay un tren que sale a ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "There is a train that leaves at ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿A qué hora llega?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "At what time does it arrive?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Llega (a las nueve dieciséis)."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It arrives (at nine sixteen)."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Es directo o hay que cambiar?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Is it direct or must you change?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "saber"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to know (how to)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "conocer"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to know, meet"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "elegir"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to choose"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "acordarse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to remember"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "atreverse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to dare"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sorprender"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to surprise"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "equivocarse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be wrong / make a mistake"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "traducir"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to translate"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

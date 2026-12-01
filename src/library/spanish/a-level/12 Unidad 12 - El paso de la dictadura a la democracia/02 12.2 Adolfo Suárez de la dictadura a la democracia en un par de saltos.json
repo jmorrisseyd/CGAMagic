@@ -1,622 +1,564 @@
 {
-  "set": {
-    "id": "57344a9a-9727-41cf-9e60-20421c5ed537",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish A Level Unidad 12 - El paso de la dictadura a la democracia: 12.2 Adolfo Suárez: de la dictadura a la democracia en un par de saltos",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "21f61f7e-d781-4f56-ba3b-050b31b7fabe",
-        "left": {
-          "kind": "text",
-          "text": "abrumador"
-        },
-        "right": {
-          "kind": "text",
-          "text": "overwhelming"
-        }
-      },
-      {
-        "id": "bb223ce4-c3ef-438b-b91f-fedb811b7386",
-        "left": {
-          "kind": "text",
-          "text": "acechar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to loom, to stalk"
-        }
-      },
-      {
-        "id": "8a953d4c-b25b-4d83-a1f1-9097c8a11a7c",
-        "left": {
-          "kind": "text",
-          "text": "el acierto"
-        },
-        "right": {
-          "kind": "text",
-          "text": "success"
-        }
-      },
-      {
-        "id": "d2d01eb9-705c-448e-b183-2f65b34eb4ed",
-        "left": {
-          "kind": "text",
-          "text": "la anulación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "abolition"
-        }
-      },
-      {
-        "id": "6eaf7baf-6919-4f81-b1e9-3a144d2cee67",
-        "left": {
-          "kind": "text",
-          "text": "apostar (apuesto) por"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to back"
-        }
-      },
-      {
-        "id": "bfadb8d3-dff1-4dad-aa1c-191e8714895b",
-        "left": {
-          "kind": "text",
-          "text": "apoyar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to support"
-        }
-      },
-      {
-        "id": "7a55bc35-d1b0-464d-bf0d-6b919b5127b7",
-        "left": {
-          "kind": "text",
-          "text": "el apoyo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "support"
-        }
-      },
-      {
-        "id": "6f5be45b-b32e-4e3c-8f5a-070cb976a806",
-        "left": {
-          "kind": "text",
-          "text": "aprobar (apruebo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to approve, pass (law)"
-        }
-      },
-      {
-        "id": "a43e92e2-a692-4c06-9c94-1fe76a8b283d",
-        "left": {
-          "kind": "text",
-          "text": "el asesinato"
-        },
-        "right": {
-          "kind": "text",
-          "text": "murder"
-        }
-      },
-      {
-        "id": "bf47718e-8549-4f3c-bb3d-7e19afb40ba9",
-        "left": {
-          "kind": "text",
-          "text": "asimilar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to assimilate"
-        }
-      },
-      {
-        "id": "2ff4861d-c705-4862-8379-762ff054f537",
-        "left": {
-          "kind": "text",
-          "text": "la autodestrucción"
-        },
-        "right": {
-          "kind": "text",
-          "text": "self-destruction"
-        }
-      },
-      {
-        "id": "17ff00ba-c482-4924-8864-1cfcce7c0528",
-        "left": {
-          "kind": "text",
-          "text": "el/la catedrático/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "professor"
-        }
-      },
-      {
-        "id": "c9272499-4aa2-42bb-bbdc-4d19ce1dddf5",
-        "left": {
-          "kind": "text",
-          "text": "colmar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to fill"
-        }
-      },
-      {
-        "id": "9a82f1ee-3bd5-434d-83c9-c669f82069a9",
-        "left": {
-          "kind": "text",
-          "text": "colocar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to place"
-        }
-      },
-      {
-        "id": "1e59951d-c79d-4f5e-9139-53760656552f",
-        "left": {
-          "kind": "text",
-          "text": "conciliador"
-        },
-        "right": {
-          "kind": "text",
-          "text": "conciliatory"
-        }
-      },
-      {
-        "id": "4006acea-0e80-4639-abc3-2d1812597b7c",
-        "left": {
-          "kind": "text",
-          "text": "confeccionar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to design"
-        }
-      },
-      {
-        "id": "76b5c43e-696e-48a5-a0c1-745aa7edec96",
-        "left": {
-          "kind": "text",
-          "text": "consciente"
-        },
-        "right": {
-          "kind": "text",
-          "text": "conscious, aware"
-        }
-      },
-      {
-        "id": "321b2639-1d68-4c9d-b9ae-204b51fa9ef9",
-        "left": {
-          "kind": "text",
-          "text": "el consejero"
-        },
-        "right": {
-          "kind": "text",
-          "text": "adviser"
-        }
-      },
-      {
-        "id": "2d91b5a9-f868-4efa-aed5-6025da0c5d2c",
-        "left": {
-          "kind": "text",
-          "text": "el consenso"
-        },
-        "right": {
-          "kind": "text",
-          "text": "consensus"
-        }
-      },
-      {
-        "id": "89386830-140a-4ec2-a9c9-5d5b8375187f",
-        "left": {
-          "kind": "text",
-          "text": "las Cortes"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Spanish Parliament"
-        }
-      },
-      {
-        "id": "dc397aed-4afd-44ea-8e9d-af50cb4d897d",
-        "left": {
-          "kind": "text",
-          "text": "culminante"
-        },
-        "right": {
-          "kind": "text",
-          "text": "culminating"
-        }
-      },
-      {
-        "id": "d1da3c4d-6d5e-45fc-a154-7292c9a5e2bf",
-        "left": {
-          "kind": "text",
-          "text": "darle (doy) la razón a alguien"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to prove right, to agree"
-        }
-      },
-      {
-        "id": "02b061d1-4d69-4495-8169-dcf8508dceaa",
-        "left": {
-          "kind": "text",
-          "text": "darse (doy) cuenta"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to realise"
-        }
-      },
-      {
-        "id": "db703f32-5515-4fc8-9243-0d079ea4624c",
-        "left": {
-          "kind": "text",
-          "text": "desafecto"
-        },
-        "right": {
-          "kind": "text",
-          "text": "disaffected"
-        }
-      },
-      {
-        "id": "ac2746af-ebea-46b6-aec2-387d364dbc05",
-        "left": {
-          "kind": "text",
-          "text": "desmantelar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to take apart"
-        }
-      },
-      {
-        "id": "ab37c85a-7fba-4632-b1ec-b07cefda28ec",
-        "left": {
-          "kind": "text",
-          "text": "destacado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "outstanding"
-        }
-      },
-      {
-        "id": "456009a8-9561-4c59-b5b8-59d8b99d2ff2",
-        "left": {
-          "kind": "text",
-          "text": "el/la dirigente"
-        },
-        "right": {
-          "kind": "text",
-          "text": "leader"
-        }
-      },
-      {
-        "id": "95e7cf54-f44f-498a-af65-ff29325f2afe",
-        "left": {
-          "kind": "text",
-          "text": "el discurso"
-        },
-        "right": {
-          "kind": "text",
-          "text": "speech"
-        }
-      },
-      {
-        "id": "99299d50-cd0e-42bd-8284-1ca76c1a0619",
-        "left": {
-          "kind": "text",
-          "text": "encargar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to put in charge"
-        }
-      },
-      {
-        "id": "392d1e1c-a40a-4663-9515-87a336a6280b",
-        "left": {
-          "kind": "text",
-          "text": "encarrilar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to direct"
-        }
-      },
-      {
-        "id": "d4157a45-84e5-4031-9db2-9b9db6568f9c",
-        "left": {
-          "kind": "text",
-          "text": "enfocar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to focus on"
-        }
-      },
-      {
-        "id": "f346fe56-ab92-4ad2-bfec-cd7678beb909",
-        "left": {
-          "kind": "text",
-          "text": "el escaño"
-        },
-        "right": {
-          "kind": "text",
-          "text": "(parliamentary) seat"
-        }
-      },
-      {
-        "id": "4e6670f9-e517-4f57-b9f0-e4e5c333bd06",
-        "left": {
-          "kind": "text",
-          "text": "el esfuerzo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "effort"
-        }
-      },
-      {
-        "id": "a838df24-1d18-4d99-b12d-eb0b38914fe1",
-        "left": {
-          "kind": "text",
-          "text": "evolucionar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to evolve, develop"
-        }
-      },
-      {
-        "id": "f23ff05d-f1ef-415b-a120-c7ea7e66d6b9",
-        "left": {
-          "kind": "text",
-          "text": "exigir (exijo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to demand"
-        }
-      },
-      {
-        "id": "734c286b-a350-408e-b8f1-7104fbb0c04d",
-        "left": {
-          "kind": "text",
-          "text": "fallido"
-        },
-        "right": {
-          "kind": "text",
-          "text": "failed"
-        }
-      },
-      {
-        "id": "cd00bb89-2d71-4b66-bb60-9b9984f77424",
-        "left": {
-          "kind": "text",
-          "text": "el golpista"
-        },
-        "right": {
-          "kind": "text",
-          "text": "conspirator"
-        }
-      },
-      {
-        "id": "68617ea6-761b-47c2-aff6-e0923cd0be5e",
-        "left": {
-          "kind": "text",
-          "text": "el historiador"
-        },
-        "right": {
-          "kind": "text",
-          "text": "historian"
-        }
-      },
-      {
-        "id": "ee039b71-fcf0-43c6-9bb2-f8673e5d4004",
-        "left": {
-          "kind": "text",
-          "text": "impulsar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to push"
-        }
-      },
-      {
-        "id": "7420b9fe-7d74-4aaf-a767-59d26db0930f",
-        "left": {
-          "kind": "text",
-          "text": "el legado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "legacy"
-        }
-      },
-      {
-        "id": "6139d3be-db16-44e7-bc16-177d9c0ff682",
-        "left": {
-          "kind": "text",
-          "text": "la obra"
-        },
-        "right": {
-          "kind": "text",
-          "text": "work, plan"
-        }
-      },
-      {
-        "id": "922349b7-679a-470c-ae01-491670920733",
-        "left": {
-          "kind": "text",
-          "text": "el papel clave"
-        },
-        "right": {
-          "kind": "text",
-          "text": "key role"
-        }
-      },
-      {
-        "id": "5e59b92d-3bca-42c0-9785-40434d1960a0",
-        "left": {
-          "kind": "text",
-          "text": "perpetrar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to carry out"
-        }
-      },
-      {
-        "id": "97adbc87-25e6-46f7-823a-bb1b226269da",
-        "left": {
-          "kind": "text",
-          "text": "pertenecer"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to belong"
-        }
-      },
-      {
-        "id": "bd654b57-c345-42b2-8a63-1c592f08874a",
-        "left": {
-          "kind": "text",
-          "text": "el pluralismo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "pluralism, multiparty"
-        }
-      },
-      {
-        "id": "1a385f4a-0c97-4c35-bbb0-3c427178a607",
-        "left": {
-          "kind": "text",
-          "text": "promulgar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to pass (law)"
-        }
-      },
-      {
-        "id": "f2020f27-d084-4252-810b-0ba6e4b5ecd2",
-        "left": {
-          "kind": "text",
-          "text": "la propuesta"
-        },
-        "right": {
-          "kind": "text",
-          "text": "proposal"
-        }
-      },
-      {
-        "id": "21b74f95-19c8-4585-a227-a9791791d1a8",
-        "left": {
-          "kind": "text",
-          "text": "el protagonista"
-        },
-        "right": {
-          "kind": "text",
-          "text": "hero, main character"
-        }
-      },
-      {
-        "id": "b13d18ec-eb8e-4e40-a116-3937b3bd3f89",
-        "left": {
-          "kind": "text",
-          "text": "el pueblo español"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Spain, Spanish people"
-        }
-      },
-      {
-        "id": "26870ca1-0053-4c55-aa6e-fe7b4f0a61d8",
-        "left": {
-          "kind": "text",
-          "text": "el puesto"
-        },
-        "right": {
-          "kind": "text",
-          "text": "position"
-        }
-      },
-      {
-        "id": "c94c903c-d126-4892-93a2-1e2d68dba433",
-        "left": {
-          "kind": "text",
-          "text": "el punto de no retorno"
-        },
-        "right": {
-          "kind": "text",
-          "text": "point of no return"
-        }
-      },
-      {
-        "id": "1dea84bf-e702-4e87-b795-bac16686c62d",
-        "left": {
-          "kind": "text",
-          "text": "el rechazo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "rejection"
-        }
-      },
-      {
-        "id": "48df0f93-d3d3-42d1-8a72-b00c68d2b87d",
-        "left": {
-          "kind": "text",
-          "text": "el riesgo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "risk"
-        }
-      },
-      {
-        "id": "e27c1bc6-f142-465a-8a6b-d18e91de854f",
-        "left": {
-          "kind": "text",
-          "text": "el sindicato"
-        },
-        "right": {
-          "kind": "text",
-          "text": "(trade) union"
-        }
-      },
-      {
-        "id": "71e72690-2b21-4a45-a12c-512c0bd1096a",
-        "left": {
-          "kind": "text",
-          "text": "urgir (urjo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to urge"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish A Level Unidad 12 - El paso de la dictadura a la democracia: 12.2 Adolfo Suárez: de la dictadura a la democracia en un par de saltos",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "abrumador"
+    },
+    "right": {
+     "kind": "text",
+     "text": "overwhelming"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "acechar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to loom, to stalk"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el acierto"
+    },
+    "right": {
+     "kind": "text",
+     "text": "success"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la anulación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "abolition"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "apostar (apuesto) por"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to back"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "apoyar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to support"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el apoyo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "support"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "aprobar (apruebo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to approve, pass (law)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el asesinato"
+    },
+    "right": {
+     "kind": "text",
+     "text": "murder"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "asimilar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to assimilate"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la autodestrucción"
+    },
+    "right": {
+     "kind": "text",
+     "text": "self-destruction"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el/la catedrático/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "professor"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "colmar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to fill"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "colocar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to place"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "conciliador"
+    },
+    "right": {
+     "kind": "text",
+     "text": "conciliatory"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "confeccionar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to design"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "consciente"
+    },
+    "right": {
+     "kind": "text",
+     "text": "conscious, aware"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el consejero"
+    },
+    "right": {
+     "kind": "text",
+     "text": "adviser"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el consenso"
+    },
+    "right": {
+     "kind": "text",
+     "text": "consensus"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "las Cortes"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Spanish Parliament"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "culminante"
+    },
+    "right": {
+     "kind": "text",
+     "text": "culminating"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "darle (doy) la razón a alguien"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to prove right, to agree"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "darse (doy) cuenta"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to realise"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "desafecto"
+    },
+    "right": {
+     "kind": "text",
+     "text": "disaffected"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "desmantelar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to take apart"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "destacado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "outstanding"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el/la dirigente"
+    },
+    "right": {
+     "kind": "text",
+     "text": "leader"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el discurso"
+    },
+    "right": {
+     "kind": "text",
+     "text": "speech"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "encargar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to put in charge"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "encarrilar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to direct"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "enfocar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to focus on"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el escaño"
+    },
+    "right": {
+     "kind": "text",
+     "text": "(parliamentary) seat"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el esfuerzo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "effort"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "evolucionar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to evolve, develop"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "exigir (exijo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to demand"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "fallido"
+    },
+    "right": {
+     "kind": "text",
+     "text": "failed"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el golpista"
+    },
+    "right": {
+     "kind": "text",
+     "text": "conspirator"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el historiador"
+    },
+    "right": {
+     "kind": "text",
+     "text": "historian"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "impulsar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to push"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el legado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "legacy"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la obra"
+    },
+    "right": {
+     "kind": "text",
+     "text": "work, plan"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el papel clave"
+    },
+    "right": {
+     "kind": "text",
+     "text": "key role"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "perpetrar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to carry out"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "pertenecer"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to belong"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el pluralismo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "pluralism, multiparty"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "promulgar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to pass (law)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la propuesta"
+    },
+    "right": {
+     "kind": "text",
+     "text": "proposal"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el protagonista"
+    },
+    "right": {
+     "kind": "text",
+     "text": "hero, main character"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el pueblo español"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Spain, Spanish people"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el puesto"
+    },
+    "right": {
+     "kind": "text",
+     "text": "position"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el punto de no retorno"
+    },
+    "right": {
+     "kind": "text",
+     "text": "point of no return"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el rechazo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "rejection"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el riesgo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "risk"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el sindicato"
+    },
+    "right": {
+     "kind": "text",
+     "text": "(trade) union"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "urgir (urjo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to urge"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

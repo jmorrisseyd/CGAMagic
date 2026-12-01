@@ -1,886 +1,804 @@
 {
-  "set": {
-    "id": "14d7659d-9228-4bc4-83c2-d57e6d6678cd",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish A Level Unidad 8 - Los desafíos de la inmigración y de la integración en España: 8.2 ‘Lo siento... Ya está alquilado.’",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "5638c26b-f2e7-489a-b1d0-901025883d61",
-        "left": {
-          "kind": "text",
-          "text": "la acera"
-        },
-        "right": {
-          "kind": "text",
-          "text": "pavement"
-        }
-      },
-      {
-        "id": "a2192a84-661e-4a1a-be81-14a601e55495",
-        "left": {
-          "kind": "text",
-          "text": "la acogida"
-        },
-        "right": {
-          "kind": "text",
-          "text": "welcome"
-        }
-      },
-      {
-        "id": "244454f6-0cc8-49fc-9d87-1cecc393ca23",
-        "left": {
-          "kind": "text",
-          "text": "alquilar por turnos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to rent in turns"
-        }
-      },
-      {
-        "id": "e13cba2c-7019-42a9-91ac-ab5a7f67d0a3",
-        "left": {
-          "kind": "text",
-          "text": "el anuncio discriminatorio"
-        },
-        "right": {
-          "kind": "text",
-          "text": "discriminatory ad"
-        }
-      },
-      {
-        "id": "ea744385-c60a-402c-9f4f-3adfddfa1e33",
-        "left": {
-          "kind": "text",
-          "text": "el/la arrendador/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "landlord/landlady"
-        }
-      },
-      {
-        "id": "5d7e9366-7981-42fd-86ce-726e4744b59a",
-        "left": {
-          "kind": "text",
-          "text": "atender a pie de puerta (atiendo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to serve at the door"
-        }
-      },
-      {
-        "id": "7a82f0f9-9ae9-4018-b03d-840b260eac63",
-        "left": {
-          "kind": "text",
-          "text": "avalar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to act as a guarantor"
-        }
-      },
-      {
-        "id": "26814005-c1af-46f5-af4b-03e88df15754",
-        "left": {
-          "kind": "text",
-          "text": "la barrera"
-        },
-        "right": {
-          "kind": "text",
-          "text": "barrier"
-        }
-      },
-      {
-        "id": "d60b74cf-fa72-4717-bcb5-a3b5015d93e0",
-        "left": {
-          "kind": "text",
-          "text": "el barrio marginal"
-        },
-        "right": {
-          "kind": "text",
-          "text": "marginal area"
-        }
-      },
-      {
-        "id": "251b788d-2eaa-4bc6-a559-6e004de39ed1",
-        "left": {
-          "kind": "text",
-          "text": "la capucha"
-        },
-        "right": {
-          "kind": "text",
-          "text": "hood"
-        }
-      },
-      {
-        "id": "dbba73c6-8d90-4a37-acb1-c28a011104b9",
-        "left": {
-          "kind": "text",
-          "text": "carecer de red social de apoyo (carezco)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to lack a social supporting network"
-        }
-      },
-      {
-        "id": "62bce77f-3ba0-41e3-a5ab-01cbecdd9e65",
-        "left": {
-          "kind": "text",
-          "text": "compartir"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to share"
-        }
-      },
-      {
-        "id": "6cd5d24d-8186-4060-8396-719596d57c00",
-        "left": {
-          "kind": "text",
-          "text": "conformarse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be content with"
-        }
-      },
-      {
-        "id": "3c6639cf-a7c7-4fc0-b215-6cc0da2f4d53",
-        "left": {
-          "kind": "text",
-          "text": "con pocos recursos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "of limited means"
-        }
-      },
-      {
-        "id": "6ff72b5a-5c5c-4550-ab4b-06056572f820",
-        "left": {
-          "kind": "text",
-          "text": "el criterio válido"
-        },
-        "right": {
-          "kind": "text",
-          "text": "valid criterion"
-        }
-      },
-      {
-        "id": "a1ea64d9-6877-4228-b069-c427b1424f12",
-        "left": {
-          "kind": "text",
-          "text": "cubrir una necesidad básica"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to address an elementary need"
-        }
-      },
-      {
-        "id": "32281ee6-e265-4df3-87e7-038a2319ba2b",
-        "left": {
-          "kind": "text",
-          "text": "cuidar la vivienda"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to take care of the property"
-        }
-      },
-      {
-        "id": "0e5b0e7d-5406-4ea6-8721-04ac876bdac1",
-        "left": {
-          "kind": "text",
-          "text": "dar fe (doy)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to vouch for"
-        }
-      },
-      {
-        "id": "4f1c753b-758b-4eff-a480-363c6b6b0687",
-        "left": {
-          "kind": "text",
-          "text": "dar para..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be enough to..."
-        }
-      },
-      {
-        "id": "d6128520-08ff-4118-902d-165993abe397",
-        "left": {
-          "kind": "text",
-          "text": "denunciable"
-        },
-        "right": {
-          "kind": "text",
-          "text": "punishable"
-        }
-      },
-      {
-        "id": "e2d23935-aff7-43c6-9ca9-e537c065cdb7",
-        "left": {
-          "kind": "text",
-          "text": "desconfiado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "mistrustful"
-        }
-      },
-      {
-        "id": "70e47be9-cb4a-40a6-9237-484cd31c7163",
-        "left": {
-          "kind": "text",
-          "text": "desconocer el sistema (desconozco)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be unfamiliar with the system"
-        }
-      },
-      {
-        "id": "a53f599e-febb-4252-b9f6-67f3fc67170a",
-        "left": {
-          "kind": "text",
-          "text": "la desprotección"
-        },
-        "right": {
-          "kind": "text",
-          "text": "vulnerability"
-        }
-      },
-      {
-        "id": "2fd9340d-28e7-4fd0-9478-581457cf5fa8",
-        "left": {
-          "kind": "text",
-          "text": "detectar un acento"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to detect an accent"
-        }
-      },
-      {
-        "id": "6097a708-d154-4f16-b453-22ec00700756",
-        "left": {
-          "kind": "text",
-          "text": "la distribución"
-        },
-        "right": {
-          "kind": "text",
-          "text": "layout"
-        }
-      },
-      {
-        "id": "16fc20ef-9558-4a8e-a405-e16088cf7ada",
-        "left": {
-          "kind": "text",
-          "text": "el empadronamiento"
-        },
-        "right": {
-          "kind": "text",
-          "text": "registration of residency in a town"
-        }
-      },
-      {
-        "id": "91c088b3-69ca-451c-8a47-ada6dca68792",
-        "left": {
-          "kind": "text",
-          "text": "erradicar la xenofobia"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to eradicate xenophobia"
-        }
-      },
-      {
-        "id": "81834437-d9e0-4178-9458-8fcce2e08d5b",
-        "left": {
-          "kind": "text",
-          "text": "esconder el rechazo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to hide the rejection"
-        }
-      },
-      {
-        "id": "18151ec6-0802-4adc-8beb-4911986fd0c0",
-        "left": {
-          "kind": "text",
-          "text": "exigir (exijo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to demand"
-        }
-      },
-      {
-        "id": "0da85fc6-dc28-4edf-976b-dad8848ba15a",
-        "left": {
-          "kind": "text",
-          "text": "la falsa leyenda"
-        },
-        "right": {
-          "kind": "text",
-          "text": "the false myth"
-        }
-      },
-      {
-        "id": "7b2ddcb6-dc24-4304-a1bc-c67aef425188",
-        "left": {
-          "kind": "text",
-          "text": "la familia directa"
-        },
-        "right": {
-          "kind": "text",
-          "text": "immediate family"
-        }
-      },
-      {
-        "id": "ffff467b-b210-4466-b63f-5f1a9e980fc2",
-        "left": {
-          "kind": "text",
-          "text": "la fianza"
-        },
-        "right": {
-          "kind": "text",
-          "text": "deposit"
-        }
-      },
-      {
-        "id": "61ee9ea1-3ba6-4e7f-bedc-b5a9e336684e",
-        "left": {
-          "kind": "text",
-          "text": "el fracaso escolar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "school failure"
-        }
-      },
-      {
-        "id": "5e9234aa-e658-4333-9843-00dbf0be3501",
-        "left": {
-          "kind": "text",
-          "text": "el hacinamiento"
-        },
-        "right": {
-          "kind": "text",
-          "text": "overcrowding"
-        }
-      },
-      {
-        "id": "18ae6ea2-5507-4516-80b4-6ba7a9440067",
-        "left": {
-          "kind": "text",
-          "text": "huir (huyo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to flee"
-        }
-      },
-      {
-        "id": "11a26332-6091-4eb2-a689-5fc2be88fb38",
-        "left": {
-          "kind": "text",
-          "text": "el impago"
-        },
-        "right": {
-          "kind": "text",
-          "text": "non-payment"
-        }
-      },
-      {
-        "id": "de5be949-30c9-464b-bd09-b9cb26b4528a",
-        "left": {
-          "kind": "text",
-          "text": "la indumentaria"
-        },
-        "right": {
-          "kind": "text",
-          "text": "attire"
-        }
-      },
-      {
-        "id": "b234b5b0-6e9a-4d8a-9cdc-19fe26dd4399",
-        "left": {
-          "kind": "text",
-          "text": "la inmobiliaria"
-        },
-        "right": {
-          "kind": "text",
-          "text": "estate agency"
-        }
-      },
-      {
-        "id": "f9e9a7f9-fc7e-4fd1-bcdb-af191bea27a1",
-        "left": {
-          "kind": "text",
-          "text": "la insalubridad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "unhealthiness"
-        }
-      },
-      {
-        "id": "9ea96a79-2eeb-4c8a-967f-d3a1626aeed8",
-        "left": {
-          "kind": "text",
-          "text": "interesarse por una oferta"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to show interest in an ad"
-        }
-      },
-      {
-        "id": "defff6ca-9fd4-4838-a87b-e50b20cd63b5",
-        "left": {
-          "kind": "text",
-          "text": "invadir tu vida privada"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to impinge on your private life"
-        }
-      },
-      {
-        "id": "4a3026f6-618a-4966-a0fd-5bd231bd7058",
-        "left": {
-          "kind": "text",
-          "text": "ir a parar a (voy)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to end up"
-        }
-      },
-      {
-        "id": "8130d09e-0b87-4602-969f-4c145fd01b6c",
-        "left": {
-          "kind": "text",
-          "text": "llegar en patera"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to arrive in a dinghy"
-        }
-      },
-      {
-        "id": "a555e64d-947f-42b2-91d3-d0ea4d7be9b5",
-        "left": {
-          "kind": "text",
-          "text": "el mantenimiento"
-        },
-        "right": {
-          "kind": "text",
-          "text": "maintenance"
-        }
-      },
-      {
-        "id": "84970823-f08b-414c-95ba-b24651e90432",
-        "left": {
-          "kind": "text",
-          "text": "marcar la diferencia"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to make a difference"
-        }
-      },
-      {
-        "id": "3f6e830d-39a5-41aa-bb25-93c7972fd95b",
-        "left": {
-          "kind": "text",
-          "text": "menospreciar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to despise"
-        }
-      },
-      {
-        "id": "890d3544-3739-4c41-b0d1-9709ec68c4f8",
-        "left": {
-          "kind": "text",
-          "text": "mentir (miento)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to lie"
-        }
-      },
-      {
-        "id": "f60dae2d-c90f-4089-b429-042dabb1a18b",
-        "left": {
-          "kind": "text",
-          "text": "meterse en un proceso judicial"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to engage in legal proceedings"
-        }
-      },
-      {
-        "id": "fe849839-a186-4d9a-8ee2-f20fe005c6a2",
-        "left": {
-          "kind": "text",
-          "text": "la nómina"
-        },
-        "right": {
-          "kind": "text",
-          "text": "payroll"
-        }
-      },
-      {
-        "id": "0aa6f80e-8983-459e-9a8d-8e6d0f2e15a1",
-        "left": {
-          "kind": "text",
-          "text": "el patio interior"
-        },
-        "right": {
-          "kind": "text",
-          "text": "inner courtyard"
-        }
-      },
-      {
-        "id": "3abf4d23-daa4-4d64-9f67-516714c7e88f",
-        "left": {
-          "kind": "text",
-          "text": "pedir (pido)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to beg"
-        }
-      },
-      {
-        "id": "a2e7e210-8818-4685-9974-c19721aa60ed",
-        "left": {
-          "kind": "text",
-          "text": "perder la esperanza (pierdo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to lose hope"
-        }
-      },
-      {
-        "id": "459d3afd-1b69-44e4-ab0e-14f9d833303d",
-        "left": {
-          "kind": "text",
-          "text": "perecer (perezco)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to die"
-        }
-      },
-      {
-        "id": "699a63c1-4135-4c1b-b9b6-c5b6306bcff4",
-        "left": {
-          "kind": "text",
-          "text": "el permiso de trabajo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "work permit"
-        }
-      },
-      {
-        "id": "87f611bd-cc11-4aba-a96e-91afe2c3a524",
-        "left": {
-          "kind": "text",
-          "text": "la persona indigente"
-        },
-        "right": {
-          "kind": "text",
-          "text": "destitute person"
-        }
-      },
-      {
-        "id": "a5fc7053-23a6-40b8-a858-9e95d6a21d3a",
-        "left": {
-          "kind": "text",
-          "text": "la pobreza energética"
-        },
-        "right": {
-          "kind": "text",
-          "text": "energy poverty"
-        }
-      },
-      {
-        "id": "92649335-80fe-4c70-b393-8576765caa66",
-        "left": {
-          "kind": "text",
-          "text": "por no decirte que no directamente"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to avoid saying ‘no’ directly"
-        }
-      },
-      {
-        "id": "21deb70a-610c-4e68-b294-9df1194100e5",
-        "left": {
-          "kind": "text",
-          "text": "probar el trato desigual (pruebo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to prove unequal treatment"
-        }
-      },
-      {
-        "id": "bb1e330f-eff0-411d-8e7c-91eb25ea2cfb",
-        "left": {
-          "kind": "text",
-          "text": "quitar el anuncio"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to remove the ad"
-        }
-      },
-      {
-        "id": "32be8415-68e0-4d12-878a-87027b056154",
-        "left": {
-          "kind": "text",
-          "text": "los rasgos físicos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "physical features"
-        }
-      },
-      {
-        "id": "e524ccaa-ae30-431b-b998-052dde2bca29",
-        "left": {
-          "kind": "text",
-          "text": "reformado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "refurbished"
-        }
-      },
-      {
-        "id": "a9f8a820-9dc6-4b0f-98bb-8e27da00680b",
-        "left": {
-          "kind": "text",
-          "text": "refugiarse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to shelter"
-        }
-      },
-      {
-        "id": "88dfe184-3083-4895-b7d9-fe84dbbd97f6",
-        "left": {
-          "kind": "text",
-          "text": "regularizar su situación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to make one’s situation legal"
-        }
-      },
-      {
-        "id": "60d074c4-50fd-48a3-adaa-6e3ff7eaf0cf",
-        "left": {
-          "kind": "text",
-          "text": "el requisito"
-        },
-        "right": {
-          "kind": "text",
-          "text": "requirement"
-        }
-      },
-      {
-        "id": "a19fcd5b-e44f-4e70-9698-2dd66c978640",
-        "left": {
-          "kind": "text",
-          "text": "la segregación espacial"
-        },
-        "right": {
-          "kind": "text",
-          "text": "geographical segregation"
-        }
-      },
-      {
-        "id": "ee2552a2-58b7-4ef7-9759-e0ab14bb457a",
-        "left": {
-          "kind": "text",
-          "text": "el seguro"
-        },
-        "right": {
-          "kind": "text",
-          "text": "insurance policy"
-        }
-      },
-      {
-        "id": "5a2b57fa-f8aa-40e9-beaf-138554ec762f",
-        "left": {
-          "kind": "text",
-          "text": "sentirse maltratado (me siento)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to feel mistreated"
-        }
-      },
-      {
-        "id": "f6199ed8-1453-4b6c-991a-cfa3bd4ec5bc",
-        "left": {
-          "kind": "text",
-          "text": "ser analfabeto (soy)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be illiterate"
-        }
-      },
-      {
-        "id": "13b91911-e229-4340-a830-74ec9ce9aa13",
-        "left": {
-          "kind": "text",
-          "text": "ser de fuera (soy)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be foreign"
-        }
-      },
-      {
-        "id": "01af933f-3006-40f8-a6e0-de90a44afb93",
-        "left": {
-          "kind": "text",
-          "text": "el servicio doméstico"
-        },
-        "right": {
-          "kind": "text",
-          "text": "household services"
-        }
-      },
-      {
-        "id": "8d70acb6-5ef0-43c2-9195-489e604b3258",
-        "left": {
-          "kind": "text",
-          "text": "ser un caso aislado (soy)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be an isolated case"
-        }
-      },
-      {
-        "id": "f7197091-7c7d-434b-85af-d1ddd8e9fa04",
-        "left": {
-          "kind": "text",
-          "text": "el suministro"
-        },
-        "right": {
-          "kind": "text",
-          "text": "supply"
-        }
-      },
-      {
-        "id": "50c68564-090b-450d-b1f2-193277aaa8a9",
-        "left": {
-          "kind": "text",
-          "text": "tener derecho a (tengo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to have the right to"
-        }
-      },
-      {
-        "id": "d25a9ea0-c0b8-4e16-abc4-71736ae6b967",
-        "left": {
-          "kind": "text",
-          "text": "tener esperanza (tengo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to have hope"
-        }
-      },
-      {
-        "id": "0fd9b20a-c45d-4ef0-a3af-834c028b12de",
-        "left": {
-          "kind": "text",
-          "text": "tener los papeles (en regla) (tengo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be legal"
-        }
-      },
-      {
-        "id": "95a29315-418a-49ab-8587-ad81f2098492",
-        "left": {
-          "kind": "text",
-          "text": "tratar con desprecio"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to treat with contempt"
-        }
-      },
-      {
-        "id": "735a08bf-09ad-4355-a5ac-c8c67f72e295",
-        "left": {
-          "kind": "text",
-          "text": "una vida digna"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a respectable life"
-        }
-      },
-      {
-        "id": "812f1bef-ec1a-44c9-ba13-11b44b692aae",
-        "left": {
-          "kind": "text",
-          "text": "la visión distorsionada de la realidad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "distorted picture of reality"
-        }
-      },
-      {
-        "id": "b61057d0-e949-408a-a62a-2d88012a5e88",
-        "left": {
-          "kind": "text",
-          "text": "vulnerar el principio de no discriminación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to infringe the principle of non-discrimination"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish A Level Unidad 8 - Los desafíos de la inmigración y de la integración en España: 8.2 ‘Lo siento... Ya está alquilado.’",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "la acera"
+    },
+    "right": {
+     "kind": "text",
+     "text": "pavement"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la acogida"
+    },
+    "right": {
+     "kind": "text",
+     "text": "welcome"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "alquilar por turnos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to rent in turns"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el anuncio discriminatorio"
+    },
+    "right": {
+     "kind": "text",
+     "text": "discriminatory ad"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el/la arrendador/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "landlord/landlady"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "atender a pie de puerta (atiendo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to serve at the door"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "avalar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to act as a guarantor"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la barrera"
+    },
+    "right": {
+     "kind": "text",
+     "text": "barrier"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el barrio marginal"
+    },
+    "right": {
+     "kind": "text",
+     "text": "marginal area"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la capucha"
+    },
+    "right": {
+     "kind": "text",
+     "text": "hood"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "carecer de red social de apoyo (carezco)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to lack a social supporting network"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "compartir"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to share"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "conformarse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be content with"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "con pocos recursos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "of limited means"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el criterio válido"
+    },
+    "right": {
+     "kind": "text",
+     "text": "valid criterion"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "cubrir una necesidad básica"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to address an elementary need"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "cuidar la vivienda"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to take care of the property"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "dar fe (doy)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to vouch for"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "dar para..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be enough to..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "denunciable"
+    },
+    "right": {
+     "kind": "text",
+     "text": "punishable"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "desconfiado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "mistrustful"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "desconocer el sistema (desconozco)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be unfamiliar with the system"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la desprotección"
+    },
+    "right": {
+     "kind": "text",
+     "text": "vulnerability"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "detectar un acento"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to detect an accent"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la distribución"
+    },
+    "right": {
+     "kind": "text",
+     "text": "layout"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el empadronamiento"
+    },
+    "right": {
+     "kind": "text",
+     "text": "registration of residency in a town"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "erradicar la xenofobia"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to eradicate xenophobia"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "esconder el rechazo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to hide the rejection"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "exigir (exijo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to demand"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la falsa leyenda"
+    },
+    "right": {
+     "kind": "text",
+     "text": "the false myth"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la familia directa"
+    },
+    "right": {
+     "kind": "text",
+     "text": "immediate family"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la fianza"
+    },
+    "right": {
+     "kind": "text",
+     "text": "deposit"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el fracaso escolar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "school failure"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el hacinamiento"
+    },
+    "right": {
+     "kind": "text",
+     "text": "overcrowding"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "huir (huyo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to flee"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el impago"
+    },
+    "right": {
+     "kind": "text",
+     "text": "non-payment"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la indumentaria"
+    },
+    "right": {
+     "kind": "text",
+     "text": "attire"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la inmobiliaria"
+    },
+    "right": {
+     "kind": "text",
+     "text": "estate agency"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la insalubridad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "unhealthiness"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "interesarse por una oferta"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to show interest in an ad"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "invadir tu vida privada"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to impinge on your private life"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ir a parar a (voy)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to end up"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "llegar en patera"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to arrive in a dinghy"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el mantenimiento"
+    },
+    "right": {
+     "kind": "text",
+     "text": "maintenance"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "marcar la diferencia"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to make a difference"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "menospreciar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to despise"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mentir (miento)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to lie"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "meterse en un proceso judicial"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to engage in legal proceedings"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la nómina"
+    },
+    "right": {
+     "kind": "text",
+     "text": "payroll"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el patio interior"
+    },
+    "right": {
+     "kind": "text",
+     "text": "inner courtyard"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "pedir (pido)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to beg"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "perder la esperanza (pierdo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to lose hope"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "perecer (perezco)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to die"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el permiso de trabajo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "work permit"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la persona indigente"
+    },
+    "right": {
+     "kind": "text",
+     "text": "destitute person"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la pobreza energética"
+    },
+    "right": {
+     "kind": "text",
+     "text": "energy poverty"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "por no decirte que no directamente"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to avoid saying ‘no’ directly"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "probar el trato desigual (pruebo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to prove unequal treatment"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "quitar el anuncio"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to remove the ad"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "los rasgos físicos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "physical features"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "reformado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "refurbished"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "refugiarse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to shelter"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "regularizar su situación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to make one’s situation legal"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el requisito"
+    },
+    "right": {
+     "kind": "text",
+     "text": "requirement"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la segregación espacial"
+    },
+    "right": {
+     "kind": "text",
+     "text": "geographical segregation"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el seguro"
+    },
+    "right": {
+     "kind": "text",
+     "text": "insurance policy"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sentirse maltratado (me siento)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to feel mistreated"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ser analfabeto (soy)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be illiterate"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ser de fuera (soy)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be foreign"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el servicio doméstico"
+    },
+    "right": {
+     "kind": "text",
+     "text": "household services"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ser un caso aislado (soy)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be an isolated case"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el suministro"
+    },
+    "right": {
+     "kind": "text",
+     "text": "supply"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tener derecho a (tengo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to have the right to"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tener esperanza (tengo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to have hope"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tener los papeles (en regla) (tengo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be legal"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tratar con desprecio"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to treat with contempt"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "una vida digna"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a respectable life"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la visión distorsionada de la realidad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "distorted picture of reality"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "vulnerar el principio de no discriminación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to infringe the principle of non-discrimination"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

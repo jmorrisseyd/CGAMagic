@@ -1,94 +1,84 @@
 {
-  "set": {
-    "id": "e362e4ad-ef26-4337-b66c-889d4e6cd79a",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 9 Module 1: ¿Qué tipo de películas te gustan? (What type of films do you like?)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "434857b2-3a5c-4a4f-98ac-0b6ce4fe1449",
-        "left": {
-          "kind": "text",
-          "text": "Me encantan las comedias."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I love comedies."
-        }
-      },
-      {
-        "id": "8ed36ca3-cfaa-4bba-bc8a-acc2e132c3cb",
-        "left": {
-          "kind": "text",
-          "text": "No me gustan las películas de terror."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I don't like horror films."
-        }
-      },
-      {
-        "id": "70410c56-75ca-4c4e-8934-b4a8d94718dc",
-        "left": {
-          "kind": "text",
-          "text": "Mi película favorita es..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "My favourite film is..."
-        }
-      },
-      {
-        "id": "6b33e4ea-8c53-47a6-8d5b-860ea6311d02",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué tipo de película es?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What type of film is it?"
-        }
-      },
-      {
-        "id": "dcecd8ab-ca36-4bdc-8429-1a71441c077e",
-        "left": {
-          "kind": "text",
-          "text": "Es una comedia."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It is a comedy."
-        }
-      },
-      {
-        "id": "a7fdec66-eace-41b8-aacd-4c1390513ed4",
-        "left": {
-          "kind": "text",
-          "text": "En mi opinión..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "In my opinion..."
-        }
-      },
-      {
-        "id": "de292b3b-4344-426f-a5e9-3d9b077f45a8",
-        "left": {
-          "kind": "text",
-          "text": "Creo / Pienso que..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I think (that)..."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 9 Module 1: ¿Qué tipo de películas te gustan? (What type of films do you like?)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "Me encantan las comedias."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I love comedies."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "No me gustan las películas de terror."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I don't like horror films."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Mi película favorita es..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "My favourite film is..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué tipo de película es?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What type of film is it?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Es una comedia."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It is a comedy."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "En mi opinión..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "In my opinion..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Creo / Pienso que..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I think (that)..."
+    }
+   }
+  ]
+ },
+ "media": {}
 }

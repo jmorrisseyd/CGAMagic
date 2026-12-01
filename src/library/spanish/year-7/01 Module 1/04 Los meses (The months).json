@@ -1,182 +1,164 @@
 {
-  "set": {
-    "id": "6f5bfee9-d5fc-4911-836c-1e0770d6f8c9",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 7 Module 1: Los meses (The months)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "22300e38-b42b-4e60-a59f-b44f2ef6c908",
-        "left": {
-          "kind": "text",
-          "text": "enero"
-        },
-        "right": {
-          "kind": "text",
-          "text": "January"
-        }
-      },
-      {
-        "id": "8a07696b-56e1-42c6-a5f2-72346cb85c83",
-        "left": {
-          "kind": "text",
-          "text": "febrero"
-        },
-        "right": {
-          "kind": "text",
-          "text": "February"
-        }
-      },
-      {
-        "id": "9d76fe61-ac17-477e-8b3b-ecf711732e57",
-        "left": {
-          "kind": "text",
-          "text": "marzo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "March"
-        }
-      },
-      {
-        "id": "864e8735-b4be-4e02-80c6-66c679eeba55",
-        "left": {
-          "kind": "text",
-          "text": "abril"
-        },
-        "right": {
-          "kind": "text",
-          "text": "April"
-        }
-      },
-      {
-        "id": "37ae24af-4e63-4dae-9b33-f5d3c63b79c8",
-        "left": {
-          "kind": "text",
-          "text": "mayo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "May"
-        }
-      },
-      {
-        "id": "dfc4c4ca-5228-409a-800d-9b2b34ed586b",
-        "left": {
-          "kind": "text",
-          "text": "junio"
-        },
-        "right": {
-          "kind": "text",
-          "text": "June"
-        }
-      },
-      {
-        "id": "57e48f08-357a-44d2-8915-4b1fc0310e14",
-        "left": {
-          "kind": "text",
-          "text": "julio"
-        },
-        "right": {
-          "kind": "text",
-          "text": "July"
-        }
-      },
-      {
-        "id": "4d42f715-b4f8-4c90-9ede-af5a8ca7827a",
-        "left": {
-          "kind": "text",
-          "text": "agosto"
-        },
-        "right": {
-          "kind": "text",
-          "text": "August"
-        }
-      },
-      {
-        "id": "163f125b-eb6d-45ea-b3d8-68e528ab8957",
-        "left": {
-          "kind": "text",
-          "text": "septiembre"
-        },
-        "right": {
-          "kind": "text",
-          "text": "September"
-        }
-      },
-      {
-        "id": "2d6f59f2-2d48-402e-89b1-09c054d8cd7e",
-        "left": {
-          "kind": "text",
-          "text": "octubre"
-        },
-        "right": {
-          "kind": "text",
-          "text": "October"
-        }
-      },
-      {
-        "id": "0bb3f770-0901-47e4-8a8d-a2a1081b08d0",
-        "left": {
-          "kind": "text",
-          "text": "noviembre"
-        },
-        "right": {
-          "kind": "text",
-          "text": "November"
-        }
-      },
-      {
-        "id": "89157d0e-436a-4a75-804e-1b455966c103",
-        "left": {
-          "kind": "text",
-          "text": "diciembre"
-        },
-        "right": {
-          "kind": "text",
-          "text": "December"
-        }
-      },
-      {
-        "id": "3ab68c87-fd78-489a-9bff-106ceee1c700",
-        "left": {
-          "kind": "text",
-          "text": "¿Cuál es la fecha de hoy?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What date is it today?"
-        }
-      },
-      {
-        "id": "8befa48d-1651-44b9-aa10-a2cdc3308c51",
-        "left": {
-          "kind": "text",
-          "text": "Es el uno de agosto."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It’s 1st August."
-        }
-      },
-      {
-        "id": "3c5e62fe-fce9-462c-bda5-a5dcba22ad51",
-        "left": {
-          "kind": "text",
-          "text": "Es el dos de mayo."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It’s 2nd May."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 7 Module 1: Los meses (The months)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "enero"
+    },
+    "right": {
+     "kind": "text",
+     "text": "January"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "febrero"
+    },
+    "right": {
+     "kind": "text",
+     "text": "February"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "marzo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "March"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "abril"
+    },
+    "right": {
+     "kind": "text",
+     "text": "April"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mayo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "May"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "junio"
+    },
+    "right": {
+     "kind": "text",
+     "text": "June"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "julio"
+    },
+    "right": {
+     "kind": "text",
+     "text": "July"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "agosto"
+    },
+    "right": {
+     "kind": "text",
+     "text": "August"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "septiembre"
+    },
+    "right": {
+     "kind": "text",
+     "text": "September"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "octubre"
+    },
+    "right": {
+     "kind": "text",
+     "text": "October"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "noviembre"
+    },
+    "right": {
+     "kind": "text",
+     "text": "November"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "diciembre"
+    },
+    "right": {
+     "kind": "text",
+     "text": "December"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Cuál es la fecha de hoy?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What date is it today?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Es el uno de agosto."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It’s 1st August."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Es el dos de mayo."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It’s 2nd May."
+    }
+   }
+  ]
+ },
+ "media": {}
 }

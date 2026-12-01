@@ -1,897 +1,814 @@
 {
-  "set": {
-    "id": "4a829485-cedc-4a8c-8455-3a064ec80170",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish A Level Unidad 11 - La dictadura franquista: 11.1 Patria, religión y orden",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "60e42295-52c1-4c9b-88a8-09ab80ac39ce",
-        "left": {
-          "kind": "text",
-          "text": "la acogida"
-        },
-        "right": {
-          "kind": "text",
-          "text": "reception"
-        }
-      },
-      {
-        "id": "38a61bc0-3bdc-4893-a91b-521d5fa1f29b",
-        "left": {
-          "kind": "text",
-          "text": "el adoctrinamiento"
-        },
-        "right": {
-          "kind": "text",
-          "text": "indoctrination"
-        }
-      },
-      {
-        "id": "5388fb27-7670-4683-8a26-a370a4667b8d",
-        "left": {
-          "kind": "text",
-          "text": "afanarse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to go to great lengths"
-        }
-      },
-      {
-        "id": "ca821d6c-1f68-46b4-a86f-70bcee860f7a",
-        "left": {
-          "kind": "text",
-          "text": "el águila imperial"
-        },
-        "right": {
-          "kind": "text",
-          "text": "imperial eagle"
-        }
-      },
-      {
-        "id": "f9e1db5d-1b54-4e31-9243-cc8f3f0dc512",
-        "left": {
-          "kind": "text",
-          "text": "el aislamiento"
-        },
-        "right": {
-          "kind": "text",
-          "text": "isolation"
-        }
-      },
-      {
-        "id": "4baf0b6b-7845-493e-9179-1a0d2741f91a",
-        "left": {
-          "kind": "text",
-          "text": "el arma de propaganda"
-        },
-        "right": {
-          "kind": "text",
-          "text": "propaganda instrument"
-        }
-      },
-      {
-        "id": "5f3c2788-8e7c-488a-8094-0452401b91e2",
-        "left": {
-          "kind": "text",
-          "text": "arriesgarse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to take a risk"
-        }
-      },
-      {
-        "id": "21662d1f-4b98-413d-bce2-a252c3f0a4df",
-        "left": {
-          "kind": "text",
-          "text": "los artículos de primera necesidad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "basic necessities"
-        }
-      },
-      {
-        "id": "3710761f-cdf7-48c4-9a75-f080e4d33705",
-        "left": {
-          "kind": "text",
-          "text": "la bandera tricolor"
-        },
-        "right": {
-          "kind": "text",
-          "text": "three-coloured/tricolour flag"
-        }
-      },
-      {
-        "id": "22e0694d-1a6f-4236-aad4-40df0790cb10",
-        "left": {
-          "kind": "text",
-          "text": "el bando nacional"
-        },
-        "right": {
-          "kind": "text",
-          "text": "nationalists"
-        }
-      },
-      {
-        "id": "a45d73b3-2dac-4494-acbc-73fd76c126aa",
-        "left": {
-          "kind": "text",
-          "text": "un bien"
-        },
-        "right": {
-          "kind": "text",
-          "text": "good, benefit"
-        }
-      },
-      {
-        "id": "81928202-0332-48cb-9ccd-b29517e5aba3",
-        "left": {
-          "kind": "text",
-          "text": "el bombardeo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "bombing"
-        }
-      },
-      {
-        "id": "e414a851-534b-4a3a-9e03-372d1dcca2d9",
-        "left": {
-          "kind": "text",
-          "text": "las Brigadas Internacionales"
-        },
-        "right": {
-          "kind": "text",
-          "text": "International Brigades"
-        }
-      },
-      {
-        "id": "ccef62a1-8daa-469d-a160-27b0df6ea984",
-        "left": {
-          "kind": "text",
-          "text": "la cabecera"
-        },
-        "right": {
-          "kind": "text",
-          "text": "headline"
-        }
-      },
-      {
-        "id": "b27eb46f-8014-4bb5-96f7-67369d06c6b5",
-        "left": {
-          "kind": "text",
-          "text": "el cabeza de familia"
-        },
-        "right": {
-          "kind": "text",
-          "text": "head of household"
-        }
-      },
-      {
-        "id": "5b22c1e7-c748-4b0b-8568-3126a438f0f0",
-        "left": {
-          "kind": "text",
-          "text": "la carátula"
-        },
-        "right": {
-          "kind": "text",
-          "text": "(record) sleeve"
-        }
-      },
-      {
-        "id": "3a28c252-360f-41fd-bf9a-2135c372081a",
-        "left": {
-          "kind": "text",
-          "text": "la cartilla de racionamiento"
-        },
-        "right": {
-          "kind": "text",
-          "text": "ration book"
-        }
-      },
-      {
-        "id": "bdb6b54a-3c06-46af-a06f-601d2642915a",
-        "left": {
-          "kind": "text",
-          "text": "censurar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to censor"
-        }
-      },
-      {
-        "id": "260c1a3e-bb43-4c17-a8a1-a8e7dce3fc2b",
-        "left": {
-          "kind": "text",
-          "text": "clandestino"
-        },
-        "right": {
-          "kind": "text",
-          "text": "clandestine"
-        }
-      },
-      {
-        "id": "3f61e759-4c61-40a8-b349-4531451880d0",
-        "left": {
-          "kind": "text",
-          "text": "la consigna"
-        },
-        "right": {
-          "kind": "text",
-          "text": "watchword"
-        }
-      },
-      {
-        "id": "00867f4f-ee2b-4722-9021-b9e7a8a0a520",
-        "left": {
-          "kind": "text",
-          "text": "la consulta voluntaria"
-        },
-        "right": {
-          "kind": "text",
-          "text": "voluntary consultation"
-        }
-      },
-      {
-        "id": "9726bae8-a4f9-4e8f-9f41-333954ddceb9",
-        "left": {
-          "kind": "text",
-          "text": "contestatario"
-        },
-        "right": {
-          "kind": "text",
-          "text": "rebellious"
-        }
-      },
-      {
-        "id": "c6f578b8-2a71-4b1d-a433-d7871a38bb79",
-        "left": {
-          "kind": "text",
-          "text": "derrotar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to defeat"
-        }
-      },
-      {
-        "id": "3ea03060-d814-400b-9b08-4ec075818973",
-        "left": {
-          "kind": "text",
-          "text": "la desigualdad social"
-        },
-        "right": {
-          "kind": "text",
-          "text": "social inequality"
-        }
-      },
-      {
-        "id": "e8bdf27a-e23c-4151-8607-de912028ad53",
-        "left": {
-          "kind": "text",
-          "text": "desvergonzado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "shameless"
-        }
-      },
-      {
-        "id": "e44e394c-4763-4897-8d94-108594635480",
-        "left": {
-          "kind": "text",
-          "text": "la dictadura"
-        },
-        "right": {
-          "kind": "text",
-          "text": "dictatorship"
-        }
-      },
-      {
-        "id": "cd3b8739-b309-41c1-a8d7-54902c245198",
-        "left": {
-          "kind": "text",
-          "text": "difundir"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to disseminate"
-        }
-      },
-      {
-        "id": "63c76356-8ec7-430f-851c-02043ba7d592",
-        "left": {
-          "kind": "text",
-          "text": "la directriz"
-        },
-        "right": {
-          "kind": "text",
-          "text": "guidelines"
-        }
-      },
-      {
-        "id": "6ead34c7-61a7-4ace-a261-201d08e80718",
-        "left": {
-          "kind": "text",
-          "text": "disfrazar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to disguise / to conceal"
-        }
-      },
-      {
-        "id": "f1159dbe-ea22-496a-a3d8-774300e3dc5f",
-        "left": {
-          "kind": "text",
-          "text": "el doblaje"
-        },
-        "right": {
-          "kind": "text",
-          "text": "dubbing"
-        }
-      },
-      {
-        "id": "a77f87c8-8f50-4a5e-8909-9e36359752d5",
-        "left": {
-          "kind": "text",
-          "text": "el doble sentido"
-        },
-        "right": {
-          "kind": "text",
-          "text": "double entendre"
-        }
-      },
-      {
-        "id": "5b7f89b8-11d3-41a0-bfcf-bae98f6d4708",
-        "left": {
-          "kind": "text",
-          "text": "la editorial"
-        },
-        "right": {
-          "kind": "text",
-          "text": "publishing house"
-        }
-      },
-      {
-        "id": "236c77ba-d559-436a-990a-434463294378",
-        "left": {
-          "kind": "text",
-          "text": "el endeudamiento"
-        },
-        "right": {
-          "kind": "text",
-          "text": "debt"
-        }
-      },
-      {
-        "id": "2be1a915-06f7-4d95-b9e8-c94f2326e709",
-        "left": {
-          "kind": "text",
-          "text": "la escasez de recursos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "lack of resources"
-        }
-      },
-      {
-        "id": "f7397623-a307-4e0d-b5f6-78d7dce944f4",
-        "left": {
-          "kind": "text",
-          "text": "esconder"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to hide"
-        }
-      },
-      {
-        "id": "7ede5bea-65e3-4266-811a-08c27a91acd8",
-        "left": {
-          "kind": "text",
-          "text": "el escote"
-        },
-        "right": {
-          "kind": "text",
-          "text": "cleavage"
-        }
-      },
-      {
-        "id": "81707441-aef5-4cba-9fbb-43e7191edfaa",
-        "left": {
-          "kind": "text",
-          "text": "el estraperlo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "black market"
-        }
-      },
-      {
-        "id": "c1ae30ef-1c47-4def-9e36-01099583e8ce",
-        "left": {
-          "kind": "text",
-          "text": "la función moral"
-        },
-        "right": {
-          "kind": "text",
-          "text": "moralising aim"
-        }
-      },
-      {
-        "id": "219589c2-a1fb-4180-bc6e-57f625533fdb",
-        "left": {
-          "kind": "text",
-          "text": "el/la guardián/ana de la moralidad familiar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "protector of the family morals"
-        }
-      },
-      {
-        "id": "54b04692-bad5-48ba-b2f7-82b173f37f66",
-        "left": {
-          "kind": "text",
-          "text": "hacer (hago) la vista gorda"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to look the other way, to turn a blind eye"
-        }
-      },
-      {
-        "id": "a7d7a361-4905-43d3-8506-9ea22b2b26d2",
-        "left": {
-          "kind": "text",
-          "text": "la hambruna"
-        },
-        "right": {
-          "kind": "text",
-          "text": "famine"
-        }
-      },
-      {
-        "id": "fae31bb4-3e33-4d35-b4ce-b8af6e442772",
-        "left": {
-          "kind": "text",
-          "text": "impedir (impido)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to stop, to prevent"
-        }
-      },
-      {
-        "id": "1e479372-50ee-4ab4-a153-dc1f34d34b13",
-        "left": {
-          "kind": "text",
-          "text": "indecoroso"
-        },
-        "right": {
-          "kind": "text",
-          "text": "unseemly"
-        }
-      },
-      {
-        "id": "ed719449-5501-49d4-8138-d25c67adac57",
-        "left": {
-          "kind": "text",
-          "text": "inducir conductas (induzco)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to incite a certain behaviour"
-        }
-      },
-      {
-        "id": "9b2bf27a-f7d8-4cc3-b56e-a4005d99cbdd",
-        "left": {
-          "kind": "text",
-          "text": "inédito"
-        },
-        "right": {
-          "kind": "text",
-          "text": "unpublished"
-        }
-      },
-      {
-        "id": "6de3b7ad-2c62-4366-976a-a6c8044573b5",
-        "left": {
-          "kind": "text",
-          "text": "el jefe de Estado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "head of state"
-        }
-      },
-      {
-        "id": "2216b851-cdb7-4b85-b635-8fb8fc0ce54b",
-        "left": {
-          "kind": "text",
-          "text": "la letra"
-        },
-        "right": {
-          "kind": "text",
-          "text": "lyrics"
-        }
-      },
-      {
-        "id": "99c783c2-03eb-4234-87bf-130a13b278b7",
-        "left": {
-          "kind": "text",
-          "text": "malsonante"
-        },
-        "right": {
-          "kind": "text",
-          "text": "vulgar, rude, coarse"
-        }
-      },
-      {
-        "id": "118d74b9-4933-4bc6-b657-bbdb403df88a",
-        "left": {
-          "kind": "text",
-          "text": "los maquis"
-        },
-        "right": {
-          "kind": "text",
-          "text": "resistance movement"
-        }
-      },
-      {
-        "id": "a3ccbc76-0ea0-4a2b-9fee-9ae2248c5c73",
-        "left": {
-          "kind": "text",
-          "text": "el martillo y la hoz"
-        },
-        "right": {
-          "kind": "text",
-          "text": "hammer and sickle"
-        }
-      },
-      {
-        "id": "2a20fa92-fa22-4e0b-b25a-27736a8518fc",
-        "left": {
-          "kind": "text",
-          "text": "el/la militante"
-        },
-        "right": {
-          "kind": "text",
-          "text": "activist"
-        }
-      },
-      {
-        "id": "c6ef45e8-2c14-49b5-a2c0-5510432cfb33",
-        "left": {
-          "kind": "text",
-          "text": "el NODO"
-        },
-        "right": {
-          "kind": "text",
-          "text": "newsreel (run by Franco)"
-        }
-      },
-      {
-        "id": "711007f4-c940-4895-b8fc-4f62ee806f70",
-        "left": {
-          "kind": "text",
-          "text": "padecer (padezco)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to endure, to put up with"
-        }
-      },
-      {
-        "id": "aedfdc2c-80bc-48ed-a204-993a2340f757",
-        "left": {
-          "kind": "text",
-          "text": "el parte"
-        },
-        "right": {
-          "kind": "text",
-          "text": "report"
-        }
-      },
-      {
-        "id": "584d8457-73c9-4768-a905-af4c4222e2c9",
-        "left": {
-          "kind": "text",
-          "text": "pasar hambre"
-        },
-        "right": {
-          "kind": "text",
-          "text": "suffer from hunger"
-        }
-      },
-      {
-        "id": "5293899c-84da-47cf-a939-b0e6cbab6581",
-        "left": {
-          "kind": "text",
-          "text": "el pitido"
-        },
-        "right": {
-          "kind": "text",
-          "text": "beep"
-        }
-      },
-      {
-        "id": "e2eea9c4-fa3c-4d76-aa55-9b6519ccb87d",
-        "left": {
-          "kind": "text",
-          "text": "el preso"
-        },
-        "right": {
-          "kind": "text",
-          "text": "prisoner"
-        }
-      },
-      {
-        "id": "bf34131a-e5d3-48a2-9722-83d44ef75f7b",
-        "left": {
-          "kind": "text",
-          "text": "prestar apoyo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to provide support"
-        }
-      },
-      {
-        "id": "ba2b5c9d-0d42-4bbe-bd65-0aa202a0e1a2",
-        "left": {
-          "kind": "text",
-          "text": "propagar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to spread"
-        }
-      },
-      {
-        "id": "215b6cec-fb55-4312-8294-43a763b85206",
-        "left": {
-          "kind": "text",
-          "text": "radiable"
-        },
-        "right": {
-          "kind": "text",
-          "text": "suitable for broadcasting"
-        }
-      },
-      {
-        "id": "9f690238-4da2-4ced-9fa6-c53f26ae652a",
-        "left": {
-          "kind": "text",
-          "text": "el recorte"
-        },
-        "right": {
-          "kind": "text",
-          "text": "cut"
-        }
-      },
-      {
-        "id": "72e254a0-0e04-4122-b12d-d9bea2359bc3",
-        "left": {
-          "kind": "text",
-          "text": "el refugio"
-        },
-        "right": {
-          "kind": "text",
-          "text": "shelter"
-        }
-      },
-      {
-        "id": "9f11cbf2-a767-4c94-8128-69568e822558",
-        "left": {
-          "kind": "text",
-          "text": "el régimen franquista"
-        },
-        "right": {
-          "kind": "text",
-          "text": "the Franco regime"
-        }
-      },
-      {
-        "id": "23c3aa55-8d38-4e16-9bcf-eb118b163799",
-        "left": {
-          "kind": "text",
-          "text": "la represalia"
-        },
-        "right": {
-          "kind": "text",
-          "text": "reprisal, retaliation"
-        }
-      },
-      {
-        "id": "b1471d87-9104-45fa-a928-a24be4a20a66",
-        "left": {
-          "kind": "text",
-          "text": "requisar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to confiscate"
-        }
-      },
-      {
-        "id": "e4cdd2ca-dd4a-416e-bb55-93667f6123c8",
-        "left": {
-          "kind": "text",
-          "text": "la retaguardia republicana"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Republican rear-guard"
-        }
-      },
-      {
-        "id": "3b0b3a5f-ca36-4453-b68a-d15e2cc26bc8",
-        "left": {
-          "kind": "text",
-          "text": "retirar del mercado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to withdraw from the market"
-        }
-      },
-      {
-        "id": "7ff13640-3514-4698-878b-5b506f2aa0cf",
-        "left": {
-          "kind": "text",
-          "text": "retocar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to tweak"
-        }
-      },
-      {
-        "id": "03bc5802-c749-49fe-88c7-efffec352e05",
-        "left": {
-          "kind": "text",
-          "text": "rodar (ruedo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to film"
-        }
-      },
-      {
-        "id": "8d46e81d-0ed1-4d46-ba8f-a916304395df",
-        "left": {
-          "kind": "text",
-          "text": "los rojos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Republicans, ‘reds’"
-        }
-      },
-      {
-        "id": "6361cc0d-b73b-4aab-a0b0-d6082a72813b",
-        "left": {
-          "kind": "text",
-          "text": "el rombo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "diamond (used to warn of scenes with adult content)"
-        }
-      },
-      {
-        "id": "63000e65-1937-4694-9830-2d71f74e9e8c",
-        "left": {
-          "kind": "text",
-          "text": "la Sección Femenina"
-        },
-        "right": {
-          "kind": "text",
-          "text": "women’s section of the Falange"
-        }
-      },
-      {
-        "id": "e62afa91-6fca-4966-b4ec-86d8d80de3f9",
-        "left": {
-          "kind": "text",
-          "text": "los sublevados"
-        },
-        "right": {
-          "kind": "text",
-          "text": "rebels"
-        }
-      },
-      {
-        "id": "38af3e77-249d-4492-8218-e942d897d345",
-        "left": {
-          "kind": "text",
-          "text": "la tachadura"
-        },
-        "right": {
-          "kind": "text",
-          "text": "crossing-out"
-        }
-      },
-      {
-        "id": "d71a0fc3-83fc-41bc-95ac-c5f580e7ea01",
-        "left": {
-          "kind": "text",
-          "text": "tapar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to cover up"
-        }
-      },
-      {
-        "id": "97f1cfa8-5f8f-42dc-abda-741b009896e6",
-        "left": {
-          "kind": "text",
-          "text": "taquillero"
-        },
-        "right": {
-          "kind": "text",
-          "text": "box-office earner, hit"
-        }
-      },
-      {
-        "id": "971eeb9b-9fa9-4045-bd88-771dfebdf408",
-        "left": {
-          "kind": "text",
-          "text": "tener pudor (tengo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be prudish"
-        }
-      },
-      {
-        "id": "38c39f9c-16e8-4a5e-b31c-550cb94bd996",
-        "left": {
-          "kind": "text",
-          "text": "el tocadiscos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "record-player"
-        }
-      },
-      {
-        "id": "f9625472-b03a-4678-975f-b61843036489",
-        "left": {
-          "kind": "text",
-          "text": "vetar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to forbid"
-        }
-      },
-      {
-        "id": "70c3567b-6e3c-43f3-b13d-b5882bcc348e",
-        "left": {
-          "kind": "text",
-          "text": "vigilar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to guard, invigilate"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish A Level Unidad 11 - La dictadura franquista: 11.1 Patria, religión y orden",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "la acogida"
+    },
+    "right": {
+     "kind": "text",
+     "text": "reception"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el adoctrinamiento"
+    },
+    "right": {
+     "kind": "text",
+     "text": "indoctrination"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "afanarse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to go to great lengths"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el águila imperial"
+    },
+    "right": {
+     "kind": "text",
+     "text": "imperial eagle"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el aislamiento"
+    },
+    "right": {
+     "kind": "text",
+     "text": "isolation"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el arma de propaganda"
+    },
+    "right": {
+     "kind": "text",
+     "text": "propaganda instrument"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "arriesgarse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to take a risk"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "los artículos de primera necesidad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "basic necessities"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la bandera tricolor"
+    },
+    "right": {
+     "kind": "text",
+     "text": "three-coloured/tricolour flag"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el bando nacional"
+    },
+    "right": {
+     "kind": "text",
+     "text": "nationalists"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un bien"
+    },
+    "right": {
+     "kind": "text",
+     "text": "good, benefit"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el bombardeo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "bombing"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "las Brigadas Internacionales"
+    },
+    "right": {
+     "kind": "text",
+     "text": "International Brigades"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la cabecera"
+    },
+    "right": {
+     "kind": "text",
+     "text": "headline"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el cabeza de familia"
+    },
+    "right": {
+     "kind": "text",
+     "text": "head of household"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la carátula"
+    },
+    "right": {
+     "kind": "text",
+     "text": "(record) sleeve"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la cartilla de racionamiento"
+    },
+    "right": {
+     "kind": "text",
+     "text": "ration book"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "censurar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to censor"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "clandestino"
+    },
+    "right": {
+     "kind": "text",
+     "text": "clandestine"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la consigna"
+    },
+    "right": {
+     "kind": "text",
+     "text": "watchword"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la consulta voluntaria"
+    },
+    "right": {
+     "kind": "text",
+     "text": "voluntary consultation"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "contestatario"
+    },
+    "right": {
+     "kind": "text",
+     "text": "rebellious"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "derrotar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to defeat"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la desigualdad social"
+    },
+    "right": {
+     "kind": "text",
+     "text": "social inequality"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "desvergonzado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "shameless"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la dictadura"
+    },
+    "right": {
+     "kind": "text",
+     "text": "dictatorship"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "difundir"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to disseminate"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la directriz"
+    },
+    "right": {
+     "kind": "text",
+     "text": "guidelines"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "disfrazar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to disguise / to conceal"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el doblaje"
+    },
+    "right": {
+     "kind": "text",
+     "text": "dubbing"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el doble sentido"
+    },
+    "right": {
+     "kind": "text",
+     "text": "double entendre"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la editorial"
+    },
+    "right": {
+     "kind": "text",
+     "text": "publishing house"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el endeudamiento"
+    },
+    "right": {
+     "kind": "text",
+     "text": "debt"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la escasez de recursos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "lack of resources"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "esconder"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to hide"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el escote"
+    },
+    "right": {
+     "kind": "text",
+     "text": "cleavage"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el estraperlo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "black market"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la función moral"
+    },
+    "right": {
+     "kind": "text",
+     "text": "moralising aim"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el/la guardián/ana de la moralidad familiar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "protector of the family morals"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hacer (hago) la vista gorda"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to look the other way, to turn a blind eye"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la hambruna"
+    },
+    "right": {
+     "kind": "text",
+     "text": "famine"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "impedir (impido)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to stop, to prevent"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "indecoroso"
+    },
+    "right": {
+     "kind": "text",
+     "text": "unseemly"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "inducir conductas (induzco)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to incite a certain behaviour"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "inédito"
+    },
+    "right": {
+     "kind": "text",
+     "text": "unpublished"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el jefe de Estado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "head of state"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la letra"
+    },
+    "right": {
+     "kind": "text",
+     "text": "lyrics"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "malsonante"
+    },
+    "right": {
+     "kind": "text",
+     "text": "vulgar, rude, coarse"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "los maquis"
+    },
+    "right": {
+     "kind": "text",
+     "text": "resistance movement"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el martillo y la hoz"
+    },
+    "right": {
+     "kind": "text",
+     "text": "hammer and sickle"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el/la militante"
+    },
+    "right": {
+     "kind": "text",
+     "text": "activist"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el NODO"
+    },
+    "right": {
+     "kind": "text",
+     "text": "newsreel (run by Franco)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "padecer (padezco)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to endure, to put up with"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el parte"
+    },
+    "right": {
+     "kind": "text",
+     "text": "report"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "pasar hambre"
+    },
+    "right": {
+     "kind": "text",
+     "text": "suffer from hunger"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el pitido"
+    },
+    "right": {
+     "kind": "text",
+     "text": "beep"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el preso"
+    },
+    "right": {
+     "kind": "text",
+     "text": "prisoner"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "prestar apoyo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to provide support"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "propagar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to spread"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "radiable"
+    },
+    "right": {
+     "kind": "text",
+     "text": "suitable for broadcasting"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el recorte"
+    },
+    "right": {
+     "kind": "text",
+     "text": "cut"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el refugio"
+    },
+    "right": {
+     "kind": "text",
+     "text": "shelter"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el régimen franquista"
+    },
+    "right": {
+     "kind": "text",
+     "text": "the Franco regime"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la represalia"
+    },
+    "right": {
+     "kind": "text",
+     "text": "reprisal, retaliation"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "requisar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to confiscate"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la retaguardia republicana"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Republican rear-guard"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "retirar del mercado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to withdraw from the market"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "retocar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to tweak"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "rodar (ruedo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to film"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "los rojos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Republicans, ‘reds’"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el rombo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "diamond (used to warn of scenes with adult content)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la Sección Femenina"
+    },
+    "right": {
+     "kind": "text",
+     "text": "women’s section of the Falange"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "los sublevados"
+    },
+    "right": {
+     "kind": "text",
+     "text": "rebels"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la tachadura"
+    },
+    "right": {
+     "kind": "text",
+     "text": "crossing-out"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tapar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to cover up"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "taquillero"
+    },
+    "right": {
+     "kind": "text",
+     "text": "box-office earner, hit"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tener pudor (tengo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be prudish"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el tocadiscos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "record-player"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "vetar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to forbid"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "vigilar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to guard, invigilate"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

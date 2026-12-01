@@ -1,94 +1,84 @@
 {
-  "set": {
-    "id": "79d9d521-2eca-4c33-b6f5-dcba3387fdce",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 8 Module 4: ¡No es justo! (It's not fair!)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "0ce49899-7dc5-4d27-967b-5839137f65b0",
-        "left": {
-          "kind": "text",
-          "text": "Estoy de acuerdo..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I agree..."
-        }
-      },
-      {
-        "id": "5a3b2a46-33a9-4160-b167-3d777eb972d1",
-        "left": {
-          "kind": "text",
-          "text": "con tu madre/padre"
-        },
-        "right": {
-          "kind": "text",
-          "text": "with your mother/father"
-        }
-      },
-      {
-        "id": "a031e13d-ef64-49f8-960e-12b3ff56d165",
-        "left": {
-          "kind": "text",
-          "text": "con tus padres"
-        },
-        "right": {
-          "kind": "text",
-          "text": "with your parents"
-        }
-      },
-      {
-        "id": "6efba562-a3da-4e27-899f-bed3cf72faed",
-        "left": {
-          "kind": "text",
-          "text": "contigo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "with you"
-        }
-      },
-      {
-        "id": "1aa80c55-7f13-4ea2-ad06-874c35b95801",
-        "left": {
-          "kind": "text",
-          "text": "Eres demasiado joven."
-        },
-        "right": {
-          "kind": "text",
-          "text": "You're too young."
-        }
-      },
-      {
-        "id": "87cd0e04-8a4d-4e41-a15f-9ffb0051e06b",
-        "left": {
-          "kind": "text",
-          "text": "En mi opinión, tienes razón."
-        },
-        "right": {
-          "kind": "text",
-          "text": "In my opinion, you're right."
-        }
-      },
-      {
-        "id": "87d17947-4b4f-44b9-9880-878f6074e5a0",
-        "left": {
-          "kind": "text",
-          "text": "¿Tú qué opinas?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What do you think?"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 8 Module 4: ¡No es justo! (It's not fair!)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "Estoy de acuerdo..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I agree..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "con tu madre/padre"
+    },
+    "right": {
+     "kind": "text",
+     "text": "with your mother/father"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "con tus padres"
+    },
+    "right": {
+     "kind": "text",
+     "text": "with your parents"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "contigo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "with you"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Eres demasiado joven."
+    },
+    "right": {
+     "kind": "text",
+     "text": "You're too young."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "En mi opinión, tienes razón."
+    },
+    "right": {
+     "kind": "text",
+     "text": "In my opinion, you're right."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Tú qué opinas?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What do you think?"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

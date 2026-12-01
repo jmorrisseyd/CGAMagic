@@ -1,325 +1,294 @@
 {
-  "set": {
-    "id": "029de651-cdc0-4393-8073-20978d96f5fb",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish A Level Unidad 11 - La dictadura franquista: 11.2 Bajo el control franquista desaparece la prensa libre",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "43de9c1f-abb8-45e2-a018-389f56f83eb1",
-        "left": {
-          "kind": "text",
-          "text": "abuchear"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to boo"
-        }
-      },
-      {
-        "id": "e86cbb8c-2a16-4fae-b3a9-4bbdadfe4c00",
-        "left": {
-          "kind": "text",
-          "text": "el acuerdo tácito"
-        },
-        "right": {
-          "kind": "text",
-          "text": "tacit agreement"
-        }
-      },
-      {
-        "id": "a40f82f9-bb02-48dc-9ac7-07b1939e8ba2",
-        "left": {
-          "kind": "text",
-          "text": "agobiante"
-        },
-        "right": {
-          "kind": "text",
-          "text": "suffocating"
-        }
-      },
-      {
-        "id": "5f228204-26f1-476a-83a1-5eccc4307d80",
-        "left": {
-          "kind": "text",
-          "text": "amenazar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to threaten"
-        }
-      },
-      {
-        "id": "7c765aec-46af-43dd-acac-2f6c78065aa4",
-        "left": {
-          "kind": "text",
-          "text": "asfixiante"
-        },
-        "right": {
-          "kind": "text",
-          "text": "asphyxiating"
-        }
-      },
-      {
-        "id": "9e6a60b0-de3e-498d-9394-0d0bff58a1eb",
-        "left": {
-          "kind": "text",
-          "text": "cómplice"
-        },
-        "right": {
-          "kind": "text",
-          "text": "complicit"
-        }
-      },
-      {
-        "id": "03e6ed13-8817-4f65-9b37-5946ba0b5c1e",
-        "left": {
-          "kind": "text",
-          "text": "consciente"
-        },
-        "right": {
-          "kind": "text",
-          "text": "conscious"
-        }
-      },
-      {
-        "id": "08c05a3c-f02d-4529-91bb-890b530c46fe",
-        "left": {
-          "kind": "text",
-          "text": "la contienda"
-        },
-        "right": {
-          "kind": "text",
-          "text": "conflict"
-        }
-      },
-      {
-        "id": "729a51be-22ac-4afd-a525-fe062c233a02",
-        "left": {
-          "kind": "text",
-          "text": "la correa de transmisión"
-        },
-        "right": {
-          "kind": "text",
-          "text": "conveyor belt"
-        }
-      },
-      {
-        "id": "08683636-dbfa-4df6-a812-5ccd1cce813d",
-        "left": {
-          "kind": "text",
-          "text": "la designación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "appointment"
-        }
-      },
-      {
-        "id": "55927a29-90aa-44b2-a45f-02e2281af009",
-        "left": {
-          "kind": "text",
-          "text": "destituir (destituyo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to dismiss, sack"
-        }
-      },
-      {
-        "id": "c743c17d-c277-4ade-9b36-8962c5806216",
-        "left": {
-          "kind": "text",
-          "text": "difundir"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to pass on (information)"
-        }
-      },
-      {
-        "id": "3919ac9d-a3ad-45a2-a6f9-407313d88e34",
-        "left": {
-          "kind": "text",
-          "text": "la dureza"
-        },
-        "right": {
-          "kind": "text",
-          "text": "harshness"
-        }
-      },
-      {
-        "id": "18739554-dfb7-465a-ac15-4a3e71bff364",
-        "left": {
-          "kind": "text",
-          "text": "enterarse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to become aware"
-        }
-      },
-      {
-        "id": "e47a2a98-9eaa-40a6-96b0-251e385531cc",
-        "left": {
-          "kind": "text",
-          "text": "férreo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "strict"
-        }
-      },
-      {
-        "id": "5469b81f-eb45-4f86-9f26-7491de437313",
-        "left": {
-          "kind": "text",
-          "text": "gracioso"
-        },
-        "right": {
-          "kind": "text",
-          "text": "amusing"
-        }
-      },
-      {
-        "id": "c2e33014-d510-4cbd-b1c8-df29289e8143",
-        "left": {
-          "kind": "text",
-          "text": "incautarse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to confiscate"
-        }
-      },
-      {
-        "id": "91e962ff-bc13-465c-833c-29a02e19e93e",
-        "left": {
-          "kind": "text",
-          "text": "inhabilitar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to ban"
-        }
-      },
-      {
-        "id": "9ab6d4b2-6391-4876-b8c6-8e344b28ddf5",
-        "left": {
-          "kind": "text",
-          "text": "inquietante"
-        },
-        "right": {
-          "kind": "text",
-          "text": "worrying"
-        }
-      },
-      {
-        "id": "def39fb1-22ee-4621-9a5a-24a7d5333dbf",
-        "left": {
-          "kind": "text",
-          "text": "la ley de prensa"
-        },
-        "right": {
-          "kind": "text",
-          "text": "press law"
-        }
-      },
-      {
-        "id": "c6250e4e-61c5-49b6-adb3-fb1c7e98dd29",
-        "left": {
-          "kind": "text",
-          "text": "pretender"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to intend"
-        }
-      },
-      {
-        "id": "2ae8cb11-bd28-4087-a69b-db8d10250d56",
-        "left": {
-          "kind": "text",
-          "text": "la promulgación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "passing (law)"
-        }
-      },
-      {
-        "id": "25521512-c770-4d33-be0b-0982a8afbf73",
-        "left": {
-          "kind": "text",
-          "text": "reclamar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to demand"
-        }
-      },
-      {
-        "id": "98d8d315-9814-41f6-8734-0e16ac20588d",
-        "left": {
-          "kind": "text",
-          "text": "recurrir"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to appeal"
-        }
-      },
-      {
-        "id": "15d18426-f638-4a38-b74a-933372af7e34",
-        "left": {
-          "kind": "text",
-          "text": "reglamentar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to regulate"
-        }
-      },
-      {
-        "id": "e4172e41-7590-4cf4-9a4f-5ad2c93f9f44",
-        "left": {
-          "kind": "text",
-          "text": "el sacerdote"
-        },
-        "right": {
-          "kind": "text",
-          "text": "priest"
-        }
-      },
-      {
-        "id": "bf02e4f1-2b66-46a6-9a0a-b4b9956a6ca1",
-        "left": {
-          "kind": "text",
-          "text": "sublevado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "rebel"
-        }
-      },
-      {
-        "id": "fdfd5601-bb16-4eed-a629-e5cf662f0bd1",
-        "left": {
-          "kind": "text",
-          "text": "la tutela"
-        },
-        "right": {
-          "kind": "text",
-          "text": "supervision"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish A Level Unidad 11 - La dictadura franquista: 11.2 Bajo el control franquista desaparece la prensa libre",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "abuchear"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to boo"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el acuerdo tácito"
+    },
+    "right": {
+     "kind": "text",
+     "text": "tacit agreement"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "agobiante"
+    },
+    "right": {
+     "kind": "text",
+     "text": "suffocating"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "amenazar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to threaten"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "asfixiante"
+    },
+    "right": {
+     "kind": "text",
+     "text": "asphyxiating"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "cómplice"
+    },
+    "right": {
+     "kind": "text",
+     "text": "complicit"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "consciente"
+    },
+    "right": {
+     "kind": "text",
+     "text": "conscious"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la contienda"
+    },
+    "right": {
+     "kind": "text",
+     "text": "conflict"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la correa de transmisión"
+    },
+    "right": {
+     "kind": "text",
+     "text": "conveyor belt"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la designación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "appointment"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "destituir (destituyo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to dismiss, sack"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "difundir"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to pass on (information)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la dureza"
+    },
+    "right": {
+     "kind": "text",
+     "text": "harshness"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "enterarse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to become aware"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "férreo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "strict"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "gracioso"
+    },
+    "right": {
+     "kind": "text",
+     "text": "amusing"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "incautarse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to confiscate"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "inhabilitar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to ban"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "inquietante"
+    },
+    "right": {
+     "kind": "text",
+     "text": "worrying"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la ley de prensa"
+    },
+    "right": {
+     "kind": "text",
+     "text": "press law"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "pretender"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to intend"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la promulgación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "passing (law)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "reclamar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to demand"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "recurrir"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to appeal"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "reglamentar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to regulate"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el sacerdote"
+    },
+    "right": {
+     "kind": "text",
+     "text": "priest"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sublevado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "rebel"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la tutela"
+    },
+    "right": {
+     "kind": "text",
+     "text": "supervision"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

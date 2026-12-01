@@ -1,193 +1,174 @@
 {
-  "set": {
-    "id": "b2db3f12-773f-4fc8-b8f8-f57b41d4792e",
-    "kind": "match",
-    "template": "text-match",
-    "title": "French Year 7 Module 6: Le week-end (The weekend)",
-    "leftLabel": "French",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "19f9a563-a560-4ca6-84a1-576418144c1f",
-        "left": {
-          "kind": "text",
-          "text": "J'aime/Je n'aime pas ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I like/don't like ..."
-        }
-      },
-      {
-        "id": "e6fdee0c-85a5-4ae3-9b63-1540ca730cb2",
-        "left": {
-          "kind": "text",
-          "text": "faire de la planche à voile"
-        },
-        "right": {
-          "kind": "text",
-          "text": "going windsurfing"
-        }
-      },
-      {
-        "id": "9d556d18-cc71-4217-b92c-42de38c0fb23",
-        "left": {
-          "kind": "text",
-          "text": "faire du judo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "doing judo"
-        }
-      },
-      {
-        "id": "3051c1f9-67d1-45db-b076-2205d65cbda6",
-        "left": {
-          "kind": "text",
-          "text": "faire du skate"
-        },
-        "right": {
-          "kind": "text",
-          "text": "skateboarding"
-        }
-      },
-      {
-        "id": "a7c5deb5-844f-4a49-a91e-9fcb6827e147",
-        "left": {
-          "kind": "text",
-          "text": "faire du ski"
-        },
-        "right": {
-          "kind": "text",
-          "text": "going skiing"
-        }
-      },
-      {
-        "id": "aa3871e1-e0f4-493d-8044-5b0f10613a8e",
-        "left": {
-          "kind": "text",
-          "text": "faire du sport"
-        },
-        "right": {
-          "kind": "text",
-          "text": "doing sport"
-        }
-      },
-      {
-        "id": "fd0475ed-2a9b-4761-8102-195b1044d6a9",
-        "left": {
-          "kind": "text",
-          "text": "faire du vélo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "cycling"
-        }
-      },
-      {
-        "id": "948d67fb-f058-4905-876f-92ab336ae4a0",
-        "left": {
-          "kind": "text",
-          "text": "faire la cuisine"
-        },
-        "right": {
-          "kind": "text",
-          "text": "doing the cooking"
-        }
-      },
-      {
-        "id": "ea50ff06-aec3-46e2-bc05-8a4f885d5d65",
-        "left": {
-          "kind": "text",
-          "text": "faire les magasins"
-        },
-        "right": {
-          "kind": "text",
-          "text": "going shopping"
-        }
-      },
-      {
-        "id": "8f1e1b06-9f41-44d7-a358-5abe5e5f4a54",
-        "left": {
-          "kind": "text",
-          "text": "envoyer des textos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "texting"
-        }
-      },
-      {
-        "id": "96c180c1-7500-4f0e-9600-0c8ec4fa8f56",
-        "left": {
-          "kind": "text",
-          "text": "jouer sur l'ordinateur"
-        },
-        "right": {
-          "kind": "text",
-          "text": "playing on the computer"
-        }
-      },
-      {
-        "id": "e4fabd97-87de-4857-ac39-7d0fbc767d88",
-        "left": {
-          "kind": "text",
-          "text": "regarder des DVD"
-        },
-        "right": {
-          "kind": "text",
-          "text": "watching DVDs"
-        }
-      },
-      {
-        "id": "b5ecb3d8-a7f7-4ebe-af88-af1565961bb8",
-        "left": {
-          "kind": "text",
-          "text": "surfer sur l'Internet"
-        },
-        "right": {
-          "kind": "text",
-          "text": "surfing the Internet"
-        }
-      },
-      {
-        "id": "8d104c1e-9971-4205-81fe-8ce9fe08b17c",
-        "left": {
-          "kind": "text",
-          "text": "la lecture"
-        },
-        "right": {
-          "kind": "text",
-          "text": "reading"
-        }
-      },
-      {
-        "id": "25589d96-6f9c-47f5-bb76-76f80c3f5ff9",
-        "left": {
-          "kind": "text",
-          "text": "la console de jeu"
-        },
-        "right": {
-          "kind": "text",
-          "text": "games console"
-        }
-      },
-      {
-        "id": "1d3cd2d8-5a64-4d18-aa7e-25fa2d9ab1af",
-        "left": {
-          "kind": "text",
-          "text": "les loisirs"
-        },
-        "right": {
-          "kind": "text",
-          "text": "leisure activities"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "French Year 7 Module 6: Le week-end (The weekend)",
+  "leftLabel": "French",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "J'aime/Je n'aime pas ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I like/don't like ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "faire de la planche à voile"
+    },
+    "right": {
+     "kind": "text",
+     "text": "going windsurfing"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "faire du judo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "doing judo"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "faire du skate"
+    },
+    "right": {
+     "kind": "text",
+     "text": "skateboarding"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "faire du ski"
+    },
+    "right": {
+     "kind": "text",
+     "text": "going skiing"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "faire du sport"
+    },
+    "right": {
+     "kind": "text",
+     "text": "doing sport"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "faire du vélo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "cycling"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "faire la cuisine"
+    },
+    "right": {
+     "kind": "text",
+     "text": "doing the cooking"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "faire les magasins"
+    },
+    "right": {
+     "kind": "text",
+     "text": "going shopping"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "envoyer des textos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "texting"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "jouer sur l'ordinateur"
+    },
+    "right": {
+     "kind": "text",
+     "text": "playing on the computer"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "regarder des DVD"
+    },
+    "right": {
+     "kind": "text",
+     "text": "watching DVDs"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "surfer sur l'Internet"
+    },
+    "right": {
+     "kind": "text",
+     "text": "surfing the Internet"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la lecture"
+    },
+    "right": {
+     "kind": "text",
+     "text": "reading"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la console de jeu"
+    },
+    "right": {
+     "kind": "text",
+     "text": "games console"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "les loisirs"
+    },
+    "right": {
+     "kind": "text",
+     "text": "leisure activities"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

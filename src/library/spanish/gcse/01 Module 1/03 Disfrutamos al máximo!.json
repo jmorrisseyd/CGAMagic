@@ -1,468 +1,424 @@
 {
-  "set": {
-    "id": "73f8310a-ea27-477a-b984-288ba441e157",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish GCSE Module 1: ¡Disfrutamos al máximo!",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "2689febe-fb1f-45c2-bac7-e402e4f69a4d",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué actividades te gusta hacer?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What activities do you like doing?"
-        }
-      },
-      {
-        "id": "cbe53a36-8898-4049-90c0-c4701db2102b",
-        "left": {
-          "kind": "text",
-          "text": "(No) Me gusta (mucho) ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I (don't) (really) like ..."
-        }
-      },
-      {
-        "id": "6fa5ea1c-bb51-403f-a2d9-c4ec078780a5",
-        "left": {
-          "kind": "text",
-          "text": "(No) Me encanta ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I (don't) love ..."
-        }
-      },
-      {
-        "id": "24766bcd-25f1-474d-a3f0-f77c606d123f",
-        "left": {
-          "kind": "text",
-          "text": "(No) Me interesa (nada) ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I am (not) interested in ... (at all) ..."
-        }
-      },
-      {
-        "id": "42d99344-8cc5-4c64-bd90-dce24e5db427",
-        "left": {
-          "kind": "text",
-          "text": "Prefiero / Preferimos ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I prefer / We prefer ..."
-        }
-      },
-      {
-        "id": "c393237b-a579-4a77-a672-e9efe8947518",
-        "left": {
-          "kind": "text",
-          "text": "escuchar música/mis canciones favoritas"
-        },
-        "right": {
-          "kind": "text",
-          "text": "listening to music/my favourite songs"
-        }
-      },
-      {
-        "id": "8d74c723-746b-4f03-ad26-7f59c52a9cae",
-        "left": {
-          "kind": "text",
-          "text": "estar en casa con mi familia"
-        },
-        "right": {
-          "kind": "text",
-          "text": "being at home with my family"
-        }
-      },
-      {
-        "id": "3e7a0bd0-81ed-4221-8f6c-26969b390ed4",
-        "left": {
-          "kind": "text",
-          "text": "hacer ciclismo / ir a conciertos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "going cycling / going to concerts"
-        }
-      },
-      {
-        "id": "6c089959-1b73-4819-b7ab-95dc4214337e",
-        "left": {
-          "kind": "text",
-          "text": "jugar al fútbol/voleibol/tenis"
-        },
-        "right": {
-          "kind": "text",
-          "text": "playing football/volleyball/ tennis"
-        }
-      },
-      {
-        "id": "71c028b1-05ec-4139-8374-0622890da9d8",
-        "left": {
-          "kind": "text",
-          "text": "montar a caballo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "horse riding"
-        }
-      },
-      {
-        "id": "8c7de1f5-8278-41be-8ad9-0c167aa3e4f6",
-        "left": {
-          "kind": "text",
-          "text": "salir con mis amigos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "going out with my friends"
-        }
-      },
-      {
-        "id": "aebc3285-da01-4690-b976-6460f6711551",
-        "left": {
-          "kind": "text",
-          "text": "ver películas en mi portátil/ móvil"
-        },
-        "right": {
-          "kind": "text",
-          "text": "watching films on my laptop/mobile"
-        }
-      },
-      {
-        "id": "608cc63c-4af4-4d42-9419-e85b8485a45a",
-        "left": {
-          "kind": "text",
-          "text": "ver películas/una comedia en el cine"
-        },
-        "right": {
-          "kind": "text",
-          "text": "watching films/a comedy in the cinema"
-        }
-      },
-      {
-        "id": "28ab9b9a-a886-45b0-84ee-98e711b8ab86",
-        "left": {
-          "kind": "text",
-          "text": "leer (libros/novelas de ...)."
-        },
-        "right": {
-          "kind": "text",
-          "text": "reading (... books/novels)."
-        }
-      },
-      {
-        "id": "593ba434-da1e-49a7-b1e9-8dc1461427f9",
-        "left": {
-          "kind": "text",
-          "text": "(No) Hago muchas actividades"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I (don't) do many activities"
-        }
-      },
-      {
-        "id": "e6fccd07-549c-4f80-91bd-84efcfffea7d",
-        "left": {
-          "kind": "text",
-          "text": "porque es/son ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "because it is/they are ..."
-        }
-      },
-      {
-        "id": "1d67e949-fcab-42b7-91a1-659b65046cde",
-        "left": {
-          "kind": "text",
-          "text": "aburrido/a(s) / difícil(es)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "boring / difficult"
-        }
-      },
-      {
-        "id": "acfaf1d2-ba0d-464b-8674-aed9dcedfdd3",
-        "left": {
-          "kind": "text",
-          "text": "divertido/a(s)/ emocionante(s)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "fun / exciting"
-        }
-      },
-      {
-        "id": "9b1d582e-c3fb-486b-83a0-81c2a7685c85",
-        "left": {
-          "kind": "text",
-          "text": "fácil(es) / guay"
-        },
-        "right": {
-          "kind": "text",
-          "text": "easy / cool"
-        }
-      },
-      {
-        "id": "63c9b093-e75c-4b14-a5a5-16441935b2aa",
-        "left": {
-          "kind": "text",
-          "text": "relajante(s) / terrible(s)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "relaxing / terrible"
-        }
-      },
-      {
-        "id": "8bbf8e68-16bb-40dd-af54-d198516194c4",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué deportes haces?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What sports do you do?"
-        }
-      },
-      {
-        "id": "680059cd-1efe-4500-834b-d758b8e95bf4",
-        "left": {
-          "kind": "text",
-          "text": "Juego al/a la ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I play ..."
-        }
-      },
-      {
-        "id": "9f95e6da-90c4-4ea2-ad96-8160414d6788",
-        "left": {
-          "kind": "text",
-          "text": "Practico / Hago ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I practise / I do ..."
-        }
-      },
-      {
-        "id": "ad1af147-d70f-4caa-acb0-e3e1a9225bea",
-        "left": {
-          "kind": "text",
-          "text": "(el) atletismo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "athletics"
-        }
-      },
-      {
-        "id": "84f12255-3bbb-48ce-bae6-2d632f23a8b3",
-        "left": {
-          "kind": "text",
-          "text": "(el) baile / ciclismo / deporte"
-        },
-        "right": {
-          "kind": "text",
-          "text": "dance / cycling / sport"
-        }
-      },
-      {
-        "id": "a91ebf68-e2c0-406e-846a-3d435e9610e8",
-        "left": {
-          "kind": "text",
-          "text": "(el) fútbol / baloncesto / tenis"
-        },
-        "right": {
-          "kind": "text",
-          "text": "football / basketball / tennis"
-        }
-      },
-      {
-        "id": "5cd41d91-46f2-4ab9-9d63-6da37eeca32b",
-        "left": {
-          "kind": "text",
-          "text": "(la) natación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "swimming"
-        }
-      },
-      {
-        "id": "1d382fff-d33f-48b9-84ce-b995020be483",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué te gusta hacer en tu tiempo libre?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What do you like doing in your free time?"
-        }
-      },
-      {
-        "id": "c106e6cc-87ef-4f7f-9bc7-2c7e98393464",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué actividades haces en tu tiempo libre?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What activities do you do in your free time?"
-        }
-      },
-      {
-        "id": "de1bca49-c6da-41ed-8301-3492552dee23",
-        "left": {
-          "kind": "text",
-          "text": "En mi tiempo libre ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "In my free time ..."
-        }
-      },
-      {
-        "id": "9177913b-d91b-4f27-b024-77ed2a7c7c06",
-        "left": {
-          "kind": "text",
-          "text": "Si tengo / tenemos tiempo, ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "If I / we have time, ..."
-        }
-      },
-      {
-        "id": "ec19d593-4ef4-4781-8aec-1647f0b1bc80",
-        "left": {
-          "kind": "text",
-          "text": "Si tengo / tenemos dinero, ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "If I / we have money, ..."
-        }
-      },
-      {
-        "id": "50d1d32d-b972-4a40-b3df-a33d605f0315",
-        "left": {
-          "kind": "text",
-          "text": "voy / vamos al/a la ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I / we go to the ..."
-        }
-      },
-      {
-        "id": "e6f88dd6-6277-4f90-922e-d37e21d068a2",
-        "left": {
-          "kind": "text",
-          "text": "leo / veo / bailo / escucho..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I read / watch / dance / listen to ..."
-        }
-      },
-      {
-        "id": "a9c78bf1-c24e-4ae1-93b4-fa505834d7ce",
-        "left": {
-          "kind": "text",
-          "text": "juego al/a la / hago ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I play / do ..."
-        }
-      },
-      {
-        "id": "dbeb4e67-b3e5-46d3-8e6d-0ba3d04b90b5",
-        "left": {
-          "kind": "text",
-          "text": "porque me ayuda a ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "because it helps me to ..."
-        }
-      },
-      {
-        "id": "5dd33457-9b23-4bab-957b-51d7691c1833",
-        "left": {
-          "kind": "text",
-          "text": "estar en forma"
-        },
-        "right": {
-          "kind": "text",
-          "text": "keep fit"
-        }
-      },
-      {
-        "id": "781d931f-c8e1-4653-bcf1-e8986a64505b",
-        "left": {
-          "kind": "text",
-          "text": "olvidarme de todo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "forget everything"
-        }
-      },
-      {
-        "id": "30b491e7-f872-4fe9-b262-960b85ce5f06",
-        "left": {
-          "kind": "text",
-          "text": "mantenerme en contacto con ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "stay in touch with ..."
-        }
-      },
-      {
-        "id": "35616bfe-8e44-4336-aa36-f4dacd59e7af",
-        "left": {
-          "kind": "text",
-          "text": "¿Eres miembro de algún club?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Are you a member of a club?"
-        }
-      },
-      {
-        "id": "566114b4-4680-47ce-abe3-f85063404d8e",
-        "left": {
-          "kind": "text",
-          "text": "Soy miembro de un equipo (local)."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I am a member of a (home) team."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish GCSE Module 1: ¡Disfrutamos al máximo!",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué actividades te gusta hacer?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What activities do you like doing?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(No) Me gusta (mucho) ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I (don't) (really) like ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(No) Me encanta ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I (don't) love ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(No) Me interesa (nada) ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I am (not) interested in ... (at all) ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Prefiero / Preferimos ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I prefer / We prefer ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "escuchar música/mis canciones favoritas"
+    },
+    "right": {
+     "kind": "text",
+     "text": "listening to music/my favourite songs"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "estar en casa con mi familia"
+    },
+    "right": {
+     "kind": "text",
+     "text": "being at home with my family"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hacer ciclismo / ir a conciertos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "going cycling / going to concerts"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "jugar al fútbol/voleibol/tenis"
+    },
+    "right": {
+     "kind": "text",
+     "text": "playing football/volleyball/ tennis"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "montar a caballo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "horse riding"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "salir con mis amigos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "going out with my friends"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ver películas en mi portátil/ móvil"
+    },
+    "right": {
+     "kind": "text",
+     "text": "watching films on my laptop/mobile"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ver películas/una comedia en el cine"
+    },
+    "right": {
+     "kind": "text",
+     "text": "watching films/a comedy in the cinema"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "leer (libros/novelas de ...)."
+    },
+    "right": {
+     "kind": "text",
+     "text": "reading (... books/novels)."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(No) Hago muchas actividades"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I (don't) do many activities"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "porque es/son ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "because it is/they are ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "aburrido/a(s) / difícil(es)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "boring / difficult"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "divertido/a(s)/ emocionante(s)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "fun / exciting"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "fácil(es) / guay"
+    },
+    "right": {
+     "kind": "text",
+     "text": "easy / cool"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "relajante(s) / terrible(s)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "relaxing / terrible"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué deportes haces?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What sports do you do?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Juego al/a la ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I play ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Practico / Hago ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I practise / I do ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(el) atletismo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "athletics"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(el) baile / ciclismo / deporte"
+    },
+    "right": {
+     "kind": "text",
+     "text": "dance / cycling / sport"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(el) fútbol / baloncesto / tenis"
+    },
+    "right": {
+     "kind": "text",
+     "text": "football / basketball / tennis"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(la) natación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "swimming"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué te gusta hacer en tu tiempo libre?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What do you like doing in your free time?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué actividades haces en tu tiempo libre?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What activities do you do in your free time?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "En mi tiempo libre ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "In my free time ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Si tengo / tenemos tiempo, ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "If I / we have time, ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Si tengo / tenemos dinero, ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "If I / we have money, ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "voy / vamos al/a la ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I / we go to the ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "leo / veo / bailo / escucho..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I read / watch / dance / listen to ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "juego al/a la / hago ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I play / do ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "porque me ayuda a ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "because it helps me to ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "estar en forma"
+    },
+    "right": {
+     "kind": "text",
+     "text": "keep fit"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "olvidarme de todo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "forget everything"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mantenerme en contacto con ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "stay in touch with ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Eres miembro de algún club?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Are you a member of a club?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Soy miembro de un equipo (local)."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I am a member of a (home) team."
+    }
+   }
+  ]
+ },
+ "media": {}
 }

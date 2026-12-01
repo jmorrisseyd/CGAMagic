@@ -1,270 +1,244 @@
 {
-  "set": {
-    "id": "2c0dc776-ca34-417c-a47a-8bc73f7062f0",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 9 Module 4: Mis derechos (My rights)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "d502cabe-d1ca-46a8-9eba-cb8909960eaf",
-        "left": {
-          "kind": "text",
-          "text": "Tengo derecho..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I have the right..."
-        }
-      },
-      {
-        "id": "f2a4c56a-dd74-4703-a79a-3d6cb5e1fcf2",
-        "left": {
-          "kind": "text",
-          "text": "al amor y a la familia"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to love and to family"
-        }
-      },
-      {
-        "id": "fc641f19-1768-474c-bcb6-9a1283dc1d7f",
-        "left": {
-          "kind": "text",
-          "text": "al juego"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to play"
-        }
-      },
-      {
-        "id": "46803517-cce5-4915-9ddf-71f153b03f03",
-        "left": {
-          "kind": "text",
-          "text": "a la educación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to education"
-        }
-      },
-      {
-        "id": "077f4177-2f4d-4d7e-a54e-9d0ffe94b241",
-        "left": {
-          "kind": "text",
-          "text": "a la libertad de expresión"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to freedom of expression"
-        }
-      },
-      {
-        "id": "f6fff6a2-06db-4192-812f-4d558915039f",
-        "left": {
-          "kind": "text",
-          "text": "a un medio ambiente sano"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to a healthy environment"
-        }
-      },
-      {
-        "id": "0c825b94-b9ff-4d7c-8b15-67a380e22a4a",
-        "left": {
-          "kind": "text",
-          "text": "a vivir en armonía"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to live in harmony"
-        }
-      },
-      {
-        "id": "7bc5ad3c-c762-426b-999b-bcfa9ef49aed",
-        "left": {
-          "kind": "text",
-          "text": "No puedo..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I cannot..."
-        }
-      },
-      {
-        "id": "86e733fc-ca91-4783-8f6e-d402fba44cca",
-        "left": {
-          "kind": "text",
-          "text": "dar mi opinión"
-        },
-        "right": {
-          "kind": "text",
-          "text": "give my opinion"
-        }
-      },
-      {
-        "id": "a1169f79-1a96-4b81-b1f1-bd5552a02e54",
-        "left": {
-          "kind": "text",
-          "text": "jugar con mis hermanos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "play with my brothers and sisters"
-        }
-      },
-      {
-        "id": "11b608a3-4c07-46cd-b4ef-d56b76b4ff18",
-        "left": {
-          "kind": "text",
-          "text": "salir solo/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go out alone"
-        }
-      },
-      {
-        "id": "1f08f278-aa52-41a6-b24f-fefe86a4307f",
-        "left": {
-          "kind": "text",
-          "text": "dormir"
-        },
-        "right": {
-          "kind": "text",
-          "text": "sleep"
-        }
-      },
-      {
-        "id": "c3fdb2fd-afb6-4d18-93bb-19a2a6cf88c7",
-        "left": {
-          "kind": "text",
-          "text": "ir al insti(tuto)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go to school"
-        }
-      },
-      {
-        "id": "84895fbd-3d69-49a1-9608-940940a6f133",
-        "left": {
-          "kind": "text",
-          "text": "respirar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "breathe"
-        }
-      },
-      {
-        "id": "37b27a0e-5497-4646-aaf9-4423415efc7a",
-        "left": {
-          "kind": "text",
-          "text": "porque..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "because..."
-        }
-      },
-      {
-        "id": "842e2574-d221-4074-86e6-6ec0deae29b7",
-        "left": {
-          "kind": "text",
-          "text": "soy chico/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I am a boy/girl"
-        }
-      },
-      {
-        "id": "33bf8a8b-6f82-4a57-8cf2-ddcd7c3f36b3",
-        "left": {
-          "kind": "text",
-          "text": "tengo que ganar dinero"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I have to earn money"
-        }
-      },
-      {
-        "id": "ddda68dc-d9f3-462c-9846-02c73e46f8e5",
-        "left": {
-          "kind": "text",
-          "text": "hay mucha violencia en mi ciudad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "there is a lot of violence in my city"
-        }
-      },
-      {
-        "id": "07f8064c-b7d0-425d-bf9d-dc0da4aa724a",
-        "left": {
-          "kind": "text",
-          "text": "mi padre grita mucho"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my dad shouts a lot"
-        }
-      },
-      {
-        "id": "d357b6f7-91b4-4cc7-b582-a84a44c6d23e",
-        "left": {
-          "kind": "text",
-          "text": "tengo que trabajar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I have to work"
-        }
-      },
-      {
-        "id": "481f46e3-4b79-442b-928d-62bbf95dfcda",
-        "left": {
-          "kind": "text",
-          "text": "el aire está contaminado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "the air is polluted"
-        }
-      },
-      {
-        "id": "8f2faf76-ce1d-4d5a-b6c6-5771a235a7bc",
-        "left": {
-          "kind": "text",
-          "text": "No es justo porque..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It isn't fair because..."
-        }
-      },
-      {
-        "id": "72a78ab6-9908-4214-ae1f-e40df2801107",
-        "left": {
-          "kind": "text",
-          "text": "Es inaceptable porque..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It is unacceptable because..."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 9 Module 4: Mis derechos (My rights)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "Tengo derecho..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I have the right..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "al amor y a la familia"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to love and to family"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "al juego"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to play"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "a la educación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to education"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "a la libertad de expresión"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to freedom of expression"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "a un medio ambiente sano"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to a healthy environment"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "a vivir en armonía"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to live in harmony"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "No puedo..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I cannot..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "dar mi opinión"
+    },
+    "right": {
+     "kind": "text",
+     "text": "give my opinion"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "jugar con mis hermanos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "play with my brothers and sisters"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "salir solo/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go out alone"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "dormir"
+    },
+    "right": {
+     "kind": "text",
+     "text": "sleep"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ir al insti(tuto)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go to school"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "respirar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "breathe"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "porque..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "because..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "soy chico/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I am a boy/girl"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tengo que ganar dinero"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I have to earn money"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hay mucha violencia en mi ciudad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "there is a lot of violence in my city"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mi padre grita mucho"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my dad shouts a lot"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tengo que trabajar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I have to work"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el aire está contaminado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "the air is polluted"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "No es justo porque..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It isn't fair because..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Es inaceptable porque..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It is unacceptable because..."
+    }
+   }
+  ]
+ },
+ "media": {}
 }

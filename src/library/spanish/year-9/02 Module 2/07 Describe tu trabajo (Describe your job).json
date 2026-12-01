@@ -1,204 +1,184 @@
 {
-  "set": {
-    "id": "53fb33eb-3137-40c8-8c42-8f33924407f7",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 9 Module 2: Describe tu trabajo (Describe your job)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "3d8f4851-a179-4da9-ad37-72c8b7e41259",
-        "left": {
-          "kind": "text",
-          "text": "¿En qué trabajas?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What do you do for a living?"
-        }
-      },
-      {
-        "id": "1d377b34-9326-4de0-935a-d4704d1040d8",
-        "left": {
-          "kind": "text",
-          "text": "¿Por qué decidiste ser...?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Why did you decide to be a...?"
-        }
-      },
-      {
-        "id": "187481e2-747f-482f-adc8-6d4569e03f63",
-        "left": {
-          "kind": "text",
-          "text": "Me gusta mucho... y por eso decidí ser..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I really like... and so I decided to be a..."
-        }
-      },
-      {
-        "id": "3e36b7ba-6bc1-43f9-befe-12fd7025dfaa",
-        "left": {
-          "kind": "text",
-          "text": "Estudié... y me encantó."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I studied... and I loved it."
-        }
-      },
-      {
-        "id": "814b39ef-e926-4875-ae72-c8c11f8e5e54",
-        "left": {
-          "kind": "text",
-          "text": "¿Cómo es un día de trabajo típico?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What is a typical working day like?"
-        }
-      },
-      {
-        "id": "f8eecacb-05a7-423f-aaa1-18fc5612302c",
-        "left": {
-          "kind": "text",
-          "text": "Hablo con clientes."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I talk to customers."
-        }
-      },
-      {
-        "id": "5f9c7d5e-f138-406f-8253-4a91b94f9f4e",
-        "left": {
-          "kind": "text",
-          "text": "Leo mi agenda."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I read my diary."
-        }
-      },
-      {
-        "id": "0299b05a-3bc7-47be-b9a0-1674ec19bd4a",
-        "left": {
-          "kind": "text",
-          "text": "Preparo mis cosas."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I prepare my things."
-        }
-      },
-      {
-        "id": "d9749ff6-2cfd-4620-9454-f0d20583bb2a",
-        "left": {
-          "kind": "text",
-          "text": "Trabajo con mi equipo."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I work with my team."
-        }
-      },
-      {
-        "id": "8ae360aa-4417-4cac-bc84-a5e558972052",
-        "left": {
-          "kind": "text",
-          "text": "Voy a la oficina."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I go to the office."
-        }
-      },
-      {
-        "id": "784291f6-73fe-4414-a1fd-9e556619a42c",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué cualidades tienes que tener?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What qualities do you need to have?"
-        }
-      },
-      {
-        "id": "2ec94253-8a58-48f2-b2bf-210cc0bb9d97",
-        "left": {
-          "kind": "text",
-          "text": "Tienes que ser..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "You need to be..."
-        }
-      },
-      {
-        "id": "e59926dc-49f8-475c-bac5-7f56def753c5",
-        "left": {
-          "kind": "text",
-          "text": "En mi trabajo, los idiomas son muy importantes."
-        },
-        "right": {
-          "kind": "text",
-          "text": "In my job, languages are very important."
-        }
-      },
-      {
-        "id": "ccc80944-589e-4e83-b2ae-d3b644c5468d",
-        "left": {
-          "kind": "text",
-          "text": "Hablo español, alemán e inglés."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I speak Spanish, German and English."
-        }
-      },
-      {
-        "id": "7ac4c059-0558-40f5-8cf7-e1121990b956",
-        "left": {
-          "kind": "text",
-          "text": "¿Cuáles son tus ambiciones para el futuro?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What are your future ambitions?"
-        }
-      },
-      {
-        "id": "2b4e6832-304b-494a-b97b-4e38bbb47c4a",
-        "left": {
-          "kind": "text",
-          "text": "Voy a estudiar / trabajar en..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I am going to study / work in..."
-        }
-      },
-      {
-        "id": "f21eefea-60c2-49d0-8467-356896be8f3d",
-        "left": {
-          "kind": "text",
-          "text": "¡Va a ser guay / fenomenal / flipante!"
-        },
-        "right": {
-          "kind": "text",
-          "text": "It is going to be cool / fantastic / awesome!"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 9 Module 2: Describe tu trabajo (Describe your job)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿En qué trabajas?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What do you do for a living?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Por qué decidiste ser...?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Why did you decide to be a...?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Me gusta mucho... y por eso decidí ser..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I really like... and so I decided to be a..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Estudié... y me encantó."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I studied... and I loved it."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Cómo es un día de trabajo típico?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What is a typical working day like?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Hablo con clientes."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I talk to customers."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Leo mi agenda."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I read my diary."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Preparo mis cosas."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I prepare my things."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Trabajo con mi equipo."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I work with my team."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Voy a la oficina."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I go to the office."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué cualidades tienes que tener?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What qualities do you need to have?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Tienes que ser..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "You need to be..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "En mi trabajo, los idiomas son muy importantes."
+    },
+    "right": {
+     "kind": "text",
+     "text": "In my job, languages are very important."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Hablo español, alemán e inglés."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I speak Spanish, German and English."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Cuáles son tus ambiciones para el futuro?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What are your future ambitions?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Voy a estudiar / trabajar en..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I am going to study / work in..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¡Va a ser guay / fenomenal / flipante!"
+    },
+    "right": {
+     "kind": "text",
+     "text": "It is going to be cool / fantastic / awesome!"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

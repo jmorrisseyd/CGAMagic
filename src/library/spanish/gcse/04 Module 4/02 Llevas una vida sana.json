@@ -1,391 +1,354 @@
 {
-  "set": {
-    "id": "7de7c622-43f7-4f98-8deb-e1057b0390e2",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish GCSE Module 4: ¿Llevas una vida sana?",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "188e4262-7597-4738-829e-c1426aa414e6",
-        "left": {
-          "kind": "text",
-          "text": "¿Cómo es tu rutina?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What is your routine like?"
-        }
-      },
-      {
-        "id": "df3838e1-bd81-466d-9b57-2c26a612a4a4",
-        "left": {
-          "kind": "text",
-          "text": "Por la mañana/tarde/noche ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "In the morning/afternoon/night ..."
-        }
-      },
-      {
-        "id": "8e0436cb-c080-4bed-878d-d0a205991db7",
-        "left": {
-          "kind": "text",
-          "text": "Durante el día/la semana ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "During the day/week ..."
-        }
-      },
-      {
-        "id": "f49fa5ca-32fb-46c7-8a4a-8a35121b9fa4",
-        "left": {
-          "kind": "text",
-          "text": "El fin de semana ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "At the weekend ..."
-        }
-      },
-      {
-        "id": "adc70802-621d-4773-8e40-bf59e5a1e4ed",
-        "left": {
-          "kind": "text",
-          "text": "Los domingos ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "On Sundays ..."
-        }
-      },
-      {
-        "id": "dc33bda3-4b41-4b32-81eb-608528b29d1a",
-        "left": {
-          "kind": "text",
-          "text": "todos los días / fines de semana"
-        },
-        "right": {
-          "kind": "text",
-          "text": "every day / weekend"
-        }
-      },
-      {
-        "id": "107555e8-66e7-44b3-87bd-ef000939d804",
-        "left": {
-          "kind": "text",
-          "text": "algunos días / fines de semana"
-        },
-        "right": {
-          "kind": "text",
-          "text": "some days/weekends"
-        }
-      },
-      {
-        "id": "8f3e3bb0-68c8-4f40-a5af-61b168546096",
-        "left": {
-          "kind": "text",
-          "text": "Primero / Luego ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "First / Later/Afterwards ..."
-        }
-      },
-      {
-        "id": "edb5f175-6da3-4b03-a64d-6f766220c11d",
-        "left": {
-          "kind": "text",
-          "text": "Finalmente ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "Finally ..."
-        }
-      },
-      {
-        "id": "28ef9d89-b869-446d-b88f-9cc78cdc5e6f",
-        "left": {
-          "kind": "text",
-          "text": "Antes de / Después de ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "Before / After ..."
-        }
-      },
-      {
-        "id": "d2079637-9e9d-4328-acb0-db3c348cea3d",
-        "left": {
-          "kind": "text",
-          "text": "hacer los deberes"
-        },
-        "right": {
-          "kind": "text",
-          "text": "doing homework"
-        }
-      },
-      {
-        "id": "01abaefd-606b-4986-9999-5a15a2c8203a",
-        "left": {
-          "kind": "text",
-          "text": "levantarme / vestirme"
-        },
-        "right": {
-          "kind": "text",
-          "text": "getting up / getting dressed"
-        }
-      },
-      {
-        "id": "3d973d9e-d399-48b8-8fd6-f8043d53aaf3",
-        "left": {
-          "kind": "text",
-          "text": "terminar las clases"
-        },
-        "right": {
-          "kind": "text",
-          "text": "finishing classes"
-        }
-      },
-      {
-        "id": "b3220d2c-866d-4ea3-94ff-32f01ccc8359",
-        "left": {
-          "kind": "text",
-          "text": "tomar el desayuno"
-        },
-        "right": {
-          "kind": "text",
-          "text": "having breakfast"
-        }
-      },
-      {
-        "id": "75812ab2-861e-4808-b541-d3cd13e83fbe",
-        "left": {
-          "kind": "text",
-          "text": "volver a casa / acostarme"
-        },
-        "right": {
-          "kind": "text",
-          "text": "returning home / going to bed"
-        }
-      },
-      {
-        "id": "d41c2f2a-5c69-47a6-9dc0-a6133b1d3874",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué costumbres sanas tienes?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What healthy habits do you have?"
-        }
-      },
-      {
-        "id": "f5789c28-9bfe-44c6-904a-6688de401180",
-        "left": {
-          "kind": "text",
-          "text": "Duermo (bien) / entreno"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I sleep (well) / I train"
-        }
-      },
-      {
-        "id": "35c47f6a-1bc6-4da5-8298-d9d3953871bd",
-        "left": {
-          "kind": "text",
-          "text": "Hago diez minutos de ejercicio."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I do ten minutes of exercise."
-        }
-      },
-      {
-        "id": "f3fba31c-db37-4e7f-97a4-6b1a2a64f614",
-        "left": {
-          "kind": "text",
-          "text": "Llevo una botella de agua."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I carry a bottle of water."
-        }
-      },
-      {
-        "id": "11a1ca97-fab5-4a11-8b28-a8a9cedd4630",
-        "left": {
-          "kind": "text",
-          "text": "Me levanto / Me acuesto ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I get up / I go to bed ..."
-        }
-      },
-      {
-        "id": "f89465f5-924f-463d-8320-7faa694999fb",
-        "left": {
-          "kind": "text",
-          "text": "a las ... / a la misma hora"
-        },
-        "right": {
-          "kind": "text",
-          "text": "at ... (o'clock) / at the same time"
-        }
-      },
-      {
-        "id": "9da67beb-c26d-41b4-b6d7-83e1087e241f",
-        "left": {
-          "kind": "text",
-          "text": "tarde / temprano"
-        },
-        "right": {
-          "kind": "text",
-          "text": "late / early"
-        }
-      },
-      {
-        "id": "b22cac43-eb56-45cc-8133-fa640758d6d7",
-        "left": {
-          "kind": "text",
-          "text": "Tomo un descanso / Me relajo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I have a rest / I relax"
-        }
-      },
-      {
-        "id": "6d81b5f6-8d2e-4afc-8a59-201b6951d6c7",
-        "left": {
-          "kind": "text",
-          "text": "Suelo comer / hacer meditación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I usually eat / do meditation"
-        }
-      },
-      {
-        "id": "c6373e28-0aff-475f-ade7-e9491b38f865",
-        "left": {
-          "kind": "text",
-          "text": "Tengo / Tienes / Tiene ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I am / you are / he/she is ..."
-        }
-      },
-      {
-        "id": "c55709b3-a2b1-4b7e-a9fc-d27dec2af731",
-        "left": {
-          "kind": "text",
-          "text": "sed/hambre"
-        },
-        "right": {
-          "kind": "text",
-          "text": "thirsty/hungry"
-        }
-      },
-      {
-        "id": "80f0e77b-b3a6-41e8-9006-eaa2644f1f0f",
-        "left": {
-          "kind": "text",
-          "text": "sueño/calor"
-        },
-        "right": {
-          "kind": "text",
-          "text": "sleepy/hot"
-        }
-      },
-      {
-        "id": "a17e36a2-4e97-48b2-a344-4bb398249129",
-        "left": {
-          "kind": "text",
-          "text": "¿Tienes costumbres malsanas?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Do you have any unhealthy habits?"
-        }
-      },
-      {
-        "id": "37feda17-2312-4108-a538-8c935a37c65d",
-        "left": {
-          "kind": "text",
-          "text": "Si tengo hambre/sed, ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "If I'm hungry/thirsty, ..."
-        }
-      },
-      {
-        "id": "8df424be-c05e-4523-a516-184db87add95",
-        "left": {
-          "kind": "text",
-          "text": "tomo / como / bebo ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I have / eat / drink ..."
-        }
-      },
-      {
-        "id": "870f6fd4-571b-4170-b713-3a222d7a6927",
-        "left": {
-          "kind": "text",
-          "text": "mucha agua."
-        },
-        "right": {
-          "kind": "text",
-          "text": "lots of water."
-        }
-      },
-      {
-        "id": "4c9b87d4-7198-4d1d-bf8e-b12b401f2375",
-        "left": {
-          "kind": "text",
-          "text": "algunos/muchos dulces."
-        },
-        "right": {
-          "kind": "text",
-          "text": "some/lots of sweets."
-        }
-      },
-      {
-        "id": "7d38c1fc-64ed-4533-9eda-eb50ce410dbe",
-        "left": {
-          "kind": "text",
-          "text": "algunas/muchas verduras."
-        },
-        "right": {
-          "kind": "text",
-          "text": "some/lots of vegetables."
-        }
-      },
-      {
-        "id": "228c6c17-d126-49fb-b404-11736a83aae2",
-        "left": {
-          "kind": "text",
-          "text": "chocolate/fruta/pasta."
-        },
-        "right": {
-          "kind": "text",
-          "text": "chocolate/fruit/pasta."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish GCSE Module 4: ¿Llevas una vida sana?",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Cómo es tu rutina?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What is your routine like?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Por la mañana/tarde/noche ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "In the morning/afternoon/night ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Durante el día/la semana ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "During the day/week ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "El fin de semana ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "At the weekend ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Los domingos ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "On Sundays ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "todos los días / fines de semana"
+    },
+    "right": {
+     "kind": "text",
+     "text": "every day / weekend"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "algunos días / fines de semana"
+    },
+    "right": {
+     "kind": "text",
+     "text": "some days/weekends"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Primero / Luego ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "First / Later/Afterwards ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Finalmente ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "Finally ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Antes de / Después de ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "Before / After ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hacer los deberes"
+    },
+    "right": {
+     "kind": "text",
+     "text": "doing homework"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "levantarme / vestirme"
+    },
+    "right": {
+     "kind": "text",
+     "text": "getting up / getting dressed"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "terminar las clases"
+    },
+    "right": {
+     "kind": "text",
+     "text": "finishing classes"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tomar el desayuno"
+    },
+    "right": {
+     "kind": "text",
+     "text": "having breakfast"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "volver a casa / acostarme"
+    },
+    "right": {
+     "kind": "text",
+     "text": "returning home / going to bed"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué costumbres sanas tienes?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What healthy habits do you have?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Duermo (bien) / entreno"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I sleep (well) / I train"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Hago diez minutos de ejercicio."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I do ten minutes of exercise."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Llevo una botella de agua."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I carry a bottle of water."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Me levanto / Me acuesto ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I get up / I go to bed ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "a las ... / a la misma hora"
+    },
+    "right": {
+     "kind": "text",
+     "text": "at ... (o'clock) / at the same time"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tarde / temprano"
+    },
+    "right": {
+     "kind": "text",
+     "text": "late / early"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Tomo un descanso / Me relajo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I have a rest / I relax"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Suelo comer / hacer meditación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I usually eat / do meditation"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Tengo / Tienes / Tiene ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I am / you are / he/she is ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sed/hambre"
+    },
+    "right": {
+     "kind": "text",
+     "text": "thirsty/hungry"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sueño/calor"
+    },
+    "right": {
+     "kind": "text",
+     "text": "sleepy/hot"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Tienes costumbres malsanas?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Do you have any unhealthy habits?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Si tengo hambre/sed, ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "If I'm hungry/thirsty, ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tomo / como / bebo ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I have / eat / drink ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mucha agua."
+    },
+    "right": {
+     "kind": "text",
+     "text": "lots of water."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "algunos/muchos dulces."
+    },
+    "right": {
+     "kind": "text",
+     "text": "some/lots of sweets."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "algunas/muchas verduras."
+    },
+    "right": {
+     "kind": "text",
+     "text": "some/lots of vegetables."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "chocolate/fruta/pasta."
+    },
+    "right": {
+     "kind": "text",
+     "text": "chocolate/fruit/pasta."
+    }
+   }
+  ]
+ },
+ "media": {}
 }

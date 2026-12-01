@@ -1,1029 +1,934 @@
 {
-  "set": {
-    "id": "c795b89e-654d-4c22-82a7-fee25a7a98b2",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish A Level Unidad 13 - Profundicemos en los temas 1 y 2: 13.4 Los espacios virtuales son de los jóvenes",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "61b9e7c9-865a-4f59-b154-1b987d15057f",
-        "left": {
-          "kind": "text",
-          "text": "abogar por"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to support"
-        }
-      },
-      {
-        "id": "a2d6ae14-9465-44e4-abed-65f6bf667975",
-        "left": {
-          "kind": "text",
-          "text": "acosado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "harassed"
-        }
-      },
-      {
-        "id": "2eb6c52d-3fbe-43db-bae5-8510ff786d2b",
-        "left": {
-          "kind": "text",
-          "text": "el acoso"
-        },
-        "right": {
-          "kind": "text",
-          "text": "harassment"
-        }
-      },
-      {
-        "id": "c48ff8b1-6a6e-4204-9488-436b5c2a3f70",
-        "left": {
-          "kind": "text",
-          "text": "la actualización"
-        },
-        "right": {
-          "kind": "text",
-          "text": "update"
-        }
-      },
-      {
-        "id": "2c6f7723-810b-4a24-bf4f-6a9d193ff6cc",
-        "left": {
-          "kind": "text",
-          "text": "el acuerdo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "agreement"
-        }
-      },
-      {
-        "id": "81bfad79-c2a1-404d-b948-997694268f69",
-        "left": {
-          "kind": "text",
-          "text": "agregar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to add"
-        }
-      },
-      {
-        "id": "3b949122-812d-4429-b689-4f37e8f36b43",
-        "left": {
-          "kind": "text",
-          "text": "el aislamiento social"
-        },
-        "right": {
-          "kind": "text",
-          "text": "social isolation"
-        }
-      },
-      {
-        "id": "35929a84-5353-4005-8e50-95c30ba2faee",
-        "left": {
-          "kind": "text",
-          "text": "almacenar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to store"
-        }
-      },
-      {
-        "id": "c3bec119-d9df-40a8-b814-e1800cfb0d92",
-        "left": {
-          "kind": "text",
-          "text": "la almohadilla"
-        },
-        "right": {
-          "kind": "text",
-          "text": "hashtag"
-        }
-      },
-      {
-        "id": "627bedc6-5f83-4526-9673-02815932c11b",
-        "left": {
-          "kind": "text",
-          "text": "amigo/a en común"
-        },
-        "right": {
-          "kind": "text",
-          "text": "common friend"
-        }
-      },
-      {
-        "id": "b38b3edf-74ba-4db5-aef3-46c63981f93b",
-        "left": {
-          "kind": "text",
-          "text": "a pasos agigantados"
-        },
-        "right": {
-          "kind": "text",
-          "text": "by leaps and bounds"
-        }
-      },
-      {
-        "id": "c69641c4-6339-41e8-bfdb-dff98741ecdd",
-        "left": {
-          "kind": "text",
-          "text": "a raíz de"
-        },
-        "right": {
-          "kind": "text",
-          "text": "as a result of"
-        }
-      },
-      {
-        "id": "2cfe7bf5-8891-47b5-b985-ec1b5639d8ef",
-        "left": {
-          "kind": "text",
-          "text": "el archivo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "file"
-        }
-      },
-      {
-        "id": "96fa7ba9-292c-4ba9-b54b-00a4e2103c46",
-        "left": {
-          "kind": "text",
-          "text": "bajar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to download"
-        }
-      },
-      {
-        "id": "61445e5e-89fb-473d-af80-46a540529eb7",
-        "left": {
-          "kind": "text",
-          "text": "borrar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to erase"
-        }
-      },
-      {
-        "id": "59be96fa-a58c-4504-8a11-0444a258bffe",
-        "left": {
-          "kind": "text",
-          "text": "la carpeta"
-        },
-        "right": {
-          "kind": "text",
-          "text": "folder"
-        }
-      },
-      {
-        "id": "13ad3fb5-f391-41c0-81b2-59d01967e805",
-        "left": {
-          "kind": "text",
-          "text": "el chisme"
-        },
-        "right": {
-          "kind": "text",
-          "text": "gossip"
-        }
-      },
-      {
-        "id": "1ac670af-0c53-4213-b14c-b10a0045aadd",
-        "left": {
-          "kind": "text",
-          "text": "el chiste"
-        },
-        "right": {
-          "kind": "text",
-          "text": "joke"
-        }
-      },
-      {
-        "id": "cf7ec2d8-3c1c-46e0-af67-3ed3b7342466",
-        "left": {
-          "kind": "text",
-          "text": "la chorrada (inf)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "nonsense, silly comment/content"
-        }
-      },
-      {
-        "id": "7b8a1b8a-8cf2-4717-b8b7-07ce66c513ee",
-        "left": {
-          "kind": "text",
-          "text": "colgar (cuelgo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to post"
-        }
-      },
-      {
-        "id": "6558c4d7-5922-4380-a95e-e72815feb55c",
-        "left": {
-          "kind": "text",
-          "text": "compartir"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to share"
-        }
-      },
-      {
-        "id": "3c4f66c5-d103-4d80-9ea1-77487e367c03",
-        "left": {
-          "kind": "text",
-          "text": "conformar una comunidad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to make up a community"
-        }
-      },
-      {
-        "id": "542025aa-3361-4e98-9bf0-ef098cc0ae64",
-        "left": {
-          "kind": "text",
-          "text": "convertirse en"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to turn into"
-        }
-      },
-      {
-        "id": "0b90a61f-84f8-45f9-a403-43a4972b3fbf",
-        "left": {
-          "kind": "text",
-          "text": "correr como la pólvora"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to go viral"
-        }
-      },
-      {
-        "id": "c8598ffe-f279-4013-9809-bf48a596b4d3",
-        "left": {
-          "kind": "text",
-          "text": "crear un grupo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to open a group"
-        }
-      },
-      {
-        "id": "1b26791d-a1b5-490c-9cc1-e3f05dd98f42",
-        "left": {
-          "kind": "text",
-          "text": "la cuenta"
-        },
-        "right": {
-          "kind": "text",
-          "text": "account"
-        }
-      },
-      {
-        "id": "6e984cf1-5b65-4bf6-b0d3-5e5263e8329f",
-        "left": {
-          "kind": "text",
-          "text": "de ese estilo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "of that kind"
-        }
-      },
-      {
-        "id": "bc648c70-3d8a-4672-8701-fc93b3042efa",
-        "left": {
-          "kind": "text",
-          "text": "la denuncia"
-        },
-        "right": {
-          "kind": "text",
-          "text": "report, complaint"
-        }
-      },
-      {
-        "id": "5b077be9-f4f0-4bb9-af7a-9fb4dec2c017",
-        "left": {
-          "kind": "text",
-          "text": "desahogarse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to vent your feelings"
-        }
-      },
-      {
-        "id": "3f22e94e-ccf6-488e-9ab6-83576dcba2ce",
-        "left": {
-          "kind": "text",
-          "text": "el desahogo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "relief"
-        }
-      },
-      {
-        "id": "051ebd3a-3939-44cf-953d-d5b814fa2c62",
-        "left": {
-          "kind": "text",
-          "text": "la desinformación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "lack of information"
-        }
-      },
-      {
-        "id": "eafc732d-3c10-4411-80ad-ac0ffb92108e",
-        "left": {
-          "kind": "text",
-          "text": "distraído"
-        },
-        "right": {
-          "kind": "text",
-          "text": "entertained"
-        }
-      },
-      {
-        "id": "115d9f6c-034b-48fb-b594-2b2f39cfe753",
-        "left": {
-          "kind": "text",
-          "text": "engancharse (me engancho)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to get hooked"
-        }
-      },
-      {
-        "id": "bd8a1e70-909b-4403-91ff-8944fcaf92bd",
-        "left": {
-          "kind": "text",
-          "text": "el enlace"
-        },
-        "right": {
-          "kind": "text",
-          "text": "link"
-        }
-      },
-      {
-        "id": "f2b962bd-8b9f-437e-9a78-60a367197fe2",
-        "left": {
-          "kind": "text",
-          "text": "el enojo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "anger"
-        }
-      },
-      {
-        "id": "a1ad370a-fc2f-4ba6-bf9a-4862730ece5f",
-        "left": {
-          "kind": "text",
-          "text": "en resumen"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to sum up"
-        }
-      },
-      {
-        "id": "caae04a9-4134-4de8-bb4d-9a575171f3bb",
-        "left": {
-          "kind": "text",
-          "text": "en tiempo real"
-        },
-        "right": {
-          "kind": "text",
-          "text": "synchronous"
-        }
-      },
-      {
-        "id": "89d80a5c-f2d2-442b-8dd6-c5cb4ad202e9",
-        "left": {
-          "kind": "text",
-          "text": "la entrada"
-        },
-        "right": {
-          "kind": "text",
-          "text": "entry"
-        }
-      },
-      {
-        "id": "01f1b0a9-e2ed-4050-a30a-64cf9b402eea",
-        "left": {
-          "kind": "text",
-          "text": "estar al día (estoy)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be up to date"
-        }
-      },
-      {
-        "id": "d786b40c-2b90-4caf-841e-6e029794e020",
-        "left": {
-          "kind": "text",
-          "text": "estar expuesto (estoy)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be vulnerable"
-        }
-      },
-      {
-        "id": "fde1d333-ceed-42a8-ad05-25823db27d7d",
-        "left": {
-          "kind": "text",
-          "text": "el estilo de vida"
-        },
-        "right": {
-          "kind": "text",
-          "text": "lifestyle"
-        }
-      },
-      {
-        "id": "061c855a-7ef3-41cf-94b7-8f02b0e8ae74",
-        "left": {
-          "kind": "text",
-          "text": "la etiqueta"
-        },
-        "right": {
-          "kind": "text",
-          "text": "label"
-        }
-      },
-      {
-        "id": "4b56db48-8ebd-4f96-a8db-f737d33bd304",
-        "left": {
-          "kind": "text",
-          "text": "el formulario"
-        },
-        "right": {
-          "kind": "text",
-          "text": "form"
-        }
-      },
-      {
-        "id": "dced0fac-640d-4035-a003-2e69e6c7da2e",
-        "left": {
-          "kind": "text",
-          "text": "la fuga"
-        },
-        "right": {
-          "kind": "text",
-          "text": "leak"
-        }
-      },
-      {
-        "id": "2a83ff5d-be0b-4a0c-9575-259b37421bc0",
-        "left": {
-          "kind": "text",
-          "text": "gestionar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to manage"
-        }
-      },
-      {
-        "id": "86ac025b-1a05-485e-8765-89353f62238b",
-        "left": {
-          "kind": "text",
-          "text": "la grosería"
-        },
-        "right": {
-          "kind": "text",
-          "text": "swear word"
-        }
-      },
-      {
-        "id": "e6ea8fdd-ae40-4cb6-a01b-e26ea3e869a7",
-        "left": {
-          "kind": "text",
-          "text": "hacer caso omiso (hago)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "ignore"
-        }
-      },
-      {
-        "id": "8c16bf49-2ad1-47cf-81bc-e1ad86520763",
-        "left": {
-          "kind": "text",
-          "text": "hacer circular (hago)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to circulate"
-        }
-      },
-      {
-        "id": "c23e3941-7209-4294-a4d1-f89f6f002027",
-        "left": {
-          "kind": "text",
-          "text": "hacer el ridículo (hago)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to make a fool of yourself"
-        }
-      },
-      {
-        "id": "7a1c0ea6-6168-4097-b16c-fce3e53c6190",
-        "left": {
-          "kind": "text",
-          "text": "hacer memes (hago)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to do memes"
-        }
-      },
-      {
-        "id": "d7951d8a-ae13-48d8-b441-fb01c86298c5",
-        "left": {
-          "kind": "text",
-          "text": "la herramienta"
-        },
-        "right": {
-          "kind": "text",
-          "text": "tool"
-        }
-      },
-      {
-        "id": "8d003fb5-a570-4a3a-924d-1aed223398a6",
-        "left": {
-          "kind": "text",
-          "text": "el hospedaje"
-        },
-        "right": {
-          "kind": "text",
-          "text": "hosting"
-        }
-      },
-      {
-        "id": "5c5c68fc-a516-4702-b923-3166f60e79d2",
-        "left": {
-          "kind": "text",
-          "text": "la impunidad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "impunity"
-        }
-      },
-      {
-        "id": "4525d6fb-d39a-44e3-a52b-eeb55d35a03a",
-        "left": {
-          "kind": "text",
-          "text": "intercambiar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to exchange"
-        }
-      },
-      {
-        "id": "11738e85-9922-40b9-8ad2-a95fec7f0157",
-        "left": {
-          "kind": "text",
-          "text": "el/la internauta"
-        },
-        "right": {
-          "kind": "text",
-          "text": "internet user"
-        }
-      },
-      {
-        "id": "07980e79-72d1-4909-aae9-c130212ee8f5",
-        "left": {
-          "kind": "text",
-          "text": "intuitivo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "user-friendly"
-        }
-      },
-      {
-        "id": "c72409fb-7be7-44bb-b4ec-c8dc9f99e2dc",
-        "left": {
-          "kind": "text",
-          "text": "el interfaz"
-        },
-        "right": {
-          "kind": "text",
-          "text": "interface"
-        }
-      },
-      {
-        "id": "7a746c17-0140-4709-a9e2-f06909e5b616",
-        "left": {
-          "kind": "text",
-          "text": "ligar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to pull (coll.)"
-        }
-      },
-      {
-        "id": "16b528ba-eb27-4b11-957e-498fb7f1adb0",
-        "left": {
-          "kind": "text",
-          "text": "los menores"
-        },
-        "right": {
-          "kind": "text",
-          "text": "underage"
-        }
-      },
-      {
-        "id": "a1ba0fb3-240a-4f83-a7f4-0f92918972b8",
-        "left": {
-          "kind": "text",
-          "text": "el motor de búsqueda"
-        },
-        "right": {
-          "kind": "text",
-          "text": "search engine"
-        }
-      },
-      {
-        "id": "5eacb22d-5018-433d-ae6a-da84001bb3a7",
-        "left": {
-          "kind": "text",
-          "text": "navegador"
-        },
-        "right": {
-          "kind": "text",
-          "text": "browser"
-        }
-      },
-      {
-        "id": "0e1de0ad-d49e-4026-96df-185ff1d8e1a6",
-        "left": {
-          "kind": "text",
-          "text": "navegar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to surf"
-        }
-      },
-      {
-        "id": "a2f83404-16ef-4990-98a6-83f80077197c",
-        "left": {
-          "kind": "text",
-          "text": "la ocupación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "job"
-        }
-      },
-      {
-        "id": "8d5ff9be-06e2-4359-b840-ec2fc185a1c1",
-        "left": {
-          "kind": "text",
-          "text": "oponerse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to oppose"
-        }
-      },
-      {
-        "id": "e20298a9-b831-4c95-b9cf-3a39e21623c7",
-        "left": {
-          "kind": "text",
-          "text": "la pantalla"
-        },
-        "right": {
-          "kind": "text",
-          "text": "screen"
-        }
-      },
-      {
-        "id": "6cf575ca-0ed4-45b9-8002-5e8879586225",
-        "left": {
-          "kind": "text",
-          "text": "el/la partidario/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "supporter"
-        }
-      },
-      {
-        "id": "cbdce45a-82f4-4bb0-8f2a-1796d272c671",
-        "left": {
-          "kind": "text",
-          "text": "pasar desapercibido"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to go unnoticed"
-        }
-      },
-      {
-        "id": "bf881bce-cd0f-48c5-b375-a79ec5c03a43",
-        "left": {
-          "kind": "text",
-          "text": "el peligro"
-        },
-        "right": {
-          "kind": "text",
-          "text": "danger"
-        }
-      },
-      {
-        "id": "055d26f0-8d2c-4a54-8bf7-1aa7d08e3560",
-        "left": {
-          "kind": "text",
-          "text": "percatarse (de)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to notice, realise"
-        }
-      },
-      {
-        "id": "b1868015-d66d-4600-9cd7-d8cd11da7a26",
-        "left": {
-          "kind": "text",
-          "text": "perder contacto (pierdo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to lose touch"
-        }
-      },
-      {
-        "id": "2f31a505-1ec0-4ff6-81aa-a04221969a40",
-        "left": {
-          "kind": "text",
-          "text": "el perfil"
-        },
-        "right": {
-          "kind": "text",
-          "text": "profile"
-        }
-      },
-      {
-        "id": "48299692-cf3d-4efb-8196-2368914eee3d",
-        "left": {
-          "kind": "text",
-          "text": "un/a pesado/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "an annoying, tiresome person"
-        }
-      },
-      {
-        "id": "6233d72f-a6f0-491a-bbd4-6d842f4a5bdd",
-        "left": {
-          "kind": "text",
-          "text": "pinchar en"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to click on"
-        }
-      },
-      {
-        "id": "cadc5773-dc79-4e25-9002-40490af8efcb",
-        "left": {
-          "kind": "text",
-          "text": "el piropo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "flirtatious remark"
-        }
-      },
-      {
-        "id": "048a67b5-5c80-4873-b000-c761d726a4c6",
-        "left": {
-          "kind": "text",
-          "text": "popularizarse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to become popular"
-        }
-      },
-      {
-        "id": "db92ae80-5fae-4a72-abbb-2ae6a44da4bc",
-        "left": {
-          "kind": "text",
-          "text": "un potente instrumento"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a powerful device"
-        }
-      },
-      {
-        "id": "09c3044f-6cec-4fe2-a9c9-305a175e8082",
-        "left": {
-          "kind": "text",
-          "text": "proponer (propongo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to suggest"
-        }
-      },
-      {
-        "id": "647322ac-b366-4e61-b772-5a6ed550d201",
-        "left": {
-          "kind": "text",
-          "text": "el propósito"
-        },
-        "right": {
-          "kind": "text",
-          "text": "intention"
-        }
-      },
-      {
-        "id": "22d52a05-b23a-42a3-bbc0-1a1179d3348e",
-        "left": {
-          "kind": "text",
-          "text": "rechazar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to reject"
-        }
-      },
-      {
-        "id": "489aa1bb-3be5-4c7a-9b1e-6e3dfff36046",
-        "left": {
-          "kind": "text",
-          "text": "reenviar (reenvío)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to forward"
-        }
-      },
-      {
-        "id": "760306dd-abf4-451d-8d1b-8ab5e1428f5f",
-        "left": {
-          "kind": "text",
-          "text": "rociar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to spray"
-        }
-      },
-      {
-        "id": "e6c21454-9ab3-4ca5-9e84-5923696b5b7b",
-        "left": {
-          "kind": "text",
-          "text": "sacar provecho"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to benefit"
-        }
-      },
-      {
-        "id": "42d8c741-9c06-48e4-a682-5bb6fc73afff",
-        "left": {
-          "kind": "text",
-          "text": "el seguidor"
-        },
-        "right": {
-          "kind": "text",
-          "text": "follower"
-        }
-      },
-      {
-        "id": "1d188a37-4bda-4576-94a4-d2700d2af600",
-        "left": {
-          "kind": "text",
-          "text": "el sitio"
-        },
-        "right": {
-          "kind": "text",
-          "text": "(web)site"
-        }
-      },
-      {
-        "id": "71e74eae-21bc-4ebb-b1be-b7723a3f613c",
-        "left": {
-          "kind": "text",
-          "text": "la solicitud de amistad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "friendship request"
-        }
-      },
-      {
-        "id": "074aa0d1-a249-4135-91f3-3976956b83bd",
-        "left": {
-          "kind": "text",
-          "text": "subir"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to upload"
-        }
-      },
-      {
-        "id": "68f74185-9a6c-4fda-a370-4303b54ad01f",
-        "left": {
-          "kind": "text",
-          "text": "el tablón"
-        },
-        "right": {
-          "kind": "text",
-          "text": "noticeboard"
-        }
-      },
-      {
-        "id": "bff6be82-93e6-448d-b2a9-dbed4248f489",
-        "left": {
-          "kind": "text",
-          "text": "la tecla"
-        },
-        "right": {
-          "kind": "text",
-          "text": "key"
-        }
-      },
-      {
-        "id": "bc6679d0-0d35-4591-a324-c26ec5c33572",
-        "left": {
-          "kind": "text",
-          "text": "el teclado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "keyboard"
-        }
-      },
-      {
-        "id": "ba47015d-0620-4e0a-aa43-1c0b79a958a4",
-        "left": {
-          "kind": "text",
-          "text": "la temática"
-        },
-        "right": {
-          "kind": "text",
-          "text": "subject"
-        }
-      },
-      {
-        "id": "6a944b64-29f0-4cb0-b0ab-318593b894b9",
-        "left": {
-          "kind": "text",
-          "text": "darse (doy) en las redes"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to figure on (social) networks"
-        }
-      },
-      {
-        "id": "51f97934-e380-47a0-9519-86a0cdbcd465",
-        "left": {
-          "kind": "text",
-          "text": "el/la usuario/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "user"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish A Level Unidad 13 - Profundicemos en los temas 1 y 2: 13.4 Los espacios virtuales son de los jóvenes",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "abogar por"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to support"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "acosado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "harassed"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el acoso"
+    },
+    "right": {
+     "kind": "text",
+     "text": "harassment"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la actualización"
+    },
+    "right": {
+     "kind": "text",
+     "text": "update"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el acuerdo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "agreement"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "agregar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to add"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el aislamiento social"
+    },
+    "right": {
+     "kind": "text",
+     "text": "social isolation"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "almacenar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to store"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la almohadilla"
+    },
+    "right": {
+     "kind": "text",
+     "text": "hashtag"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "amigo/a en común"
+    },
+    "right": {
+     "kind": "text",
+     "text": "common friend"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "a pasos agigantados"
+    },
+    "right": {
+     "kind": "text",
+     "text": "by leaps and bounds"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "a raíz de"
+    },
+    "right": {
+     "kind": "text",
+     "text": "as a result of"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el archivo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "file"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "bajar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to download"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "borrar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to erase"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la carpeta"
+    },
+    "right": {
+     "kind": "text",
+     "text": "folder"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el chisme"
+    },
+    "right": {
+     "kind": "text",
+     "text": "gossip"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el chiste"
+    },
+    "right": {
+     "kind": "text",
+     "text": "joke"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la chorrada (inf)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "nonsense, silly comment/content"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "colgar (cuelgo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to post"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "compartir"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to share"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "conformar una comunidad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to make up a community"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "convertirse en"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to turn into"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "correr como la pólvora"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to go viral"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "crear un grupo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to open a group"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la cuenta"
+    },
+    "right": {
+     "kind": "text",
+     "text": "account"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "de ese estilo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "of that kind"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la denuncia"
+    },
+    "right": {
+     "kind": "text",
+     "text": "report, complaint"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "desahogarse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to vent your feelings"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el desahogo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "relief"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la desinformación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "lack of information"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "distraído"
+    },
+    "right": {
+     "kind": "text",
+     "text": "entertained"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "engancharse (me engancho)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to get hooked"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el enlace"
+    },
+    "right": {
+     "kind": "text",
+     "text": "link"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el enojo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "anger"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "en resumen"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to sum up"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "en tiempo real"
+    },
+    "right": {
+     "kind": "text",
+     "text": "synchronous"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la entrada"
+    },
+    "right": {
+     "kind": "text",
+     "text": "entry"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "estar al día (estoy)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be up to date"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "estar expuesto (estoy)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be vulnerable"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el estilo de vida"
+    },
+    "right": {
+     "kind": "text",
+     "text": "lifestyle"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la etiqueta"
+    },
+    "right": {
+     "kind": "text",
+     "text": "label"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el formulario"
+    },
+    "right": {
+     "kind": "text",
+     "text": "form"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la fuga"
+    },
+    "right": {
+     "kind": "text",
+     "text": "leak"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "gestionar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to manage"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la grosería"
+    },
+    "right": {
+     "kind": "text",
+     "text": "swear word"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hacer caso omiso (hago)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "ignore"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hacer circular (hago)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to circulate"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hacer el ridículo (hago)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to make a fool of yourself"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hacer memes (hago)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to do memes"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la herramienta"
+    },
+    "right": {
+     "kind": "text",
+     "text": "tool"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el hospedaje"
+    },
+    "right": {
+     "kind": "text",
+     "text": "hosting"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la impunidad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "impunity"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "intercambiar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to exchange"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el/la internauta"
+    },
+    "right": {
+     "kind": "text",
+     "text": "internet user"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "intuitivo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "user-friendly"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el interfaz"
+    },
+    "right": {
+     "kind": "text",
+     "text": "interface"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ligar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to pull (coll.)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "los menores"
+    },
+    "right": {
+     "kind": "text",
+     "text": "underage"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el motor de búsqueda"
+    },
+    "right": {
+     "kind": "text",
+     "text": "search engine"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "navegador"
+    },
+    "right": {
+     "kind": "text",
+     "text": "browser"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "navegar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to surf"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la ocupación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "job"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "oponerse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to oppose"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la pantalla"
+    },
+    "right": {
+     "kind": "text",
+     "text": "screen"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el/la partidario/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "supporter"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "pasar desapercibido"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to go unnoticed"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el peligro"
+    },
+    "right": {
+     "kind": "text",
+     "text": "danger"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "percatarse (de)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to notice, realise"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "perder contacto (pierdo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to lose touch"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el perfil"
+    },
+    "right": {
+     "kind": "text",
+     "text": "profile"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un/a pesado/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "an annoying, tiresome person"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "pinchar en"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to click on"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el piropo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "flirtatious remark"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "popularizarse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to become popular"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un potente instrumento"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a powerful device"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "proponer (propongo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to suggest"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el propósito"
+    },
+    "right": {
+     "kind": "text",
+     "text": "intention"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "rechazar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to reject"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "reenviar (reenvío)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to forward"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "rociar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to spray"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sacar provecho"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to benefit"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el seguidor"
+    },
+    "right": {
+     "kind": "text",
+     "text": "follower"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el sitio"
+    },
+    "right": {
+     "kind": "text",
+     "text": "(web)site"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la solicitud de amistad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "friendship request"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "subir"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to upload"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el tablón"
+    },
+    "right": {
+     "kind": "text",
+     "text": "noticeboard"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la tecla"
+    },
+    "right": {
+     "kind": "text",
+     "text": "key"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el teclado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "keyboard"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la temática"
+    },
+    "right": {
+     "kind": "text",
+     "text": "subject"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "darse (doy) en las redes"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to figure on (social) networks"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el/la usuario/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "user"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

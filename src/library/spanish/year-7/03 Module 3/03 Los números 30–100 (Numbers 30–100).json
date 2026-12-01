@@ -1,182 +1,164 @@
 {
-  "set": {
-    "id": "d9bafcf6-0c70-4f2b-8ffc-3631793e7e89",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 7 Module 3: Los números 30–100 (Numbers 30–100)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "58d97ea1-5e14-4e44-8594-c4ab0265bcba",
-        "left": {
-          "kind": "text",
-          "text": "treinta"
-        },
-        "right": {
-          "kind": "text",
-          "text": "30"
-        }
-      },
-      {
-        "id": "25bbc160-a7d5-43ee-89e3-f55cd85a80d7",
-        "left": {
-          "kind": "text",
-          "text": "cuarenta"
-        },
-        "right": {
-          "kind": "text",
-          "text": "40"
-        }
-      },
-      {
-        "id": "e7388cec-0734-4e53-b9a0-55335891c35d",
-        "left": {
-          "kind": "text",
-          "text": "cincuenta"
-        },
-        "right": {
-          "kind": "text",
-          "text": "50"
-        }
-      },
-      {
-        "id": "9254652f-8339-4840-a7b3-d183e498cc6f",
-        "left": {
-          "kind": "text",
-          "text": "sesenta"
-        },
-        "right": {
-          "kind": "text",
-          "text": "60"
-        }
-      },
-      {
-        "id": "c3def12d-a037-4812-8bb8-3b3fe289b665",
-        "left": {
-          "kind": "text",
-          "text": "setenta"
-        },
-        "right": {
-          "kind": "text",
-          "text": "70"
-        }
-      },
-      {
-        "id": "df6ca1ac-0655-4c65-b11c-fa8bc54b9271",
-        "left": {
-          "kind": "text",
-          "text": "ochenta"
-        },
-        "right": {
-          "kind": "text",
-          "text": "80"
-        }
-      },
-      {
-        "id": "0ce863d3-7a98-4787-a6a6-437c30a8c75d",
-        "left": {
-          "kind": "text",
-          "text": "noventa"
-        },
-        "right": {
-          "kind": "text",
-          "text": "90"
-        }
-      },
-      {
-        "id": "f17098f6-bdea-468f-9ab7-f4ae5c861708",
-        "left": {
-          "kind": "text",
-          "text": "cien"
-        },
-        "right": {
-          "kind": "text",
-          "text": "100"
-        }
-      },
-      {
-        "id": "fa574e20-25da-45d7-8b4e-4972847fce43",
-        "left": {
-          "kind": "text",
-          "text": "treinta y uno"
-        },
-        "right": {
-          "kind": "text",
-          "text": "31"
-        }
-      },
-      {
-        "id": "d658eb3c-cc2a-48dd-9477-433d72686a71",
-        "left": {
-          "kind": "text",
-          "text": "cuarenta y dos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "42"
-        }
-      },
-      {
-        "id": "4aaa48d0-d07a-41c9-aec9-dd7ae3fc9dbf",
-        "left": {
-          "kind": "text",
-          "text": "cincuenta y tres"
-        },
-        "right": {
-          "kind": "text",
-          "text": "53"
-        }
-      },
-      {
-        "id": "a340e1de-4235-4934-be4d-d6e28614388a",
-        "left": {
-          "kind": "text",
-          "text": "sesenta y cuatro"
-        },
-        "right": {
-          "kind": "text",
-          "text": "64"
-        }
-      },
-      {
-        "id": "2aaf2574-915a-4483-9f20-380d220149f3",
-        "left": {
-          "kind": "text",
-          "text": "setenta y cinco"
-        },
-        "right": {
-          "kind": "text",
-          "text": "75"
-        }
-      },
-      {
-        "id": "bed1df3a-1839-4c9f-ae35-69867fae58ad",
-        "left": {
-          "kind": "text",
-          "text": "ochenta y siete"
-        },
-        "right": {
-          "kind": "text",
-          "text": "87"
-        }
-      },
-      {
-        "id": "28fecac7-241f-42c2-98f7-6f48952f8194",
-        "left": {
-          "kind": "text",
-          "text": "noventa y nueve"
-        },
-        "right": {
-          "kind": "text",
-          "text": "99"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 7 Module 3: Los números 30–100 (Numbers 30–100)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "treinta"
+    },
+    "right": {
+     "kind": "text",
+     "text": "30"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "cuarenta"
+    },
+    "right": {
+     "kind": "text",
+     "text": "40"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "cincuenta"
+    },
+    "right": {
+     "kind": "text",
+     "text": "50"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sesenta"
+    },
+    "right": {
+     "kind": "text",
+     "text": "60"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "setenta"
+    },
+    "right": {
+     "kind": "text",
+     "text": "70"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ochenta"
+    },
+    "right": {
+     "kind": "text",
+     "text": "80"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "noventa"
+    },
+    "right": {
+     "kind": "text",
+     "text": "90"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "cien"
+    },
+    "right": {
+     "kind": "text",
+     "text": "100"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "treinta y uno"
+    },
+    "right": {
+     "kind": "text",
+     "text": "31"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "cuarenta y dos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "42"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "cincuenta y tres"
+    },
+    "right": {
+     "kind": "text",
+     "text": "53"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sesenta y cuatro"
+    },
+    "right": {
+     "kind": "text",
+     "text": "64"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "setenta y cinco"
+    },
+    "right": {
+     "kind": "text",
+     "text": "75"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ochenta y siete"
+    },
+    "right": {
+     "kind": "text",
+     "text": "87"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "noventa y nueve"
+    },
+    "right": {
+     "kind": "text",
+     "text": "99"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

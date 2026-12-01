@@ -1,457 +1,414 @@
 {
-  "set": {
-    "id": "2ca1c028-d8bc-4582-9c1a-9401e5d57704",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish GCSE Module 2: ¡Descubre Andalucía!",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "ebe7a3ff-7dde-403e-be95-712cf427e646",
-        "left": {
-          "kind": "text",
-          "text": "Describe la foto"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Describe the photo"
-        }
-      },
-      {
-        "id": "aa8f8361-f470-4da8-9b78-c6f444ff89af",
-        "left": {
-          "kind": "text",
-          "text": "Hace ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It is ..."
-        }
-      },
-      {
-        "id": "9d701838-7344-45f8-8702-0638b40fe4ca",
-        "left": {
-          "kind": "text",
-          "text": "sol / calor / frío / viento"
-        },
-        "right": {
-          "kind": "text",
-          "text": "sunny / hot / cold / windy"
-        }
-      },
-      {
-        "id": "c1a60755-da07-4f61-a9c5-649c914f7d65",
-        "left": {
-          "kind": "text",
-          "text": "Hace buen/mal tiempo."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It is good/bad weather."
-        }
-      },
-      {
-        "id": "6eb2cb0e-b93d-4476-8123-258be66f9d7c",
-        "left": {
-          "kind": "text",
-          "text": "Llueve. / Nieva."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It is raining. / It is snowing."
-        }
-      },
-      {
-        "id": "b1d70eaf-f875-40b3-aa9f-9e4f8da2eec1",
-        "left": {
-          "kind": "text",
-          "text": "En la foto ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "In the photo ..."
-        }
-      },
-      {
-        "id": "4eedb8bf-e139-4098-9762-32854f6e9d75",
-        "left": {
-          "kind": "text",
-          "text": "a la izquierda / a la derecha"
-        },
-        "right": {
-          "kind": "text",
-          "text": "on the left / on the right"
-        }
-      },
-      {
-        "id": "4c09fd69-a923-40b7-8b99-bfad7948c2c3",
-        "left": {
-          "kind": "text",
-          "text": "en el centro / al fondo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in the centre / in the background"
-        }
-      },
-      {
-        "id": "92e90661-6054-4776-949a-5e16af330288",
-        "left": {
-          "kind": "text",
-          "text": "hay ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "there is/there are ..."
-        }
-      },
-      {
-        "id": "8aa62141-53e7-455e-97d4-ef5b370d53dc",
-        "left": {
-          "kind": "text",
-          "text": "un bosque / un río"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a forest / a river"
-        }
-      },
-      {
-        "id": "2ab6701c-3866-4f8b-a94f-c1fd0b36acd0",
-        "left": {
-          "kind": "text",
-          "text": "un barco / una torre"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a boat / a tower"
-        }
-      },
-      {
-        "id": "7856dc82-84d3-4793-8935-255f3411e9e4",
-        "left": {
-          "kind": "text",
-          "text": "una playa / agua"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a beach / water"
-        }
-      },
-      {
-        "id": "07979199-1cb0-4529-8801-b9af2b54458b",
-        "left": {
-          "kind": "text",
-          "text": "vistas bonitas"
-        },
-        "right": {
-          "kind": "text",
-          "text": "beautiful views"
-        }
-      },
-      {
-        "id": "da9b360f-6ba3-4e83-b465-4a467f80f92b",
-        "left": {
-          "kind": "text",
-          "text": "muchos árboles/animales"
-        },
-        "right": {
-          "kind": "text",
-          "text": "lots of trees/animals"
-        }
-      },
-      {
-        "id": "eb00e286-0f8b-46d3-bf51-d251f8a73ea8",
-        "left": {
-          "kind": "text",
-          "text": "muchas casas/personas"
-        },
-        "right": {
-          "kind": "text",
-          "text": "lots of houses/people"
-        }
-      },
-      {
-        "id": "398a53da-07df-4bc0-9d3f-a17c73bde982",
-        "left": {
-          "kind": "text",
-          "text": "Está(n) en ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It is / They are in ..."
-        }
-      },
-      {
-        "id": "fdb067a5-aa27-4656-a411-21c0afea1e07",
-        "left": {
-          "kind": "text",
-          "text": "el campo / la costa"
-        },
-        "right": {
-          "kind": "text",
-          "text": "the countryside / the coast"
-        }
-      },
-      {
-        "id": "30268dd0-c811-48a0-8cdb-25f603296315",
-        "left": {
-          "kind": "text",
-          "text": "un pueblo / una ciudad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a small town / a city"
-        }
-      },
-      {
-        "id": "0636a4ce-042d-49be-ab8d-057a04aaa764",
-        "left": {
-          "kind": "text",
-          "text": "¿Te gustaría visitar ...?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Would you like to visit ...?"
-        }
-      },
-      {
-        "id": "b5fb575f-bf38-4104-9ca8-2400a4624546",
-        "left": {
-          "kind": "text",
-          "text": "(No) Me gustaría visitar ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I would (not) like to visit ..."
-        }
-      },
-      {
-        "id": "fcba94b6-28cc-4d84-bd2e-4d76181e900d",
-        "left": {
-          "kind": "text",
-          "text": "porque ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "because ..."
-        }
-      },
-      {
-        "id": "be5fdc08-c28b-4739-8c4b-a9bac7b36ff3",
-        "left": {
-          "kind": "text",
-          "text": "(no) me gusta la historia"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I (don't) like history"
-        }
-      },
-      {
-        "id": "23cea734-3fda-45da-9a2e-653ea1a1ebd1",
-        "left": {
-          "kind": "text",
-          "text": "(no) me gustan los edificios antiguos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I (don't) like old buildings"
-        }
-      },
-      {
-        "id": "fe82366b-d2bf-4ef9-ad74-728393ff4ec3",
-        "left": {
-          "kind": "text",
-          "text": "el mar / el valle (precioso)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "sea / (beautiful) valley"
-        }
-      },
-      {
-        "id": "097bd61d-2b51-434e-bef3-1f10003bf35c",
-        "left": {
-          "kind": "text",
-          "text": "los caballos / los pájaros"
-        },
-        "right": {
-          "kind": "text",
-          "text": "horses / birds"
-        }
-      },
-      {
-        "id": "052861b2-e6da-4803-8dc4-53626865e3eb",
-        "left": {
-          "kind": "text",
-          "text": "los turistas (extranjeros)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "(foreign) tourists"
-        }
-      },
-      {
-        "id": "170218c4-e4c9-49ec-928d-0a92d88a4d42",
-        "left": {
-          "kind": "text",
-          "text": "las tiendas / los monumentos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "shops / monuments"
-        }
-      },
-      {
-        "id": "2cb5ac91-5e13-409d-960b-e406c712412c",
-        "left": {
-          "kind": "text",
-          "text": "el paisaje hermoso"
-        },
-        "right": {
-          "kind": "text",
-          "text": "beautiful landscape"
-        }
-      },
-      {
-        "id": "bee1b4c2-ba64-4cec-860b-0d750dfd7e89",
-        "left": {
-          "kind": "text",
-          "text": "el turismo (sostenible)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "(sustainable) tourism"
-        }
-      },
-      {
-        "id": "33e6a34d-0246-4e69-a3dc-12afb84fffe5",
-        "left": {
-          "kind": "text",
-          "text": "la arena / el parque acuático"
-        },
-        "right": {
-          "kind": "text",
-          "text": "sand / water park"
-        }
-      },
-      {
-        "id": "c6ac837e-c186-4bb6-add4-373b1e0e709a",
-        "left": {
-          "kind": "text",
-          "text": "Me gusta / Me gustaría ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I like to / I would like to ..."
-        }
-      },
-      {
-        "id": "6b2253ba-4471-4986-84d4-ca4164dfee1a",
-        "left": {
-          "kind": "text",
-          "text": "caminar / descansar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "walk / rest, relax"
-        }
-      },
-      {
-        "id": "73812715-a0d9-4828-a45d-6182fd4460b7",
-        "left": {
-          "kind": "text",
-          "text": "hacer ciclismo (de montaña)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go cycling (mountain biking)"
-        }
-      },
-      {
-        "id": "4cf5fef2-51b5-4de8-b53c-92d4ba16ebe5",
-        "left": {
-          "kind": "text",
-          "text": "montar a caballo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go horse riding"
-        }
-      },
-      {
-        "id": "681052ca-8208-4489-adee-36f31d98b044",
-        "left": {
-          "kind": "text",
-          "text": "tomar el sol"
-        },
-        "right": {
-          "kind": "text",
-          "text": "sunbathe"
-        }
-      },
-      {
-        "id": "29b32489-084e-4e83-8733-0aacd49e1333",
-        "left": {
-          "kind": "text",
-          "text": "ver un espectáculo de flamenco"
-        },
-        "right": {
-          "kind": "text",
-          "text": "watch a flamenco show"
-        }
-      },
-      {
-        "id": "41d724b6-34d1-4b13-9ab1-89115df1320d",
-        "left": {
-          "kind": "text",
-          "text": "apreciar la naturaleza"
-        },
-        "right": {
-          "kind": "text",
-          "text": "appreciate nature"
-        }
-      },
-      {
-        "id": "2feb0a08-06cb-4f3c-9113-0fe23684dfb4",
-        "left": {
-          "kind": "text",
-          "text": "estar al aire libre"
-        },
-        "right": {
-          "kind": "text",
-          "text": "be outside"
-        }
-      },
-      {
-        "id": "ac431551-4c7a-4df6-a92c-383898f3c9db",
-        "left": {
-          "kind": "text",
-          "text": "hacer turismo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go sightseeing"
-        }
-      },
-      {
-        "id": "3d2df536-1d62-4e6a-9278-4cba0b8135a0",
-        "left": {
-          "kind": "text",
-          "text": "hacer natación / nadar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go swimming / swim"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish GCSE Module 2: ¡Descubre Andalucía!",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "Describe la foto"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Describe the photo"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Hace ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It is ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sol / calor / frío / viento"
+    },
+    "right": {
+     "kind": "text",
+     "text": "sunny / hot / cold / windy"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Hace buen/mal tiempo."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It is good/bad weather."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Llueve. / Nieva."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It is raining. / It is snowing."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "En la foto ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "In the photo ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "a la izquierda / a la derecha"
+    },
+    "right": {
+     "kind": "text",
+     "text": "on the left / on the right"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "en el centro / al fondo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in the centre / in the background"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hay ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "there is/there are ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un bosque / un río"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a forest / a river"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un barco / una torre"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a boat / a tower"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "una playa / agua"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a beach / water"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "vistas bonitas"
+    },
+    "right": {
+     "kind": "text",
+     "text": "beautiful views"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "muchos árboles/animales"
+    },
+    "right": {
+     "kind": "text",
+     "text": "lots of trees/animals"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "muchas casas/personas"
+    },
+    "right": {
+     "kind": "text",
+     "text": "lots of houses/people"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Está(n) en ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It is / They are in ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el campo / la costa"
+    },
+    "right": {
+     "kind": "text",
+     "text": "the countryside / the coast"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un pueblo / una ciudad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a small town / a city"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Te gustaría visitar ...?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Would you like to visit ...?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(No) Me gustaría visitar ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I would (not) like to visit ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "porque ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "because ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(no) me gusta la historia"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I (don't) like history"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(no) me gustan los edificios antiguos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I (don't) like old buildings"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el mar / el valle (precioso)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "sea / (beautiful) valley"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "los caballos / los pájaros"
+    },
+    "right": {
+     "kind": "text",
+     "text": "horses / birds"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "los turistas (extranjeros)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "(foreign) tourists"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "las tiendas / los monumentos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "shops / monuments"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el paisaje hermoso"
+    },
+    "right": {
+     "kind": "text",
+     "text": "beautiful landscape"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el turismo (sostenible)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "(sustainable) tourism"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la arena / el parque acuático"
+    },
+    "right": {
+     "kind": "text",
+     "text": "sand / water park"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Me gusta / Me gustaría ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I like to / I would like to ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "caminar / descansar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "walk / rest, relax"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hacer ciclismo (de montaña)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go cycling (mountain biking)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "montar a caballo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go horse riding"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tomar el sol"
+    },
+    "right": {
+     "kind": "text",
+     "text": "sunbathe"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ver un espectáculo de flamenco"
+    },
+    "right": {
+     "kind": "text",
+     "text": "watch a flamenco show"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "apreciar la naturaleza"
+    },
+    "right": {
+     "kind": "text",
+     "text": "appreciate nature"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "estar al aire libre"
+    },
+    "right": {
+     "kind": "text",
+     "text": "be outside"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hacer turismo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go sightseeing"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hacer natación / nadar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go swimming / swim"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

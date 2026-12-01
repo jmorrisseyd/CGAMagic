@@ -1,347 +1,314 @@
 {
-  "set": {
-    "id": "825140ec-fe7d-4314-b8e3-5cd3ff0da095",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish GCSE Module 1: El fin de semana pasado",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "2c3b407e-80ed-4325-a64b-66385987a8b0",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué hiciste ...?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What did you do ...?"
-        }
-      },
-      {
-        "id": "8a2f3b62-1c5e-4725-ace5-c507d8cdeeb9",
-        "left": {
-          "kind": "text",
-          "text": "El fin de semana pasado / Ayer"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Last weekend / Yesterday"
-        }
-      },
-      {
-        "id": "8d8a2050-e30a-474d-8b20-3b619c1da346",
-        "left": {
-          "kind": "text",
-          "text": "El sábado/domingo pasado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Last Saturday/Sunday"
-        }
-      },
-      {
-        "id": "a5123329-824b-44e3-9e4e-f99476dc62a4",
-        "left": {
-          "kind": "text",
-          "text": "La semana pasada"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Last week"
-        }
-      },
-      {
-        "id": "3d1066ba-d46d-4c58-9831-4d22c657b031",
-        "left": {
-          "kind": "text",
-          "text": "El mes pasado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Last month"
-        }
-      },
-      {
-        "id": "9cc95be2-142c-48ad-bda3-50d89bcf160d",
-        "left": {
-          "kind": "text",
-          "text": "Hace ... días"
-        },
-        "right": {
-          "kind": "text",
-          "text": "... days ago"
-        }
-      },
-      {
-        "id": "2427645a-0ca9-4ed2-a29d-86b647f2f8d9",
-        "left": {
-          "kind": "text",
-          "text": "Hace una semana ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "A week ago ..."
-        }
-      },
-      {
-        "id": "592f73d8-4d3e-4fd0-b03f-099dad8add15",
-        "left": {
-          "kind": "text",
-          "text": "comí / bebí ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I ate / I drank ..."
-        }
-      },
-      {
-        "id": "c65e6aa7-616e-408b-a212-dcd2d762c2d6",
-        "left": {
-          "kind": "text",
-          "text": "compré una entrada para un partido de fútbol"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I bought a ticket to a football match"
-        }
-      },
-      {
-        "id": "e33c828c-a513-461f-8ec4-aae5a63c944f",
-        "left": {
-          "kind": "text",
-          "text": "escuché música"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I listened to music"
-        }
-      },
-      {
-        "id": "76228f14-995e-433b-aa15-57fd9f2f43a9",
-        "left": {
-          "kind": "text",
-          "text": "no hice mucho"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I didn't do much"
-        }
-      },
-      {
-        "id": "d7188c63-4877-4722-8b28-ed875f7744bb",
-        "left": {
-          "kind": "text",
-          "text": "fui a un restaurante"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I went to a restaurant"
-        }
-      },
-      {
-        "id": "4e1e583f-88b7-431a-8339-df1d96d03976",
-        "left": {
-          "kind": "text",
-          "text": "fui a un concierto"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I went to a concert"
-        }
-      },
-      {
-        "id": "61a6c39e-1d8d-4258-89a2-bbf0c59223e5",
-        "left": {
-          "kind": "text",
-          "text": "gané una competición (de natación)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I won a (swimming) competition"
-        }
-      },
-      {
-        "id": "6e8ad30c-6e8e-4969-9b81-bd5daea7db44",
-        "left": {
-          "kind": "text",
-          "text": "me quedé en casa todo el día"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I stayed at home all day"
-        }
-      },
-      {
-        "id": "e8350ca0-63b1-4db4-a3b0-aec8f7767375",
-        "left": {
-          "kind": "text",
-          "text": "hablé con mi amigo en el parque"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I spoke to my friend at the park"
-        }
-      },
-      {
-        "id": "6a4d521f-3e17-4668-9e77-35924a09372d",
-        "left": {
-          "kind": "text",
-          "text": "salí con mi amigo al centro comercial"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I went out to the shopping centre with my friend"
-        }
-      },
-      {
-        "id": "6d5e6a4e-d683-404d-a69c-d7ceaaf925b3",
-        "left": {
-          "kind": "text",
-          "text": "fui al gimnasio y entrené"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I went to the gym and trained"
-        }
-      },
-      {
-        "id": "71207677-270e-48ae-a866-3d88be0aee61",
-        "left": {
-          "kind": "text",
-          "text": "jugué a los videojuegos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I played videogames"
-        }
-      },
-      {
-        "id": "f8a21d3a-17d1-4716-83a4-98a754d18325",
-        "left": {
-          "kind": "text",
-          "text": "Mi familia y yo ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "My family and I ..."
-        }
-      },
-      {
-        "id": "ffbf5451-9913-4838-ae3b-760d59ac8be5",
-        "left": {
-          "kind": "text",
-          "text": "comimos en un restaurante (peruano)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "(we) ate at a (Peruvian) restaurant"
-        }
-      },
-      {
-        "id": "56e9d5a8-2824-48a3-b3e9-8d647c15f930",
-        "left": {
-          "kind": "text",
-          "text": "fuimos a la piscina"
-        },
-        "right": {
-          "kind": "text",
-          "text": "(we) went to the pool"
-        }
-      },
-      {
-        "id": "30b425e9-a9f4-4822-a362-9a76df43e699",
-        "left": {
-          "kind": "text",
-          "text": "salimos a comer"
-        },
-        "right": {
-          "kind": "text",
-          "text": "(we) went out to eat"
-        }
-      },
-      {
-        "id": "aa4b5c5b-8881-4ec9-a5a3-9c7ba777a327",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué tal fue?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "How was it?"
-        }
-      },
-      {
-        "id": "fd5e947b-e795-4f9a-a860-e050cf07fe21",
-        "left": {
-          "kind": "text",
-          "text": "¿Por qué (no) te gustó?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Why did you (not) like it?"
-        }
-      },
-      {
-        "id": "cf56f062-d284-47ea-b294-3416edea3f0c",
-        "left": {
-          "kind": "text",
-          "text": "Me gustó / Me encantó"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I like it / I loved it"
-        }
-      },
-      {
-        "id": "1aafdcf8-79de-46e2-b27f-b374576524f0",
-        "left": {
-          "kind": "text",
-          "text": "No me gustó (nada)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I didn't like it (at all)"
-        }
-      },
-      {
-        "id": "6ac0810d-fba1-4fe6-b03e-2e1adecb0bed",
-        "left": {
-          "kind": "text",
-          "text": "porque fue ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "because it was ..."
-        }
-      },
-      {
-        "id": "9ab588ce-9262-4e74-93cb-62c019cb319d",
-        "left": {
-          "kind": "text",
-          "text": "aburrido/a / emocionante"
-        },
-        "right": {
-          "kind": "text",
-          "text": "boring / exciting"
-        }
-      },
-      {
-        "id": "159db23c-8bd7-445c-b084-e43a57c78a85",
-        "left": {
-          "kind": "text",
-          "text": "fantástico/a / guay / terrible"
-        },
-        "right": {
-          "kind": "text",
-          "text": "fantastic / cool / terrible"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish GCSE Module 1: El fin de semana pasado",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué hiciste ...?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What did you do ...?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "El fin de semana pasado / Ayer"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Last weekend / Yesterday"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "El sábado/domingo pasado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Last Saturday/Sunday"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "La semana pasada"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Last week"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "El mes pasado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Last month"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Hace ... días"
+    },
+    "right": {
+     "kind": "text",
+     "text": "... days ago"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Hace una semana ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "A week ago ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "comí / bebí ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I ate / I drank ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "compré una entrada para un partido de fútbol"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I bought a ticket to a football match"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "escuché música"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I listened to music"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "no hice mucho"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I didn't do much"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "fui a un restaurante"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I went to a restaurant"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "fui a un concierto"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I went to a concert"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "gané una competición (de natación)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I won a (swimming) competition"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "me quedé en casa todo el día"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I stayed at home all day"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hablé con mi amigo en el parque"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I spoke to my friend at the park"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "salí con mi amigo al centro comercial"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I went out to the shopping centre with my friend"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "fui al gimnasio y entrené"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I went to the gym and trained"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "jugué a los videojuegos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I played videogames"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Mi familia y yo ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "My family and I ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "comimos en un restaurante (peruano)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "(we) ate at a (Peruvian) restaurant"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "fuimos a la piscina"
+    },
+    "right": {
+     "kind": "text",
+     "text": "(we) went to the pool"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "salimos a comer"
+    },
+    "right": {
+     "kind": "text",
+     "text": "(we) went out to eat"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué tal fue?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "How was it?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Por qué (no) te gustó?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Why did you (not) like it?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Me gustó / Me encantó"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I like it / I loved it"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "No me gustó (nada)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I didn't like it (at all)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "porque fue ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "because it was ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "aburrido/a / emocionante"
+    },
+    "right": {
+     "kind": "text",
+     "text": "boring / exciting"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "fantástico/a / guay / terrible"
+    },
+    "right": {
+     "kind": "text",
+     "text": "fantastic / cool / terrible"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

@@ -1,193 +1,174 @@
 {
-  "set": {
-    "id": "92f89fae-180e-4cda-96b3-215b40e925f2",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 9 Module 5: Te presento a... (Let me introduce you to...)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "8ee16fe4-6cee-4a03-a0e8-4e7f31636fd9",
-        "left": {
-          "kind": "text",
-          "text": "Este / Esta es mi padre / madre."
-        },
-        "right": {
-          "kind": "text",
-          "text": "This is my father / mother."
-        }
-      },
-      {
-        "id": "effdc960-71f0-43a1-9c68-77ed7192ab46",
-        "left": {
-          "kind": "text",
-          "text": "Estos / Estas son mis hermanos / hermanas."
-        },
-        "right": {
-          "kind": "text",
-          "text": "These are my brothers / sisters."
-        }
-      },
-      {
-        "id": "59103e8d-a8e8-4164-a007-7249949bffc0",
-        "left": {
-          "kind": "text",
-          "text": "Encantado/a. / ¡Mucho gusto!"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Pleased to meet you!"
-        }
-      },
-      {
-        "id": "8700397a-4dc6-4b1e-8323-5e43af44df6e",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué tal fue el viaje?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "How was the journey?"
-        }
-      },
-      {
-        "id": "e141f52b-b9fe-4965-878e-adcbfac98cdf",
-        "left": {
-          "kind": "text",
-          "text": "¿Tienes hambre / sed / sueño?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Are you hungry / thirsty / sleepy?"
-        }
-      },
-      {
-        "id": "9cde0c8f-739b-44a4-be93-a94d17bd2039",
-        "left": {
-          "kind": "text",
-          "text": "(No) Tengo hambre / sed / sueño."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I am (not) hungry / thirsty / sleepy."
-        }
-      },
-      {
-        "id": "ecf2b8b7-aae8-4828-887e-d6a5008ce600",
-        "left": {
-          "kind": "text",
-          "text": "Quiero..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I want to..."
-        }
-      },
-      {
-        "id": "c5cf1435-71f3-4c4a-b819-219f89af3a9e",
-        "left": {
-          "kind": "text",
-          "text": "¿Puedo...?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Can I...?"
-        }
-      },
-      {
-        "id": "1d4f2874-e71e-4f3b-8535-5d2c7cc23503",
-        "left": {
-          "kind": "text",
-          "text": "acostarme"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go to bed"
-        }
-      },
-      {
-        "id": "911afb4a-2a0e-4970-85e6-ab758be7eb02",
-        "left": {
-          "kind": "text",
-          "text": "ducharme"
-        },
-        "right": {
-          "kind": "text",
-          "text": "have a shower"
-        }
-      },
-      {
-        "id": "c7e86d2b-37fa-4188-814b-f5906bed6d62",
-        "left": {
-          "kind": "text",
-          "text": "mandar un SMS"
-        },
-        "right": {
-          "kind": "text",
-          "text": "send a text"
-        }
-      },
-      {
-        "id": "263ac157-2880-4357-afc2-7cc5c47dfc90",
-        "left": {
-          "kind": "text",
-          "text": "ver la tele (un ratito)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "watch television (for a little while)"
-        }
-      },
-      {
-        "id": "63d1718c-b198-4dbe-a2a0-7df75b8ac1bc",
-        "left": {
-          "kind": "text",
-          "text": "¿Quieres...?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Do you want to...?"
-        }
-      },
-      {
-        "id": "6b040376-ab37-4b4b-bdef-d51ee178d633",
-        "left": {
-          "kind": "text",
-          "text": "beber / comer algo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "drink / eat something"
-        }
-      },
-      {
-        "id": "205b38b6-48d0-450f-abaa-e8a66f829d9f",
-        "left": {
-          "kind": "text",
-          "text": "acostarte"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go to bed"
-        }
-      },
-      {
-        "id": "aa866da7-e71d-41b9-a46d-21894342c457",
-        "left": {
-          "kind": "text",
-          "text": "ducharte"
-        },
-        "right": {
-          "kind": "text",
-          "text": "have a shower"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 9 Module 5: Te presento a... (Let me introduce you to...)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "Este / Esta es mi padre / madre."
+    },
+    "right": {
+     "kind": "text",
+     "text": "This is my father / mother."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Estos / Estas son mis hermanos / hermanas."
+    },
+    "right": {
+     "kind": "text",
+     "text": "These are my brothers / sisters."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Encantado/a. / ¡Mucho gusto!"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Pleased to meet you!"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué tal fue el viaje?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "How was the journey?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Tienes hambre / sed / sueño?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Are you hungry / thirsty / sleepy?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(No) Tengo hambre / sed / sueño."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I am (not) hungry / thirsty / sleepy."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Quiero..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I want to..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Puedo...?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Can I...?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "acostarme"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go to bed"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ducharme"
+    },
+    "right": {
+     "kind": "text",
+     "text": "have a shower"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mandar un SMS"
+    },
+    "right": {
+     "kind": "text",
+     "text": "send a text"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ver la tele (un ratito)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "watch television (for a little while)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Quieres...?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Do you want to...?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "beber / comer algo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "drink / eat something"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "acostarte"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go to bed"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ducharte"
+    },
+    "right": {
+     "kind": "text",
+     "text": "have a shower"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

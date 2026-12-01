@@ -1,116 +1,104 @@
 {
-  "set": {
-    "id": "7be1fe93-c814-4866-909c-3edbb42862b6",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 8 Module 2: ¿Qué haces con tu móvil? (What do you do with your mobile?)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "1d4fee15-bcdf-419b-8a82-0e76d1a77f9b",
-        "left": {
-          "kind": "text",
-          "text": "Chateo con mis amigos."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I chat with my friends."
-        }
-      },
-      {
-        "id": "501dc14d-563d-47d7-beda-857744029c39",
-        "left": {
-          "kind": "text",
-          "text": "Comparto mis vídeos favoritos."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I share my favourite videos."
-        }
-      },
-      {
-        "id": "e79ef55c-9ad2-44f7-a75d-982b59303ea3",
-        "left": {
-          "kind": "text",
-          "text": "Descargo melodías o aplicaciones."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I download ringtones or apps."
-        }
-      },
-      {
-        "id": "dd541587-8161-40ba-a487-dbb013a54a03",
-        "left": {
-          "kind": "text",
-          "text": "Hablo por Skype."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I talk on Skype."
-        }
-      },
-      {
-        "id": "7620d782-78af-4662-9e78-58b5e3d36304",
-        "left": {
-          "kind": "text",
-          "text": "Juego."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I play."
-        }
-      },
-      {
-        "id": "079ae697-74bd-4995-ba81-481eadeae6ff",
-        "left": {
-          "kind": "text",
-          "text": "Leo mis SMS."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I read my texts."
-        }
-      },
-      {
-        "id": "402f40d9-2607-49d3-acbd-db9d481d8b00",
-        "left": {
-          "kind": "text",
-          "text": "Mando SMS."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I send texts."
-        }
-      },
-      {
-        "id": "2d0c33e8-ac7d-4a39-9730-20cd00bb9bd2",
-        "left": {
-          "kind": "text",
-          "text": "Saco fotos."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I take photos."
-        }
-      },
-      {
-        "id": "4b241584-62e9-4df4-8b60-55edad4007d3",
-        "left": {
-          "kind": "text",
-          "text": "Veo vídeos o películas."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I watch videos or films."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 8 Module 2: ¿Qué haces con tu móvil? (What do you do with your mobile?)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "Chateo con mis amigos."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I chat with my friends."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Comparto mis vídeos favoritos."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I share my favourite videos."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Descargo melodías o aplicaciones."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I download ringtones or apps."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Hablo por Skype."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I talk on Skype."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Juego."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I play."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Leo mis SMS."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I read my texts."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Mando SMS."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I send texts."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Saco fotos."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I take photos."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Veo vídeos o películas."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I watch videos or films."
+    }
+   }
+  ]
+ },
+ "media": {}
 }

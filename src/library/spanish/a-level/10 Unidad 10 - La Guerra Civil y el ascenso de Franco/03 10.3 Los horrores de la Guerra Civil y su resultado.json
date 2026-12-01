@@ -1,457 +1,414 @@
 {
-  "set": {
-    "id": "dbd9f85e-6c01-4e54-9993-d4cb1085ac87",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish A Level Unidad 10 - La Guerra Civil y el ascenso de Franco: 10.3 Los horrores de la Guerra Civil y su resultado",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "01c3f2f8-fd12-4a84-873b-7ee0c3314e9b",
-        "left": {
-          "kind": "text",
-          "text": "aconsejar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to advise"
-        }
-      },
-      {
-        "id": "2830080c-f2ef-4e6e-b8ee-35110d638f7b",
-        "left": {
-          "kind": "text",
-          "text": "el alzado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "rebel"
-        }
-      },
-      {
-        "id": "1e5e98be-490d-471f-9757-bf354209255e",
-        "left": {
-          "kind": "text",
-          "text": "ambos bandos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "both sides"
-        }
-      },
-      {
-        "id": "6cbe02c6-579e-4afb-a7ba-267e110bec61",
-        "left": {
-          "kind": "text",
-          "text": "apaciguar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "pacify, calm down"
-        }
-      },
-      {
-        "id": "a0e319d2-dad5-42e2-ae15-52e0be21c996",
-        "left": {
-          "kind": "text",
-          "text": "a partir de ese momento"
-        },
-        "right": {
-          "kind": "text",
-          "text": "from then on"
-        }
-      },
-      {
-        "id": "a3e989ea-c452-4731-b5c1-624e60e94f4e",
-        "left": {
-          "kind": "text",
-          "text": "el apego"
-        },
-        "right": {
-          "kind": "text",
-          "text": "sympathy"
-        }
-      },
-      {
-        "id": "e0ee6449-d091-4c17-b50f-6bc2f282fa39",
-        "left": {
-          "kind": "text",
-          "text": "el/la ateo/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "atheist"
-        }
-      },
-      {
-        "id": "932fd756-9807-498c-a9bc-ce7633ce9e28",
-        "left": {
-          "kind": "text",
-          "text": "aterrorizar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to scare"
-        }
-      },
-      {
-        "id": "97c1515c-8d62-454d-b12c-6982489f024b",
-        "left": {
-          "kind": "text",
-          "text": "barajar la posibilidad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to consider the possibility"
-        }
-      },
-      {
-        "id": "a7266af0-a36f-44a3-928c-c646fedc3c20",
-        "left": {
-          "kind": "text",
-          "text": "la búsqueda"
-        },
-        "right": {
-          "kind": "text",
-          "text": "search"
-        }
-      },
-      {
-        "id": "78146f18-43a6-40f9-842f-820e698fdb77",
-        "left": {
-          "kind": "text",
-          "text": "el cadáver"
-        },
-        "right": {
-          "kind": "text",
-          "text": "corpse"
-        }
-      },
-      {
-        "id": "326320cd-e28b-49d7-b994-6a7453f454af",
-        "left": {
-          "kind": "text",
-          "text": "la cárcel"
-        },
-        "right": {
-          "kind": "text",
-          "text": "prison"
-        }
-      },
-      {
-        "id": "2b08997f-aea4-47ed-bd48-3a3b14794672",
-        "left": {
-          "kind": "text",
-          "text": "la clandestinidad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "secrecy"
-        }
-      },
-      {
-        "id": "9f648728-ae0f-4011-a25d-a847a0558154",
-        "left": {
-          "kind": "text",
-          "text": "el colchón"
-        },
-        "right": {
-          "kind": "text",
-          "text": "mattress"
-        }
-      },
-      {
-        "id": "b8daab93-c584-4468-8a6e-07634de3c743",
-        "left": {
-          "kind": "text",
-          "text": "la cruzada"
-        },
-        "right": {
-          "kind": "text",
-          "text": "crusade"
-        }
-      },
-      {
-        "id": "8aa43a00-40a4-43ab-a4a6-c3729464c392",
-        "left": {
-          "kind": "text",
-          "text": "despistar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to mislead"
-        }
-      },
-      {
-        "id": "27d857a8-1d49-4505-8ccc-892d8df09f6d",
-        "left": {
-          "kind": "text",
-          "text": "disparar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to shoot, fire"
-        }
-      },
-      {
-        "id": "f2e6f4fc-9e34-483d-8d2a-340a60f34a0d",
-        "left": {
-          "kind": "text",
-          "text": "distendido"
-        },
-        "right": {
-          "kind": "text",
-          "text": "extended, drawn out"
-        }
-      },
-      {
-        "id": "11f57c3b-a091-412a-b97e-89ab5904e18f",
-        "left": {
-          "kind": "text",
-          "text": "el/la dramaturgo/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "playwright"
-        }
-      },
-      {
-        "id": "5b3ff949-fa32-4569-b1b4-667d037cc436",
-        "left": {
-          "kind": "text",
-          "text": "embarazada"
-        },
-        "right": {
-          "kind": "text",
-          "text": "pregnant"
-        }
-      },
-      {
-        "id": "6b0c690f-fdf4-4bc8-8187-7351d8bc3d63",
-        "left": {
-          "kind": "text",
-          "text": "estar (estoy) en estado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be pregnant"
-        }
-      },
-      {
-        "id": "cec7760a-04c9-4c49-9049-06f1d65cc75e",
-        "left": {
-          "kind": "text",
-          "text": "la filiación política"
-        },
-        "right": {
-          "kind": "text",
-          "text": "political affiliation"
-        }
-      },
-      {
-        "id": "b80d3b44-df92-4686-936a-ec3244d2fcf4",
-        "left": {
-          "kind": "text",
-          "text": "la fosa"
-        },
-        "right": {
-          "kind": "text",
-          "text": "grave"
-        }
-      },
-      {
-        "id": "7de48866-d5b5-447f-bdf4-82f09fdf2004",
-        "left": {
-          "kind": "text",
-          "text": "el fusilamiento"
-        },
-        "right": {
-          "kind": "text",
-          "text": "execution (by firing squad)"
-        }
-      },
-      {
-        "id": "39f03094-dbaf-4a52-9b57-99849930457c",
-        "left": {
-          "kind": "text",
-          "text": "la hambruna"
-        },
-        "right": {
-          "kind": "text",
-          "text": "famine"
-        }
-      },
-      {
-        "id": "df89a16a-1e37-4cd9-b1ab-8891ddb8cf88",
-        "left": {
-          "kind": "text",
-          "text": "el hito"
-        },
-        "right": {
-          "kind": "text",
-          "text": "landmark, event"
-        }
-      },
-      {
-        "id": "88e3e7cf-7717-45e9-8c7d-c1369af295f9",
-        "left": {
-          "kind": "text",
-          "text": "huir (huyo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to flee"
-        }
-      },
-      {
-        "id": "99eb761c-61e9-4d40-81b5-98d3591b90c5",
-        "left": {
-          "kind": "text",
-          "text": "lanzar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to throw"
-        }
-      },
-      {
-        "id": "19de1f86-a152-4b9b-8bb9-a32aece5a978",
-        "left": {
-          "kind": "text",
-          "text": "el odio"
-        },
-        "right": {
-          "kind": "text",
-          "text": "hate"
-        }
-      },
-      {
-        "id": "f138c76c-f96d-4679-86b9-490935f89ab9",
-        "left": {
-          "kind": "text",
-          "text": "la partida de milicianos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "band of militia"
-        }
-      },
-      {
-        "id": "599003e2-9278-4cbc-a39d-78980e5f13c4",
-        "left": {
-          "kind": "text",
-          "text": "el planteamiento"
-        },
-        "right": {
-          "kind": "text",
-          "text": "plan"
-        }
-      },
-      {
-        "id": "b9104bda-bfba-40e3-8601-884a5250a32f",
-        "left": {
-          "kind": "text",
-          "text": "el preso"
-        },
-        "right": {
-          "kind": "text",
-          "text": "prisoner"
-        }
-      },
-      {
-        "id": "12af3635-8693-4eff-bd56-a81ec2daed95",
-        "left": {
-          "kind": "text",
-          "text": "rapar la cabeza"
-        },
-        "right": {
-          "kind": "text",
-          "text": "shave someone’s head"
-        }
-      },
-      {
-        "id": "c48359e4-4466-4f0f-b696-629f2bfd6669",
-        "left": {
-          "kind": "text",
-          "text": "el rasgo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "trait, characteristic"
-        }
-      },
-      {
-        "id": "b529810d-9bd7-4542-ad82-32777ea8627c",
-        "left": {
-          "kind": "text",
-          "text": "el registro"
-        },
-        "right": {
-          "kind": "text",
-          "text": "search"
-        }
-      },
-      {
-        "id": "a4aa59c6-9115-434a-b123-d37a4467a959",
-        "left": {
-          "kind": "text",
-          "text": "el rencor"
-        },
-        "right": {
-          "kind": "text",
-          "text": "bitterness, resentment"
-        }
-      },
-      {
-        "id": "316fdfff-15c6-40b0-bdd1-6db12df8553f",
-        "left": {
-          "kind": "text",
-          "text": "el requeté"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Carlist militiaman"
-        }
-      },
-      {
-        "id": "52c5439b-f89e-4ddc-af6c-3c3851d48cf3",
-        "left": {
-          "kind": "text",
-          "text": "tirotear"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to shoot at"
-        }
-      },
-      {
-        "id": "e287d344-e75b-4421-a949-1f7cf8ec0dfb",
-        "left": {
-          "kind": "text",
-          "text": "el vencido"
-        },
-        "right": {
-          "kind": "text",
-          "text": "loser, defeated"
-        }
-      },
-      {
-        "id": "6ecdc60d-3cb4-4fc8-9199-49d8506acb9a",
-        "left": {
-          "kind": "text",
-          "text": "la venganza"
-        },
-        "right": {
-          "kind": "text",
-          "text": "revenge"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish A Level Unidad 10 - La Guerra Civil y el ascenso de Franco: 10.3 Los horrores de la Guerra Civil y su resultado",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "aconsejar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to advise"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el alzado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "rebel"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ambos bandos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "both sides"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "apaciguar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "pacify, calm down"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "a partir de ese momento"
+    },
+    "right": {
+     "kind": "text",
+     "text": "from then on"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el apego"
+    },
+    "right": {
+     "kind": "text",
+     "text": "sympathy"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el/la ateo/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "atheist"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "aterrorizar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to scare"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "barajar la posibilidad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to consider the possibility"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la búsqueda"
+    },
+    "right": {
+     "kind": "text",
+     "text": "search"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el cadáver"
+    },
+    "right": {
+     "kind": "text",
+     "text": "corpse"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la cárcel"
+    },
+    "right": {
+     "kind": "text",
+     "text": "prison"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la clandestinidad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "secrecy"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el colchón"
+    },
+    "right": {
+     "kind": "text",
+     "text": "mattress"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la cruzada"
+    },
+    "right": {
+     "kind": "text",
+     "text": "crusade"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "despistar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to mislead"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "disparar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to shoot, fire"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "distendido"
+    },
+    "right": {
+     "kind": "text",
+     "text": "extended, drawn out"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el/la dramaturgo/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "playwright"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "embarazada"
+    },
+    "right": {
+     "kind": "text",
+     "text": "pregnant"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "estar (estoy) en estado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be pregnant"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la filiación política"
+    },
+    "right": {
+     "kind": "text",
+     "text": "political affiliation"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la fosa"
+    },
+    "right": {
+     "kind": "text",
+     "text": "grave"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el fusilamiento"
+    },
+    "right": {
+     "kind": "text",
+     "text": "execution (by firing squad)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la hambruna"
+    },
+    "right": {
+     "kind": "text",
+     "text": "famine"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el hito"
+    },
+    "right": {
+     "kind": "text",
+     "text": "landmark, event"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "huir (huyo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to flee"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "lanzar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to throw"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el odio"
+    },
+    "right": {
+     "kind": "text",
+     "text": "hate"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la partida de milicianos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "band of militia"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el planteamiento"
+    },
+    "right": {
+     "kind": "text",
+     "text": "plan"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el preso"
+    },
+    "right": {
+     "kind": "text",
+     "text": "prisoner"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "rapar la cabeza"
+    },
+    "right": {
+     "kind": "text",
+     "text": "shave someone’s head"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el rasgo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "trait, characteristic"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el registro"
+    },
+    "right": {
+     "kind": "text",
+     "text": "search"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el rencor"
+    },
+    "right": {
+     "kind": "text",
+     "text": "bitterness, resentment"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el requeté"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Carlist militiaman"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tirotear"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to shoot at"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el vencido"
+    },
+    "right": {
+     "kind": "text",
+     "text": "loser, defeated"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la venganza"
+    },
+    "right": {
+     "kind": "text",
+     "text": "revenge"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

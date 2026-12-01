@@ -1,116 +1,104 @@
 {
-  "set": {
-    "id": "53260628-22c7-4557-9f80-b2e6784cc969",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 8 Module 4: ¿Te gustaría ir al cine? (Would you like to go to the cinema?)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "796583bb-9486-4172-89f0-2f271cb48001",
-        "left": {
-          "kind": "text",
-          "text": "¿Te gustaría ir...?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Would you like to go...?"
-        }
-      },
-      {
-        "id": "0d7b9397-078b-469b-a939-f48c4da6affd",
-        "left": {
-          "kind": "text",
-          "text": "a la bolera"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to the bowling alley"
-        }
-      },
-      {
-        "id": "2424d1e9-3a09-4f6c-8677-504d51d72317",
-        "left": {
-          "kind": "text",
-          "text": "a la cafetería"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to the café"
-        }
-      },
-      {
-        "id": "11363a91-680a-4af7-a9ea-eeaa5b30f247",
-        "left": {
-          "kind": "text",
-          "text": "al centro comercial"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to the shopping centre"
-        }
-      },
-      {
-        "id": "a6aef81e-70a3-4baf-817b-fcfbf719d6be",
-        "left": {
-          "kind": "text",
-          "text": "al museo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to the museum"
-        }
-      },
-      {
-        "id": "50860ad1-a573-4599-a4cb-5ac5b7268bda",
-        "left": {
-          "kind": "text",
-          "text": "al parque"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to the park"
-        }
-      },
-      {
-        "id": "cd88c147-412e-4cd5-8b40-cd326ea9a116",
-        "left": {
-          "kind": "text",
-          "text": "a la pista de hielo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to the ice rink"
-        }
-      },
-      {
-        "id": "5b59c048-7b8b-4671-ad9f-d6ac33e368b4",
-        "left": {
-          "kind": "text",
-          "text": "al polideportivo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to the sports centre"
-        }
-      },
-      {
-        "id": "534c38b1-caa7-4f6c-922a-63a746854abe",
-        "left": {
-          "kind": "text",
-          "text": "¿Te gustaría venir a mi casa?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Would you like to come to my house?"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 8 Module 4: ¿Te gustaría ir al cine? (Would you like to go to the cinema?)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Te gustaría ir...?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Would you like to go...?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "a la bolera"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to the bowling alley"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "a la cafetería"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to the café"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "al centro comercial"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to the shopping centre"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "al museo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to the museum"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "al parque"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to the park"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "a la pista de hielo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to the ice rink"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "al polideportivo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to the sports centre"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Te gustaría venir a mi casa?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Would you like to come to my house?"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

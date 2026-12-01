@@ -1,523 +1,474 @@
 {
-  "set": {
-    "id": "3e709107-fee5-4875-9a6b-1459b2e7d5f2",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish GCSE Module 2: En ruta",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "f3d07a65-940e-4568-8453-75f5065a8974",
-        "left": {
-          "kind": "text",
-          "text": "¿Adónde te gustaría ir de vacaciones?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Where would you like to go on holiday?"
-        }
-      },
-      {
-        "id": "a6072521-7065-441b-92e9-12724b010595",
-        "left": {
-          "kind": "text",
-          "text": "Me gustaría ir (de vacaciones) a ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I would like to go (on holiday) to ..."
-        }
-      },
-      {
-        "id": "80688f7b-508b-47a7-ba2c-8b197902df85",
-        "left": {
-          "kind": "text",
-          "text": "¿Cuándo te gustaría ir?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "When would you like to go?"
-        }
-      },
-      {
-        "id": "8e84791c-e1ca-49de-8ed3-5910352dac76",
-        "left": {
-          "kind": "text",
-          "text": "Me gustaría ir (de vacaciones) ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I would like to go (on holiday) ..."
-        }
-      },
-      {
-        "id": "b4893fd4-1339-46f2-952d-4aab283e4829",
-        "left": {
-          "kind": "text",
-          "text": "en primavera / en verano"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in spring / in summer"
-        }
-      },
-      {
-        "id": "2a5497a7-913f-45e2-9385-44cf117dc76b",
-        "left": {
-          "kind": "text",
-          "text": "en otoño / en invierno"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in autumn / in winter"
-        }
-      },
-      {
-        "id": "b4019d2d-07cb-4606-a910-752f349bcf3e",
-        "left": {
-          "kind": "text",
-          "text": "al campo / a la ciudad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to the countryside / to the city"
-        }
-      },
-      {
-        "id": "a9ebc21b-704c-4c3b-b393-7a53e0421f3d",
-        "left": {
-          "kind": "text",
-          "text": "a la costa / a la montaña"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to the coast / to the mountains"
-        }
-      },
-      {
-        "id": "353012ae-bd31-43ca-8aab-3740dc919626",
-        "left": {
-          "kind": "text",
-          "text": "¿Con quién te gustaría ir?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Who would you like to go with?"
-        }
-      },
-      {
-        "id": "52408c7a-b8b3-4052-ae4a-bb0593cd64b0",
-        "left": {
-          "kind": "text",
-          "text": "Me gustaría ir con ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I would like to go with ..."
-        }
-      },
-      {
-        "id": "0af16fb1-b454-4b5a-aa21-801a10ebd36d",
-        "left": {
-          "kind": "text",
-          "text": "mi familia"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my family"
-        }
-      },
-      {
-        "id": "9e759129-2a1a-4b3a-8a57-8b1707c64d5b",
-        "left": {
-          "kind": "text",
-          "text": "mi pareja / mis amigos/as"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my partner / my friends"
-        }
-      },
-      {
-        "id": "bc6b102c-5897-4e15-88f3-393aff6fb77c",
-        "left": {
-          "kind": "text",
-          "text": "Me gustaría ir solo/a."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I would like to go alone."
-        }
-      },
-      {
-        "id": "cd0296ef-503d-494a-9d15-7c8084f50830",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué se puede hacer?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What can you do?"
-        }
-      },
-      {
-        "id": "e3285e88-3adc-47e3-893d-60d795c263f4",
-        "left": {
-          "kind": "text",
-          "text": "Se puede(n) ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "You/One can ..."
-        }
-      },
-      {
-        "id": "4a216e5d-d3d0-413b-aecc-b6a337536c28",
-        "left": {
-          "kind": "text",
-          "text": "Quisiera / Me gustaría ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I would like to ..."
-        }
-      },
-      {
-        "id": "ab32283a-b7f9-406f-acfc-5f1e72c8b99f",
-        "left": {
-          "kind": "text",
-          "text": "disfrutar de la vida cultural"
-        },
-        "right": {
-          "kind": "text",
-          "text": "enjoy the cultural life"
-        }
-      },
-      {
-        "id": "f52bd8a6-0b15-42f9-a948-48c6dcb76f1c",
-        "left": {
-          "kind": "text",
-          "text": "hacer deportes de aventura"
-        },
-        "right": {
-          "kind": "text",
-          "text": "do adventure sports"
-        }
-      },
-      {
-        "id": "66b62d73-197b-4390-bc76-134cf2233288",
-        "left": {
-          "kind": "text",
-          "text": "ir al cine"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go to the cinema"
-        }
-      },
-      {
-        "id": "708bbec6-e3ea-4972-9fde-2a7dec500cfb",
-        "left": {
-          "kind": "text",
-          "text": "ir de compras"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go shopping"
-        }
-      },
-      {
-        "id": "91cf0b36-e9fc-4d02-aec4-74f94b3c6e85",
-        "left": {
-          "kind": "text",
-          "text": "pasear por las calles"
-        },
-        "right": {
-          "kind": "text",
-          "text": "walk through the streets"
-        }
-      },
-      {
-        "id": "5188e38c-685b-43e7-9f22-d01139d8e04b",
-        "left": {
-          "kind": "text",
-          "text": "ver una obra de teatro"
-        },
-        "right": {
-          "kind": "text",
-          "text": "watch a play"
-        }
-      },
-      {
-        "id": "2e80ab25-494e-40c2-b991-8280ba5fc4e6",
-        "left": {
-          "kind": "text",
-          "text": "apreciar el paisaje"
-        },
-        "right": {
-          "kind": "text",
-          "text": "appreciate the landscape"
-        }
-      },
-      {
-        "id": "42ba75f1-ab23-4876-b711-79bc1390fa98",
-        "left": {
-          "kind": "text",
-          "text": "aprovechar el buen clima"
-        },
-        "right": {
-          "kind": "text",
-          "text": "take advantage of the good climate"
-        }
-      },
-      {
-        "id": "e3098e4f-8c61-4633-81eb-47e2756faf4b",
-        "left": {
-          "kind": "text",
-          "text": "descubrir la arquitectura"
-        },
-        "right": {
-          "kind": "text",
-          "text": "discover the architecture"
-        }
-      },
-      {
-        "id": "3d03e0df-1e94-460a-bd5f-6e5eab5af5b4",
-        "left": {
-          "kind": "text",
-          "text": "probar platos típicos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "try typical dishes"
-        }
-      },
-      {
-        "id": "242c578a-d0fa-4136-bea1-ec666cb6dc51",
-        "left": {
-          "kind": "text",
-          "text": "sacar fotos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "take photos"
-        }
-      },
-      {
-        "id": "2d9c09c3-9b29-44b3-91a5-8f06bf9c1e80",
-        "left": {
-          "kind": "text",
-          "text": "¿Cómo te gustaría viajar?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "How would you like to travel?"
-        }
-      },
-      {
-        "id": "f6d327a5-477c-4e83-bb82-1191ecc6359f",
-        "left": {
-          "kind": "text",
-          "text": "Me gustaría / Quisiera ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I would like to ..."
-        }
-      },
-      {
-        "id": "fcd116f1-9ad0-40ac-b7e1-05bdc672f25c",
-        "left": {
-          "kind": "text",
-          "text": "viajar en / coger el ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "travel by / take the ..."
-        }
-      },
-      {
-        "id": "f90eed35-66d3-4ad5-ba74-ac629787d911",
-        "left": {
-          "kind": "text",
-          "text": "autobús / avión / barco"
-        },
-        "right": {
-          "kind": "text",
-          "text": "bus / plane / boat"
-        }
-      },
-      {
-        "id": "4379aef9-c02b-4d74-b735-45893797b1ca",
-        "left": {
-          "kind": "text",
-          "text": "coche / metro / tren"
-        },
-        "right": {
-          "kind": "text",
-          "text": "car / underground / train"
-        }
-      },
-      {
-        "id": "2f00e72b-52f5-4077-af9d-7e267bc1ac91",
-        "left": {
-          "kind": "text",
-          "text": "ir a pie"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go on foot"
-        }
-      },
-      {
-        "id": "344b96f9-2f88-4afc-b402-6fc9dc05d716",
-        "left": {
-          "kind": "text",
-          "text": "porque ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "because ..."
-        }
-      },
-      {
-        "id": "0f6d7a9f-097b-4604-84da-913802be9706",
-        "left": {
-          "kind": "text",
-          "text": "es más/menos ... que ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "it's more/less ... than ..."
-        }
-      },
-      {
-        "id": "420e85c6-5110-45dc-9b4b-d2fb081ee945",
-        "left": {
-          "kind": "text",
-          "text": "es tan ... como ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "it's as ... as ..."
-        }
-      },
-      {
-        "id": "b1196fb6-1742-41e1-9e6a-0a13b5f5f330",
-        "left": {
-          "kind": "text",
-          "text": "barato / caro"
-        },
-        "right": {
-          "kind": "text",
-          "text": "cheap / expensive"
-        }
-      },
-      {
-        "id": "a820641d-62e8-4a2f-b21e-f31e433b72e1",
-        "left": {
-          "kind": "text",
-          "text": "cómodo / económico"
-        },
-        "right": {
-          "kind": "text",
-          "text": "comfortable / economic"
-        }
-      },
-      {
-        "id": "acbce042-904d-4af3-81d2-53187e582ee4",
-        "left": {
-          "kind": "text",
-          "text": "lento / rápido"
-        },
-        "right": {
-          "kind": "text",
-          "text": "slow / fast"
-        }
-      },
-      {
-        "id": "b5781ed4-d529-4a12-8ad1-57f6e32eeb5f",
-        "left": {
-          "kind": "text",
-          "text": "seguro"
-        },
-        "right": {
-          "kind": "text",
-          "text": "safe, secure"
-        }
-      },
-      {
-        "id": "bb314126-8c92-40e4-92d3-8b75e2a382e3",
-        "left": {
-          "kind": "text",
-          "text": "práctico / sostenible"
-        },
-        "right": {
-          "kind": "text",
-          "text": "practical / sustainable"
-        }
-      },
-      {
-        "id": "9f118379-6315-491f-b3e5-e406930cd0f3",
-        "left": {
-          "kind": "text",
-          "text": "es mejor/peor que ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "it's better/worse than ..."
-        }
-      },
-      {
-        "id": "4e87fb2e-1a8d-4690-949f-b83e832776e8",
-        "left": {
-          "kind": "text",
-          "text": "hay mucha gente"
-        },
-        "right": {
-          "kind": "text",
-          "text": "there are lots of people"
-        }
-      },
-      {
-        "id": "d0ec95a8-6d07-44cf-9f4b-5c44b42463e0",
-        "left": {
-          "kind": "text",
-          "text": "me gusta hacer ejercicio"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I like doing exercise"
-        }
-      },
-      {
-        "id": "2899f1ad-1ec2-42b2-8780-0e4e9f4a37a8",
-        "left": {
-          "kind": "text",
-          "text": "la otra gente me molesta"
-        },
-        "right": {
-          "kind": "text",
-          "text": "other people annoy me"
-        }
-      },
-      {
-        "id": "56e38065-d754-4379-b92a-329f845feed8",
-        "left": {
-          "kind": "text",
-          "text": "tengo miedo a volar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I am scared of flying"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish GCSE Module 2: En ruta",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Adónde te gustaría ir de vacaciones?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Where would you like to go on holiday?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Me gustaría ir (de vacaciones) a ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I would like to go (on holiday) to ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Cuándo te gustaría ir?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "When would you like to go?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Me gustaría ir (de vacaciones) ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I would like to go (on holiday) ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "en primavera / en verano"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in spring / in summer"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "en otoño / en invierno"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in autumn / in winter"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "al campo / a la ciudad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to the countryside / to the city"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "a la costa / a la montaña"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to the coast / to the mountains"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Con quién te gustaría ir?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Who would you like to go with?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Me gustaría ir con ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I would like to go with ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mi familia"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my family"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mi pareja / mis amigos/as"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my partner / my friends"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Me gustaría ir solo/a."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I would like to go alone."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué se puede hacer?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What can you do?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Se puede(n) ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "You/One can ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Quisiera / Me gustaría ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I would like to ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "disfrutar de la vida cultural"
+    },
+    "right": {
+     "kind": "text",
+     "text": "enjoy the cultural life"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hacer deportes de aventura"
+    },
+    "right": {
+     "kind": "text",
+     "text": "do adventure sports"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ir al cine"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go to the cinema"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ir de compras"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go shopping"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "pasear por las calles"
+    },
+    "right": {
+     "kind": "text",
+     "text": "walk through the streets"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ver una obra de teatro"
+    },
+    "right": {
+     "kind": "text",
+     "text": "watch a play"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "apreciar el paisaje"
+    },
+    "right": {
+     "kind": "text",
+     "text": "appreciate the landscape"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "aprovechar el buen clima"
+    },
+    "right": {
+     "kind": "text",
+     "text": "take advantage of the good climate"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "descubrir la arquitectura"
+    },
+    "right": {
+     "kind": "text",
+     "text": "discover the architecture"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "probar platos típicos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "try typical dishes"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sacar fotos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "take photos"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Cómo te gustaría viajar?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "How would you like to travel?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Me gustaría / Quisiera ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I would like to ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "viajar en / coger el ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "travel by / take the ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "autobús / avión / barco"
+    },
+    "right": {
+     "kind": "text",
+     "text": "bus / plane / boat"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "coche / metro / tren"
+    },
+    "right": {
+     "kind": "text",
+     "text": "car / underground / train"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ir a pie"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go on foot"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "porque ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "because ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "es más/menos ... que ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "it's more/less ... than ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "es tan ... como ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "it's as ... as ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "barato / caro"
+    },
+    "right": {
+     "kind": "text",
+     "text": "cheap / expensive"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "cómodo / económico"
+    },
+    "right": {
+     "kind": "text",
+     "text": "comfortable / economic"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "lento / rápido"
+    },
+    "right": {
+     "kind": "text",
+     "text": "slow / fast"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "seguro"
+    },
+    "right": {
+     "kind": "text",
+     "text": "safe, secure"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "práctico / sostenible"
+    },
+    "right": {
+     "kind": "text",
+     "text": "practical / sustainable"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "es mejor/peor que ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "it's better/worse than ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hay mucha gente"
+    },
+    "right": {
+     "kind": "text",
+     "text": "there are lots of people"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "me gusta hacer ejercicio"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I like doing exercise"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la otra gente me molesta"
+    },
+    "right": {
+     "kind": "text",
+     "text": "other people annoy me"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tengo miedo a volar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I am scared of flying"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

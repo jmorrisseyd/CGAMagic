@@ -1,127 +1,114 @@
 {
-  "set": {
-    "id": "f5cc373c-6c6e-49de-8cc5-ae23669fe38c",
-    "kind": "match",
-    "template": "text-match",
-    "title": "French Year 7 Module 6: Les opinions (Opinions)",
-    "leftLabel": "French",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "698dad98-9348-47e7-b4df-a7774ff1bf29",
-        "left": {
-          "kind": "text",
-          "text": "Tu aimes ...?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Do you like ...?"
-        }
-      },
-      {
-        "id": "c8844aa8-6337-46b4-907e-996a6d3c1829",
-        "left": {
-          "kind": "text",
-          "text": "J'adore ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I love ..."
-        }
-      },
-      {
-        "id": "4717b032-d6d6-43c3-8580-0318537fd4cf",
-        "left": {
-          "kind": "text",
-          "text": "J'aime ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I like ..."
-        }
-      },
-      {
-        "id": "0d4192e7-7b28-4fd8-a5f8-91acc66eb169",
-        "left": {
-          "kind": "text",
-          "text": "Je n'aime pas ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I don't like ..."
-        }
-      },
-      {
-        "id": "6dc7190f-4742-40d0-aa8f-00c7d58cc8ef",
-        "left": {
-          "kind": "text",
-          "text": "Je déteste ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I hate ..."
-        }
-      },
-      {
-        "id": "a446d235-42ab-4a8d-9bcd-9e69f5714810",
-        "left": {
-          "kind": "text",
-          "text": "C'est super."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It's great."
-        }
-      },
-      {
-        "id": "eb8bd1db-48fb-4473-aad2-cbeafef0f0c2",
-        "left": {
-          "kind": "text",
-          "text": "C'est bien."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It's good."
-        }
-      },
-      {
-        "id": "37742ffd-7331-4067-a8fd-f7268a9a6220",
-        "left": {
-          "kind": "text",
-          "text": "C'est nul."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It's rubbish."
-        }
-      },
-      {
-        "id": "29d14f8d-f072-4a33-a7c9-322373e3a389",
-        "left": {
-          "kind": "text",
-          "text": "Ça va."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It's OK."
-        }
-      },
-      {
-        "id": "53c84b97-655e-4a74-a4da-a93c186a1914",
-        "left": {
-          "kind": "text",
-          "text": "Le foot, ça va."
-        },
-        "right": {
-          "kind": "text",
-          "text": "Football's OK."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "French Year 7 Module 6: Les opinions (Opinions)",
+  "leftLabel": "French",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "Tu aimes ...?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Do you like ...?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "J'adore ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I love ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "J'aime ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I like ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Je n'aime pas ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I don't like ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Je déteste ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I hate ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "C'est super."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It's great."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "C'est bien."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It's good."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "C'est nul."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It's rubbish."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Ça va."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It's OK."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Le foot, ça va."
+    },
+    "right": {
+     "kind": "text",
+     "text": "Football's OK."
+    }
+   }
+  ]
+ },
+ "media": {}
 }

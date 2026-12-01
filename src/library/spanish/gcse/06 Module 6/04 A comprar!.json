@@ -1,435 +1,394 @@
 {
-  "set": {
-    "id": "8a25bae8-4a2c-4c04-b869-aca0b5681311",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish GCSE Module 6: ¡A comprar!",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "d8431f74-9f64-47d7-b2bb-fe931fa4c922",
-        "left": {
-          "kind": "text",
-          "text": "¿Dónde prefieres ir de compras?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Where do you prefer to go shopping?"
-        }
-      },
-      {
-        "id": "08e21060-b43a-43b7-bbb6-876f6b5863f4",
-        "left": {
-          "kind": "text",
-          "text": "Por un lado, ... / Por otro lado, ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "On one hand, ... / On the other hand, ..."
-        }
-      },
-      {
-        "id": "a9b2e923-8680-4bcf-9f03-8ff4e8c3afd3",
-        "left": {
-          "kind": "text",
-          "text": "(No) Me gusta / Me encanta ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I (don't) like / I love ..."
-        }
-      },
-      {
-        "id": "0753c1c2-616e-4cc0-a6ca-30445d31e02d",
-        "left": {
-          "kind": "text",
-          "text": "Prefiero / Odio ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I prefer / I hate ..."
-        }
-      },
-      {
-        "id": "fea03dbb-c6e3-4b62-a628-a3d946b1b20d",
-        "left": {
-          "kind": "text",
-          "text": "Suelo/Solemos ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I/We usually ..."
-        }
-      },
-      {
-        "id": "ac6f07a4-c698-4c2a-a7e8-a5242432f174",
-        "left": {
-          "kind": "text",
-          "text": "ir a las tiendas de mi barrio."
-        },
-        "right": {
-          "kind": "text",
-          "text": "go to the shops in my neighbourhood"
-        }
-      },
-      {
-        "id": "c5d4aab0-a4ed-4f52-a47d-58a0a8399db7",
-        "left": {
-          "kind": "text",
-          "text": "comprar ropa de segunda mano"
-        },
-        "right": {
-          "kind": "text",
-          "text": "buy secondhand clothes"
-        }
-      },
-      {
-        "id": "56354448-db05-4e8d-b77b-6f774437fe9c",
-        "left": {
-          "kind": "text",
-          "text": "comprar por Internet / en línea"
-        },
-        "right": {
-          "kind": "text",
-          "text": "buy on the internet / online"
-        }
-      },
-      {
-        "id": "2c8712ae-a04e-4b5d-9fe0-3805addc6301",
-        "left": {
-          "kind": "text",
-          "text": "ir al centro comercial."
-        },
-        "right": {
-          "kind": "text",
-          "text": "go to shopping centre."
-        }
-      },
-      {
-        "id": "72fdd928-5682-4efe-bbec-7808b8c327e9",
-        "left": {
-          "kind": "text",
-          "text": "Es/Son ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It is / They are ..."
-        }
-      },
-      {
-        "id": "7d345695-bfb4-4ff0-8234-3883e8e29c60",
-        "left": {
-          "kind": "text",
-          "text": "menos/tan ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "less/so ..."
-        }
-      },
-      {
-        "id": "35b3b2aa-2533-4714-b930-e93145b51ca9",
-        "left": {
-          "kind": "text",
-          "text": "barato/a(s)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "cheap"
-        }
-      },
-      {
-        "id": "7b81824d-07cf-447c-b01f-d942a9624a5c",
-        "left": {
-          "kind": "text",
-          "text": "económico/a(s)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "cheap"
-        }
-      },
-      {
-        "id": "48124953-a7f5-45aa-b611-afeb4780a994",
-        "left": {
-          "kind": "text",
-          "text": "caro/a(s) / fácil(es)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "expensive / easy"
-        }
-      },
-      {
-        "id": "a1ada52b-785f-4e47-b4ea-bf6b1b385c13",
-        "left": {
-          "kind": "text",
-          "text": "práctico/a(s)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "practical"
-        }
-      },
-      {
-        "id": "e58967d3-6193-4313-b26f-e9c875b55701",
-        "left": {
-          "kind": "text",
-          "text": "sostenible(s)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "sustainable"
-        }
-      },
-      {
-        "id": "7f8cd7ba-6bf6-4f56-9d05-8ee9fcdae894",
-        "left": {
-          "kind": "text",
-          "text": "más barato/a(s) / caros"
-        },
-        "right": {
-          "kind": "text",
-          "text": "cheaper / more expensive"
-        }
-      },
-      {
-        "id": "500491fe-fe5b-4012-b7cc-24fa4258ce15",
-        "left": {
-          "kind": "text",
-          "text": "Hay tanta/demasiada gente."
-        },
-        "right": {
-          "kind": "text",
-          "text": "There are so/too many people."
-        }
-      },
-      {
-        "id": "1f342120-c4fa-4869-b322-1026556a7299",
-        "left": {
-          "kind": "text",
-          "text": "(No) Se puede probar la ropa."
-        },
-        "right": {
-          "kind": "text",
-          "text": "You can/can't try on the clothes."
-        }
-      },
-      {
-        "id": "365a9b92-b6fc-4f91-81c1-930a6742f60c",
-        "left": {
-          "kind": "text",
-          "text": "Los precios son más bajos."
-        },
-        "right": {
-          "kind": "text",
-          "text": "Prices are lower."
-        }
-      },
-      {
-        "id": "2b6b56dd-cc85-49ed-bdbb-08f859d9cee7",
-        "left": {
-          "kind": "text",
-          "text": "Las tiendas son muy pequeñas."
-        },
-        "right": {
-          "kind": "text",
-          "text": "The shops are very small."
-        }
-      },
-      {
-        "id": "4893296b-7a20-42bf-9de5-f12e29edd66d",
-        "left": {
-          "kind": "text",
-          "text": "(No) tengo que hacer cola."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I (don't) have to queue."
-        }
-      },
-      {
-        "id": "280b716d-2821-4ebd-84dd-86f3155e9ee2",
-        "left": {
-          "kind": "text",
-          "text": "¿En qué puedo servirle?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "How may I help you?"
-        }
-      },
-      {
-        "id": "fcd1ff43-d9ff-4bc0-aaf9-47ee18fb7ad7",
-        "left": {
-          "kind": "text",
-          "text": "Ayer / Hace una semana compré ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "Yesterday / A week ago I bought ..."
-        }
-      },
-      {
-        "id": "fe022271-f483-4c78-9827-58f22112b472",
-        "left": {
-          "kind": "text",
-          "text": "Quiero devolver/cambiar ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I want to return/exchange ..."
-        }
-      },
-      {
-        "id": "8b7ed02b-519c-4ce4-b750-9ac6ad7f10d0",
-        "left": {
-          "kind": "text",
-          "text": "este jersey/vestido/traje"
-        },
-        "right": {
-          "kind": "text",
-          "text": "this jumper/dress/suit"
-        }
-      },
-      {
-        "id": "f83d46e5-9dce-4b3b-bd04-85fb1ef3e087",
-        "left": {
-          "kind": "text",
-          "text": "esta camisa/camiseta"
-        },
-        "right": {
-          "kind": "text",
-          "text": "this shirt/T-shirt"
-        }
-      },
-      {
-        "id": "d233afd5-4377-45f1-846f-80a5445f53de",
-        "left": {
-          "kind": "text",
-          "text": "esta corbata/falda"
-        },
-        "right": {
-          "kind": "text",
-          "text": "this tie/skirt"
-        }
-      },
-      {
-        "id": "6f8365cf-c44b-4b87-bb53-572590341844",
-        "left": {
-          "kind": "text",
-          "text": "estos pantalones"
-        },
-        "right": {
-          "kind": "text",
-          "text": "these trousers"
-        }
-      },
-      {
-        "id": "644c1ae6-b787-4526-84cf-badf7f778f1c",
-        "left": {
-          "kind": "text",
-          "text": "estos calcetines/zapatos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "these socks/shoes"
-        }
-      },
-      {
-        "id": "77c17436-b1f9-4766-bca3-9d55a72bf7f3",
-        "left": {
-          "kind": "text",
-          "text": "estas zapatillas de deporte"
-        },
-        "right": {
-          "kind": "text",
-          "text": "these trainers"
-        }
-      },
-      {
-        "id": "41a35996-8db5-4b8e-b036-2d1d843b48d2",
-        "left": {
-          "kind": "text",
-          "text": "porque es/son demasiado ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "because it is/they are too ..."
-        }
-      },
-      {
-        "id": "d9ce4c04-d7f6-4875-b0bc-be0e1f142a64",
-        "left": {
-          "kind": "text",
-          "text": "pequeño/a(s)."
-        },
-        "right": {
-          "kind": "text",
-          "text": "small"
-        }
-      },
-      {
-        "id": "ba5c412d-8916-40a1-b8d9-98b3875c46c2",
-        "left": {
-          "kind": "text",
-          "text": "largo/a(s)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "long"
-        }
-      },
-      {
-        "id": "764f6e76-c34d-452e-ab4a-822463327282",
-        "left": {
-          "kind": "text",
-          "text": "grande(s)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "big"
-        }
-      },
-      {
-        "id": "d2220bc9-9311-4ab5-9341-423a5e0f5d42",
-        "left": {
-          "kind": "text",
-          "text": "ajustado/a(s)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "tight"
-        }
-      },
-      {
-        "id": "4a21afef-6e06-4f91-be8d-f3750714a37a",
-        "left": {
-          "kind": "text",
-          "text": "porque es/son de mala calidad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "because it is / they are poor quality"
-        }
-      },
-      {
-        "id": "99d42f4f-8b80-41a3-bdf0-62ef1ad863f0",
-        "left": {
-          "kind": "text",
-          "text": "porque no me gusta el color"
-        },
-        "right": {
-          "kind": "text",
-          "text": "because I don't like the colour"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish GCSE Module 6: ¡A comprar!",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Dónde prefieres ir de compras?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Where do you prefer to go shopping?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Por un lado, ... / Por otro lado, ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "On one hand, ... / On the other hand, ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(No) Me gusta / Me encanta ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I (don't) like / I love ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Prefiero / Odio ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I prefer / I hate ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Suelo/Solemos ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I/We usually ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ir a las tiendas de mi barrio."
+    },
+    "right": {
+     "kind": "text",
+     "text": "go to the shops in my neighbourhood"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "comprar ropa de segunda mano"
+    },
+    "right": {
+     "kind": "text",
+     "text": "buy secondhand clothes"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "comprar por Internet / en línea"
+    },
+    "right": {
+     "kind": "text",
+     "text": "buy on the internet / online"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ir al centro comercial."
+    },
+    "right": {
+     "kind": "text",
+     "text": "go to shopping centre."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Es/Son ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It is / They are ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "menos/tan ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "less/so ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "barato/a(s)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "cheap"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "económico/a(s)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "cheap"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "caro/a(s) / fácil(es)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "expensive / easy"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "práctico/a(s)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "practical"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sostenible(s)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "sustainable"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "más barato/a(s) / caros"
+    },
+    "right": {
+     "kind": "text",
+     "text": "cheaper / more expensive"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Hay tanta/demasiada gente."
+    },
+    "right": {
+     "kind": "text",
+     "text": "There are so/too many people."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(No) Se puede probar la ropa."
+    },
+    "right": {
+     "kind": "text",
+     "text": "You can/can't try on the clothes."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Los precios son más bajos."
+    },
+    "right": {
+     "kind": "text",
+     "text": "Prices are lower."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Las tiendas son muy pequeñas."
+    },
+    "right": {
+     "kind": "text",
+     "text": "The shops are very small."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(No) tengo que hacer cola."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I (don't) have to queue."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿En qué puedo servirle?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "How may I help you?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Ayer / Hace una semana compré ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "Yesterday / A week ago I bought ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Quiero devolver/cambiar ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I want to return/exchange ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "este jersey/vestido/traje"
+    },
+    "right": {
+     "kind": "text",
+     "text": "this jumper/dress/suit"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "esta camisa/camiseta"
+    },
+    "right": {
+     "kind": "text",
+     "text": "this shirt/T-shirt"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "esta corbata/falda"
+    },
+    "right": {
+     "kind": "text",
+     "text": "this tie/skirt"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "estos pantalones"
+    },
+    "right": {
+     "kind": "text",
+     "text": "these trousers"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "estos calcetines/zapatos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "these socks/shoes"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "estas zapatillas de deporte"
+    },
+    "right": {
+     "kind": "text",
+     "text": "these trainers"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "porque es/son demasiado ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "because it is/they are too ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "pequeño/a(s)."
+    },
+    "right": {
+     "kind": "text",
+     "text": "small"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "largo/a(s)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "long"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "grande(s)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "big"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ajustado/a(s)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "tight"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "porque es/son de mala calidad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "because it is / they are poor quality"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "porque no me gusta el color"
+    },
+    "right": {
+     "kind": "text",
+     "text": "because I don't like the colour"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

@@ -62,8 +62,44 @@ describe("buildLibrary", () => {
     expect(problems).toEqual([]);
     const modules = modulesFor(sets, "spanish", "gcse");
     expect(modules.map((m) => m.name)).toEqual(["Module 2 - Mi vida", "Module 10 - Final"]);
-    expect(modules[0].sets.map((s) => s.title)).toEqual(["Earlier", "Later"]);
+    expect(modules[0].sets.map((s) => s.title)).toEqual(["Earlier", "Later", "All vocab"]);
     expect(sets.find((s) => s.language === "french")?.title).toBe("No colon here");
+  });
+
+  it("numbers each set's pairs, so the files needn't store IDs", () => {
+    const file = matchSet("Spanish GCSE Module 1: A", [["uno", "one"], ["dos", "two"]]);
+    const { sets } = buildLibrary({ "spanish/gcse/Module 1/A.json": file });
+    const set = sets[0].set;
+    expect(set.kind === "match" && set.pairs.map((p) => p.id)).toEqual([
+      `${sets[0].id}:0`,
+      `${sets[0].id}:1`,
+    ]);
+  });
+
+  it("adds an All vocab set to modules with more than one set, without repeats", () => {
+    const { sets } = buildLibrary({
+      "spanish/year-8/01 Module 1/1 A.json": matchSet("A", [["uno", "one"], ["dos", "two"]]),
+      "spanish/year-8/01 Module 1/2 B.json": matchSet("B", [["Dos", "two"], ["tres", "three"]]),
+      "spanish/year-8/02 Module 2/1 Only.json": matchSet("Only", [["cuatro", "four"]]),
+    });
+    expect(sets.map((s) => s.title)).toEqual(["A", "B", "All vocab", "Only"]);
+    const all = sets[2];
+    expect(all.id).toBe("lib.spanish.year-8.01-module-1.99-all-vocab");
+    expect(all.set.kind === "match" && all.set.pairs.map((p) => p.left.kind === "text" && p.left.text)).toEqual([
+      "uno",
+      "dos",
+      "tres",
+    ]);
+    expect(all.set.kind === "match" && new Set(all.set.pairs.map((p) => p.id)).size).toBe(3);
+  });
+
+  it("keeps a module's own all-vocab file instead of building one", () => {
+    const { sets } = buildLibrary({
+      "spanish/year-8/01 Module 1/1 A.json": matchSet("A", [["uno", "one"]]),
+      "spanish/year-8/01 Module 1/2 B.json": matchSet("B", [["dos", "two"]]),
+      "spanish/year-8/01 Module 1/99 All vocab.json": matchSet("Mine", [["cien", "hundred"]]),
+    });
+    expect(sets.map((s) => s.title)).toEqual(["A", "B", "Mine"]);
   });
 
   it("explains every file it can't use", () => {

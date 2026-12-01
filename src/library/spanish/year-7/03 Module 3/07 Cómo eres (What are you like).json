@@ -1,237 +1,214 @@
 {
-  "set": {
-    "id": "b857e1ba-c72a-4474-bf84-9d6e6a6a976b",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 7 Module 3: ¿Cómo eres? (What are you like?)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "2dc0052b-9385-43e9-af5e-89c2741f9aa1",
-        "left": {
-          "kind": "text",
-          "text": "ser"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be"
-        }
-      },
-      {
-        "id": "019de56d-8a00-4f49-8cdc-6816fefa7737",
-        "left": {
-          "kind": "text",
-          "text": "Soy ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I'm ..."
-        }
-      },
-      {
-        "id": "eb35535a-487f-4156-ba97-f48967c68819",
-        "left": {
-          "kind": "text",
-          "text": "Eres ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "You're ..."
-        }
-      },
-      {
-        "id": "abf4fe7d-8be1-452e-b7eb-f7fffa1ba76e",
-        "left": {
-          "kind": "text",
-          "text": "Es ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "He's/She's ..."
-        }
-      },
-      {
-        "id": "61ec41b8-32fd-43e2-a455-a9d699b5dfef",
-        "left": {
-          "kind": "text",
-          "text": "un chico"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a boy"
-        }
-      },
-      {
-        "id": "7d2ef023-e970-4582-a1fa-ab6bfca38d86",
-        "left": {
-          "kind": "text",
-          "text": "una chica"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a girl"
-        }
-      },
-      {
-        "id": "22120125-207f-4192-99e0-b18e6686d891",
-        "left": {
-          "kind": "text",
-          "text": "alto/alta"
-        },
-        "right": {
-          "kind": "text",
-          "text": "tall"
-        }
-      },
-      {
-        "id": "aefa1172-e92d-4dc5-8ba6-0979b834e55d",
-        "left": {
-          "kind": "text",
-          "text": "bajo/baja"
-        },
-        "right": {
-          "kind": "text",
-          "text": "short"
-        }
-      },
-      {
-        "id": "60a830c5-6517-493c-9f7e-3cb04149eb10",
-        "left": {
-          "kind": "text",
-          "text": "delgado/delgada"
-        },
-        "right": {
-          "kind": "text",
-          "text": "thin"
-        }
-      },
-      {
-        "id": "012e1c58-d56f-409d-9de3-d91d328d8864",
-        "left": {
-          "kind": "text",
-          "text": "gordo/gorda"
-        },
-        "right": {
-          "kind": "text",
-          "text": "fat"
-        }
-      },
-      {
-        "id": "e78471ba-aece-4eff-9328-49cd27412d92",
-        "left": {
-          "kind": "text",
-          "text": "guapo/guapa"
-        },
-        "right": {
-          "kind": "text",
-          "text": "good-looking"
-        }
-      },
-      {
-        "id": "dbc263c5-2c3e-463e-90b3-48597fa7f2e1",
-        "left": {
-          "kind": "text",
-          "text": "feo/fea"
-        },
-        "right": {
-          "kind": "text",
-          "text": "ugly"
-        }
-      },
-      {
-        "id": "f01ea808-799c-4c43-823e-b8a2785f2022",
-        "left": {
-          "kind": "text",
-          "text": "aburrido/aburrida"
-        },
-        "right": {
-          "kind": "text",
-          "text": "boring"
-        }
-      },
-      {
-        "id": "f21e64a6-5e92-4adc-944d-44016f6ea70c",
-        "left": {
-          "kind": "text",
-          "text": "antipático/antipática"
-        },
-        "right": {
-          "kind": "text",
-          "text": "unpleasant"
-        }
-      },
-      {
-        "id": "bb0bed48-a6e5-4741-a002-9ccfcb6c61b5",
-        "left": {
-          "kind": "text",
-          "text": "divertido/divertida"
-        },
-        "right": {
-          "kind": "text",
-          "text": "amusing"
-        }
-      },
-      {
-        "id": "13184511-dab0-4691-a4d5-692f1a8a5b1e",
-        "left": {
-          "kind": "text",
-          "text": "severo/severa"
-        },
-        "right": {
-          "kind": "text",
-          "text": "strict"
-        }
-      },
-      {
-        "id": "dded21bd-98d9-445d-94eb-e0c7304d493a",
-        "left": {
-          "kind": "text",
-          "text": "simpático/simpática"
-        },
-        "right": {
-          "kind": "text",
-          "text": "nice, kind"
-        }
-      },
-      {
-        "id": "4070118b-3010-4b66-82e2-ca6ed90c9733",
-        "left": {
-          "kind": "text",
-          "text": "perezoso/perezosa"
-        },
-        "right": {
-          "kind": "text",
-          "text": "lazy"
-        }
-      },
-      {
-        "id": "907cc918-d644-4b9f-ac1e-c19a4eab498d",
-        "left": {
-          "kind": "text",
-          "text": "tímido/tímida"
-        },
-        "right": {
-          "kind": "text",
-          "text": "shy"
-        }
-      },
-      {
-        "id": "4885c1a8-7d4e-4066-ba69-3ce1b75620ce",
-        "left": {
-          "kind": "text",
-          "text": "inteligente"
-        },
-        "right": {
-          "kind": "text",
-          "text": "intelligent"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 7 Module 3: ¿Cómo eres? (What are you like?)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "ser"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Soy ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I'm ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Eres ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "You're ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Es ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "He's/She's ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un chico"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a boy"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "una chica"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a girl"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "alto/alta"
+    },
+    "right": {
+     "kind": "text",
+     "text": "tall"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "bajo/baja"
+    },
+    "right": {
+     "kind": "text",
+     "text": "short"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "delgado/delgada"
+    },
+    "right": {
+     "kind": "text",
+     "text": "thin"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "gordo/gorda"
+    },
+    "right": {
+     "kind": "text",
+     "text": "fat"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "guapo/guapa"
+    },
+    "right": {
+     "kind": "text",
+     "text": "good-looking"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "feo/fea"
+    },
+    "right": {
+     "kind": "text",
+     "text": "ugly"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "aburrido/aburrida"
+    },
+    "right": {
+     "kind": "text",
+     "text": "boring"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "antipático/antipática"
+    },
+    "right": {
+     "kind": "text",
+     "text": "unpleasant"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "divertido/divertida"
+    },
+    "right": {
+     "kind": "text",
+     "text": "amusing"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "severo/severa"
+    },
+    "right": {
+     "kind": "text",
+     "text": "strict"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "simpático/simpática"
+    },
+    "right": {
+     "kind": "text",
+     "text": "nice, kind"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "perezoso/perezosa"
+    },
+    "right": {
+     "kind": "text",
+     "text": "lazy"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tímido/tímida"
+    },
+    "right": {
+     "kind": "text",
+     "text": "shy"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "inteligente"
+    },
+    "right": {
+     "kind": "text",
+     "text": "intelligent"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

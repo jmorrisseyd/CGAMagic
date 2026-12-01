@@ -1,149 +1,134 @@
 {
-  "set": {
-    "id": "f38c752c-1cce-4855-bc2e-46f91b4ab815",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 9 Module 3: Palabras muy frecuentes (High-frequency words)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "293bf7d6-fda4-463e-8e95-8b7c1bad7d7a",
-        "left": {
-          "kind": "text",
-          "text": "lo / la"
-        },
-        "right": {
-          "kind": "text",
-          "text": "it"
-        }
-      },
-      {
-        "id": "12fff325-d4b5-49bb-9bbb-15444a3f10ac",
-        "left": {
-          "kind": "text",
-          "text": "los / las"
-        },
-        "right": {
-          "kind": "text",
-          "text": "them"
-        }
-      },
-      {
-        "id": "36c47d1d-41fc-4d19-9f35-bf21afe70b18",
-        "left": {
-          "kind": "text",
-          "text": "casi"
-        },
-        "right": {
-          "kind": "text",
-          "text": "almost / nearly"
-        }
-      },
-      {
-        "id": "57d5df82-6f49-41ae-ba60-2c50b4913d5d",
-        "left": {
-          "kind": "text",
-          "text": "cada"
-        },
-        "right": {
-          "kind": "text",
-          "text": "each / every"
-        }
-      },
-      {
-        "id": "c0b1bd86-f0bb-4880-ba11-411ab868d5fd",
-        "left": {
-          "kind": "text",
-          "text": "todo/a/os/as"
-        },
-        "right": {
-          "kind": "text",
-          "text": "all"
-        }
-      },
-      {
-        "id": "016b4d98-319b-4ee6-8d2f-d4796cd7c188",
-        "left": {
-          "kind": "text",
-          "text": "mucho/a/os/as"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a lot (of)"
-        }
-      },
-      {
-        "id": "b77cbb2c-618d-449f-96e0-f3bc8e5ad5ed",
-        "left": {
-          "kind": "text",
-          "text": "ayer"
-        },
-        "right": {
-          "kind": "text",
-          "text": "yesterday"
-        }
-      },
-      {
-        "id": "c5264981-e029-4989-a0ad-05bbe3ce445b",
-        "left": {
-          "kind": "text",
-          "text": "hace (dos) años"
-        },
-        "right": {
-          "kind": "text",
-          "text": "(two) years ago"
-        }
-      },
-      {
-        "id": "cce019f6-0225-414d-85cf-1ff6878a9bfb",
-        "left": {
-          "kind": "text",
-          "text": "el fin de semana pasado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "last weekend"
-        }
-      },
-      {
-        "id": "036a72b7-8020-4c5d-a65c-3d84431a48da",
-        "left": {
-          "kind": "text",
-          "text": "la próxima vez"
-        },
-        "right": {
-          "kind": "text",
-          "text": "next time"
-        }
-      },
-      {
-        "id": "c800b472-73f1-4f0e-b611-75c23a72e0f5",
-        "left": {
-          "kind": "text",
-          "text": "para"
-        },
-        "right": {
-          "kind": "text",
-          "text": "(in order) to"
-        }
-      },
-      {
-        "id": "3614e9a4-e944-48f7-87ca-bb9fe2f315a3",
-        "left": {
-          "kind": "text",
-          "text": "creo que"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I think that"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 9 Module 3: Palabras muy frecuentes (High-frequency words)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "lo / la"
+    },
+    "right": {
+     "kind": "text",
+     "text": "it"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "los / las"
+    },
+    "right": {
+     "kind": "text",
+     "text": "them"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "casi"
+    },
+    "right": {
+     "kind": "text",
+     "text": "almost / nearly"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "cada"
+    },
+    "right": {
+     "kind": "text",
+     "text": "each / every"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "todo/a/os/as"
+    },
+    "right": {
+     "kind": "text",
+     "text": "all"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mucho/a/os/as"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a lot (of)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ayer"
+    },
+    "right": {
+     "kind": "text",
+     "text": "yesterday"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hace (dos) años"
+    },
+    "right": {
+     "kind": "text",
+     "text": "(two) years ago"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el fin de semana pasado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "last weekend"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la próxima vez"
+    },
+    "right": {
+     "kind": "text",
+     "text": "next time"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "para"
+    },
+    "right": {
+     "kind": "text",
+     "text": "(in order) to"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "creo que"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I think that"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

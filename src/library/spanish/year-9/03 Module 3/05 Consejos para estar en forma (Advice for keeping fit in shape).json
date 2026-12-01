@@ -1,171 +1,154 @@
 {
-  "set": {
-    "id": "b53033b3-2d58-4594-9467-b2e9856884a2",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 9 Module 3: Consejos para estar en forma (Advice for keeping fit / in shape)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "fb2c922d-53f0-43ec-a8c7-8639144b0cbf",
-        "left": {
-          "kind": "text",
-          "text": "Para estar en forma..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "To keep fit / in shape..."
-        }
-      },
-      {
-        "id": "ed214983-43ef-4aca-a7aa-b5c23a62691f",
-        "left": {
-          "kind": "text",
-          "text": "Se debe..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "You/One must..."
-        }
-      },
-      {
-        "id": "fc06637c-8f51-44c8-a0aa-e8566181b6f7",
-        "left": {
-          "kind": "text",
-          "text": "beber agua frecuentemente"
-        },
-        "right": {
-          "kind": "text",
-          "text": "drink water frequently"
-        }
-      },
-      {
-        "id": "49007dd0-a14c-4967-9693-b9c5a08365d1",
-        "left": {
-          "kind": "text",
-          "text": "comer más fruta y verduras"
-        },
-        "right": {
-          "kind": "text",
-          "text": "eat more fruit and vegetables"
-        }
-      },
-      {
-        "id": "1669a47b-7fb7-45b2-b203-fc087c98fba7",
-        "left": {
-          "kind": "text",
-          "text": "comer menos chocolate / caramelos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "eat less chocolate / fewer sweets"
-        }
-      },
-      {
-        "id": "30b50a16-d97c-4fda-b76e-0467866ab65e",
-        "left": {
-          "kind": "text",
-          "text": "dormir ocho horas al día"
-        },
-        "right": {
-          "kind": "text",
-          "text": "sleep for eight hours a day"
-        }
-      },
-      {
-        "id": "b4b65e95-97b7-42f2-a076-b11ab84b19c1",
-        "left": {
-          "kind": "text",
-          "text": "entrenar una hora al día"
-        },
-        "right": {
-          "kind": "text",
-          "text": "train for one hour a day"
-        }
-      },
-      {
-        "id": "79c5111d-ae88-4eeb-b751-c6670f737fbd",
-        "left": {
-          "kind": "text",
-          "text": "No se debe..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "You/One must not..."
-        }
-      },
-      {
-        "id": "f0c75eda-add9-4b3f-a772-63bcdf956d71",
-        "left": {
-          "kind": "text",
-          "text": "beber alcohol"
-        },
-        "right": {
-          "kind": "text",
-          "text": "drink alcohol"
-        }
-      },
-      {
-        "id": "4d881231-ba2d-425c-9057-682ad920948e",
-        "left": {
-          "kind": "text",
-          "text": "beber muchos refrescos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "drink lots of soft drinks"
-        }
-      },
-      {
-        "id": "1e1ab5f3-d1dd-4e02-94b7-3b352516af6b",
-        "left": {
-          "kind": "text",
-          "text": "comer comida basura"
-        },
-        "right": {
-          "kind": "text",
-          "text": "eat junk food"
-        }
-      },
-      {
-        "id": "3cfbfe63-0f37-4cfe-b917-bcc9e5a5b920",
-        "left": {
-          "kind": "text",
-          "text": "fumar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "smoke"
-        }
-      },
-      {
-        "id": "88d59a9f-7c3c-4440-8c42-d48ef46501f3",
-        "left": {
-          "kind": "text",
-          "text": "Soy adicto/a al / a la / a los / a las..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I am addicted to..."
-        }
-      },
-      {
-        "id": "a7671bee-f6df-4a39-ad55-588f1801d855",
-        "left": {
-          "kind": "text",
-          "text": "A partir de ahora, voy a..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "From now on, I am going to..."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 9 Module 3: Consejos para estar en forma (Advice for keeping fit / in shape)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "Para estar en forma..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "To keep fit / in shape..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Se debe..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "You/One must..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "beber agua frecuentemente"
+    },
+    "right": {
+     "kind": "text",
+     "text": "drink water frequently"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "comer más fruta y verduras"
+    },
+    "right": {
+     "kind": "text",
+     "text": "eat more fruit and vegetables"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "comer menos chocolate / caramelos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "eat less chocolate / fewer sweets"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "dormir ocho horas al día"
+    },
+    "right": {
+     "kind": "text",
+     "text": "sleep for eight hours a day"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "entrenar una hora al día"
+    },
+    "right": {
+     "kind": "text",
+     "text": "train for one hour a day"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "No se debe..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "You/One must not..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "beber alcohol"
+    },
+    "right": {
+     "kind": "text",
+     "text": "drink alcohol"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "beber muchos refrescos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "drink lots of soft drinks"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "comer comida basura"
+    },
+    "right": {
+     "kind": "text",
+     "text": "eat junk food"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "fumar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "smoke"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Soy adicto/a al / a la / a los / a las..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I am addicted to..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "A partir de ahora, voy a..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "From now on, I am going to..."
+    }
+   }
+  ]
+ },
+ "media": {}
 }

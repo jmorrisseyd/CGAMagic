@@ -1,314 +1,284 @@
 {
-  "set": {
-    "id": "fdfe43b8-9196-42eb-9e69-99b6663111b9",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish GCSE Module 7: El futuro está en nuestras manos",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "c8eb86de-bf46-4c5b-9200-35644f552d38",
-        "left": {
-          "kind": "text",
-          "text": "Jóvenes en acción"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Young people in action"
-        }
-      },
-      {
-        "id": "a4f7f994-727b-431f-819d-72ecdf84ca28",
-        "left": {
-          "kind": "text",
-          "text": "Se debería ayudar a solucionar los problemas sociales."
-        },
-        "right": {
-          "kind": "text",
-          "text": "You/One should help to solve social problems."
-        }
-      },
-      {
-        "id": "666a36fe-3b7f-464f-a2a5-7c3020a418e2",
-        "left": {
-          "kind": "text",
-          "text": "¿Quién es tu modelo de conducta favorito?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Who is your favourite role model?"
-        }
-      },
-      {
-        "id": "d5f48919-1c4e-4b50-8059-5c1b7b144568",
-        "left": {
-          "kind": "text",
-          "text": "Mi modelo de conducta favorito es ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "My favourite role model is ..."
-        }
-      },
-      {
-        "id": "70eb5485-7841-4f0d-914b-3f6baafe5745",
-        "left": {
-          "kind": "text",
-          "text": "porque ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "because ..."
-        }
-      },
-      {
-        "id": "2c395799-4b74-43ea-8c78-0e1e2f50f4fc",
-        "left": {
-          "kind": "text",
-          "text": "usa su popularidad en TikTok para ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "he/she uses his/her popularity on TikTok to ..."
-        }
-      },
-      {
-        "id": "ed1f7e9a-4112-4875-876f-f6e1efd0d6a2",
-        "left": {
-          "kind": "text",
-          "text": "ayuda a mucha gente ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "he/she helps a lot of people ..."
-        }
-      },
-      {
-        "id": "a562a1ca-7470-47d3-8479-3559935ec4ba",
-        "left": {
-          "kind": "text",
-          "text": "¿Te gustaría hacer trabajo voluntario? ¿Por qué (no)?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Would you like to volunteer work? Why (not)?"
-        }
-      },
-      {
-        "id": "1d38873a-36ca-46c4-a483-5b7754a7d824",
-        "left": {
-          "kind": "text",
-          "text": "Sí, me gustaría hacer ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "Yes, I would like to do ..."
-        }
-      },
-      {
-        "id": "03e0bd3f-a10e-404c-be9c-99977c2ae05b",
-        "left": {
-          "kind": "text",
-          "text": "Creo que es importante ayudar / participar en ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I think it is important to help / participate in ..."
-        }
-      },
-      {
-        "id": "3c296d65-e242-471e-9bde-b0041d78c83c",
-        "left": {
-          "kind": "text",
-          "text": "No me gustaría hacer ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I would not like to do ..."
-        }
-      },
-      {
-        "id": "060795c6-aef1-42a5-9043-cd4df389fe1c",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué se debería hacer para ser un buen voluntario?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What should you/one do to be a good volunteer?"
-        }
-      },
-      {
-        "id": "6a64d37f-c657-4a1a-9349-256d155ecd88",
-        "left": {
-          "kind": "text",
-          "text": "Para ser un buen voluntario, se debería ayudar a solucionar ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "To be a good volunteer, you/one should help to solve ..."
-        }
-      },
-      {
-        "id": "e572087b-3e40-4200-be18-049dabeb8479",
-        "left": {
-          "kind": "text",
-          "text": "Yo pienso que se debería hacer todo lo posible ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I think that you/one should do everything ..."
-        }
-      },
-      {
-        "id": "4b123eee-5801-4dd4-affc-93fb1a869a3f",
-        "left": {
-          "kind": "text",
-          "text": "A mí me parece que ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I think that ..."
-        }
-      },
-      {
-        "id": "6a883437-85f2-4d64-b753-d156d55e8af7",
-        "left": {
-          "kind": "text",
-          "text": "Yo estoy de acuerdo con sus acciones porque ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I agree with his/her actions because ..."
-        }
-      },
-      {
-        "id": "627b86cb-a112-45bc-aaae-5780e32e3632",
-        "left": {
-          "kind": "text",
-          "text": "(no) se debería"
-        },
-        "right": {
-          "kind": "text",
-          "text": "you/one should (not)"
-        }
-      },
-      {
-        "id": "b5486034-6825-4264-b50f-3228bd7f1a2c",
-        "left": {
-          "kind": "text",
-          "text": "gracias a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "thanks to"
-        }
-      },
-      {
-        "id": "a81a6bab-21d1-4b63-9000-2200c1003a3d",
-        "left": {
-          "kind": "text",
-          "text": "igual que"
-        },
-        "right": {
-          "kind": "text",
-          "text": "the same as"
-        }
-      },
-      {
-        "id": "1e917b84-2243-4f47-ba59-a2c6ba7c6dbe",
-        "left": {
-          "kind": "text",
-          "text": "a / para / sin"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to / for / without"
-        }
-      },
-      {
-        "id": "1b2c1b04-fe6e-49fb-881e-ddc52c306a5f",
-        "left": {
-          "kind": "text",
-          "text": "mí / ti / él/ella"
-        },
-        "right": {
-          "kind": "text",
-          "text": "me / you / him/her"
-        }
-      },
-      {
-        "id": "6677dd0d-c68a-45ed-acaf-fcb90053af64",
-        "left": {
-          "kind": "text",
-          "text": "nosotros/as / vosotros/as"
-        },
-        "right": {
-          "kind": "text",
-          "text": "us / you (plural)"
-        }
-      },
-      {
-        "id": "e6cbb407-dd03-4014-bcc6-3f7955ce1659",
-        "left": {
-          "kind": "text",
-          "text": "ellos/ellas"
-        },
-        "right": {
-          "kind": "text",
-          "text": "them"
-        }
-      },
-      {
-        "id": "029fed13-a847-41a3-927c-e5682ecfa4cf",
-        "left": {
-          "kind": "text",
-          "text": "haz / pon / sal"
-        },
-        "right": {
-          "kind": "text",
-          "text": "do / put / go out"
-        }
-      },
-      {
-        "id": "4050f277-b333-4b34-a15f-cd4ac97f97fe",
-        "left": {
-          "kind": "text",
-          "text": "sé / ten / ve / ven"
-        },
-        "right": {
-          "kind": "text",
-          "text": "be / have / go / come"
-        }
-      },
-      {
-        "id": "e0748327-c6f1-4ee5-8b40-644f0bd55fb5",
-        "left": {
-          "kind": "text",
-          "text": "escuchad / participad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "listen / participate"
-        }
-      },
-      {
-        "id": "f10b4988-3a77-4377-bb07-de6fcf55405e",
-        "left": {
-          "kind": "text",
-          "text": "pedid / respetad / evitad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "ask for / respect / avoid"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish GCSE Module 7: El futuro está en nuestras manos",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "Jóvenes en acción"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Young people in action"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Se debería ayudar a solucionar los problemas sociales."
+    },
+    "right": {
+     "kind": "text",
+     "text": "You/One should help to solve social problems."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Quién es tu modelo de conducta favorito?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Who is your favourite role model?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Mi modelo de conducta favorito es ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "My favourite role model is ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "porque ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "because ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "usa su popularidad en TikTok para ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "he/she uses his/her popularity on TikTok to ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ayuda a mucha gente ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "he/she helps a lot of people ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Te gustaría hacer trabajo voluntario? ¿Por qué (no)?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Would you like to volunteer work? Why (not)?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Sí, me gustaría hacer ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "Yes, I would like to do ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Creo que es importante ayudar / participar en ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I think it is important to help / participate in ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "No me gustaría hacer ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I would not like to do ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué se debería hacer para ser un buen voluntario?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What should you/one do to be a good volunteer?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Para ser un buen voluntario, se debería ayudar a solucionar ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "To be a good volunteer, you/one should help to solve ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Yo pienso que se debería hacer todo lo posible ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I think that you/one should do everything ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "A mí me parece que ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I think that ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Yo estoy de acuerdo con sus acciones porque ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I agree with his/her actions because ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(no) se debería"
+    },
+    "right": {
+     "kind": "text",
+     "text": "you/one should (not)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "gracias a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "thanks to"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "igual que"
+    },
+    "right": {
+     "kind": "text",
+     "text": "the same as"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "a / para / sin"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to / for / without"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mí / ti / él/ella"
+    },
+    "right": {
+     "kind": "text",
+     "text": "me / you / him/her"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "nosotros/as / vosotros/as"
+    },
+    "right": {
+     "kind": "text",
+     "text": "us / you (plural)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ellos/ellas"
+    },
+    "right": {
+     "kind": "text",
+     "text": "them"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "haz / pon / sal"
+    },
+    "right": {
+     "kind": "text",
+     "text": "do / put / go out"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sé / ten / ve / ven"
+    },
+    "right": {
+     "kind": "text",
+     "text": "be / have / go / come"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "escuchad / participad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "listen / participate"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "pedid / respetad / evitad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "ask for / respect / avoid"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

@@ -1,182 +1,164 @@
 {
-  "set": {
-    "id": "f00bf309-3c04-4d5d-b618-17a2e5eb96f9",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 9 Module 3: ¿Llevas una dieta sana? (Do you have a healthy diet?)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "21a75013-2c06-4141-85c3-4e96cf1f225d",
-        "left": {
-          "kind": "text",
-          "text": "Llevo una dieta sana."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I have a healthy diet."
-        }
-      },
-      {
-        "id": "7170cfed-806f-4021-b98b-f0b73b417534",
-        "left": {
-          "kind": "text",
-          "text": "Me gusta (bastante / mucho) el pan."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I (quite / really) like bread."
-        }
-      },
-      {
-        "id": "9cc5536e-0b73-497a-9d3e-0908bfcf7114",
-        "left": {
-          "kind": "text",
-          "text": "Me gustan las galletas."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I like biscuits."
-        }
-      },
-      {
-        "id": "b0fef9cd-583b-4c1a-a9b4-10dc65964fb7",
-        "left": {
-          "kind": "text",
-          "text": "No me gusta(n) (nada)..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I (really) don’t like... (at all)."
-        }
-      },
-      {
-        "id": "4e25e9f4-ad1e-43a3-ab04-7605321a14b0",
-        "left": {
-          "kind": "text",
-          "text": "el arroz / el pan"
-        },
-        "right": {
-          "kind": "text",
-          "text": "rice / bread"
-        }
-      },
-      {
-        "id": "5e63538a-f528-4c72-8100-130ef39ba0eb",
-        "left": {
-          "kind": "text",
-          "text": "el pollo / el pescado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "chicken / fish"
-        }
-      },
-      {
-        "id": "868a9216-af3b-417b-8200-9284d9e7f7a8",
-        "left": {
-          "kind": "text",
-          "text": "la carne / la ensalada"
-        },
-        "right": {
-          "kind": "text",
-          "text": "meat / salad"
-        }
-      },
-      {
-        "id": "6812fc89-acb0-49bf-8f62-fc402ad3dd79",
-        "left": {
-          "kind": "text",
-          "text": "la pasta / la pizza"
-        },
-        "right": {
-          "kind": "text",
-          "text": "pasta / pizza"
-        }
-      },
-      {
-        "id": "96407c94-56eb-46e9-b9cb-9ab3cc3749c2",
-        "left": {
-          "kind": "text",
-          "text": "los caramelos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "sweets"
-        }
-      },
-      {
-        "id": "171d9f68-2ebd-42ba-aa9e-07d70092bfcf",
-        "left": {
-          "kind": "text",
-          "text": "los huevos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "eggs"
-        }
-      },
-      {
-        "id": "7c0247ec-c9d1-4522-b403-67c2602a26f2",
-        "left": {
-          "kind": "text",
-          "text": "los pasteles"
-        },
-        "right": {
-          "kind": "text",
-          "text": "cakes"
-        }
-      },
-      {
-        "id": "3ab8bb9e-5068-4059-ab01-ee59e8c91aeb",
-        "left": {
-          "kind": "text",
-          "text": "las galletas"
-        },
-        "right": {
-          "kind": "text",
-          "text": "biscuits"
-        }
-      },
-      {
-        "id": "52a1ce14-40ab-472e-8ec8-6fce52dbfc55",
-        "left": {
-          "kind": "text",
-          "text": "las verduras"
-        },
-        "right": {
-          "kind": "text",
-          "text": "vegetables"
-        }
-      },
-      {
-        "id": "90dfa508-9cba-47a5-9ba6-29c1400c743c",
-        "left": {
-          "kind": "text",
-          "text": "Como / Comí verduras."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I eat / ate vegetables."
-        }
-      },
-      {
-        "id": "5f063f89-e9a5-4bd9-ba26-75709e947bfa",
-        "left": {
-          "kind": "text",
-          "text": "Bebo / Bebí agua."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I drink / drank water."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 9 Module 3: ¿Llevas una dieta sana? (Do you have a healthy diet?)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "Llevo una dieta sana."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I have a healthy diet."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Me gusta (bastante / mucho) el pan."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I (quite / really) like bread."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Me gustan las galletas."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I like biscuits."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "No me gusta(n) (nada)..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I (really) don’t like... (at all)."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el arroz / el pan"
+    },
+    "right": {
+     "kind": "text",
+     "text": "rice / bread"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el pollo / el pescado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "chicken / fish"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la carne / la ensalada"
+    },
+    "right": {
+     "kind": "text",
+     "text": "meat / salad"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la pasta / la pizza"
+    },
+    "right": {
+     "kind": "text",
+     "text": "pasta / pizza"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "los caramelos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "sweets"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "los huevos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "eggs"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "los pasteles"
+    },
+    "right": {
+     "kind": "text",
+     "text": "cakes"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "las galletas"
+    },
+    "right": {
+     "kind": "text",
+     "text": "biscuits"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "las verduras"
+    },
+    "right": {
+     "kind": "text",
+     "text": "vegetables"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Como / Comí verduras."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I eat / ate vegetables."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Bebo / Bebí agua."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I drink / drank water."
+    }
+   }
+  ]
+ },
+ "media": {}
 }

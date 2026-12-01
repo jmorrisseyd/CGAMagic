@@ -1,182 +1,164 @@
 {
-  "set": {
-    "id": "adfc0612-7459-4a3c-b49a-caf090a080de",
-    "kind": "match",
-    "template": "text-match",
-    "title": "French Year 7 Module 2: Les animaux (Pets)",
-    "leftLabel": "French",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "1c6dc961-6f97-45c7-9110-e05b66bb3343",
-        "left": {
-          "kind": "text",
-          "text": "J'ai ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I have ..."
-        }
-      },
-      {
-        "id": "168bca2d-ee28-46ba-9a93-d089198df083",
-        "left": {
-          "kind": "text",
-          "text": "un animal (des animaux)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "an animal (animals)"
-        }
-      },
-      {
-        "id": "9684c78d-891c-4512-9266-5625e7d2b174",
-        "left": {
-          "kind": "text",
-          "text": "une araignée"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a spider"
-        }
-      },
-      {
-        "id": "ce37a97f-4233-4ed8-a177-70645e084528",
-        "left": {
-          "kind": "text",
-          "text": "un chat"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a cat"
-        }
-      },
-      {
-        "id": "0b415862-e591-4936-a236-6e392e4427e2",
-        "left": {
-          "kind": "text",
-          "text": "un cheval (des chevaux)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a horse (horses)"
-        }
-      },
-      {
-        "id": "2de3aa03-0fc1-4719-97e9-49db4b30ce47",
-        "left": {
-          "kind": "text",
-          "text": "un chien"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a dog"
-        }
-      },
-      {
-        "id": "5a2dd8ac-c67d-444e-8c34-154f6b0b4cb8",
-        "left": {
-          "kind": "text",
-          "text": "un cochon d'Inde"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a guinea pig"
-        }
-      },
-      {
-        "id": "abc4f3bc-3abf-4369-b8b3-b75754bed04c",
-        "left": {
-          "kind": "text",
-          "text": "un hamster"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a hamster"
-        }
-      },
-      {
-        "id": "5eb5a8e0-a6ac-4926-8a2a-8a8ec610b26a",
-        "left": {
-          "kind": "text",
-          "text": "un lapin"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a rabbit"
-        }
-      },
-      {
-        "id": "1074316b-7c90-4312-9574-80a91c8a97c4",
-        "left": {
-          "kind": "text",
-          "text": "un oiseau (des oiseaux)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a bird (birds)"
-        }
-      },
-      {
-        "id": "4f9ebc6c-4431-4629-b0a6-f96f18a8cc1d",
-        "left": {
-          "kind": "text",
-          "text": "un poisson"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a fish"
-        }
-      },
-      {
-        "id": "cac64417-8fea-45f4-8de5-2b30a955ddc1",
-        "left": {
-          "kind": "text",
-          "text": "un serpent"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a snake"
-        }
-      },
-      {
-        "id": "acd1caae-7317-4580-a86a-2dff96594ab3",
-        "left": {
-          "kind": "text",
-          "text": "une souris"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a mouse"
-        }
-      },
-      {
-        "id": "9c457df8-d82e-4410-8fdd-217a7077376f",
-        "left": {
-          "kind": "text",
-          "text": "une tortue"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a tortoise"
-        }
-      },
-      {
-        "id": "b1fb8716-4ee6-4838-b945-4f00033cfad6",
-        "left": {
-          "kind": "text",
-          "text": "Je n'ai pas d'animal."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I don't have any pets."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "French Year 7 Module 2: Les animaux (Pets)",
+  "leftLabel": "French",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "J'ai ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I have ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un animal (des animaux)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "an animal (animals)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "une araignée"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a spider"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un chat"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a cat"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un cheval (des chevaux)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a horse (horses)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un chien"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a dog"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un cochon d'Inde"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a guinea pig"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un hamster"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a hamster"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un lapin"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a rabbit"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un oiseau (des oiseaux)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a bird (birds)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un poisson"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a fish"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un serpent"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a snake"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "une souris"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a mouse"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "une tortue"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a tortoise"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Je n'ai pas d'animal."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I don't have any pets."
+    }
+   }
+  ]
+ },
+ "media": {}
 }

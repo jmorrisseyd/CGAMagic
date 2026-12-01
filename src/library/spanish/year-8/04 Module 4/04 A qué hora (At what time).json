@@ -1,83 +1,74 @@
 {
-  "set": {
-    "id": "18a3d49c-ff9f-416f-9837-b8d8effbd851",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 8 Module 4: ¿A qué hora? (At what time?)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "1dbfe87a-f08b-45d4-a15d-b040c4d6acb9",
-        "left": {
-          "kind": "text",
-          "text": "a las..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "at..."
-        }
-      },
-      {
-        "id": "f57f1b0d-5690-4c3b-bbdd-edd85fa88240",
-        "left": {
-          "kind": "text",
-          "text": "seis"
-        },
-        "right": {
-          "kind": "text",
-          "text": "six o'clock"
-        }
-      },
-      {
-        "id": "16716525-cb40-4bd5-ab08-317d01b2fe0a",
-        "left": {
-          "kind": "text",
-          "text": "seis y cuarto"
-        },
-        "right": {
-          "kind": "text",
-          "text": "quarter past six"
-        }
-      },
-      {
-        "id": "784eea78-beeb-4815-8ccf-fd6babf75c23",
-        "left": {
-          "kind": "text",
-          "text": "seis y media"
-        },
-        "right": {
-          "kind": "text",
-          "text": "half past six"
-        }
-      },
-      {
-        "id": "d2af0780-6c79-4937-a052-649a588a7c1a",
-        "left": {
-          "kind": "text",
-          "text": "siete menos cuarto"
-        },
-        "right": {
-          "kind": "text",
-          "text": "quarter to seven"
-        }
-      },
-      {
-        "id": "4cf21729-804e-443a-9220-798aede07835",
-        "left": {
-          "kind": "text",
-          "text": "siete menos diez"
-        },
-        "right": {
-          "kind": "text",
-          "text": "ten to seven"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 8 Module 4: ¿A qué hora? (At what time?)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "a las..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "at..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "seis"
+    },
+    "right": {
+     "kind": "text",
+     "text": "six o'clock"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "seis y cuarto"
+    },
+    "right": {
+     "kind": "text",
+     "text": "quarter past six"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "seis y media"
+    },
+    "right": {
+     "kind": "text",
+     "text": "half past six"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "siete menos cuarto"
+    },
+    "right": {
+     "kind": "text",
+     "text": "quarter to seven"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "siete menos diez"
+    },
+    "right": {
+     "kind": "text",
+     "text": "ten to seven"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

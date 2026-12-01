@@ -1,61 +1,54 @@
 {
-  "set": {
-    "id": "e77a80e1-fa60-4614-9f96-119440df15c5",
-    "kind": "match",
-    "template": "text-match",
-    "title": "French Year 7 Module 6: Que fais-tu? (What do you do?)",
-    "leftLabel": "French",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "d35e7601-bac4-403c-8841-02328e0ac680",
-        "left": {
-          "kind": "text",
-          "text": "Je joue au foot."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I play football."
-        }
-      },
-      {
-        "id": "8c02d0e5-a5af-4855-bbb6-49809c65c448",
-        "left": {
-          "kind": "text",
-          "text": "Je joue au tennis."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I play tennis."
-        }
-      },
-      {
-        "id": "45684417-6eca-4882-87fe-8e8e5b868055",
-        "left": {
-          "kind": "text",
-          "text": "Je joue aux cartes."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I play cards."
-        }
-      },
-      {
-        "id": "bdadf30d-5f99-474f-a36b-61184791b65e",
-        "left": {
-          "kind": "text",
-          "text": "Je joue aux échecs."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I play chess."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "French Year 7 Module 6: Que fais-tu? (What do you do?)",
+  "leftLabel": "French",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "Je joue au foot."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I play football."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Je joue au tennis."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I play tennis."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Je joue aux cartes."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I play cards."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Je joue aux échecs."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I play chess."
+    }
+   }
+  ]
+ },
+ "media": {}
 }

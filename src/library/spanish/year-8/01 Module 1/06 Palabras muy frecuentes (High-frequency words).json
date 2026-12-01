@@ -1,127 +1,114 @@
 {
-  "set": {
-    "id": "5dbb5858-c6c3-42ec-8a4b-9aae6d376728",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 8 Module 1: Palabras muy frecuentes (High-frequency words)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "6ec8cfe6-9c28-4da3-93a6-ba10f0961223",
-        "left": {
-          "kind": "text",
-          "text": "a/al/a la"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to (the)"
-        }
-      },
-      {
-        "id": "ca4d5846-d56f-4977-90e1-b32d735eaefa",
-        "left": {
-          "kind": "text",
-          "text": "en"
-        },
-        "right": {
-          "kind": "text",
-          "text": "by"
-        }
-      },
-      {
-        "id": "b7fca599-1341-4b39-b3dd-de07636d5ca9",
-        "left": {
-          "kind": "text",
-          "text": "con"
-        },
-        "right": {
-          "kind": "text",
-          "text": "with"
-        }
-      },
-      {
-        "id": "eca73728-a6fa-480e-b08c-fcc6ae028029",
-        "left": {
-          "kind": "text",
-          "text": "mi/mis"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my"
-        }
-      },
-      {
-        "id": "3028adc9-239a-407b-b43d-9726e5b1442c",
-        "left": {
-          "kind": "text",
-          "text": "¿Cómo...?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "How...?"
-        }
-      },
-      {
-        "id": "e278c60d-4c9e-4125-bee4-ced6c4be3697",
-        "left": {
-          "kind": "text",
-          "text": "¿Dónde...?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Where...?"
-        }
-      },
-      {
-        "id": "754c49f9-08b0-4d15-9e45-6374888e984d",
-        "left": {
-          "kind": "text",
-          "text": "¿Adónde...?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Where... to?"
-        }
-      },
-      {
-        "id": "57e3ddcf-5c69-4ea6-8a2e-a76d7375fafc",
-        "left": {
-          "kind": "text",
-          "text": "¡Qué...!"
-        },
-        "right": {
-          "kind": "text",
-          "text": "How...!"
-        }
-      },
-      {
-        "id": "d4de57a9-ef76-4130-a827-46fd3d11fa92",
-        "left": {
-          "kind": "text",
-          "text": "además"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in addition, furthermore"
-        }
-      },
-      {
-        "id": "6c246bf1-4436-48eb-92fb-407a37de3a1f",
-        "left": {
-          "kind": "text",
-          "text": "pero"
-        },
-        "right": {
-          "kind": "text",
-          "text": "but"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 8 Module 1: Palabras muy frecuentes (High-frequency words)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "a/al/a la"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to (the)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "en"
+    },
+    "right": {
+     "kind": "text",
+     "text": "by"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "con"
+    },
+    "right": {
+     "kind": "text",
+     "text": "with"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mi/mis"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Cómo...?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "How...?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Dónde...?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Where...?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Adónde...?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Where... to?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¡Qué...!"
+    },
+    "right": {
+     "kind": "text",
+     "text": "How...!"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "además"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in addition, furthermore"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "pero"
+    },
+    "right": {
+     "kind": "text",
+     "text": "but"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

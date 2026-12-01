@@ -1,127 +1,114 @@
 {
-  "set": {
-    "id": "3402ff7d-e595-4389-8870-4ce4e5f66080",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 7 Module 3: En mi familia (In my family)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "1b49b142-71ec-45aa-8638-841bdd73639a",
-        "left": {
-          "kind": "text",
-          "text": "¿Cuántas personas hay en tu familia?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "How many people are there in your family?"
-        }
-      },
-      {
-        "id": "98f3620e-44a4-4f24-9bc1-ead9c4a9c28c",
-        "left": {
-          "kind": "text",
-          "text": "En mi familia hay tres personas."
-        },
-        "right": {
-          "kind": "text",
-          "text": "In my family there are three people."
-        }
-      },
-      {
-        "id": "bc2348df-a93f-4be8-a1f1-cbd51d3064a7",
-        "left": {
-          "kind": "text",
-          "text": "mi madre"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my mother"
-        }
-      },
-      {
-        "id": "21315500-2aa9-49c6-8a54-5953bfae997f",
-        "left": {
-          "kind": "text",
-          "text": "mi padre"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my father"
-        }
-      },
-      {
-        "id": "072bfb0d-10d0-4848-9b16-e26a981f407f",
-        "left": {
-          "kind": "text",
-          "text": "mi abuelo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my grandfather"
-        }
-      },
-      {
-        "id": "39b06f2d-8e9f-4174-af6a-abb9f6d8222e",
-        "left": {
-          "kind": "text",
-          "text": "mi abuela"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my grandmother"
-        }
-      },
-      {
-        "id": "72d04e35-8acb-4bd1-98ce-cfdc581806ed",
-        "left": {
-          "kind": "text",
-          "text": "mi tío"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my uncle"
-        }
-      },
-      {
-        "id": "8d9c2a99-222a-4e1a-bc8e-8e203f56fccc",
-        "left": {
-          "kind": "text",
-          "text": "mi tía"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my aunt"
-        }
-      },
-      {
-        "id": "7a77c96f-6210-4bba-b94b-ead88ac71b41",
-        "left": {
-          "kind": "text",
-          "text": "mi primo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my cousin (male)"
-        }
-      },
-      {
-        "id": "7e4e3070-5812-4504-b66a-25b5244774d2",
-        "left": {
-          "kind": "text",
-          "text": "mi prima"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my cousin (female)"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 7 Module 3: En mi familia (In my family)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Cuántas personas hay en tu familia?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "How many people are there in your family?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "En mi familia hay tres personas."
+    },
+    "right": {
+     "kind": "text",
+     "text": "In my family there are three people."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mi madre"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my mother"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mi padre"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my father"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mi abuelo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my grandfather"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mi abuela"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my grandmother"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mi tío"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my uncle"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mi tía"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my aunt"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mi primo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my cousin (male)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mi prima"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my cousin (female)"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

@@ -1,127 +1,114 @@
 {
-  "set": {
-    "id": "bc538510-e4e5-453f-a774-94facc2c16b5",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 9 Module 4: El comercio justo (Fair trade)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "d79a5b62-0714-4f24-b3a4-e459880a2ade",
-        "left": {
-          "kind": "text",
-          "text": "Tiene (diez) años."
-        },
-        "right": {
-          "kind": "text",
-          "text": "He/She is (ten) years old."
-        }
-      },
-      {
-        "id": "d010385e-ec32-4de6-bff7-29079101dea5",
-        "left": {
-          "kind": "text",
-          "text": "Vive / Viven..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "He/She lives / They live..."
-        }
-      },
-      {
-        "id": "a1cd4720-ed38-4048-8355-f9f41fc49ea7",
-        "left": {
-          "kind": "text",
-          "text": "con su familia"
-        },
-        "right": {
-          "kind": "text",
-          "text": "with his/her family"
-        }
-      },
-      {
-        "id": "cac09aac-8d43-468d-9ca4-e796b3737da2",
-        "left": {
-          "kind": "text",
-          "text": "en una plantación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "on a plantation"
-        }
-      },
-      {
-        "id": "26d0869f-108a-4e81-8bff-b2c8d1b287a5",
-        "left": {
-          "kind": "text",
-          "text": "Trabaja / Trabajan..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "He/She works / They work..."
-        }
-      },
-      {
-        "id": "60c4d931-34fe-4031-a4c1-2f80089705ac",
-        "left": {
-          "kind": "text",
-          "text": "(catorce) horas al día"
-        },
-        "right": {
-          "kind": "text",
-          "text": "(fourteen) hours a day"
-        }
-      },
-      {
-        "id": "b748e306-780d-4571-8793-42a6d9428d7f",
-        "left": {
-          "kind": "text",
-          "text": "(seis) días a la semana"
-        },
-        "right": {
-          "kind": "text",
-          "text": "(six) days a week"
-        }
-      },
-      {
-        "id": "926208af-3b46-4750-97a4-7466c61e1094",
-        "left": {
-          "kind": "text",
-          "text": "para un patrón"
-        },
-        "right": {
-          "kind": "text",
-          "text": "for an employer"
-        }
-      },
-      {
-        "id": "56dce007-3986-42e7-8678-10bf6d018159",
-        "left": {
-          "kind": "text",
-          "text": "para una cooperativa"
-        },
-        "right": {
-          "kind": "text",
-          "text": "for a cooperative"
-        }
-      },
-      {
-        "id": "aa8ff445-ec9c-4ae9-8286-af1a6eef9b87",
-        "left": {
-          "kind": "text",
-          "text": "Gana / Ganan (treinta) euros al mes."
-        },
-        "right": {
-          "kind": "text",
-          "text": "He/She earns / They earn (thirty) euros a month."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 9 Module 4: El comercio justo (Fair trade)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "Tiene (diez) años."
+    },
+    "right": {
+     "kind": "text",
+     "text": "He/She is (ten) years old."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Vive / Viven..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "He/She lives / They live..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "con su familia"
+    },
+    "right": {
+     "kind": "text",
+     "text": "with his/her family"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "en una plantación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "on a plantation"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Trabaja / Trabajan..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "He/She works / They work..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(catorce) horas al día"
+    },
+    "right": {
+     "kind": "text",
+     "text": "(fourteen) hours a day"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(seis) días a la semana"
+    },
+    "right": {
+     "kind": "text",
+     "text": "(six) days a week"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "para un patrón"
+    },
+    "right": {
+     "kind": "text",
+     "text": "for an employer"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "para una cooperativa"
+    },
+    "right": {
+     "kind": "text",
+     "text": "for a cooperative"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Gana / Ganan (treinta) euros al mes."
+    },
+    "right": {
+     "kind": "text",
+     "text": "He/She earns / They earn (thirty) euros a month."
+    }
+   }
+  ]
+ },
+ "media": {}
 }

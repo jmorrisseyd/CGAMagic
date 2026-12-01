@@ -1,171 +1,154 @@
 {
-  "set": {
-    "id": "1c3ffcf9-64d1-4114-941c-caa08e110410",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 9 Module 5: Palabras muy frecuentes (High-frequency words)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "93d137f1-00a5-4a73-91af-6d49ddd590bc",
-        "left": {
-          "kind": "text",
-          "text": "primero"
-        },
-        "right": {
-          "kind": "text",
-          "text": "first"
-        }
-      },
-      {
-        "id": "210acef1-7c2e-49dd-b01d-a23f77246ab8",
-        "left": {
-          "kind": "text",
-          "text": "luego"
-        },
-        "right": {
-          "kind": "text",
-          "text": "then"
-        }
-      },
-      {
-        "id": "12b9c62e-b105-4509-87e4-1795799e79cc",
-        "left": {
-          "kind": "text",
-          "text": "después"
-        },
-        "right": {
-          "kind": "text",
-          "text": "afterwards"
-        }
-      },
-      {
-        "id": "4e5759ba-513c-431c-82fc-12035f3f3f06",
-        "left": {
-          "kind": "text",
-          "text": "más tarde"
-        },
-        "right": {
-          "kind": "text",
-          "text": "later"
-        }
-      },
-      {
-        "id": "0b76a9d0-6f5e-4c49-8d37-7c9e82886069",
-        "left": {
-          "kind": "text",
-          "text": "finalmente"
-        },
-        "right": {
-          "kind": "text",
-          "text": "finally"
-        }
-      },
-      {
-        "id": "8339eac4-2a7d-4d05-b7ba-66f325e2e00e",
-        "left": {
-          "kind": "text",
-          "text": "(o) tal vez"
-        },
-        "right": {
-          "kind": "text",
-          "text": "(or) perhaps"
-        }
-      },
-      {
-        "id": "2e5cf287-a146-44d8-a354-6369e361e0cc",
-        "left": {
-          "kind": "text",
-          "text": "donde"
-        },
-        "right": {
-          "kind": "text",
-          "text": "where"
-        }
-      },
-      {
-        "id": "72060b54-21cb-4598-ba02-49255897b134",
-        "left": {
-          "kind": "text",
-          "text": "si"
-        },
-        "right": {
-          "kind": "text",
-          "text": "if"
-        }
-      },
-      {
-        "id": "513b10ad-3dac-4e7d-96c3-82e45336504a",
-        "left": {
-          "kind": "text",
-          "text": "este/esta / estos/estas"
-        },
-        "right": {
-          "kind": "text",
-          "text": "this / these"
-        }
-      },
-      {
-        "id": "a27a6265-e3f3-4874-8ce0-98fe0102e059",
-        "left": {
-          "kind": "text",
-          "text": "algo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "something"
-        }
-      },
-      {
-        "id": "f58e7a73-fdef-442b-a107-8b1a31547c62",
-        "left": {
-          "kind": "text",
-          "text": "más"
-        },
-        "right": {
-          "kind": "text",
-          "text": "more"
-        }
-      },
-      {
-        "id": "19b79574-bbef-42e2-9736-d0fb02e4ace7",
-        "left": {
-          "kind": "text",
-          "text": "menos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "less"
-        }
-      },
-      {
-        "id": "37bb98f5-07d4-47c0-b762-04742494bcd8",
-        "left": {
-          "kind": "text",
-          "text": "para"
-        },
-        "right": {
-          "kind": "text",
-          "text": "for"
-        }
-      },
-      {
-        "id": "3cc35118-f896-4636-849e-9c767801d985",
-        "left": {
-          "kind": "text",
-          "text": "usted(es)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "you (pl) (polite form)"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 9 Module 5: Palabras muy frecuentes (High-frequency words)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "primero"
+    },
+    "right": {
+     "kind": "text",
+     "text": "first"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "luego"
+    },
+    "right": {
+     "kind": "text",
+     "text": "then"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "después"
+    },
+    "right": {
+     "kind": "text",
+     "text": "afterwards"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "más tarde"
+    },
+    "right": {
+     "kind": "text",
+     "text": "later"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "finalmente"
+    },
+    "right": {
+     "kind": "text",
+     "text": "finally"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(o) tal vez"
+    },
+    "right": {
+     "kind": "text",
+     "text": "(or) perhaps"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "donde"
+    },
+    "right": {
+     "kind": "text",
+     "text": "where"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "si"
+    },
+    "right": {
+     "kind": "text",
+     "text": "if"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "este/esta / estos/estas"
+    },
+    "right": {
+     "kind": "text",
+     "text": "this / these"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "algo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "something"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "más"
+    },
+    "right": {
+     "kind": "text",
+     "text": "more"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "menos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "less"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "para"
+    },
+    "right": {
+     "kind": "text",
+     "text": "for"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "usted(es)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "you (pl) (polite form)"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

@@ -1,699 +1,634 @@
 {
-  "set": {
-    "id": "b4e4addc-d407-45d8-89ae-d57362c3c03e",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish A Level Unidad 7 - El impacto positivo de la inmigración en la sociedad española: 7.3 ¡Gracias por los deliciosos postres árabes!",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "5c67899b-35eb-4000-b0cd-5207d51f7903",
-        "left": {
-          "kind": "text",
-          "text": "el aceite"
-        },
-        "right": {
-          "kind": "text",
-          "text": "oil"
-        }
-      },
-      {
-        "id": "7e26fc9e-0030-45e5-acb9-13e31d0e2118",
-        "left": {
-          "kind": "text",
-          "text": "la aceituna"
-        },
-        "right": {
-          "kind": "text",
-          "text": "olive"
-        }
-      },
-      {
-        "id": "b99615e3-6588-47b1-8552-ebcb2681b197",
-        "left": {
-          "kind": "text",
-          "text": "la acequia"
-        },
-        "right": {
-          "kind": "text",
-          "text": "ditch, channel"
-        }
-      },
-      {
-        "id": "d3126d32-b5bb-4435-993a-63547bf5c74b",
-        "left": {
-          "kind": "text",
-          "text": "el albaricoque"
-        },
-        "right": {
-          "kind": "text",
-          "text": "apricot"
-        }
-      },
-      {
-        "id": "6cbce463-9f91-430c-9c58-03ea4535f037",
-        "left": {
-          "kind": "text",
-          "text": "la ampliación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "extension"
-        }
-      },
-      {
-        "id": "2ac2335e-bbd7-4bd2-a8a2-66ea2053ea99",
-        "left": {
-          "kind": "text",
-          "text": "el arco"
-        },
-        "right": {
-          "kind": "text",
-          "text": "arch"
-        }
-      },
-      {
-        "id": "b6ca4ee3-87ba-47d6-8c8b-7328284f1b84",
-        "left": {
-          "kind": "text",
-          "text": "arquitectónico"
-        },
-        "right": {
-          "kind": "text",
-          "text": "architectural"
-        }
-      },
-      {
-        "id": "29523b49-4fd4-41f2-9714-9913b7e75ff5",
-        "left": {
-          "kind": "text",
-          "text": "el arroz"
-        },
-        "right": {
-          "kind": "text",
-          "text": "rice"
-        }
-      },
-      {
-        "id": "b8b6fc79-8047-4e2e-ad07-fb4a8894bd51",
-        "left": {
-          "kind": "text",
-          "text": "el atún"
-        },
-        "right": {
-          "kind": "text",
-          "text": "tuna"
-        }
-      },
-      {
-        "id": "7f6d3c8f-4af4-46d7-9da6-14d38ae26da2",
-        "left": {
-          "kind": "text",
-          "text": "el azafrán"
-        },
-        "right": {
-          "kind": "text",
-          "text": "saffron"
-        }
-      },
-      {
-        "id": "c23ad140-8781-4879-a345-d8638242a518",
-        "left": {
-          "kind": "text",
-          "text": "la berenjena"
-        },
-        "right": {
-          "kind": "text",
-          "text": "aubergine"
-        }
-      },
-      {
-        "id": "1a38c078-88c9-4d08-a09e-a7904fb8deeb",
-        "left": {
-          "kind": "text",
-          "text": "el boquerón"
-        },
-        "right": {
-          "kind": "text",
-          "text": "fresh anchovy"
-        }
-      },
-      {
-        "id": "bb9f3de9-b9e7-4e4e-b4d1-ed006bff0492",
-        "left": {
-          "kind": "text",
-          "text": "el califato"
-        },
-        "right": {
-          "kind": "text",
-          "text": "caliphate (land ruled by a Caliph)"
-        }
-      },
-      {
-        "id": "0671cca9-fb46-4e12-8d2a-0bd28d6af89b",
-        "left": {
-          "kind": "text",
-          "text": "la caligrafía"
-        },
-        "right": {
-          "kind": "text",
-          "text": "calligraphy, handwriting"
-        }
-      },
-      {
-        "id": "7fb344e8-8490-40ef-b56c-c1d3cb158325",
-        "left": {
-          "kind": "text",
-          "text": "la caña de azúcar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "sugar cane"
-        }
-      },
-      {
-        "id": "0a0c2571-a4be-472d-b61f-1fef5de842bc",
-        "left": {
-          "kind": "text",
-          "text": "la cocina española"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Spanish cookery"
-        }
-      },
-      {
-        "id": "7728a822-8cc3-4113-a878-3e6105d03ab1",
-        "left": {
-          "kind": "text",
-          "text": "el conjunto de edificios"
-        },
-        "right": {
-          "kind": "text",
-          "text": "group of buildings"
-        }
-      },
-      {
-        "id": "93bc1514-5b4e-475e-ab61-6f8c8689344e",
-        "left": {
-          "kind": "text",
-          "text": "la conserva"
-        },
-        "right": {
-          "kind": "text",
-          "text": "tinned food"
-        }
-      },
-      {
-        "id": "bc05239d-3dcd-49a3-9c7d-8b9314476161",
-        "left": {
-          "kind": "text",
-          "text": "crudo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "raw"
-        }
-      },
-      {
-        "id": "c2aed111-a5f6-421d-ac9d-78439672b0c6",
-        "left": {
-          "kind": "text",
-          "text": "descifrar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "work out, decipher"
-        }
-      },
-      {
-        "id": "1375e01e-3cfe-47b8-a934-3611e30b2a8a",
-        "left": {
-          "kind": "text",
-          "text": "destacar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to highlight"
-        }
-      },
-      {
-        "id": "e0933de8-d55b-463c-9dc5-7ef194b7f336",
-        "left": {
-          "kind": "text",
-          "text": "el dominio"
-        },
-        "right": {
-          "kind": "text",
-          "text": "domination"
-        }
-      },
-      {
-        "id": "d1c22594-fbd9-4893-b651-1eb8cb43aa0c",
-        "left": {
-          "kind": "text",
-          "text": "el dulce"
-        },
-        "right": {
-          "kind": "text",
-          "text": "sweet, dessert"
-        }
-      },
-      {
-        "id": "f0dec0ca-cd1c-474b-b17b-17d7eb12242a",
-        "left": {
-          "kind": "text",
-          "text": "duradera"
-        },
-        "right": {
-          "kind": "text",
-          "text": "lasting"
-        }
-      },
-      {
-        "id": "9eb33340-5a27-44aa-a33d-dff8f22e5124",
-        "left": {
-          "kind": "text",
-          "text": "elaborar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to make, prepare (food)"
-        }
-      },
-      {
-        "id": "7b85bf6d-600f-4b88-8bb5-e585cd05737d",
-        "left": {
-          "kind": "text",
-          "text": "en escabeche"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in brine"
-        }
-      },
-      {
-        "id": "9260def0-078b-433d-ba28-87939ccf0ce7",
-        "left": {
-          "kind": "text",
-          "text": "el entorno"
-        },
-        "right": {
-          "kind": "text",
-          "text": "surroundings"
-        }
-      },
-      {
-        "id": "3eadf014-dce2-4869-89ad-598d84469867",
-        "left": {
-          "kind": "text",
-          "text": "esplendoroso"
-        },
-        "right": {
-          "kind": "text",
-          "text": "magnificent"
-        }
-      },
-      {
-        "id": "d8d68192-f2a1-4550-83b6-114aa1c04322",
-        "left": {
-          "kind": "text",
-          "text": "etimológico"
-        },
-        "right": {
-          "kind": "text",
-          "text": "etymological"
-        }
-      },
-      {
-        "id": "0e7090f2-6858-43d5-9160-0d8ce24adfef",
-        "left": {
-          "kind": "text",
-          "text": "la facturación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "turnover"
-        }
-      },
-      {
-        "id": "077d6957-2cd8-4fd3-a709-855521fd85da",
-        "left": {
-          "kind": "text",
-          "text": "la fortaleza"
-        },
-        "right": {
-          "kind": "text",
-          "text": "fortress"
-        }
-      },
-      {
-        "id": "524a31b2-8b4a-4d97-94ee-44cce67bb2c9",
-        "left": {
-          "kind": "text",
-          "text": "frondoso"
-        },
-        "right": {
-          "kind": "text",
-          "text": "leafy, lush"
-        }
-      },
-      {
-        "id": "ff77bccf-0bad-49d5-b8a3-98ec2b18c8ba",
-        "left": {
-          "kind": "text",
-          "text": "los frutos secos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "nuts"
-        }
-      },
-      {
-        "id": "4e5440bc-d96f-48c9-a339-d4d1e00933d4",
-        "left": {
-          "kind": "text",
-          "text": "generar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to create"
-        }
-      },
-      {
-        "id": "98047c69-a066-4b3f-b0ce-60e8f936b9c6",
-        "left": {
-          "kind": "text",
-          "text": "hacer (hago) falta"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to need something, be necessary"
-        }
-      },
-      {
-        "id": "f15d15d4-2ecc-476c-87cd-08543b5e4d24",
-        "left": {
-          "kind": "text",
-          "text": "la herencia"
-        },
-        "right": {
-          "kind": "text",
-          "text": "inheritance"
-        }
-      },
-      {
-        "id": "aba05f5d-0534-40e3-959b-4a78c2347bc2",
-        "left": {
-          "kind": "text",
-          "text": "el huerto"
-        },
-        "right": {
-          "kind": "text",
-          "text": "vegetable garden"
-        }
-      },
-      {
-        "id": "9f627bdb-6a23-4793-8d21-456e6085aa4e",
-        "left": {
-          "kind": "text",
-          "text": "incrementar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to increase"
-        }
-      },
-      {
-        "id": "81582ce8-ec03-45f9-b55f-f03108403916",
-        "left": {
-          "kind": "text",
-          "text": "introducir (introduzco)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to introduce"
-        }
-      },
-      {
-        "id": "7342ca59-a608-4e8d-83b7-d2f52ef31794",
-        "left": {
-          "kind": "text",
-          "text": "el legado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "legacy"
-        }
-      },
-      {
-        "id": "4dbc1b1f-319c-4d49-8e5e-c6798c4c68ba",
-        "left": {
-          "kind": "text",
-          "text": "la mejora"
-        },
-        "right": {
-          "kind": "text",
-          "text": "improvement"
-        }
-      },
-      {
-        "id": "8a857776-effa-445f-9ff6-7886dfbd2df7",
-        "left": {
-          "kind": "text",
-          "text": "la miel"
-        },
-        "right": {
-          "kind": "text",
-          "text": "honey"
-        }
-      },
-      {
-        "id": "31c16b9b-371b-42bd-acc7-9d2a687ef888",
-        "left": {
-          "kind": "text",
-          "text": "el milenario"
-        },
-        "right": {
-          "kind": "text",
-          "text": "millennium"
-        }
-      },
-      {
-        "id": "73db0eaa-0e24-4f33-9a7f-40150baa75fd",
-        "left": {
-          "kind": "text",
-          "text": "los musulmanes"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Muslims"
-        }
-      },
-      {
-        "id": "25ed5a8a-0f03-4168-8e3d-3032ab96fd4c",
-        "left": {
-          "kind": "text",
-          "text": "el Patrimonio de la Humanidad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "World Heritage site"
-        }
-      },
-      {
-        "id": "5d5c9177-6892-403c-b857-ae2255824b27",
-        "left": {
-          "kind": "text",
-          "text": "ponérsele (pongo) a alguien la piel de gallina"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to get goose pimples"
-        }
-      },
-      {
-        "id": "a43a2a8d-3dcf-41c7-b843-d87332b9b261",
-        "left": {
-          "kind": "text",
-          "text": "el postre"
-        },
-        "right": {
-          "kind": "text",
-          "text": "sweet, dessert"
-        }
-      },
-      {
-        "id": "c3ee9c18-0f2f-49d2-b3a3-728c7a0d531b",
-        "left": {
-          "kind": "text",
-          "text": "la producción alimentaria"
-        },
-        "right": {
-          "kind": "text",
-          "text": "food production"
-        }
-      },
-      {
-        "id": "1dac2256-602d-4935-9dc2-f26839274c8d",
-        "left": {
-          "kind": "text",
-          "text": "refinar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to refine"
-        }
-      },
-      {
-        "id": "c722c484-e33f-4241-9ddb-e92fb585e22f",
-        "left": {
-          "kind": "text",
-          "text": "la reforma"
-        },
-        "right": {
-          "kind": "text",
-          "text": "alterations"
-        }
-      },
-      {
-        "id": "c2295a28-d5f8-4e98-b3e3-735a26d76334",
-        "left": {
-          "kind": "text",
-          "text": "la rehabilitación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "restoration"
-        }
-      },
-      {
-        "id": "801deafc-bd5a-4bfd-abad-2f80febd4df3",
-        "left": {
-          "kind": "text",
-          "text": "requerir (requiero)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to need"
-        }
-      },
-      {
-        "id": "001335bd-0c6e-4b8a-8b33-365fdd1259cf",
-        "left": {
-          "kind": "text",
-          "text": "la residencia real"
-        },
-        "right": {
-          "kind": "text",
-          "text": "royal residence"
-        }
-      },
-      {
-        "id": "9b1f197e-8b28-45e3-8940-acc673fe7f55",
-        "left": {
-          "kind": "text",
-          "text": "el riego"
-        },
-        "right": {
-          "kind": "text",
-          "text": "irrigation"
-        }
-      },
-      {
-        "id": "54744869-b956-4c28-a18a-e635de329fa2",
-        "left": {
-          "kind": "text",
-          "text": "salado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "salted, salty"
-        }
-      },
-      {
-        "id": "689b8ac7-353e-4251-bf88-1bf78f478f8e",
-        "left": {
-          "kind": "text",
-          "text": "sin igual"
-        },
-        "right": {
-          "kind": "text",
-          "text": "unparalleled"
-        }
-      },
-      {
-        "id": "c2ddd5c4-87ca-4537-97d0-959d74168cd0",
-        "left": {
-          "kind": "text",
-          "text": "la superficie"
-        },
-        "right": {
-          "kind": "text",
-          "text": "surface"
-        }
-      },
-      {
-        "id": "95cdadf0-cff4-4d8c-8e29-16e98b0d8bb4",
-        "left": {
-          "kind": "text",
-          "text": "el telón de fondo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "backdrop"
-        }
-      },
-      {
-        "id": "f32af9e4-8a3c-4efb-b180-4627fcfbd14a",
-        "left": {
-          "kind": "text",
-          "text": "la torre"
-        },
-        "right": {
-          "kind": "text",
-          "text": "tower"
-        }
-      },
-      {
-        "id": "cab8620c-0e11-4d12-93d8-e3253990e49b",
-        "left": {
-          "kind": "text",
-          "text": "el trozo de pan"
-        },
-        "right": {
-          "kind": "text",
-          "text": "piece of bread"
-        }
-      },
-      {
-        "id": "5a4b41cf-bea2-4f17-bbcb-d2e5cf6e0966",
-        "left": {
-          "kind": "text",
-          "text": "la ubicación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "location"
-        }
-      },
-      {
-        "id": "8ea4c9fb-acc3-4a93-8ebc-a888ac2e0a8f",
-        "left": {
-          "kind": "text",
-          "text": "la zanahoria"
-        },
-        "right": {
-          "kind": "text",
-          "text": "carrot"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish A Level Unidad 7 - El impacto positivo de la inmigración en la sociedad española: 7.3 ¡Gracias por los deliciosos postres árabes!",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "el aceite"
+    },
+    "right": {
+     "kind": "text",
+     "text": "oil"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la aceituna"
+    },
+    "right": {
+     "kind": "text",
+     "text": "olive"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la acequia"
+    },
+    "right": {
+     "kind": "text",
+     "text": "ditch, channel"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el albaricoque"
+    },
+    "right": {
+     "kind": "text",
+     "text": "apricot"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la ampliación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "extension"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el arco"
+    },
+    "right": {
+     "kind": "text",
+     "text": "arch"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "arquitectónico"
+    },
+    "right": {
+     "kind": "text",
+     "text": "architectural"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el arroz"
+    },
+    "right": {
+     "kind": "text",
+     "text": "rice"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el atún"
+    },
+    "right": {
+     "kind": "text",
+     "text": "tuna"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el azafrán"
+    },
+    "right": {
+     "kind": "text",
+     "text": "saffron"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la berenjena"
+    },
+    "right": {
+     "kind": "text",
+     "text": "aubergine"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el boquerón"
+    },
+    "right": {
+     "kind": "text",
+     "text": "fresh anchovy"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el califato"
+    },
+    "right": {
+     "kind": "text",
+     "text": "caliphate (land ruled by a Caliph)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la caligrafía"
+    },
+    "right": {
+     "kind": "text",
+     "text": "calligraphy, handwriting"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la caña de azúcar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "sugar cane"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la cocina española"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Spanish cookery"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el conjunto de edificios"
+    },
+    "right": {
+     "kind": "text",
+     "text": "group of buildings"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la conserva"
+    },
+    "right": {
+     "kind": "text",
+     "text": "tinned food"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "crudo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "raw"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "descifrar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "work out, decipher"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "destacar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to highlight"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el dominio"
+    },
+    "right": {
+     "kind": "text",
+     "text": "domination"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el dulce"
+    },
+    "right": {
+     "kind": "text",
+     "text": "sweet, dessert"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "duradera"
+    },
+    "right": {
+     "kind": "text",
+     "text": "lasting"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "elaborar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to make, prepare (food)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "en escabeche"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in brine"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el entorno"
+    },
+    "right": {
+     "kind": "text",
+     "text": "surroundings"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "esplendoroso"
+    },
+    "right": {
+     "kind": "text",
+     "text": "magnificent"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "etimológico"
+    },
+    "right": {
+     "kind": "text",
+     "text": "etymological"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la facturación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "turnover"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la fortaleza"
+    },
+    "right": {
+     "kind": "text",
+     "text": "fortress"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "frondoso"
+    },
+    "right": {
+     "kind": "text",
+     "text": "leafy, lush"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "los frutos secos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "nuts"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "generar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to create"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hacer (hago) falta"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to need something, be necessary"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la herencia"
+    },
+    "right": {
+     "kind": "text",
+     "text": "inheritance"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el huerto"
+    },
+    "right": {
+     "kind": "text",
+     "text": "vegetable garden"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "incrementar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to increase"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "introducir (introduzco)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to introduce"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el legado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "legacy"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la mejora"
+    },
+    "right": {
+     "kind": "text",
+     "text": "improvement"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la miel"
+    },
+    "right": {
+     "kind": "text",
+     "text": "honey"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el milenario"
+    },
+    "right": {
+     "kind": "text",
+     "text": "millennium"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "los musulmanes"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Muslims"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el Patrimonio de la Humanidad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "World Heritage site"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ponérsele (pongo) a alguien la piel de gallina"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to get goose pimples"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el postre"
+    },
+    "right": {
+     "kind": "text",
+     "text": "sweet, dessert"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la producción alimentaria"
+    },
+    "right": {
+     "kind": "text",
+     "text": "food production"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "refinar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to refine"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la reforma"
+    },
+    "right": {
+     "kind": "text",
+     "text": "alterations"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la rehabilitación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "restoration"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "requerir (requiero)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to need"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la residencia real"
+    },
+    "right": {
+     "kind": "text",
+     "text": "royal residence"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el riego"
+    },
+    "right": {
+     "kind": "text",
+     "text": "irrigation"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "salado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "salted, salty"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sin igual"
+    },
+    "right": {
+     "kind": "text",
+     "text": "unparalleled"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la superficie"
+    },
+    "right": {
+     "kind": "text",
+     "text": "surface"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el telón de fondo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "backdrop"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la torre"
+    },
+    "right": {
+     "kind": "text",
+     "text": "tower"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el trozo de pan"
+    },
+    "right": {
+     "kind": "text",
+     "text": "piece of bread"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la ubicación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "location"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la zanahoria"
+    },
+    "right": {
+     "kind": "text",
+     "text": "carrot"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

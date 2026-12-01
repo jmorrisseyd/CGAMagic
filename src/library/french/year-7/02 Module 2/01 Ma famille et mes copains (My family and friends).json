@@ -1,347 +1,314 @@
 {
-  "set": {
-    "id": "8f49d7ff-c0c4-4ae7-8a23-e9593adb1595",
-    "kind": "match",
-    "template": "text-match",
-    "title": "French Year 7 Module 2: Ma famille et mes copains (My family and friends)",
-    "leftLabel": "French",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "45eb5bf0-ea92-436f-8371-ff2d3ff1dd48",
-        "left": {
-          "kind": "text",
-          "text": "J'ai ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I have ..."
-        }
-      },
-      {
-        "id": "a25b485e-b3ee-4602-934c-1837948e8fe3",
-        "left": {
-          "kind": "text",
-          "text": "Je n'ai pas ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I don't have ..."
-        }
-      },
-      {
-        "id": "ac3886b9-91ff-490f-91f1-96c3e89b7d1e",
-        "left": {
-          "kind": "text",
-          "text": "Tu as ...?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Do you have ...?"
-        }
-      },
-      {
-        "id": "e76d6525-2c40-4f93-8c54-f296dbbedba2",
-        "left": {
-          "kind": "text",
-          "text": "As-tu ...?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Do you have ...?"
-        }
-      },
-      {
-        "id": "43d680c7-540f-415e-a3b3-522bc572e396",
-        "left": {
-          "kind": "text",
-          "text": "un frère"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a brother"
-        }
-      },
-      {
-        "id": "3cae8d85-1bdd-47b2-89c9-d588bb486d1b",
-        "left": {
-          "kind": "text",
-          "text": "une sœur"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a sister"
-        }
-      },
-      {
-        "id": "8c6e039e-7e4b-4f2f-b0f8-caf4966c9ad1",
-        "left": {
-          "kind": "text",
-          "text": "un frère qui s'appelle ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "a brother called ..."
-        }
-      },
-      {
-        "id": "b3a43a6d-50e3-4ac6-aea5-633190709c99",
-        "left": {
-          "kind": "text",
-          "text": "deux sœurs qui s'appellent ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "two sisters called ..."
-        }
-      },
-      {
-        "id": "7a90aa72-8411-45e4-8fa5-1b09fdb4d2ec",
-        "left": {
-          "kind": "text",
-          "text": "Je suis ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I am ..."
-        }
-      },
-      {
-        "id": "11144a27-cdb3-4bad-9990-fba72506e073",
-        "left": {
-          "kind": "text",
-          "text": "fils unique (m)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "an only child (male)"
-        }
-      },
-      {
-        "id": "45d35fbd-c0f7-493d-b198-69bf7dfdccb6",
-        "left": {
-          "kind": "text",
-          "text": "fille unique (f)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "an only child (female)"
-        }
-      },
-      {
-        "id": "38093cd3-8a99-40c3-abf6-d3278e3be168",
-        "left": {
-          "kind": "text",
-          "text": "mon ami"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my friend (male)"
-        }
-      },
-      {
-        "id": "8c00392e-dce6-457e-96fe-90f337b8458d",
-        "left": {
-          "kind": "text",
-          "text": "mon copain"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my friend (male)"
-        }
-      },
-      {
-        "id": "4f96fc91-9e02-4ac2-b5d4-a4731eb8bced",
-        "left": {
-          "kind": "text",
-          "text": "mon demi-frère"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my half-brother/ stepbrother"
-        }
-      },
-      {
-        "id": "23c3b761-4417-42a7-b1ed-02a617bbbf90",
-        "left": {
-          "kind": "text",
-          "text": "mon frère"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my brother"
-        }
-      },
-      {
-        "id": "b452bbe9-24ac-4675-b213-c593e83a5fcb",
-        "left": {
-          "kind": "text",
-          "text": "mon grand-père"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my grandfather"
-        }
-      },
-      {
-        "id": "bb55b9cf-e3b6-41f8-84c8-42a33bc83959",
-        "left": {
-          "kind": "text",
-          "text": "mon oncle"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my uncle"
-        }
-      },
-      {
-        "id": "5f32dfbe-be80-4ded-8543-450ed50064a5",
-        "left": {
-          "kind": "text",
-          "text": "mon père"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my father"
-        }
-      },
-      {
-        "id": "14b961a0-36cd-4769-bec5-590b1eab2ea5",
-        "left": {
-          "kind": "text",
-          "text": "mon amie"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my friend (female)"
-        }
-      },
-      {
-        "id": "e3ed1889-b79d-4554-8455-f1270572994a",
-        "left": {
-          "kind": "text",
-          "text": "ma copine"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my friend (female)"
-        }
-      },
-      {
-        "id": "fba846e4-9fd3-4aa0-b24d-fa9625bf752b",
-        "left": {
-          "kind": "text",
-          "text": "ma demi-sœur"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my half-sister/ stepsister"
-        }
-      },
-      {
-        "id": "9bcfd7d8-8074-414f-af1c-ed55866c03f1",
-        "left": {
-          "kind": "text",
-          "text": "ma grand-mère"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my grandmother"
-        }
-      },
-      {
-        "id": "3b73f3fc-7a88-4dc6-be47-de834a8b65e8",
-        "left": {
-          "kind": "text",
-          "text": "ma mère"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my mother"
-        }
-      },
-      {
-        "id": "271566b8-5f72-4779-a321-09a0a112bc52",
-        "left": {
-          "kind": "text",
-          "text": "ma sœur"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my sister"
-        }
-      },
-      {
-        "id": "812f645b-98c5-42c5-bf26-153e8e838364",
-        "left": {
-          "kind": "text",
-          "text": "ma tante"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my aunt"
-        }
-      },
-      {
-        "id": "df64d29a-9089-4864-8c45-52bfc0ed7239",
-        "left": {
-          "kind": "text",
-          "text": "ma famille"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my family"
-        }
-      },
-      {
-        "id": "06355259-aabd-49fb-b8d0-b4907533ae0d",
-        "left": {
-          "kind": "text",
-          "text": "mes parents"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my parents"
-        }
-      },
-      {
-        "id": "48d9218b-4ac3-4c42-a8f8-8112b2799581",
-        "left": {
-          "kind": "text",
-          "text": "mes grands-parents"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my grandparents"
-        }
-      },
-      {
-        "id": "ba2c4eb3-ca91-43cc-bab0-45f7d17d4912",
-        "left": {
-          "kind": "text",
-          "text": "Voici ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "Here is/are ..."
-        }
-      },
-      {
-        "id": "adf8ef30-1c72-4e2f-b024-40546d6f33de",
-        "left": {
-          "kind": "text",
-          "text": "Voilà ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "That is/Those are ..."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "French Year 7 Module 2: Ma famille et mes copains (My family and friends)",
+  "leftLabel": "French",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "J'ai ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I have ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Je n'ai pas ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I don't have ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Tu as ...?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Do you have ...?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "As-tu ...?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Do you have ...?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un frère"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a brother"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "une sœur"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a sister"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un frère qui s'appelle ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "a brother called ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "deux sœurs qui s'appellent ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "two sisters called ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Je suis ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I am ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "fils unique (m)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "an only child (male)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "fille unique (f)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "an only child (female)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mon ami"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my friend (male)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mon copain"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my friend (male)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mon demi-frère"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my half-brother/ stepbrother"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mon frère"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my brother"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mon grand-père"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my grandfather"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mon oncle"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my uncle"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mon père"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my father"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mon amie"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my friend (female)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ma copine"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my friend (female)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ma demi-sœur"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my half-sister/ stepsister"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ma grand-mère"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my grandmother"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ma mère"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my mother"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ma sœur"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my sister"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ma tante"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my aunt"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ma famille"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my family"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mes parents"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my parents"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mes grands-parents"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my grandparents"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Voici ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "Here is/are ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Voilà ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "That is/Those are ..."
+    }
+   }
+  ]
+ },
+ "media": {}
 }

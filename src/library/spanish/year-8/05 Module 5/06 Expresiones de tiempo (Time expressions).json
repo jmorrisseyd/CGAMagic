@@ -1,127 +1,114 @@
 {
-  "set": {
-    "id": "719f483d-e407-448e-b72d-ec526ec80e9d",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 8 Module 5: Expresiones de tiempo (Time expressions)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "9d7a4b73-ef1e-494c-9276-019c01f22d8d",
-        "left": {
-          "kind": "text",
-          "text": "ayer"
-        },
-        "right": {
-          "kind": "text",
-          "text": "yesterday"
-        }
-      },
-      {
-        "id": "f19b4ca4-1124-4792-a72d-0eb86c0e449a",
-        "left": {
-          "kind": "text",
-          "text": "el fin de semana pasado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "last weekend"
-        }
-      },
-      {
-        "id": "9e732f19-e1e6-47f3-b40d-22593ed11599",
-        "left": {
-          "kind": "text",
-          "text": "el verano pasado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "last summer"
-        }
-      },
-      {
-        "id": "a3642a60-6d52-4f22-b880-c4c67dc5cccf",
-        "left": {
-          "kind": "text",
-          "text": "el año pasado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "last year"
-        }
-      },
-      {
-        "id": "6028b6c7-2228-41e2-bec6-5d8b6193fa93",
-        "left": {
-          "kind": "text",
-          "text": "hace dos años"
-        },
-        "right": {
-          "kind": "text",
-          "text": "two years ago"
-        }
-      },
-      {
-        "id": "045e8e96-27ed-4b0d-8fad-4333cf062cc2",
-        "left": {
-          "kind": "text",
-          "text": "hoy"
-        },
-        "right": {
-          "kind": "text",
-          "text": "today"
-        }
-      },
-      {
-        "id": "5ed8a4b0-3e97-44dd-ad64-70a275bec9ee",
-        "left": {
-          "kind": "text",
-          "text": "mañana"
-        },
-        "right": {
-          "kind": "text",
-          "text": "tomorrow"
-        }
-      },
-      {
-        "id": "a6be2629-28bc-49a9-9d0d-80ef18ec1fb3",
-        "left": {
-          "kind": "text",
-          "text": "este fin de semana"
-        },
-        "right": {
-          "kind": "text",
-          "text": "this weekend"
-        }
-      },
-      {
-        "id": "c56b7636-aa91-4391-aa60-8ebc68cd3e5a",
-        "left": {
-          "kind": "text",
-          "text": "el verano que viene"
-        },
-        "right": {
-          "kind": "text",
-          "text": "next summer"
-        }
-      },
-      {
-        "id": "1cddbb8f-c96a-41e3-ab9f-d3bdfa9644f9",
-        "left": {
-          "kind": "text",
-          "text": "el año que viene"
-        },
-        "right": {
-          "kind": "text",
-          "text": "next year"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 8 Module 5: Expresiones de tiempo (Time expressions)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "ayer"
+    },
+    "right": {
+     "kind": "text",
+     "text": "yesterday"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el fin de semana pasado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "last weekend"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el verano pasado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "last summer"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el año pasado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "last year"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hace dos años"
+    },
+    "right": {
+     "kind": "text",
+     "text": "two years ago"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hoy"
+    },
+    "right": {
+     "kind": "text",
+     "text": "today"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mañana"
+    },
+    "right": {
+     "kind": "text",
+     "text": "tomorrow"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "este fin de semana"
+    },
+    "right": {
+     "kind": "text",
+     "text": "this weekend"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el verano que viene"
+    },
+    "right": {
+     "kind": "text",
+     "text": "next summer"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el año que viene"
+    },
+    "right": {
+     "kind": "text",
+     "text": "next year"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

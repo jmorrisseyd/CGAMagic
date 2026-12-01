@@ -1,292 +1,264 @@
 {
-  "set": {
-    "id": "d3b49507-4673-40cc-93ec-0a5346bd5cbd",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 8 Module 3: En el restaurante (At the restaurant)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "4df01359-f652-473d-a77c-2bb7abe9bce7",
-        "left": {
-          "kind": "text",
-          "text": "buenos días"
-        },
-        "right": {
-          "kind": "text",
-          "text": "good day, good morning"
-        }
-      },
-      {
-        "id": "6573ad7d-dc78-4e84-8eb8-2ff54482c8c6",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué va a tomar (usted)?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What are you (singular) going to have?"
-        }
-      },
-      {
-        "id": "4e937a06-46a5-431a-8972-cbedf93e6338",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué van a tomar (ustedes)?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What are you (plural) going to have?"
-        }
-      },
-      {
-        "id": "62faa549-1ca1-4fe2-8ee8-a590ff42c772",
-        "left": {
-          "kind": "text",
-          "text": "¿Y de segundo?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "And for main course?"
-        }
-      },
-      {
-        "id": "df4a536c-0190-482c-b0a5-e7c7b69abbcb",
-        "left": {
-          "kind": "text",
-          "text": "¿Para beber?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "To drink?"
-        }
-      },
-      {
-        "id": "9ea9ee61-00e2-459f-9d9e-ede958b1f537",
-        "left": {
-          "kind": "text",
-          "text": "¿Algo más?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Anything else?"
-        }
-      },
-      {
-        "id": "441a633d-7c26-42c1-99ac-d4c06d2eb59b",
-        "left": {
-          "kind": "text",
-          "text": "Voy a tomar..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I'll have..."
-        }
-      },
-      {
-        "id": "45a8b01d-76c9-4631-8e79-43075079b064",
-        "left": {
-          "kind": "text",
-          "text": "de primer plato"
-        },
-        "right": {
-          "kind": "text",
-          "text": "as a starter"
-        }
-      },
-      {
-        "id": "4309d10c-589c-46a7-b1dc-447e3d69e803",
-        "left": {
-          "kind": "text",
-          "text": "de segundo plato"
-        },
-        "right": {
-          "kind": "text",
-          "text": "for main course"
-        }
-      },
-      {
-        "id": "ad9e69ca-03af-4a2c-a48e-7d013722c1a4",
-        "left": {
-          "kind": "text",
-          "text": "de postre"
-        },
-        "right": {
-          "kind": "text",
-          "text": "for dessert"
-        }
-      },
-      {
-        "id": "0a4b3bd9-75b0-4eca-b8ae-a161f1dfd6be",
-        "left": {
-          "kind": "text",
-          "text": "Tengo hambre."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I am hungry."
-        }
-      },
-      {
-        "id": "d50d5c29-05ac-4cd7-8cce-729ee43ce14b",
-        "left": {
-          "kind": "text",
-          "text": "Tengo sed."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I am thirsty."
-        }
-      },
-      {
-        "id": "b82af77e-998e-41f9-b0c3-0083d34481ba",
-        "left": {
-          "kind": "text",
-          "text": "nada más"
-        },
-        "right": {
-          "kind": "text",
-          "text": "nothing else"
-        }
-      },
-      {
-        "id": "b08f79eb-fd88-4509-a68a-181ddc9691af",
-        "left": {
-          "kind": "text",
-          "text": "La cuenta, por favor."
-        },
-        "right": {
-          "kind": "text",
-          "text": "The bill, please."
-        }
-      },
-      {
-        "id": "b3b4aa22-f4f9-4881-8683-e2be6299e364",
-        "left": {
-          "kind": "text",
-          "text": "la ensalada mixta"
-        },
-        "right": {
-          "kind": "text",
-          "text": "mixed salad"
-        }
-      },
-      {
-        "id": "267386ca-3309-4569-9c4e-56af99e862a0",
-        "left": {
-          "kind": "text",
-          "text": "los huevos fritos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "fried eggs"
-        }
-      },
-      {
-        "id": "d5316c52-1bfa-427e-9d1f-bf59c3675575",
-        "left": {
-          "kind": "text",
-          "text": "la sopa"
-        },
-        "right": {
-          "kind": "text",
-          "text": "soup"
-        }
-      },
-      {
-        "id": "8d54d50d-8075-47ce-bec3-1c4620af0f3d",
-        "left": {
-          "kind": "text",
-          "text": "el pan"
-        },
-        "right": {
-          "kind": "text",
-          "text": "bread"
-        }
-      },
-      {
-        "id": "856213ca-0b58-4b7a-9b17-4d62c6425d95",
-        "left": {
-          "kind": "text",
-          "text": "las chuletas de cerdo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "pork chops"
-        }
-      },
-      {
-        "id": "f22db899-0264-4527-9f48-560baf470608",
-        "left": {
-          "kind": "text",
-          "text": "el filete"
-        },
-        "right": {
-          "kind": "text",
-          "text": "steak"
-        }
-      },
-      {
-        "id": "f2d9110f-0a7a-4c52-9158-d2bdf1c2c99b",
-        "left": {
-          "kind": "text",
-          "text": "el pollo con pimientos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "chicken with peppers"
-        }
-      },
-      {
-        "id": "e4421f77-623e-436c-acac-5758e0909b31",
-        "left": {
-          "kind": "text",
-          "text": "la tortilla española"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Spanish omelette"
-        }
-      },
-      {
-        "id": "d248194c-75f8-4f53-b00a-0c63fc1e650e",
-        "left": {
-          "kind": "text",
-          "text": "el helado de chocolate/fresa/vainilla"
-        },
-        "right": {
-          "kind": "text",
-          "text": "chocolate/strawberry/vanilla ice cream"
-        }
-      },
-      {
-        "id": "6eb7bdb8-5fc8-41f4-8344-5a62a41f1a62",
-        "left": {
-          "kind": "text",
-          "text": "la tarta de queso"
-        },
-        "right": {
-          "kind": "text",
-          "text": "cheesecake"
-        }
-      },
-      {
-        "id": "174ce35a-07b8-45e7-9df4-0fd44601397e",
-        "left": {
-          "kind": "text",
-          "text": "la cola"
-        },
-        "right": {
-          "kind": "text",
-          "text": "coke"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 8 Module 3: En el restaurante (At the restaurant)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "buenos días"
+    },
+    "right": {
+     "kind": "text",
+     "text": "good day, good morning"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué va a tomar (usted)?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What are you (singular) going to have?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué van a tomar (ustedes)?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What are you (plural) going to have?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Y de segundo?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "And for main course?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Para beber?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "To drink?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Algo más?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Anything else?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Voy a tomar..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I'll have..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "de primer plato"
+    },
+    "right": {
+     "kind": "text",
+     "text": "as a starter"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "de segundo plato"
+    },
+    "right": {
+     "kind": "text",
+     "text": "for main course"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "de postre"
+    },
+    "right": {
+     "kind": "text",
+     "text": "for dessert"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Tengo hambre."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I am hungry."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Tengo sed."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I am thirsty."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "nada más"
+    },
+    "right": {
+     "kind": "text",
+     "text": "nothing else"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "La cuenta, por favor."
+    },
+    "right": {
+     "kind": "text",
+     "text": "The bill, please."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la ensalada mixta"
+    },
+    "right": {
+     "kind": "text",
+     "text": "mixed salad"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "los huevos fritos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "fried eggs"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la sopa"
+    },
+    "right": {
+     "kind": "text",
+     "text": "soup"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el pan"
+    },
+    "right": {
+     "kind": "text",
+     "text": "bread"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "las chuletas de cerdo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "pork chops"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el filete"
+    },
+    "right": {
+     "kind": "text",
+     "text": "steak"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el pollo con pimientos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "chicken with peppers"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la tortilla española"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Spanish omelette"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el helado de chocolate/fresa/vainilla"
+    },
+    "right": {
+     "kind": "text",
+     "text": "chocolate/strawberry/vanilla ice cream"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la tarta de queso"
+    },
+    "right": {
+     "kind": "text",
+     "text": "cheesecake"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la cola"
+    },
+    "right": {
+     "kind": "text",
+     "text": "coke"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

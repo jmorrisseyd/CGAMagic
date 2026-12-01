@@ -1,413 +1,374 @@
 {
-  "set": {
-    "id": "7b7a3cd5-cd27-43f3-87b2-4b6a3fd64aec",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish GCSE Module 1: Nos juntamos",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "5c740bbf-9615-4ae3-8788-637f53c61569",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué vas / vamos a hacer?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What are you / we going to do?"
-        }
-      },
-      {
-        "id": "51d46bc2-e27c-4a3e-ac8a-688a9ab19882",
-        "left": {
-          "kind": "text",
-          "text": "Este fin de semana / Primero"
-        },
-        "right": {
-          "kind": "text",
-          "text": "This weekend / First"
-        }
-      },
-      {
-        "id": "bedb9763-dc4a-4545-a9fd-3687da08bcab",
-        "left": {
-          "kind": "text",
-          "text": "Luego"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Later/afterwards"
-        }
-      },
-      {
-        "id": "9adb9806-3899-473a-aafa-8641789d93c2",
-        "left": {
-          "kind": "text",
-          "text": "Por la mañana/tarde/noche"
-        },
-        "right": {
-          "kind": "text",
-          "text": "In the morning/afternoon/evening"
-        }
-      },
-      {
-        "id": "29a87205-2bce-4e70-b4cc-1f029632bea5",
-        "left": {
-          "kind": "text",
-          "text": "Quiero / Queremos ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I / We want to ..."
-        }
-      },
-      {
-        "id": "daf84398-ac5e-440e-b670-82b9c8b25034",
-        "left": {
-          "kind": "text",
-          "text": "Mis amigos/padres y yo vamos a ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "My friends/parents and I are going to ..."
-        }
-      },
-      {
-        "id": "d5cea899-1740-4d0f-8215-f2a5ecb9772b",
-        "left": {
-          "kind": "text",
-          "text": "(No) Voy a ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I am (not) going to ..."
-        }
-      },
-      {
-        "id": "9c4045e6-40d7-4409-b598-3ff64588de36",
-        "left": {
-          "kind": "text",
-          "text": "descansar / estar en casa"
-        },
-        "right": {
-          "kind": "text",
-          "text": "rest / be at home"
-        }
-      },
-      {
-        "id": "8c535954-27e4-4452-b80a-edfec9cac73b",
-        "left": {
-          "kind": "text",
-          "text": "hacer deporte/los deberes"
-        },
-        "right": {
-          "kind": "text",
-          "text": "do sports/homework"
-        }
-      },
-      {
-        "id": "ce4ef26b-28a6-4f10-be23-422248dd61d9",
-        "left": {
-          "kind": "text",
-          "text": "ir de compras"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go shopping"
-        }
-      },
-      {
-        "id": "41c77760-2d1f-46bb-bdd0-f0a6e9a28182",
-        "left": {
-          "kind": "text",
-          "text": "ir al parque/cine/centro comercial"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go to the park/cinema/ shopping centre"
-        }
-      },
-      {
-        "id": "7ba29362-d8ae-47ba-b26b-3f79e7b5742a",
-        "left": {
-          "kind": "text",
-          "text": "ir a un restaurante"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go to a restaurant"
-        }
-      },
-      {
-        "id": "8592964e-84d3-499c-bfc5-a59791824db0",
-        "left": {
-          "kind": "text",
-          "text": "ir a la piscina"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go to the pool"
-        }
-      },
-      {
-        "id": "6df05720-3ee1-4ea5-a949-61bc2936d8be",
-        "left": {
-          "kind": "text",
-          "text": "limpiar mi habitación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "clean my bedroom"
-        }
-      },
-      {
-        "id": "51cd9340-2e73-4bf0-8e8c-819c092fd215",
-        "left": {
-          "kind": "text",
-          "text": "salir (por la tarde)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go out (in the afternoon)"
-        }
-      },
-      {
-        "id": "4148fc88-63ed-4bb5-99e9-e76bed09bcf0",
-        "left": {
-          "kind": "text",
-          "text": "tomar un café"
-        },
-        "right": {
-          "kind": "text",
-          "text": "have a coffee"
-        }
-      },
-      {
-        "id": "a454b0a9-4e5e-4c24-9f67-3b4adfc2e1a5",
-        "left": {
-          "kind": "text",
-          "text": "mandar mensajes a mis amigos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "send messages to my friends"
-        }
-      },
-      {
-        "id": "66f13ec8-cb34-41a3-bff8-01dea2789328",
-        "left": {
-          "kind": "text",
-          "text": "hacer tareas"
-        },
-        "right": {
-          "kind": "text",
-          "text": "do chores"
-        }
-      },
-      {
-        "id": "11bc0e08-aebd-4c09-9e01-9e998e5dd71d",
-        "left": {
-          "kind": "text",
-          "text": "No puedo ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I can't ..."
-        }
-      },
-      {
-        "id": "82dbc92b-2fce-4981-b4ab-36f98702294c",
-        "left": {
-          "kind": "text",
-          "text": "porque tengo que ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "because I have to ..."
-        }
-      },
-      {
-        "id": "beceaff1-fe92-43cf-803d-14eec7c0c680",
-        "left": {
-          "kind": "text",
-          "text": "hacer los deberes"
-        },
-        "right": {
-          "kind": "text",
-          "text": "do my homework"
-        }
-      },
-      {
-        "id": "d3b6a7ab-3f49-4738-a67a-2a7351644618",
-        "left": {
-          "kind": "text",
-          "text": "salir con mis padres/abuelos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go out with my parents/ grandparents"
-        }
-      },
-      {
-        "id": "cdc87eb9-2f1b-4130-b459-242ef124140b",
-        "left": {
-          "kind": "text",
-          "text": "trabajar / cuidar a mi perro"
-        },
-        "right": {
-          "kind": "text",
-          "text": "work / look after my dog"
-        }
-      },
-      {
-        "id": "0389a5c4-7afd-4ebc-9cb6-b47417dc1c82",
-        "left": {
-          "kind": "text",
-          "text": "¿Tienes planes?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Do you have (any) plans?"
-        }
-      },
-      {
-        "id": "def5b59d-d297-46a0-b7e4-2c1287c67787",
-        "left": {
-          "kind": "text",
-          "text": "(No) Tengo planes para ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I (don't) have plans for ..."
-        }
-      },
-      {
-        "id": "d51db03a-e2d4-47dc-aefc-7cc63d35c613",
-        "left": {
-          "kind": "text",
-          "text": "hoy / mañana"
-        },
-        "right": {
-          "kind": "text",
-          "text": "today / tomorrow"
-        }
-      },
-      {
-        "id": "e738481e-653b-457a-9f63-d1e300b536b0",
-        "left": {
-          "kind": "text",
-          "text": "este fin de semana"
-        },
-        "right": {
-          "kind": "text",
-          "text": "this weekend"
-        }
-      },
-      {
-        "id": "b96181dc-2d72-41b8-b1a6-87fe18fae5a1",
-        "left": {
-          "kind": "text",
-          "text": "el viernes/sábado/domingo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Friday/Saturday/Sunday"
-        }
-      },
-      {
-        "id": "8d7244d5-5c04-49d6-a2ae-3a962bfdb07c",
-        "left": {
-          "kind": "text",
-          "text": "la semana próxima/que viene"
-        },
-        "right": {
-          "kind": "text",
-          "text": "next week"
-        }
-      },
-      {
-        "id": "1371d84e-f130-4ef8-9172-eadcb5fcc078",
-        "left": {
-          "kind": "text",
-          "text": "Estoy libre. / No puedo ir."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I am free. / I can't come."
-        }
-      },
-      {
-        "id": "c4974d17-4cb5-4620-8387-53f3b5f2f86c",
-        "left": {
-          "kind": "text",
-          "text": "Lo siento. / ¡Claro que sí!"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I'm sorry. / Of course!"
-        }
-      },
-      {
-        "id": "8ffc5d7e-5c7a-4ecf-bc58-e2cea8ed9f6a",
-        "left": {
-          "kind": "text",
-          "text": "No tengo dinero."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I don't have (any) money."
-        }
-      },
-      {
-        "id": "0b3bbbee-919e-4273-83c8-9ef5e527c01b",
-        "left": {
-          "kind": "text",
-          "text": "De acuerdo."
-        },
-        "right": {
-          "kind": "text",
-          "text": "OK."
-        }
-      },
-      {
-        "id": "ba7fc02a-ea58-40b9-a350-8d72bcb5a7cd",
-        "left": {
-          "kind": "text",
-          "text": "¿A qué hora quedamos?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What time shall we meet?"
-        }
-      },
-      {
-        "id": "74470088-faa0-4b21-9f66-f953e8ee4474",
-        "left": {
-          "kind": "text",
-          "text": "A las (diez) en (la cafetería)."
-        },
-        "right": {
-          "kind": "text",
-          "text": "At (ten o'clock) at (the café)."
-        }
-      },
-      {
-        "id": "0ff858ea-f2f9-4d36-a78c-6624128abd7c",
-        "left": {
-          "kind": "text",
-          "text": "¿Quedamos a las (cuatro)?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Shall we meet at (four o'clock)?"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish GCSE Module 1: Nos juntamos",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué vas / vamos a hacer?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What are you / we going to do?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Este fin de semana / Primero"
+    },
+    "right": {
+     "kind": "text",
+     "text": "This weekend / First"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Luego"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Later/afterwards"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Por la mañana/tarde/noche"
+    },
+    "right": {
+     "kind": "text",
+     "text": "In the morning/afternoon/evening"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Quiero / Queremos ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I / We want to ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Mis amigos/padres y yo vamos a ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "My friends/parents and I are going to ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(No) Voy a ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I am (not) going to ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "descansar / estar en casa"
+    },
+    "right": {
+     "kind": "text",
+     "text": "rest / be at home"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hacer deporte/los deberes"
+    },
+    "right": {
+     "kind": "text",
+     "text": "do sports/homework"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ir de compras"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go shopping"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ir al parque/cine/centro comercial"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go to the park/cinema/ shopping centre"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ir a un restaurante"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go to a restaurant"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ir a la piscina"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go to the pool"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "limpiar mi habitación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "clean my bedroom"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "salir (por la tarde)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go out (in the afternoon)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tomar un café"
+    },
+    "right": {
+     "kind": "text",
+     "text": "have a coffee"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mandar mensajes a mis amigos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "send messages to my friends"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hacer tareas"
+    },
+    "right": {
+     "kind": "text",
+     "text": "do chores"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "No puedo ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I can't ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "porque tengo que ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "because I have to ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hacer los deberes"
+    },
+    "right": {
+     "kind": "text",
+     "text": "do my homework"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "salir con mis padres/abuelos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go out with my parents/ grandparents"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "trabajar / cuidar a mi perro"
+    },
+    "right": {
+     "kind": "text",
+     "text": "work / look after my dog"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Tienes planes?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Do you have (any) plans?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(No) Tengo planes para ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I (don't) have plans for ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hoy / mañana"
+    },
+    "right": {
+     "kind": "text",
+     "text": "today / tomorrow"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "este fin de semana"
+    },
+    "right": {
+     "kind": "text",
+     "text": "this weekend"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el viernes/sábado/domingo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Friday/Saturday/Sunday"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la semana próxima/que viene"
+    },
+    "right": {
+     "kind": "text",
+     "text": "next week"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Estoy libre. / No puedo ir."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I am free. / I can't come."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Lo siento. / ¡Claro que sí!"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I'm sorry. / Of course!"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "No tengo dinero."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I don't have (any) money."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "De acuerdo."
+    },
+    "right": {
+     "kind": "text",
+     "text": "OK."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿A qué hora quedamos?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What time shall we meet?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "A las (diez) en (la cafetería)."
+    },
+    "right": {
+     "kind": "text",
+     "text": "At (ten o'clock) at (the café)."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Quedamos a las (cuatro)?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Shall we meet at (four o'clock)?"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

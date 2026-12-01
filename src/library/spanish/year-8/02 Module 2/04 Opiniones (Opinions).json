@@ -1,160 +1,144 @@
 {
-  "set": {
-    "id": "e22f3693-87c8-4c7f-b165-acdae6ff4878",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 8 Module 2: Opiniones (Opinions)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "83724777-5ffc-4f48-9564-97c735c65971",
-        "left": {
-          "kind": "text",
-          "text": "Me gusta (mucho)..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I like... (very much)"
-        }
-      },
-      {
-        "id": "f32b5399-97ec-453e-be4a-2c2a6db96431",
-        "left": {
-          "kind": "text",
-          "text": "Me encanta..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I love..."
-        }
-      },
-      {
-        "id": "88e325e3-dcdf-4229-b463-cd7f3ef5804e",
-        "left": {
-          "kind": "text",
-          "text": "No me gusta (nada)..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I don't like... (at all)"
-        }
-      },
-      {
-        "id": "28340fab-8523-45b4-90a7-280beeb8131e",
-        "left": {
-          "kind": "text",
-          "text": "la letra"
-        },
-        "right": {
-          "kind": "text",
-          "text": "the lyrics"
-        }
-      },
-      {
-        "id": "a49b8b26-fcd5-474a-b3f4-f42c6fb73a37",
-        "left": {
-          "kind": "text",
-          "text": "la melodía"
-        },
-        "right": {
-          "kind": "text",
-          "text": "the tune"
-        }
-      },
-      {
-        "id": "78e40f60-c257-43ac-b899-1ea0d121b10f",
-        "left": {
-          "kind": "text",
-          "text": "el ritmo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "the rhythm"
-        }
-      },
-      {
-        "id": "9d946bd3-b6dd-4c80-8723-874bc972aa25",
-        "left": {
-          "kind": "text",
-          "text": "porque es guay/triste/horrible"
-        },
-        "right": {
-          "kind": "text",
-          "text": "because it is cool/sad/horrible"
-        }
-      },
-      {
-        "id": "920f25ed-2e7d-4e2d-867f-ba5ba7b1fd42",
-        "left": {
-          "kind": "text",
-          "text": "¿Te gusta la música de...?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Do you like ...'s music?"
-        }
-      },
-      {
-        "id": "07a3b2fa-755d-4f36-887c-f80ff87cd3f7",
-        "left": {
-          "kind": "text",
-          "text": "Me gusta la música de ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I like ...'s music."
-        }
-      },
-      {
-        "id": "62c69672-e560-4dc3-a8d4-11de53fa0785",
-        "left": {
-          "kind": "text",
-          "text": "mi canción favorita"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my favourite song"
-        }
-      },
-      {
-        "id": "d30df5b9-bb73-4490-80b5-d852ded58086",
-        "left": {
-          "kind": "text",
-          "text": "mi cantante favorito/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my favourite singer"
-        }
-      },
-      {
-        "id": "ad7ad4e2-de8a-4491-8fac-6c76d281b5a9",
-        "left": {
-          "kind": "text",
-          "text": "mi grupo favorito"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my favourite group"
-        }
-      },
-      {
-        "id": "d0fb0fcc-73cb-4ff1-8077-1957dbecb448",
-        "left": {
-          "kind": "text",
-          "text": "En mi opinión..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "In my opinion..."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 8 Module 2: Opiniones (Opinions)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "Me gusta (mucho)..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I like... (very much)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Me encanta..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I love..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "No me gusta (nada)..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I don't like... (at all)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la letra"
+    },
+    "right": {
+     "kind": "text",
+     "text": "the lyrics"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la melodía"
+    },
+    "right": {
+     "kind": "text",
+     "text": "the tune"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el ritmo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "the rhythm"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "porque es guay/triste/horrible"
+    },
+    "right": {
+     "kind": "text",
+     "text": "because it is cool/sad/horrible"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Te gusta la música de...?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Do you like ...'s music?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Me gusta la música de ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I like ...'s music."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mi canción favorita"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my favourite song"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mi cantante favorito/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my favourite singer"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mi grupo favorito"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my favourite group"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "En mi opinión..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "In my opinion..."
+    }
+   }
+  ]
+ },
+ "media": {}
 }

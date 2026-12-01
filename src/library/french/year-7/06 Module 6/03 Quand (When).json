@@ -1,72 +1,64 @@
 {
-  "set": {
-    "id": "091bdd6a-287e-4e0f-a320-fb9b7dd76197",
-    "kind": "match",
-    "template": "text-match",
-    "title": "French Year 7 Module 6: Quand? (When?)",
-    "leftLabel": "French",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "de24ad61-623e-46b3-80ca-aec82bcbacfa",
-        "left": {
-          "kind": "text",
-          "text": "en été"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in summer"
-        }
-      },
-      {
-        "id": "469dfad5-61e2-4ef8-b6b6-fb6bf9b3fea8",
-        "left": {
-          "kind": "text",
-          "text": "en hiver"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in winter"
-        }
-      },
-      {
-        "id": "ff1ca9bb-3ef7-4810-b568-06d2859c4cb4",
-        "left": {
-          "kind": "text",
-          "text": "le lundi"
-        },
-        "right": {
-          "kind": "text",
-          "text": "on Mondays"
-        }
-      },
-      {
-        "id": "eee1becb-a6a6-4d9a-9ef6-b087bee81828",
-        "left": {
-          "kind": "text",
-          "text": "le mardi"
-        },
-        "right": {
-          "kind": "text",
-          "text": "on Tuesdays"
-        }
-      },
-      {
-        "id": "f450d9cf-999d-4833-af08-64f6026c358a",
-        "left": {
-          "kind": "text",
-          "text": "tous les jours"
-        },
-        "right": {
-          "kind": "text",
-          "text": "every day"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "French Year 7 Module 6: Quand? (When?)",
+  "leftLabel": "French",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "en été"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in summer"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "en hiver"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in winter"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "le lundi"
+    },
+    "right": {
+     "kind": "text",
+     "text": "on Mondays"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "le mardi"
+    },
+    "right": {
+     "kind": "text",
+     "text": "on Tuesdays"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tous les jours"
+    },
+    "right": {
+     "kind": "text",
+     "text": "every day"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

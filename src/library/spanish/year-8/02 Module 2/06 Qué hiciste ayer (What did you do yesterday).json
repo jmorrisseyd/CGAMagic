@@ -1,193 +1,174 @@
 {
-  "set": {
-    "id": "5eb6c8b7-0a87-4354-a235-9bd1b7a7ed54",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 8 Module 2: ¿Qué hiciste ayer? (What did you do yesterday?)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "574bcb95-ba6d-4c62-ad8a-dcd216ce6106",
-        "left": {
-          "kind": "text",
-          "text": "Bailé en mi cuarto."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I danced in my room."
-        }
-      },
-      {
-        "id": "284c4f3b-65c7-4fd2-a995-d51105a04b96",
-        "left": {
-          "kind": "text",
-          "text": "Fui al cine."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I went to the cinema."
-        }
-      },
-      {
-        "id": "8ad583e8-bdde-4f0e-8af2-7af13758c97d",
-        "left": {
-          "kind": "text",
-          "text": "Hablé por Skype."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I talked on Skype."
-        }
-      },
-      {
-        "id": "bc783971-7be3-4d91-9090-aff6d2b66c1c",
-        "left": {
-          "kind": "text",
-          "text": "Hice gimnasia."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I did gymnastics."
-        }
-      },
-      {
-        "id": "7132ab85-65ed-479c-8891-2028a011efc3",
-        "left": {
-          "kind": "text",
-          "text": "Hice kárate."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I did karate."
-        }
-      },
-      {
-        "id": "bb32a923-4d99-402f-a60d-3443fafc17ba",
-        "left": {
-          "kind": "text",
-          "text": "Jugué en línea con mis amigos/as."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I played online with my friends."
-        }
-      },
-      {
-        "id": "ba1424ef-2feb-407a-9d86-c891e63f4b0f",
-        "left": {
-          "kind": "text",
-          "text": "Jugué tres horas."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I played for three hours."
-        }
-      },
-      {
-        "id": "02e50750-d364-43e5-9e38-11ab942e8678",
-        "left": {
-          "kind": "text",
-          "text": "Monté en bici."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I rode my bike."
-        }
-      },
-      {
-        "id": "42bcee6f-42bb-4edb-9a80-e3a5105b8f0b",
-        "left": {
-          "kind": "text",
-          "text": "Vi una película."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I watched a film."
-        }
-      },
-      {
-        "id": "d6f24298-7d7a-40c0-9b22-d1e324883f2f",
-        "left": {
-          "kind": "text",
-          "text": "Salí con mis amigos/as."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I went out with my friends."
-        }
-      },
-      {
-        "id": "6b2c1cde-cf14-43eb-8352-b868b8844287",
-        "left": {
-          "kind": "text",
-          "text": "No hice los deberes."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I didn't do my homework."
-        }
-      },
-      {
-        "id": "e8f0e111-96f8-4c1e-a4c0-448d540cf494",
-        "left": {
-          "kind": "text",
-          "text": "ayer"
-        },
-        "right": {
-          "kind": "text",
-          "text": "yesterday"
-        }
-      },
-      {
-        "id": "58864224-a4af-4ad3-854f-8ac251d65ef3",
-        "left": {
-          "kind": "text",
-          "text": "luego"
-        },
-        "right": {
-          "kind": "text",
-          "text": "later, then"
-        }
-      },
-      {
-        "id": "998505cb-6ee6-4b98-8572-39ef4bdab31b",
-        "left": {
-          "kind": "text",
-          "text": "por la mañana"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in the morning"
-        }
-      },
-      {
-        "id": "e8ac9144-079b-4107-9eb9-c0d2b77aca75",
-        "left": {
-          "kind": "text",
-          "text": "por la tarde"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in the afternoon"
-        }
-      },
-      {
-        "id": "36484abf-92d8-4fce-8f5d-82739d8b61bf",
-        "left": {
-          "kind": "text",
-          "text": "un poco más tarde"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a bit later"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 8 Module 2: ¿Qué hiciste ayer? (What did you do yesterday?)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "Bailé en mi cuarto."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I danced in my room."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Fui al cine."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I went to the cinema."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Hablé por Skype."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I talked on Skype."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Hice gimnasia."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I did gymnastics."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Hice kárate."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I did karate."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Jugué en línea con mis amigos/as."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I played online with my friends."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Jugué tres horas."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I played for three hours."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Monté en bici."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I rode my bike."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Vi una película."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I watched a film."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Salí con mis amigos/as."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I went out with my friends."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "No hice los deberes."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I didn't do my homework."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ayer"
+    },
+    "right": {
+     "kind": "text",
+     "text": "yesterday"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "luego"
+    },
+    "right": {
+     "kind": "text",
+     "text": "later, then"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "por la mañana"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in the morning"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "por la tarde"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in the afternoon"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un poco más tarde"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a bit later"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

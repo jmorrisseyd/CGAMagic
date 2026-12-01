@@ -1,369 +1,334 @@
 {
-  "set": {
-    "id": "0b8f1b1b-afb4-43cd-9f10-ead335f912ab",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 7 Module 4: Mi casa (My house)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "77169bb2-5482-4be7-aa4a-c67ad14cac9e",
-        "left": {
-          "kind": "text",
-          "text": "¿Vives en una casa o en un piso?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Do you live in a house or a flat?"
-        }
-      },
-      {
-        "id": "22fac305-695d-4e7c-be3f-77381cc26b90",
-        "left": {
-          "kind": "text",
-          "text": "Vivo en una casa."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I live in a house."
-        }
-      },
-      {
-        "id": "fdaca70b-8039-47f7-944c-319410f07f65",
-        "left": {
-          "kind": "text",
-          "text": "Vivo en un piso."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I live in a flat."
-        }
-      },
-      {
-        "id": "12c5fee5-aa0e-48c4-8ec3-6ad21dc6e16b",
-        "left": {
-          "kind": "text",
-          "text": "¿Dónde está?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Where is it?"
-        }
-      },
-      {
-        "id": "3de55896-99eb-441c-b597-c91febdaffcb",
-        "left": {
-          "kind": "text",
-          "text": "Está ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It's ..."
-        }
-      },
-      {
-        "id": "cf87a693-95b7-4d35-84a3-265170962acf",
-        "left": {
-          "kind": "text",
-          "text": "en el campo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in the countryside"
-        }
-      },
-      {
-        "id": "68440d6a-1f2b-4b27-a7ed-a71dd49b372c",
-        "left": {
-          "kind": "text",
-          "text": "en la montaña"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in the mountains"
-        }
-      },
-      {
-        "id": "3b75b766-24fc-414e-9192-4ab9e411cb88",
-        "left": {
-          "kind": "text",
-          "text": "en la costa"
-        },
-        "right": {
-          "kind": "text",
-          "text": "on the coast"
-        }
-      },
-      {
-        "id": "f8cb0cd0-7cc9-41d7-874e-1a2f420a894e",
-        "left": {
-          "kind": "text",
-          "text": "en una ciudad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in a city/town"
-        }
-      },
-      {
-        "id": "f228cdb5-e8b5-46f8-bf1b-4f038a60b394",
-        "left": {
-          "kind": "text",
-          "text": "en un pueblo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in a village"
-        }
-      },
-      {
-        "id": "174ed6d0-cab7-4f08-b6d8-995e1521085a",
-        "left": {
-          "kind": "text",
-          "text": "¿Cómo es tu piso?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What's your flat like?"
-        }
-      },
-      {
-        "id": "dea25394-c426-4d13-9e73-27c7fc3f63d6",
-        "left": {
-          "kind": "text",
-          "text": "Es ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It's ..."
-        }
-      },
-      {
-        "id": "c37dbfb8-2289-43f8-bef4-3cbcadbbf22f",
-        "left": {
-          "kind": "text",
-          "text": "antiguo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "old(-fashioned)"
-        }
-      },
-      {
-        "id": "36da0e8e-f697-46e4-9abf-917afcfe1dd6",
-        "left": {
-          "kind": "text",
-          "text": "moderno"
-        },
-        "right": {
-          "kind": "text",
-          "text": "modern"
-        }
-      },
-      {
-        "id": "59c13d7a-9158-4135-82c1-c6978d3a7215",
-        "left": {
-          "kind": "text",
-          "text": "bonito"
-        },
-        "right": {
-          "kind": "text",
-          "text": "pretty"
-        }
-      },
-      {
-        "id": "6da47f0a-c817-4ae6-ba83-8134a584f5fb",
-        "left": {
-          "kind": "text",
-          "text": "feo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "ugly"
-        }
-      },
-      {
-        "id": "edb86ad5-0a5a-4f80-aa79-73ceec7dc61b",
-        "left": {
-          "kind": "text",
-          "text": "nuevo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "new"
-        }
-      },
-      {
-        "id": "01380475-3188-4a12-b2f9-fbf7df386016",
-        "left": {
-          "kind": "text",
-          "text": "viejo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "old"
-        }
-      },
-      {
-        "id": "bec55b71-8985-42e9-9dae-54f0a8db4a9e",
-        "left": {
-          "kind": "text",
-          "text": "pequeño"
-        },
-        "right": {
-          "kind": "text",
-          "text": "small"
-        }
-      },
-      {
-        "id": "753c5610-8d07-41a0-a41b-f94b6f12a70f",
-        "left": {
-          "kind": "text",
-          "text": "cómodo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "comfortable"
-        }
-      },
-      {
-        "id": "1daefb66-a675-4b25-9ea1-a774d8672bfd",
-        "left": {
-          "kind": "text",
-          "text": "grande"
-        },
-        "right": {
-          "kind": "text",
-          "text": "big"
-        }
-      },
-      {
-        "id": "5359d5ec-f277-447c-88ef-7cfa1eea03c3",
-        "left": {
-          "kind": "text",
-          "text": "¿Cómo es tu casa?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What's your house like?"
-        }
-      },
-      {
-        "id": "21e9b6e8-7e29-48f0-b8c9-7f610b21c7e4",
-        "left": {
-          "kind": "text",
-          "text": "Es ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It's ..."
-        }
-      },
-      {
-        "id": "73fd2c58-4d30-4d09-b034-3b7f41ea501e",
-        "left": {
-          "kind": "text",
-          "text": "antigua"
-        },
-        "right": {
-          "kind": "text",
-          "text": "old(-fashioned)"
-        }
-      },
-      {
-        "id": "9d1d12d1-e7c8-4786-a729-f06f510ad12f",
-        "left": {
-          "kind": "text",
-          "text": "moderna"
-        },
-        "right": {
-          "kind": "text",
-          "text": "modern"
-        }
-      },
-      {
-        "id": "52f60fbf-f699-41ba-89e9-d236ef62b99e",
-        "left": {
-          "kind": "text",
-          "text": "bonita"
-        },
-        "right": {
-          "kind": "text",
-          "text": "pretty"
-        }
-      },
-      {
-        "id": "310217b8-0e8a-4e9f-9d64-454b3799efce",
-        "left": {
-          "kind": "text",
-          "text": "fea"
-        },
-        "right": {
-          "kind": "text",
-          "text": "ugly"
-        }
-      },
-      {
-        "id": "732b2d08-eedf-469b-9007-29177ca2425d",
-        "left": {
-          "kind": "text",
-          "text": "nueva"
-        },
-        "right": {
-          "kind": "text",
-          "text": "new"
-        }
-      },
-      {
-        "id": "36fd3380-23ad-4fd4-8c53-1eb8eaf04c7f",
-        "left": {
-          "kind": "text",
-          "text": "vieja"
-        },
-        "right": {
-          "kind": "text",
-          "text": "old"
-        }
-      },
-      {
-        "id": "bd54a0fc-188d-4375-afa8-dfe2e822f96d",
-        "left": {
-          "kind": "text",
-          "text": "pequeña"
-        },
-        "right": {
-          "kind": "text",
-          "text": "small"
-        }
-      },
-      {
-        "id": "a7333112-37e4-4ec0-a0f7-67978987b3b8",
-        "left": {
-          "kind": "text",
-          "text": "cómoda"
-        },
-        "right": {
-          "kind": "text",
-          "text": "comfortable"
-        }
-      },
-      {
-        "id": "8bb9c425-aef8-43d9-86af-20c0a8ba5c74",
-        "left": {
-          "kind": "text",
-          "text": "grande"
-        },
-        "right": {
-          "kind": "text",
-          "text": "big"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 7 Module 4: Mi casa (My house)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Vives en una casa o en un piso?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Do you live in a house or a flat?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Vivo en una casa."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I live in a house."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Vivo en un piso."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I live in a flat."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Dónde está?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Where is it?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Está ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It's ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "en el campo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in the countryside"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "en la montaña"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in the mountains"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "en la costa"
+    },
+    "right": {
+     "kind": "text",
+     "text": "on the coast"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "en una ciudad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in a city/town"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "en un pueblo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in a village"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Cómo es tu piso?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What's your flat like?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Es ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It's ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "antiguo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "old(-fashioned)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "moderno"
+    },
+    "right": {
+     "kind": "text",
+     "text": "modern"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "bonito"
+    },
+    "right": {
+     "kind": "text",
+     "text": "pretty"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "feo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "ugly"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "nuevo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "new"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "viejo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "old"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "pequeño"
+    },
+    "right": {
+     "kind": "text",
+     "text": "small"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "cómodo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "comfortable"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "grande"
+    },
+    "right": {
+     "kind": "text",
+     "text": "big"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Cómo es tu casa?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What's your house like?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Es ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It's ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "antigua"
+    },
+    "right": {
+     "kind": "text",
+     "text": "old(-fashioned)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "moderna"
+    },
+    "right": {
+     "kind": "text",
+     "text": "modern"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "bonita"
+    },
+    "right": {
+     "kind": "text",
+     "text": "pretty"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "fea"
+    },
+    "right": {
+     "kind": "text",
+     "text": "ugly"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "nueva"
+    },
+    "right": {
+     "kind": "text",
+     "text": "new"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "vieja"
+    },
+    "right": {
+     "kind": "text",
+     "text": "old"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "pequeña"
+    },
+    "right": {
+     "kind": "text",
+     "text": "small"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "cómoda"
+    },
+    "right": {
+     "kind": "text",
+     "text": "comfortable"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "grande"
+    },
+    "right": {
+     "kind": "text",
+     "text": "big"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

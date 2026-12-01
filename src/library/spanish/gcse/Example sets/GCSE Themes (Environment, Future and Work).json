@@ -1,215 +1,194 @@
 {
-  "set": {
-    "id": "e3ea92c2-2db6-45c2-b73c-770ec35ccb82",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish GCSE: GCSE Themes (Environment, Future & Work)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "8b259c05-95ad-4c2f-a759-d2664e27fad1",
-        "left": {
-          "kind": "text",
-          "text": "en mi opinión"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in my opinion"
-        }
-      },
-      {
-        "id": "0927ae6b-bee0-490a-bd20-b95824dae78f",
-        "left": {
-          "kind": "text",
-          "text": "me gustaría ser"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I would like to become"
-        }
-      },
-      {
-        "id": "72deae0c-1fd8-4c09-b203-e860f70a1642",
-        "left": {
-          "kind": "text",
-          "text": "el cambio climático"
-        },
-        "right": {
-          "kind": "text",
-          "text": "climate change"
-        }
-      },
-      {
-        "id": "a8c44090-216b-4dd5-83c7-12c0ab1d6860",
-        "left": {
-          "kind": "text",
-          "text": "en el futuro, voy a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in the future, I am going to"
-        }
-      },
-      {
-        "id": "8ba33c76-c50e-438e-aeb8-486c228bb749",
-        "left": {
-          "kind": "text",
-          "text": "nunca he"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I have never"
-        }
-      },
-      {
-        "id": "90724ddf-9b99-4b5a-b713-43cdbf3b701c",
-        "left": {
-          "kind": "text",
-          "text": "el desempleo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "unemployment"
-        }
-      },
-      {
-        "id": "3b0ab57c-c926-4778-ab25-d7f9a99d34c1",
-        "left": {
-          "kind": "text",
-          "text": "para proteger el medio ambiente"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in order to protect the environment"
-        }
-      },
-      {
-        "id": "7c8e78ce-0315-4d15-92c5-d158630325d2",
-        "left": {
-          "kind": "text",
-          "text": "aunque"
-        },
-        "right": {
-          "kind": "text",
-          "text": "although"
-        }
-      },
-      {
-        "id": "83def77a-a2af-46b4-91a9-49595430d06c",
-        "left": {
-          "kind": "text",
-          "text": "por otro lado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "on the other hand"
-        }
-      },
-      {
-        "id": "9344f970-2d19-4c96-aeec-d36af56f70fd",
-        "left": {
-          "kind": "text",
-          "text": "las redes sociales"
-        },
-        "right": {
-          "kind": "text",
-          "text": "social media"
-        }
-      },
-      {
-        "id": "00a7e6cf-7780-4c76-91bf-3c05772f1747",
-        "left": {
-          "kind": "text",
-          "text": "hoy en día"
-        },
-        "right": {
-          "kind": "text",
-          "text": "nowadays"
-        }
-      },
-      {
-        "id": "97f1f0ca-8aa9-4d6f-ab42-eb5234d2cbd4",
-        "left": {
-          "kind": "text",
-          "text": "las ventajas y las desventajas"
-        },
-        "right": {
-          "kind": "text",
-          "text": "advantages and disadvantages"
-        }
-      },
-      {
-        "id": "4b17b6f0-7893-4bbd-ae07-e8bd97927d4e",
-        "left": {
-          "kind": "text",
-          "text": "un estilo de vida sano"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a healthy lifestyle"
-        }
-      },
-      {
-        "id": "e9b4ef6e-2261-4c40-8754-f571327ff2e9",
-        "left": {
-          "kind": "text",
-          "text": "reducir la contaminación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to reduce pollution"
-        }
-      },
-      {
-        "id": "2b904315-eb00-4e3c-b514-7c14f33122d7",
-        "left": {
-          "kind": "text",
-          "text": "si tuviera más dinero, ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "if I had more money, I would..."
-        }
-      },
-      {
-        "id": "5d15a399-e98b-4c1a-bff5-3899a3d3a0de",
-        "left": {
-          "kind": "text",
-          "text": "las prácticas laborales"
-        },
-        "right": {
-          "kind": "text",
-          "text": "work experience"
-        }
-      },
-      {
-        "id": "253b39d0-a9e5-459e-8996-70c3c0bcd8ff",
-        "left": {
-          "kind": "text",
-          "text": "cada vez más"
-        },
-        "right": {
-          "kind": "text",
-          "text": "more and more"
-        }
-      },
-      {
-        "id": "3377e5a8-a083-42d3-a94b-6dad30f88ec9",
-        "left": {
-          "kind": "text",
-          "text": "hay que"
-        },
-        "right": {
-          "kind": "text",
-          "text": "it is necessary to"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish GCSE: GCSE Themes (Environment, Future & Work)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "en mi opinión"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in my opinion"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "me gustaría ser"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I would like to become"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el cambio climático"
+    },
+    "right": {
+     "kind": "text",
+     "text": "climate change"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "en el futuro, voy a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in the future, I am going to"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "nunca he"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I have never"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el desempleo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "unemployment"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "para proteger el medio ambiente"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in order to protect the environment"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "aunque"
+    },
+    "right": {
+     "kind": "text",
+     "text": "although"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "por otro lado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "on the other hand"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "las redes sociales"
+    },
+    "right": {
+     "kind": "text",
+     "text": "social media"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hoy en día"
+    },
+    "right": {
+     "kind": "text",
+     "text": "nowadays"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "las ventajas y las desventajas"
+    },
+    "right": {
+     "kind": "text",
+     "text": "advantages and disadvantages"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un estilo de vida sano"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a healthy lifestyle"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "reducir la contaminación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to reduce pollution"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "si tuviera más dinero, ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "if I had more money, I would..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "las prácticas laborales"
+    },
+    "right": {
+     "kind": "text",
+     "text": "work experience"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "cada vez más"
+    },
+    "right": {
+     "kind": "text",
+     "text": "more and more"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hay que"
+    },
+    "right": {
+     "kind": "text",
+     "text": "it is necessary to"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

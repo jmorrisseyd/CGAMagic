@@ -24,6 +24,14 @@ src/library/<language>/<stage>/<module>/<set>.json
    is misfiled or isn't a valid export.
 4. Commit and push. The site redeploys with the new sets.
 
+Every module with more than one set automatically gets an **All vocab**
+set at the end, combining its sets without repeats. There's no need to
+add one, though a module can have its own `99 All vocab.json` if you want
+something different, and that is used instead.
+
+Exported files carry an ID for each word pair. The app ignores them and
+numbers the pairs itself, so they can be left in or taken out.
+
 The name shown for a set is its title from the export, with any context
 before the first colon dropped: "Spanish GCSE Module 6: A comprar" shows as
 "A comprar", since the menu already says Spanish, GCSE and the module.

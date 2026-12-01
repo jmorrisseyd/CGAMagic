@@ -1,127 +1,114 @@
 {
-  "set": {
-    "id": "479f1d97-e871-49c1-809e-c12f91874bae",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 8 Module 2: ¿Qué tipo de música te gusta? (What type of music do you like?)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "6df2313f-3ee2-4720-98b4-64168cee52f5",
-        "left": {
-          "kind": "text",
-          "text": "el rap"
-        },
-        "right": {
-          "kind": "text",
-          "text": "rap"
-        }
-      },
-      {
-        "id": "01731f2b-64a9-4867-b9b7-390e05486345",
-        "left": {
-          "kind": "text",
-          "text": "el R'n'B"
-        },
-        "right": {
-          "kind": "text",
-          "text": "R'n'B"
-        }
-      },
-      {
-        "id": "0f73db0b-e170-424a-aa90-91d3758d9c99",
-        "left": {
-          "kind": "text",
-          "text": "el rock"
-        },
-        "right": {
-          "kind": "text",
-          "text": "rock"
-        }
-      },
-      {
-        "id": "5b568d16-8478-4aa9-93ba-36fa4c1f6de7",
-        "left": {
-          "kind": "text",
-          "text": "la música clásica"
-        },
-        "right": {
-          "kind": "text",
-          "text": "classical music"
-        }
-      },
-      {
-        "id": "df32cce6-7f21-4414-800c-7440412de260",
-        "left": {
-          "kind": "text",
-          "text": "la música electronica"
-        },
-        "right": {
-          "kind": "text",
-          "text": "electronic music"
-        }
-      },
-      {
-        "id": "41e8a41d-b1ab-4390-a778-6d75adacac66",
-        "left": {
-          "kind": "text",
-          "text": "la música pop"
-        },
-        "right": {
-          "kind": "text",
-          "text": "pop music"
-        }
-      },
-      {
-        "id": "14b6e2d5-07e5-4dd4-9c7b-f9b8f3b45f19",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué tipo de música escuchas?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What type of music do you listen to?"
-        }
-      },
-      {
-        "id": "38c06083-dc81-4b85-a6a1-ecb0b6715ee3",
-        "left": {
-          "kind": "text",
-          "text": "Escucho rap."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I listen to rap."
-        }
-      },
-      {
-        "id": "b0826709-8758-4def-afab-891e8e9839a7",
-        "left": {
-          "kind": "text",
-          "text": "Escucho la música de ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I listen to ...'s music."
-        }
-      },
-      {
-        "id": "b4020bb9-f066-47eb-b881-7fffc20a0cf6",
-        "left": {
-          "kind": "text",
-          "text": "Escucho de todo."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I listen to everything."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 8 Module 2: ¿Qué tipo de música te gusta? (What type of music do you like?)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "el rap"
+    },
+    "right": {
+     "kind": "text",
+     "text": "rap"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el R'n'B"
+    },
+    "right": {
+     "kind": "text",
+     "text": "R'n'B"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el rock"
+    },
+    "right": {
+     "kind": "text",
+     "text": "rock"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la música clásica"
+    },
+    "right": {
+     "kind": "text",
+     "text": "classical music"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la música electronica"
+    },
+    "right": {
+     "kind": "text",
+     "text": "electronic music"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la música pop"
+    },
+    "right": {
+     "kind": "text",
+     "text": "pop music"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué tipo de música escuchas?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What type of music do you listen to?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Escucho rap."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I listen to rap."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Escucho la música de ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I listen to ...'s music."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Escucho de todo."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I listen to everything."
+    }
+   }
+  ]
+ },
+ "media": {}
 }

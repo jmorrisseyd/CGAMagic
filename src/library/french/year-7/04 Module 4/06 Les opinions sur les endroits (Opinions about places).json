@@ -1,182 +1,164 @@
 {
-  "set": {
-    "id": "2d184017-7254-4f0b-83e3-61dccae104ad",
-    "kind": "match",
-    "template": "text-match",
-    "title": "French Year 7 Module 4: Les opinions sur les endroits (Opinions about places)",
-    "leftLabel": "French",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "fa69e82a-b809-4183-90b8-c8653f716bdb",
-        "left": {
-          "kind": "text",
-          "text": "Tu viens?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Are you coming?/ Do you want to come?"
-        }
-      },
-      {
-        "id": "87e27ecb-76a0-458a-a420-b794a534b660",
-        "left": {
-          "kind": "text",
-          "text": "super!/fantastique!"
-        },
-        "right": {
-          "kind": "text",
-          "text": "great!"
-        }
-      },
-      {
-        "id": "cd55d754-a29b-4f8a-8131-e88f98eab1f2",
-        "left": {
-          "kind": "text",
-          "text": "d’accord"
-        },
-        "right": {
-          "kind": "text",
-          "text": "agreed/OK"
-        }
-      },
-      {
-        "id": "16025ba2-598e-4d3e-a002-284ef603dd1f",
-        "left": {
-          "kind": "text",
-          "text": "pas de problème"
-        },
-        "right": {
-          "kind": "text",
-          "text": "no problem"
-        }
-      },
-      {
-        "id": "1211fa18-282b-4c9e-99d1-a842cf3b04dc",
-        "left": {
-          "kind": "text",
-          "text": "J’aime bien ça."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I like that."
-        }
-      },
-      {
-        "id": "a8531afb-411b-49c2-92a3-3aa79490ea7d",
-        "left": {
-          "kind": "text",
-          "text": "J’adore ça."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I love that."
-        }
-      },
-      {
-        "id": "c02aa55c-bafc-4b1a-841b-d9070daee6db",
-        "left": {
-          "kind": "text",
-          "text": "Ça va."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It’s OK."
-        }
-      },
-      {
-        "id": "f7a341bc-d5f4-4f27-b986-d4568c210341",
-        "left": {
-          "kind": "text",
-          "text": "Ça m’est égal."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I don’t mind."
-        }
-      },
-      {
-        "id": "7e1c225d-0eff-4ca7-a934-8bf8b95fb975",
-        "left": {
-          "kind": "text",
-          "text": "Si tu veux."
-        },
-        "right": {
-          "kind": "text",
-          "text": "If you want."
-        }
-      },
-      {
-        "id": "161d8422-7a47-4f77-a233-2e59d51092d9",
-        "left": {
-          "kind": "text",
-          "text": "Je ne sais pas."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I don’t know."
-        }
-      },
-      {
-        "id": "e36cebdd-3319-4531-8315-9d6ca8da1cdc",
-        "left": {
-          "kind": "text",
-          "text": "Je n’aime pas ça."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I don’t like that."
-        }
-      },
-      {
-        "id": "c93718fd-ba8b-438d-bb7c-39d5e75ab235",
-        "left": {
-          "kind": "text",
-          "text": "C’est (vraiment) nul."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It’s (really) rubbish."
-        }
-      },
-      {
-        "id": "a9c0f79a-fcce-42ed-8462-af3978845377",
-        "left": {
-          "kind": "text",
-          "text": "C’est ennuyeux."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It’s boring."
-        }
-      },
-      {
-        "id": "70e7883a-a771-4401-84a0-0a859d394858",
-        "left": {
-          "kind": "text",
-          "text": "C’est affreux."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It’s terrible."
-        }
-      },
-      {
-        "id": "7d2dcbb7-acde-42c1-836c-48c9fc7b0080",
-        "left": {
-          "kind": "text",
-          "text": "Je déteste ça."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I hate that."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "French Year 7 Module 4: Les opinions sur les endroits (Opinions about places)",
+  "leftLabel": "French",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "Tu viens?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Are you coming?/ Do you want to come?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "super!/fantastique!"
+    },
+    "right": {
+     "kind": "text",
+     "text": "great!"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "d’accord"
+    },
+    "right": {
+     "kind": "text",
+     "text": "agreed/OK"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "pas de problème"
+    },
+    "right": {
+     "kind": "text",
+     "text": "no problem"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "J’aime bien ça."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I like that."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "J’adore ça."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I love that."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Ça va."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It’s OK."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Ça m’est égal."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I don’t mind."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Si tu veux."
+    },
+    "right": {
+     "kind": "text",
+     "text": "If you want."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Je ne sais pas."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I don’t know."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Je n’aime pas ça."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I don’t like that."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "C’est (vraiment) nul."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It’s (really) rubbish."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "C’est ennuyeux."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It’s boring."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "C’est affreux."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It’s terrible."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Je déteste ça."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I hate that."
+    }
+   }
+  ]
+ },
+ "media": {}
 }

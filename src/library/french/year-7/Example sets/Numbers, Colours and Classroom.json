@@ -1,237 +1,214 @@
 {
-  "set": {
-    "id": "28a32628-2e66-4f64-9a51-5e346fefdc12",
-    "kind": "match",
-    "template": "text-match",
-    "title": "French Year 7: Numbers, Colours & Classroom",
-    "leftLabel": "French",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "3875a969-604f-48b7-80c8-6fbe3cb497d6",
-        "left": {
-          "kind": "text",
-          "text": "un"
-        },
-        "right": {
-          "kind": "text",
-          "text": "one"
-        }
-      },
-      {
-        "id": "03d87fb7-04b0-4624-8cba-d9dfb80c7fd0",
-        "left": {
-          "kind": "text",
-          "text": "deux"
-        },
-        "right": {
-          "kind": "text",
-          "text": "two"
-        }
-      },
-      {
-        "id": "8036e418-16aa-4c10-b2e2-98bfee14a991",
-        "left": {
-          "kind": "text",
-          "text": "trois"
-        },
-        "right": {
-          "kind": "text",
-          "text": "three"
-        }
-      },
-      {
-        "id": "43e081c8-4295-449a-a942-e21f5d45b749",
-        "left": {
-          "kind": "text",
-          "text": "quatre"
-        },
-        "right": {
-          "kind": "text",
-          "text": "four"
-        }
-      },
-      {
-        "id": "76e95811-d0f0-4442-b263-f64f0ef490e8",
-        "left": {
-          "kind": "text",
-          "text": "cinq"
-        },
-        "right": {
-          "kind": "text",
-          "text": "five"
-        }
-      },
-      {
-        "id": "2e111205-0d35-486d-b559-9da03af15872",
-        "left": {
-          "kind": "text",
-          "text": "six"
-        },
-        "right": {
-          "kind": "text",
-          "text": "six"
-        }
-      },
-      {
-        "id": "05246335-bc06-4175-9be5-94f229b0829a",
-        "left": {
-          "kind": "text",
-          "text": "sept"
-        },
-        "right": {
-          "kind": "text",
-          "text": "seven"
-        }
-      },
-      {
-        "id": "77c5fc04-e33e-46a1-bdc7-f4d5c49ad975",
-        "left": {
-          "kind": "text",
-          "text": "huit"
-        },
-        "right": {
-          "kind": "text",
-          "text": "eight"
-        }
-      },
-      {
-        "id": "3fb946f4-c1c9-414c-8bf7-14cb370f0afa",
-        "left": {
-          "kind": "text",
-          "text": "neuf"
-        },
-        "right": {
-          "kind": "text",
-          "text": "nine"
-        }
-      },
-      {
-        "id": "c81edd60-35b8-41cc-a438-b1da5e3d29d2",
-        "left": {
-          "kind": "text",
-          "text": "dix"
-        },
-        "right": {
-          "kind": "text",
-          "text": "ten"
-        }
-      },
-      {
-        "id": "e15a2254-2ef0-47df-9f6f-aa99ef5fd000",
-        "left": {
-          "kind": "text",
-          "text": "rouge"
-        },
-        "right": {
-          "kind": "text",
-          "text": "red"
-        }
-      },
-      {
-        "id": "a253a516-730d-4065-8169-d65a252b74bd",
-        "left": {
-          "kind": "text",
-          "text": "bleu"
-        },
-        "right": {
-          "kind": "text",
-          "text": "blue"
-        }
-      },
-      {
-        "id": "91cd42d3-23b8-411b-9674-1b7245418549",
-        "left": {
-          "kind": "text",
-          "text": "vert"
-        },
-        "right": {
-          "kind": "text",
-          "text": "green"
-        }
-      },
-      {
-        "id": "fcfd8457-fb25-4039-bc49-c6513c6678be",
-        "left": {
-          "kind": "text",
-          "text": "jaune"
-        },
-        "right": {
-          "kind": "text",
-          "text": "yellow"
-        }
-      },
-      {
-        "id": "c5ddffba-6c29-4eb5-aa3e-d9b534b3fada",
-        "left": {
-          "kind": "text",
-          "text": "noir"
-        },
-        "right": {
-          "kind": "text",
-          "text": "black"
-        }
-      },
-      {
-        "id": "ce6f1c11-e558-43d1-94b7-894a74c22eb5",
-        "left": {
-          "kind": "text",
-          "text": "blanc"
-        },
-        "right": {
-          "kind": "text",
-          "text": "white"
-        }
-      },
-      {
-        "id": "e642dcdd-936c-43fa-bce2-105cb49dd98a",
-        "left": {
-          "kind": "text",
-          "text": "un stylo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a pen"
-        }
-      },
-      {
-        "id": "91afafe3-894d-4d23-a7f6-ca9a99296fbf",
-        "left": {
-          "kind": "text",
-          "text": "un livre"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a book"
-        }
-      },
-      {
-        "id": "62f173be-e445-4b57-8c3d-1db69f4c3826",
-        "left": {
-          "kind": "text",
-          "text": "une table"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a table"
-        }
-      },
-      {
-        "id": "26e6e380-e01c-4b7a-aa0f-05b8f11b0e93",
-        "left": {
-          "kind": "text",
-          "text": "un professeur"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a teacher"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "French Year 7: Numbers, Colours & Classroom",
+  "leftLabel": "French",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "un"
+    },
+    "right": {
+     "kind": "text",
+     "text": "one"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "deux"
+    },
+    "right": {
+     "kind": "text",
+     "text": "two"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "trois"
+    },
+    "right": {
+     "kind": "text",
+     "text": "three"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "quatre"
+    },
+    "right": {
+     "kind": "text",
+     "text": "four"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "cinq"
+    },
+    "right": {
+     "kind": "text",
+     "text": "five"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "six"
+    },
+    "right": {
+     "kind": "text",
+     "text": "six"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sept"
+    },
+    "right": {
+     "kind": "text",
+     "text": "seven"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "huit"
+    },
+    "right": {
+     "kind": "text",
+     "text": "eight"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "neuf"
+    },
+    "right": {
+     "kind": "text",
+     "text": "nine"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "dix"
+    },
+    "right": {
+     "kind": "text",
+     "text": "ten"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "rouge"
+    },
+    "right": {
+     "kind": "text",
+     "text": "red"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "bleu"
+    },
+    "right": {
+     "kind": "text",
+     "text": "blue"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "vert"
+    },
+    "right": {
+     "kind": "text",
+     "text": "green"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "jaune"
+    },
+    "right": {
+     "kind": "text",
+     "text": "yellow"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "noir"
+    },
+    "right": {
+     "kind": "text",
+     "text": "black"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "blanc"
+    },
+    "right": {
+     "kind": "text",
+     "text": "white"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un stylo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a pen"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un livre"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a book"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "une table"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a table"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un professeur"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a teacher"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

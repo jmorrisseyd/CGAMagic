@@ -1,193 +1,174 @@
 {
-  "set": {
-    "id": "a0608b6a-0f6e-46c4-80f3-156b8df9e45a",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish GCSE Module 7: Espacios naturales maravillosos",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "765f62ce-8d1e-4693-85e5-23e955fb6908",
-        "left": {
-          "kind": "text",
-          "text": "¿A ti qué te parece?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What do you think?"
-        }
-      },
-      {
-        "id": "286afaf5-1267-4a1a-a77b-ba8cd71d11ff",
-        "left": {
-          "kind": "text",
-          "text": "A mí me gusta(n) / me encanta(n) ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I love / I like ..."
-        }
-      },
-      {
-        "id": "6882801a-f212-4e9a-89ad-c23fe16f04eb",
-        "left": {
-          "kind": "text",
-          "text": "A mí me interesa(n) ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I am interested in ..."
-        }
-      },
-      {
-        "id": "c215bd49-1bb0-488f-9a02-f28328609f9c",
-        "left": {
-          "kind": "text",
-          "text": "A mí me parece(n) ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It seems / They seem ... to me"
-        }
-      },
-      {
-        "id": "b238e0e9-2cd7-41c4-9c6d-3f93d0e50c64",
-        "left": {
-          "kind": "text",
-          "text": "¿A ti qué lugar te gustaría / te interesaría visitar?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Which place would you like to visit / be interested in visiting?"
-        }
-      },
-      {
-        "id": "c30fac03-401b-4d6a-938a-ef0ee28ac6fe",
-        "left": {
-          "kind": "text",
-          "text": "A mí me interesaría / me gustaría visitar (el museo) ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I would be / like to visit interested in visiting (the museum) ..."
-        }
-      },
-      {
-        "id": "af7bf756-fc8e-4297-9956-9a3bf4fb6b7f",
-        "left": {
-          "kind": "text",
-          "text": "¿Por qué te gustaría / te interesaría visitarlo?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Why would you like to visit / be interested in visiting it?"
-        }
-      },
-      {
-        "id": "b8327d3f-8e3f-4061-98eb-e6a477c1d279",
-        "left": {
-          "kind": "text",
-          "text": "(A mí) Me gustaría visitarlo porque suena/parece ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I would like to visit it because it sounds/seems ..."
-        }
-      },
-      {
-        "id": "23912314-fc60-4332-968a-f892717e9c88",
-        "left": {
-          "kind": "text",
-          "text": "increíble / emocionante"
-        },
-        "right": {
-          "kind": "text",
-          "text": "incredible / exciting"
-        }
-      },
-      {
-        "id": "4ccc6802-11c2-4049-a8c6-4dfa61c9af3a",
-        "left": {
-          "kind": "text",
-          "text": "Hay que ir ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "You have to / One has to go ..."
-        }
-      },
-      {
-        "id": "f9339dd1-49b2-47c5-b556-04a3b7f90a8a",
-        "left": {
-          "kind": "text",
-          "text": "cuando hace buen tiempo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "when it is good weather"
-        }
-      },
-      {
-        "id": "213ee214-9865-4b52-b0aa-078b7c17b764",
-        "left": {
-          "kind": "text",
-          "text": "durante el mes de (julio)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "during the month of (July)"
-        }
-      },
-      {
-        "id": "cef58a45-5438-451f-aa16-b0dabcb2ead7",
-        "left": {
-          "kind": "text",
-          "text": "El sitio más hermoso/alto del mundo ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "The prettiest/tallest place in the world ..."
-        }
-      },
-      {
-        "id": "2b449652-6434-4fba-ad9d-c3a43a94445a",
-        "left": {
-          "kind": "text",
-          "text": "está en ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "is in ..."
-        }
-      },
-      {
-        "id": "9f491377-0baf-4643-9ee0-c5541def936b",
-        "left": {
-          "kind": "text",
-          "text": "América Latina / España"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Latin America / Spain"
-        }
-      },
-      {
-        "id": "2e160c3b-cd7a-4017-ae03-46d5222c914c",
-        "left": {
-          "kind": "text",
-          "text": "el medio del mar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "the middle of the sea"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish GCSE Module 7: Espacios naturales maravillosos",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿A ti qué te parece?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What do you think?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "A mí me gusta(n) / me encanta(n) ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I love / I like ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "A mí me interesa(n) ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I am interested in ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "A mí me parece(n) ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It seems / They seem ... to me"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿A ti qué lugar te gustaría / te interesaría visitar?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Which place would you like to visit / be interested in visiting?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "A mí me interesaría / me gustaría visitar (el museo) ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I would be / like to visit interested in visiting (the museum) ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Por qué te gustaría / te interesaría visitarlo?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Why would you like to visit / be interested in visiting it?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(A mí) Me gustaría visitarlo porque suena/parece ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I would like to visit it because it sounds/seems ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "increíble / emocionante"
+    },
+    "right": {
+     "kind": "text",
+     "text": "incredible / exciting"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Hay que ir ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "You have to / One has to go ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "cuando hace buen tiempo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "when it is good weather"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "durante el mes de (julio)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "during the month of (July)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "El sitio más hermoso/alto del mundo ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "The prettiest/tallest place in the world ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "está en ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "is in ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "América Latina / España"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Latin America / Spain"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el medio del mar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "the middle of the sea"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

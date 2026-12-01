@@ -1,270 +1,244 @@
 {
-  "set": {
-    "id": "f54a4be7-0690-438e-b93c-1f3206db7e40",
-    "kind": "match",
-    "template": "text-match",
-    "title": "French Year 7 Module 6: Les vacances (Holidays)",
-    "leftLabel": "French",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "f577e110-5f9a-4bfc-938b-681fe528a638",
-        "left": {
-          "kind": "text",
-          "text": "Je vais ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I am going to ..."
-        }
-      },
-      {
-        "id": "ecc2a43e-0b35-4bbc-b4a5-fd4d02aacd3c",
-        "left": {
-          "kind": "text",
-          "text": "... aller à la pêche"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go fishing"
-        }
-      },
-      {
-        "id": "914dc685-14f9-40f9-ba6d-ee8af85ff768",
-        "left": {
-          "kind": "text",
-          "text": "... faire de la planche à voile"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go windsurfing"
-        }
-      },
-      {
-        "id": "c2ce066c-2b30-47ca-84e2-7fce65ebe997",
-        "left": {
-          "kind": "text",
-          "text": "... faire de la voile"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go sailing"
-        }
-      },
-      {
-        "id": "5412ddf2-62a8-4b81-b778-d429da166817",
-        "left": {
-          "kind": "text",
-          "text": "... faire du camping"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go camping"
-        }
-      },
-      {
-        "id": "975ca42b-992c-4b91-98a4-fddb0d450f5b",
-        "left": {
-          "kind": "text",
-          "text": "... faire du canoë"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go canoeing"
-        }
-      },
-      {
-        "id": "8882a9d7-210f-4997-98ac-0aec26fa298d",
-        "left": {
-          "kind": "text",
-          "text": "... faire du VTT (vélo tout terrain)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go mountain biking"
-        }
-      },
-      {
-        "id": "fdbdef39-20b4-48f5-ae51-78a386935894",
-        "left": {
-          "kind": "text",
-          "text": "... faire de l'équitation"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go horseriding"
-        }
-      },
-      {
-        "id": "412a4e82-84cb-41ec-96d3-d6fd1b2dea9f",
-        "left": {
-          "kind": "text",
-          "text": "... lire"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to read"
-        }
-      },
-      {
-        "id": "55e3699b-20e4-4c23-a654-dbb15dd2b06b",
-        "left": {
-          "kind": "text",
-          "text": "... rester"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to stay"
-        }
-      },
-      {
-        "id": "85f01c96-cd5f-456c-806f-ac2d30bebcd9",
-        "left": {
-          "kind": "text",
-          "text": "... visiter des châteaux et des musées"
-        },
-        "right": {
-          "kind": "text",
-          "text": "visit castles and museums"
-        }
-      },
-      {
-        "id": "ace8ce87-d903-4bbb-9a39-2b87fe259c34",
-        "left": {
-          "kind": "text",
-          "text": "un camping"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a campsite"
-        }
-      },
-      {
-        "id": "240c76ed-e9a3-48be-9b7b-d64e3ed6930a",
-        "left": {
-          "kind": "text",
-          "text": "la mer"
-        },
-        "right": {
-          "kind": "text",
-          "text": "the sea"
-        }
-      },
-      {
-        "id": "01332227-607a-4aa8-845c-cf149673a6c8",
-        "left": {
-          "kind": "text",
-          "text": "la plage"
-        },
-        "right": {
-          "kind": "text",
-          "text": "the beach"
-        }
-      },
-      {
-        "id": "379b1cd5-1299-48fb-9b66-6b3a2bc0636b",
-        "left": {
-          "kind": "text",
-          "text": "le soleil"
-        },
-        "right": {
-          "kind": "text",
-          "text": "the sun"
-        }
-      },
-      {
-        "id": "cd1e6790-41a3-49bf-8034-08bea016778e",
-        "left": {
-          "kind": "text",
-          "text": "au bord de la mer"
-        },
-        "right": {
-          "kind": "text",
-          "text": "at the seaside"
-        }
-      },
-      {
-        "id": "9e2726f9-b0a1-40e5-b477-6fd316f019b5",
-        "left": {
-          "kind": "text",
-          "text": "plein de bouquins"
-        },
-        "right": {
-          "kind": "text",
-          "text": "loads of books"
-        }
-      },
-      {
-        "id": "3596fc1a-71f6-4093-9848-ae70e7cd41d1",
-        "left": {
-          "kind": "text",
-          "text": "ennuyeux"
-        },
-        "right": {
-          "kind": "text",
-          "text": "boring"
-        }
-      },
-      {
-        "id": "2e535235-d171-4b41-8bc8-f5d91754333f",
-        "left": {
-          "kind": "text",
-          "text": "passer des heures"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to spend hours"
-        }
-      },
-      {
-        "id": "5067fe14-923c-4c41-8e62-b1d611b097e7",
-        "left": {
-          "kind": "text",
-          "text": "passer une semaine"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to spend a week"
-        }
-      },
-      {
-        "id": "a4a931c2-b38c-442e-9ce3-a2b06e134f39",
-        "left": {
-          "kind": "text",
-          "text": "passer les vacances"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to spend the holidays"
-        }
-      },
-      {
-        "id": "96a9e277-5cce-449e-a5c7-3dc0198cf590",
-        "left": {
-          "kind": "text",
-          "text": "le soir"
-        },
-        "right": {
-          "kind": "text",
-          "text": "the evening, in the evening"
-        }
-      },
-      {
-        "id": "e9671cad-b132-4219-958f-cf981acbd721",
-        "left": {
-          "kind": "text",
-          "text": "car"
-        },
-        "right": {
-          "kind": "text",
-          "text": "because"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "French Year 7 Module 6: Les vacances (Holidays)",
+  "leftLabel": "French",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "Je vais ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I am going to ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "... aller à la pêche"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go fishing"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "... faire de la planche à voile"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go windsurfing"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "... faire de la voile"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go sailing"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "... faire du camping"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go camping"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "... faire du canoë"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go canoeing"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "... faire du VTT (vélo tout terrain)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go mountain biking"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "... faire de l'équitation"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go horseriding"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "... lire"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to read"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "... rester"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to stay"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "... visiter des châteaux et des musées"
+    },
+    "right": {
+     "kind": "text",
+     "text": "visit castles and museums"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un camping"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a campsite"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la mer"
+    },
+    "right": {
+     "kind": "text",
+     "text": "the sea"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la plage"
+    },
+    "right": {
+     "kind": "text",
+     "text": "the beach"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "le soleil"
+    },
+    "right": {
+     "kind": "text",
+     "text": "the sun"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "au bord de la mer"
+    },
+    "right": {
+     "kind": "text",
+     "text": "at the seaside"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "plein de bouquins"
+    },
+    "right": {
+     "kind": "text",
+     "text": "loads of books"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ennuyeux"
+    },
+    "right": {
+     "kind": "text",
+     "text": "boring"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "passer des heures"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to spend hours"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "passer une semaine"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to spend a week"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "passer les vacances"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to spend the holidays"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "le soir"
+    },
+    "right": {
+     "kind": "text",
+     "text": "the evening, in the evening"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "car"
+    },
+    "right": {
+     "kind": "text",
+     "text": "because"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

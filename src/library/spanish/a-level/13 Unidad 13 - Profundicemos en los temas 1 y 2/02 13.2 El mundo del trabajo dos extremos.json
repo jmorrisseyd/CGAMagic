@@ -1,468 +1,424 @@
 {
-  "set": {
-    "id": "bbef23ec-c1d5-4dcd-9ba7-19749ca51bd2",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish A Level Unidad 13 - Profundicemos en los temas 1 y 2: 13.2 El mundo del trabajo: dos extremos",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "2a2a5c7f-7ac8-44f5-9080-68d48636d4be",
-        "left": {
-          "kind": "text",
-          "text": "acceder"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to move to"
-        }
-      },
-      {
-        "id": "0fa81650-cfd9-4299-baf6-266416acb7e5",
-        "left": {
-          "kind": "text",
-          "text": "las afueras"
-        },
-        "right": {
-          "kind": "text",
-          "text": "outskirts"
-        }
-      },
-      {
-        "id": "e286e978-eaaa-4365-b013-3baf28079e05",
-        "left": {
-          "kind": "text",
-          "text": "aprobar (apruebo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to pass (exam)"
-        }
-      },
-      {
-        "id": "77dd0205-d85a-4d09-bbb3-a1a1de5430e5",
-        "left": {
-          "kind": "text",
-          "text": "arrancar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to start (often cars)"
-        }
-      },
-      {
-        "id": "9098e395-503b-4dff-85f1-69f54fd28d37",
-        "left": {
-          "kind": "text",
-          "text": "bajo del radar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "beneath the radar"
-        }
-      },
-      {
-        "id": "96eb5663-0fd9-4b2c-8e82-e96ec3502618",
-        "left": {
-          "kind": "text",
-          "text": "barajar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to shuffle"
-        }
-      },
-      {
-        "id": "25b2b53c-b8df-4c37-81a4-725618bfb769",
-        "left": {
-          "kind": "text",
-          "text": "la bata"
-        },
-        "right": {
-          "kind": "text",
-          "text": "dressing gown, lab coat"
-        }
-      },
-      {
-        "id": "f660ab3f-0958-4b1d-b44e-2ce1ecd45853",
-        "left": {
-          "kind": "text",
-          "text": "la burbuja inmobiliaria"
-        },
-        "right": {
-          "kind": "text",
-          "text": "housing bubble"
-        }
-      },
-      {
-        "id": "d8dcccc8-9d37-4f68-b0f9-e3fffb8f95c8",
-        "left": {
-          "kind": "text",
-          "text": "camino de"
-        },
-        "right": {
-          "kind": "text",
-          "text": "on the way to"
-        }
-      },
-      {
-        "id": "51bd8cd0-0c42-457a-b745-7212c8b047e1",
-        "left": {
-          "kind": "text",
-          "text": "la carrera universitaria"
-        },
-        "right": {
-          "kind": "text",
-          "text": "degree course"
-        }
-      },
-      {
-        "id": "11f36875-ea00-4a7f-a1b9-73ff5c4c0e74",
-        "left": {
-          "kind": "text",
-          "text": "echar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to sack"
-        }
-      },
-      {
-        "id": "4bf4d540-52c5-43bf-8732-d8b31b3daae2",
-        "left": {
-          "kind": "text",
-          "text": "la economía sumergida"
-        },
-        "right": {
-          "kind": "text",
-          "text": "black economy"
-        }
-      },
-      {
-        "id": "323eb06b-36f7-4ac1-9395-71ba82d445d3",
-        "left": {
-          "kind": "text",
-          "text": "empollar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to swot"
-        }
-      },
-      {
-        "id": "c11f4b9d-18c3-4bcd-ac03-8060bc2fbf94",
-        "left": {
-          "kind": "text",
-          "text": "escatimar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to skimp"
-        }
-      },
-      {
-        "id": "b6a4d12e-8912-497a-babe-d78ca82138d7",
-        "left": {
-          "kind": "text",
-          "text": "estar (estoy) a la espera de"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to await"
-        }
-      },
-      {
-        "id": "2523b487-a9e4-458f-9ed4-b9436a8fde38",
-        "left": {
-          "kind": "text",
-          "text": "estar (estoy) pendiente de"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to expect, wait for"
-        }
-      },
-      {
-        "id": "5bb1b995-e195-41cd-979e-05be0f3fb113",
-        "left": {
-          "kind": "text",
-          "text": "la factura"
-        },
-        "right": {
-          "kind": "text",
-          "text": "bill"
-        }
-      },
-      {
-        "id": "4dcadaa5-a55a-4858-8f3e-c985b720c189",
-        "left": {
-          "kind": "text",
-          "text": "el funcionario"
-        },
-        "right": {
-          "kind": "text",
-          "text": "civil servant"
-        }
-      },
-      {
-        "id": "ef61c9ba-5ea0-414f-a114-06ad8c08676e",
-        "left": {
-          "kind": "text",
-          "text": "Hacienda"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Treasury, Inland Revenue"
-        }
-      },
-      {
-        "id": "18a88385-6055-483c-9aea-2d24108e46c4",
-        "left": {
-          "kind": "text",
-          "text": "el imán"
-        },
-        "right": {
-          "kind": "text",
-          "text": "magnet"
-        }
-      },
-      {
-        "id": "2b081544-5ba7-4e04-979e-5fc0f6817add",
-        "left": {
-          "kind": "text",
-          "text": "el impuesto"
-        },
-        "right": {
-          "kind": "text",
-          "text": "tax"
-        }
-      },
-      {
-        "id": "d7c6bc03-b59b-44ae-8bbf-9ab96a2edf96",
-        "left": {
-          "kind": "text",
-          "text": "el incremento"
-        },
-        "right": {
-          "kind": "text",
-          "text": "increase"
-        }
-      },
-      {
-        "id": "8fa7f628-8ef0-4fed-b888-f20170a7a83d",
-        "left": {
-          "kind": "text",
-          "text": "el interino"
-        },
-        "right": {
-          "kind": "text",
-          "text": "supply teacher"
-        }
-      },
-      {
-        "id": "7fa6a149-2f5d-44ed-9313-7ea1084d32bc",
-        "left": {
-          "kind": "text",
-          "text": "el magisterio"
-        },
-        "right": {
-          "kind": "text",
-          "text": "teacher training"
-        }
-      },
-      {
-        "id": "5de38806-a674-45f3-bf99-81fc2f395f7b",
-        "left": {
-          "kind": "text",
-          "text": "la media"
-        },
-        "right": {
-          "kind": "text",
-          "text": "average"
-        }
-      },
-      {
-        "id": "8b61be14-5853-4d15-b78f-de47702c0436",
-        "left": {
-          "kind": "text",
-          "text": "memorizar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "learn by heart"
-        }
-      },
-      {
-        "id": "fe9e9cb4-1148-43e1-adb1-7929844ba6ee",
-        "left": {
-          "kind": "text",
-          "text": "la nómina"
-        },
-        "right": {
-          "kind": "text",
-          "text": "salary"
-        }
-      },
-      {
-        "id": "d82c84e0-130d-472e-8af7-13f6b084466d",
-        "left": {
-          "kind": "text",
-          "text": "la oposición"
-        },
-        "right": {
-          "kind": "text",
-          "text": "competitive civil service exam"
-        }
-      },
-      {
-        "id": "a16188df-1a9c-44e1-bb03-baab2cae7f4d",
-        "left": {
-          "kind": "text",
-          "text": "opositar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to take (exam)"
-        }
-      },
-      {
-        "id": "3b1f20c7-5f06-429d-9204-0f83d7d1e48f",
-        "left": {
-          "kind": "text",
-          "text": "el paro"
-        },
-        "right": {
-          "kind": "text",
-          "text": "unemployment"
-        }
-      },
-      {
-        "id": "83831e5c-8a02-469d-a0b4-db4c7d256095",
-        "left": {
-          "kind": "text",
-          "text": "la premisa"
-        },
-        "right": {
-          "kind": "text",
-          "text": "premise"
-        }
-      },
-      {
-        "id": "b251a195-34dc-40d0-a736-48c5ccae5919",
-        "left": {
-          "kind": "text",
-          "text": "el propietario"
-        },
-        "right": {
-          "kind": "text",
-          "text": "owner"
-        }
-      },
-      {
-        "id": "96518ece-98ca-4eeb-af5c-60056cce1f7d",
-        "left": {
-          "kind": "text",
-          "text": "la puntuación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "score"
-        }
-      },
-      {
-        "id": "c887ce17-943f-4650-8475-e84630e70819",
-        "left": {
-          "kind": "text",
-          "text": "recaudar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to collect"
-        }
-      },
-      {
-        "id": "73f9e4e0-e5b4-408f-8eb9-ace39b567dd0",
-        "left": {
-          "kind": "text",
-          "text": "rehusar (rehúso)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to reject, turn down"
-        }
-      },
-      {
-        "id": "b9b2daad-9973-4601-9ecd-5b1d377168be",
-        "left": {
-          "kind": "text",
-          "text": "el sobre"
-        },
-        "right": {
-          "kind": "text",
-          "text": "envelope"
-        }
-      },
-      {
-        "id": "fa08493e-e521-4d4f-8a9e-c967cd6438d6",
-        "left": {
-          "kind": "text",
-          "text": "sumar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to add up"
-        }
-      },
-      {
-        "id": "8d8d1a19-6ddf-46b0-b357-bce5e55fa35d",
-        "left": {
-          "kind": "text",
-          "text": "suponer (supongo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to suppose, imagine"
-        }
-      },
-      {
-        "id": "69078817-bfe1-41c2-ac77-fb39536f0dc1",
-        "left": {
-          "kind": "text",
-          "text": "el temario"
-        },
-        "right": {
-          "kind": "text",
-          "text": "syllabus, list of topics"
-        }
-      },
-      {
-        "id": "bd183634-baa9-4062-966a-a8941cbd5e2f",
-        "left": {
-          "kind": "text",
-          "text": "el transportista"
-        },
-        "right": {
-          "kind": "text",
-          "text": "haulier"
-        }
-      },
-      {
-        "id": "ed12cf80-e15f-4c4f-9184-4e499899eb03",
-        "left": {
-          "kind": "text",
-          "text": "la urbanización"
-        },
-        "right": {
-          "kind": "text",
-          "text": "housing estate"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish A Level Unidad 13 - Profundicemos en los temas 1 y 2: 13.2 El mundo del trabajo: dos extremos",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "acceder"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to move to"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "las afueras"
+    },
+    "right": {
+     "kind": "text",
+     "text": "outskirts"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "aprobar (apruebo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to pass (exam)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "arrancar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to start (often cars)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "bajo del radar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "beneath the radar"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "barajar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to shuffle"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la bata"
+    },
+    "right": {
+     "kind": "text",
+     "text": "dressing gown, lab coat"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la burbuja inmobiliaria"
+    },
+    "right": {
+     "kind": "text",
+     "text": "housing bubble"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "camino de"
+    },
+    "right": {
+     "kind": "text",
+     "text": "on the way to"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la carrera universitaria"
+    },
+    "right": {
+     "kind": "text",
+     "text": "degree course"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "echar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to sack"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la economía sumergida"
+    },
+    "right": {
+     "kind": "text",
+     "text": "black economy"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "empollar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to swot"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "escatimar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to skimp"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "estar (estoy) a la espera de"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to await"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "estar (estoy) pendiente de"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to expect, wait for"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la factura"
+    },
+    "right": {
+     "kind": "text",
+     "text": "bill"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el funcionario"
+    },
+    "right": {
+     "kind": "text",
+     "text": "civil servant"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Hacienda"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Treasury, Inland Revenue"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el imán"
+    },
+    "right": {
+     "kind": "text",
+     "text": "magnet"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el impuesto"
+    },
+    "right": {
+     "kind": "text",
+     "text": "tax"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el incremento"
+    },
+    "right": {
+     "kind": "text",
+     "text": "increase"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el interino"
+    },
+    "right": {
+     "kind": "text",
+     "text": "supply teacher"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el magisterio"
+    },
+    "right": {
+     "kind": "text",
+     "text": "teacher training"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la media"
+    },
+    "right": {
+     "kind": "text",
+     "text": "average"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "memorizar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "learn by heart"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la nómina"
+    },
+    "right": {
+     "kind": "text",
+     "text": "salary"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la oposición"
+    },
+    "right": {
+     "kind": "text",
+     "text": "competitive civil service exam"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "opositar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to take (exam)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el paro"
+    },
+    "right": {
+     "kind": "text",
+     "text": "unemployment"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la premisa"
+    },
+    "right": {
+     "kind": "text",
+     "text": "premise"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el propietario"
+    },
+    "right": {
+     "kind": "text",
+     "text": "owner"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la puntuación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "score"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "recaudar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to collect"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "rehusar (rehúso)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to reject, turn down"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el sobre"
+    },
+    "right": {
+     "kind": "text",
+     "text": "envelope"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sumar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to add up"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "suponer (supongo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to suppose, imagine"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el temario"
+    },
+    "right": {
+     "kind": "text",
+     "text": "syllabus, list of topics"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el transportista"
+    },
+    "right": {
+     "kind": "text",
+     "text": "haulier"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la urbanización"
+    },
+    "right": {
+     "kind": "text",
+     "text": "housing estate"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

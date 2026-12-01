@@ -1,1337 +1,1214 @@
 {
-  "set": {
-    "id": "9c9b6840-0511-4681-be61-ecb26c2bc8e8",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish A Level Unidad 1 - Los cambios en la estructura familiar: 1.2 ¿Vivir juntos o casarse?",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "65e44a77-e64c-4e75-b7a7-45d5581b4464",
-        "left": {
-          "kind": "text",
-          "text": "actualmente"
-        },
-        "right": {
-          "kind": "text",
-          "text": "nowadays"
-        }
-      },
-      {
-        "id": "ab9666b9-9389-4309-b073-5647b2a7e74f",
-        "left": {
-          "kind": "text",
-          "text": "la adopción"
-        },
-        "right": {
-          "kind": "text",
-          "text": "adoption"
-        }
-      },
-      {
-        "id": "56d03557-c8d5-4a65-9145-4ee6c6212e21",
-        "left": {
-          "kind": "text",
-          "text": "afeitarse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to shave (oneself)"
-        }
-      },
-      {
-        "id": "40a79596-744c-4802-8e53-61dbe32fa875",
-        "left": {
-          "kind": "text",
-          "text": "el alcalde"
-        },
-        "right": {
-          "kind": "text",
-          "text": "mayor"
-        }
-      },
-      {
-        "id": "84cf6674-09f4-4841-ba81-6410d073b213",
-        "left": {
-          "kind": "text",
-          "text": "el anillo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "ring"
-        }
-      },
-      {
-        "id": "24b5280f-8547-4c18-859a-6d74e9428521",
-        "left": {
-          "kind": "text",
-          "text": "anunciar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to announce"
-        }
-      },
-      {
-        "id": "175bc07d-6d4f-48bb-8507-25f9c0f925aa",
-        "left": {
-          "kind": "text",
-          "text": "apoyar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to support, back"
-        }
-      },
-      {
-        "id": "5f183ad4-e028-4359-826f-d982ed2e2447",
-        "left": {
-          "kind": "text",
-          "text": "la aprobación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "approval"
-        }
-      },
-      {
-        "id": "9d38520c-a6d2-4740-9458-0921b4e0d343",
-        "left": {
-          "kind": "text",
-          "text": "atestiguar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to confirm"
-        }
-      },
-      {
-        "id": "7f331558-4d03-42df-82b8-f23d036dc7f3",
-        "left": {
-          "kind": "text",
-          "text": "el ayuntamiento"
-        },
-        "right": {
-          "kind": "text",
-          "text": "town hall"
-        }
-      },
-      {
-        "id": "af0ffdc2-3f40-4b0f-831a-f116af42d780",
-        "left": {
-          "kind": "text",
-          "text": "una barrera milenaria"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a thousand-year-old barrier"
-        }
-      },
-      {
-        "id": "ef6c7c99-99e6-4f44-bb82-0eb3a17b8329",
-        "left": {
-          "kind": "text",
-          "text": "la boda"
-        },
-        "right": {
-          "kind": "text",
-          "text": "wedding"
-        }
-      },
-      {
-        "id": "21f2f8e7-04ea-4904-8438-8c7994630e8b",
-        "left": {
-          "kind": "text",
-          "text": "casar a alguien"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to marry someone"
-        }
-      },
-      {
-        "id": "27b14056-e253-47b9-a436-dc06dd3b7c33",
-        "left": {
-          "kind": "text",
-          "text": "casarse de penalti"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be a shotgun wedding"
-        }
-      },
-      {
-        "id": "f52f56cd-d6bb-4892-b577-1a82c50737c6",
-        "left": {
-          "kind": "text",
-          "text": "Chueca"
-        },
-        "right": {
-          "kind": "text",
-          "text": "gay-friendly district in Madrid"
-        }
-      },
-      {
-        "id": "5b2c1d69-e52a-4cf8-ba78-55c2b0993651",
-        "left": {
-          "kind": "text",
-          "text": "la cohabitación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "cohabitation"
-        }
-      },
-      {
-        "id": "d6c1ec01-5da6-4ba1-b1fe-673864767923",
-        "left": {
-          "kind": "text",
-          "text": "comprometerse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to become engaged to"
-        }
-      },
-      {
-        "id": "f3075734-ce9d-4754-a2ee-55bb7f34f5fe",
-        "left": {
-          "kind": "text",
-          "text": "el compromiso"
-        },
-        "right": {
-          "kind": "text",
-          "text": "engagement"
-        }
-      },
-      {
-        "id": "bda8ce4c-7b95-4ff6-9630-03660d0c1e96",
-        "left": {
-          "kind": "text",
-          "text": "el conflicto"
-        },
-        "right": {
-          "kind": "text",
-          "text": "conflict"
-        }
-      },
-      {
-        "id": "f8b0c660-d309-4213-b3d4-b2fad3fa1a56",
-        "left": {
-          "kind": "text",
-          "text": "congeniar con alguien"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to understand (each other) well"
-        }
-      },
-      {
-        "id": "7df0ae08-6e76-4d2a-b05b-396d2110bbde",
-        "left": {
-          "kind": "text",
-          "text": "conocer(se) (me conozco)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to meet"
-        }
-      },
-      {
-        "id": "1d7eaa51-ce2c-4b96-8729-536d516d51de",
-        "left": {
-          "kind": "text",
-          "text": "el consejero"
-        },
-        "right": {
-          "kind": "text",
-          "text": "counsellor"
-        }
-      },
-      {
-        "id": "c4963c09-54d5-4bd0-b054-e1442fdd8cba",
-        "left": {
-          "kind": "text",
-          "text": "contra natura"
-        },
-        "right": {
-          "kind": "text",
-          "text": "against nature"
-        }
-      },
-      {
-        "id": "140b3a74-ef18-4e39-a93f-b93c4071bdf8",
-        "left": {
-          "kind": "text",
-          "text": "crecer (crezco)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to increase"
-        }
-      },
-      {
-        "id": "7d6a315e-670a-4dd7-956a-d4f657bc17aa",
-        "left": {
-          "kind": "text",
-          "text": "la creencia religiosa"
-        },
-        "right": {
-          "kind": "text",
-          "text": "religious belief"
-        }
-      },
-      {
-        "id": "9b787510-0a72-44ba-bad4-8d293d88d686",
-        "left": {
-          "kind": "text",
-          "text": "el/la cuñado/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "brother-in-law/daughter-in law"
-        }
-      },
-      {
-        "id": "a4e6aa05-6d4a-4242-b479-f2701cad29f3",
-        "left": {
-          "kind": "text",
-          "text": "el cura"
-        },
-        "right": {
-          "kind": "text",
-          "text": "priest"
-        }
-      },
-      {
-        "id": "4917bbd8-8fc5-4a6e-9889-0736622e2335",
-        "left": {
-          "kind": "text",
-          "text": "el cursillo matrimonial"
-        },
-        "right": {
-          "kind": "text",
-          "text": "short course in preparation for marriage"
-        }
-      },
-      {
-        "id": "5b6a0198-c452-456c-bbc8-8a7b48b8cc62",
-        "left": {
-          "kind": "text",
-          "text": "la dama de honor"
-        },
-        "right": {
-          "kind": "text",
-          "text": "bridesmaid"
-        }
-      },
-      {
-        "id": "649fbee8-2047-4581-8e30-2320d728decc",
-        "left": {
-          "kind": "text",
-          "text": "depilarse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to remove hair, to pluck, to wax"
-        }
-      },
-      {
-        "id": "0531ae5f-6253-4836-933b-931ac4659e6b",
-        "left": {
-          "kind": "text",
-          "text": "los derechos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "rights"
-        }
-      },
-      {
-        "id": "5cb548d2-3f93-49bd-982c-2a4035b51731",
-        "left": {
-          "kind": "text",
-          "text": "descender (desciendo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to go down/ decline"
-        }
-      },
-      {
-        "id": "004bf182-e624-4988-8190-b7f372889d50",
-        "left": {
-          "kind": "text",
-          "text": "desear hijos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to want a family"
-        }
-      },
-      {
-        "id": "ca0beea9-e01f-46b2-8171-28ee90d54e76",
-        "left": {
-          "kind": "text",
-          "text": "la desigualdad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "inequality"
-        }
-      },
-      {
-        "id": "b74097d2-e33b-4e2a-aac9-b3e2ccf4aa00",
-        "left": {
-          "kind": "text",
-          "text": "el día de la boda"
-        },
-        "right": {
-          "kind": "text",
-          "text": "wedding day"
-        }
-      },
-      {
-        "id": "3421fdc4-2010-42f3-be00-95bed6dcfc15",
-        "left": {
-          "kind": "text",
-          "text": "la discusión"
-        },
-        "right": {
-          "kind": "text",
-          "text": "argument"
-        }
-      },
-      {
-        "id": "cfffba49-fdda-4581-ab81-0121746be2d9",
-        "left": {
-          "kind": "text",
-          "text": "dispararse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to shoot up"
-        }
-      },
-      {
-        "id": "96e1ea3f-f7de-4eea-ad33-4136e7e008b0",
-        "left": {
-          "kind": "text",
-          "text": "el divorcio"
-        },
-        "right": {
-          "kind": "text",
-          "text": "divorce"
-        }
-      },
-      {
-        "id": "f5d2524b-0954-4cb2-961b-cfbdf5f628a9",
-        "left": {
-          "kind": "text",
-          "text": "durar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to last (for)"
-        }
-      },
-      {
-        "id": "79262c74-f5bf-4965-8434-3909550abb2c",
-        "left": {
-          "kind": "text",
-          "text": "duradero"
-        },
-        "right": {
-          "kind": "text",
-          "text": "long-lasting"
-        }
-      },
-      {
-        "id": "63770748-fff2-4fca-ad27-7343f96f8ad7",
-        "left": {
-          "kind": "text",
-          "text": "emigrar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to emigrate"
-        }
-      },
-      {
-        "id": "df701947-c4f9-43a1-9aa8-f1a9b8837ba1",
-        "left": {
-          "kind": "text",
-          "text": "enamorarse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to fall in love"
-        }
-      },
-      {
-        "id": "c843c525-35ff-48fe-9873-24a6fcea19a9",
-        "left": {
-          "kind": "text",
-          "text": "encariñarse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to grow fond of"
-        }
-      },
-      {
-        "id": "2469fee0-ebab-48d1-b9b7-3b9b7a19e2cb",
-        "left": {
-          "kind": "text",
-          "text": "entenderse (entiendo) bien/mal"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to get on well /badly"
-        }
-      },
-      {
-        "id": "ceab6eff-acc3-42f4-af31-caa6878822b9",
-        "left": {
-          "kind": "text",
-          "text": "envejecer (envejezco)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to age, get old"
-        }
-      },
-      {
-        "id": "9615eb3a-86de-4c6b-9b9b-9ff14e6f99d1",
-        "left": {
-          "kind": "text",
-          "text": "la estabilidad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "stability"
-        }
-      },
-      {
-        "id": "a19d593d-76cf-49e1-b4be-9c3cc4f60ea8",
-        "left": {
-          "kind": "text",
-          "text": "la esterilidad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "sterility"
-        }
-      },
-      {
-        "id": "e5de663e-fc5c-4520-a165-73bcb66379c5",
-        "left": {
-          "kind": "text",
-          "text": "la esposa"
-        },
-        "right": {
-          "kind": "text",
-          "text": "wife"
-        }
-      },
-      {
-        "id": "9673c38c-daf6-415b-a85d-f81261fa504e",
-        "left": {
-          "kind": "text",
-          "text": "estar (estoy) enamorado de"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be in love with"
-        }
-      },
-      {
-        "id": "7be6f0a2-1634-472f-840d-d300a7be337b",
-        "left": {
-          "kind": "text",
-          "text": "estar (estoy) por los suelos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be extremely low"
-        }
-      },
-      {
-        "id": "e40ab9fc-7197-4b01-b010-f9994b994f09",
-        "left": {
-          "kind": "text",
-          "text": "la etapa"
-        },
-        "right": {
-          "kind": "text",
-          "text": "stage, phase"
-        }
-      },
-      {
-        "id": "73701e1e-605d-45ba-8d35-601f215c92a3",
-        "left": {
-          "kind": "text",
-          "text": "la falta (de)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "lack (of)"
-        }
-      },
-      {
-        "id": "dd86f22e-de37-4119-8018-323ece861505",
-        "left": {
-          "kind": "text",
-          "text": "la familia política"
-        },
-        "right": {
-          "kind": "text",
-          "text": "the in-laws"
-        }
-      },
-      {
-        "id": "6bbf6409-8678-4822-a62c-79ed21b8e436",
-        "left": {
-          "kind": "text",
-          "text": "la fecundación in vitro"
-        },
-        "right": {
-          "kind": "text",
-          "text": "IVF"
-        }
-      },
-      {
-        "id": "bd97aa46-4536-4a88-b1ac-9122786d04a4",
-        "left": {
-          "kind": "text",
-          "text": "la fecundidad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "fertility"
-        }
-      },
-      {
-        "id": "c7f33f62-c5d1-481c-b526-6ad9d07e4a60",
-        "left": {
-          "kind": "text",
-          "text": "formar una familia"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to start a family"
-        }
-      },
-      {
-        "id": "6de0d1f3-429b-4ba2-a5ae-082c1f0417a2",
-        "left": {
-          "kind": "text",
-          "text": "los gemelos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "twins"
-        }
-      },
-      {
-        "id": "6f834742-8918-4816-afed-013b4dab2a45",
-        "left": {
-          "kind": "text",
-          "text": "la generación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "generation"
-        }
-      },
-      {
-        "id": "f7a07a0d-eff7-45b3-ae03-b831711bc3ac",
-        "left": {
-          "kind": "text",
-          "text": "la herencia"
-        },
-        "right": {
-          "kind": "text",
-          "text": "inheritance"
-        }
-      },
-      {
-        "id": "90fe9f93-16ae-46ca-8018-d607fa041229",
-        "left": {
-          "kind": "text",
-          "text": "el/la hermanastro/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "stepbrother/stepdaughter"
-        }
-      },
-      {
-        "id": "e8993ac8-d712-4d5e-bf26-5eb42b39dc47",
-        "left": {
-          "kind": "text",
-          "text": "heterosexual"
-        },
-        "right": {
-          "kind": "text",
-          "text": "heterosexual"
-        }
-      },
-      {
-        "id": "bd06e43c-5f31-4f6d-981b-bceb9af2a38b",
-        "left": {
-          "kind": "text",
-          "text": "el/la hijastro/hijastra"
-        },
-        "right": {
-          "kind": "text",
-          "text": "stepson/stepdaughter"
-        }
-      },
-      {
-        "id": "111e609d-1e93-4905-bcc4-f313bc7b86a8",
-        "left": {
-          "kind": "text",
-          "text": "el/la hijo/a único/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "only child"
-        }
-      },
-      {
-        "id": "743dabd0-83cb-44c9-892d-cae2761061f8",
-        "left": {
-          "kind": "text",
-          "text": "incrementarse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to increase"
-        }
-      },
-      {
-        "id": "d6317f54-2e17-4a88-b517-6d60f67d0240",
-        "left": {
-          "kind": "text",
-          "text": "la intimidad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "intimacy"
-        }
-      },
-      {
-        "id": "db1970b7-8705-4a8b-a28c-bd3e5310d951",
-        "left": {
-          "kind": "text",
-          "text": "el juez de paz"
-        },
-        "right": {
-          "kind": "text",
-          "text": "justice of the peace (JP)"
-        }
-      },
-      {
-        "id": "d6081e27-5ce9-41d5-b72e-5737a4e8a874",
-        "left": {
-          "kind": "text",
-          "text": "el juzgado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "magistrate’s court"
-        }
-      },
-      {
-        "id": "084e66e2-f137-4d71-9085-3a5b4032875c",
-        "left": {
-          "kind": "text",
-          "text": "la labor"
-        },
-        "right": {
-          "kind": "text",
-          "text": "work"
-        }
-      },
-      {
-        "id": "4bc18081-889e-46cb-972f-77e330187d21",
-        "left": {
-          "kind": "text",
-          "text": "la legislación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "legislation"
-        }
-      },
-      {
-        "id": "88729366-04d7-4de1-a79e-c838f3163fa7",
-        "left": {
-          "kind": "text",
-          "text": "la lesbiana"
-        },
-        "right": {
-          "kind": "text",
-          "text": "lesbian"
-        }
-      },
-      {
-        "id": "7b086f62-01a2-4b4b-9d61-76675ae84508",
-        "left": {
-          "kind": "text",
-          "text": "la ley misma"
-        },
-        "right": {
-          "kind": "text",
-          "text": "the law itself"
-        }
-      },
-      {
-        "id": "530c69f3-1ab7-48fc-aef9-7a81c7bb5ef4",
-        "left": {
-          "kind": "text",
-          "text": "llevar conviviendo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to have been living together for"
-        }
-      },
-      {
-        "id": "422d919b-4a7a-49ed-819c-f7c39542e8f6",
-        "left": {
-          "kind": "text",
-          "text": "llevarse (me llevo) muy bien/mal con"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to get on well/badly with"
-        }
-      },
-      {
-        "id": "58eb07f7-3121-4da2-bd3f-8b40a1cd57c4",
-        "left": {
-          "kind": "text",
-          "text": "matrimonial"
-        },
-        "right": {
-          "kind": "text",
-          "text": "marital, matrimonial"
-        }
-      },
-      {
-        "id": "4db18edc-66c6-49f5-af6d-84d57f2f4e98",
-        "left": {
-          "kind": "text",
-          "text": "el matrimonio civil"
-        },
-        "right": {
-          "kind": "text",
-          "text": "civil marriage"
-        }
-      },
-      {
-        "id": "9641b0c4-d384-4466-b016-c5182cc147f7",
-        "left": {
-          "kind": "text",
-          "text": "el matrimonio del mismo sexo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "same-sex marriage"
-        }
-      },
-      {
-        "id": "03ad62d9-a176-4de3-8c0d-501b682fe3b3",
-        "left": {
-          "kind": "text",
-          "text": "el matrimonio religioso"
-        },
-        "right": {
-          "kind": "text",
-          "text": "religious marriage"
-        }
-      },
-      {
-        "id": "f104fc78-759b-4c6d-a171-e67aea121d9f",
-        "left": {
-          "kind": "text",
-          "text": "los mellizos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "non-identical twin"
-        }
-      },
-      {
-        "id": "df1f1d84-4a2d-46bd-adba-e9a3435413dd",
-        "left": {
-          "kind": "text",
-          "text": "la mentalidad obsoleta"
-        },
-        "right": {
-          "kind": "text",
-          "text": "obsolete mentality"
-        }
-      },
-      {
-        "id": "7b2ddc16-6e18-4c4b-9cda-f9db44ed6e0c",
-        "left": {
-          "kind": "text",
-          "text": "el miembro"
-        },
-        "right": {
-          "kind": "text",
-          "text": "member"
-        }
-      },
-      {
-        "id": "bb003e0b-8189-4623-8164-2ba3433bef4f",
-        "left": {
-          "kind": "text",
-          "text": "la militancia"
-        },
-        "right": {
-          "kind": "text",
-          "text": "solidarity"
-        }
-      },
-      {
-        "id": "464a4682-c306-48e7-8e27-9fd207a1338e",
-        "left": {
-          "kind": "text",
-          "text": "morir (muero)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to die (off)"
-        }
-      },
-      {
-        "id": "c871a4a4-cdbb-4c9c-b4a6-ae10c01e8ce2",
-        "left": {
-          "kind": "text",
-          "text": "nacer (nazco)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be born"
-        }
-      },
-      {
-        "id": "053dcb78-1916-4321-93d6-83c170db1dac",
-        "left": {
-          "kind": "text",
-          "text": "la natalidad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "birth rate"
-        }
-      },
-      {
-        "id": "9fc22620-ec8e-4c50-bd98-b074bfaede31",
-        "left": {
-          "kind": "text",
-          "text": "el noviazgo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "engagement period"
-        }
-      },
-      {
-        "id": "9a7ab696-ed55-4a5e-b307-637b1c8be3af",
-        "left": {
-          "kind": "text",
-          "text": "la nuera"
-        },
-        "right": {
-          "kind": "text",
-          "text": "daughter-in-law"
-        }
-      },
-      {
-        "id": "021ce398-0ba0-4b21-89cb-04356ca8b644",
-        "left": {
-          "kind": "text",
-          "text": "la nupcialidad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "marriage rate (in statistics)"
-        }
-      },
-      {
-        "id": "df759133-bfae-4d8a-aa0b-f9e01bcabfac",
-        "left": {
-          "kind": "text",
-          "text": "la orientación sexual"
-        },
-        "right": {
-          "kind": "text",
-          "text": "sexual orientation"
-        }
-      },
-      {
-        "id": "cdfbe9e0-f45c-4dce-8ff8-409c454a992d",
-        "left": {
-          "kind": "text",
-          "text": "el padrino"
-        },
-        "right": {
-          "kind": "text",
-          "text": "best man, godfather"
-        }
-      },
-      {
-        "id": "b5390038-be65-404e-92c3-eb3ebc26321b",
-        "left": {
-          "kind": "text",
-          "text": "la pareja de hecho"
-        },
-        "right": {
-          "kind": "text",
-          "text": "domestic partnership"
-        }
-      },
-      {
-        "id": "670186fc-f378-401c-be40-253f14768ee4",
-        "left": {
-          "kind": "text",
-          "text": "la pensión alimenticia"
-        },
-        "right": {
-          "kind": "text",
-          "text": "child support"
-        }
-      },
-      {
-        "id": "8c47aa74-a7d2-4e2b-85e4-9e25539ecf37",
-        "left": {
-          "kind": "text",
-          "text": "la petición de mano"
-        },
-        "right": {
-          "kind": "text",
-          "text": "marriage proposal"
-        }
-      },
-      {
-        "id": "ff6ba941-4d41-4825-a219-3692fe18be20",
-        "left": {
-          "kind": "text",
-          "text": "(en) picado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "plummeting"
-        }
-      },
-      {
-        "id": "a52bd33d-2f76-4e89-839b-4c44a4057551",
-        "left": {
-          "kind": "text",
-          "text": "la población"
-        },
-        "right": {
-          "kind": "text",
-          "text": "population"
-        }
-      },
-      {
-        "id": "b498d05a-278f-4029-9253-62fa8254d0c6",
-        "left": {
-          "kind": "text",
-          "text": "por desgracia"
-        },
-        "right": {
-          "kind": "text",
-          "text": "unfortunately"
-        }
-      },
-      {
-        "id": "d3b20962-050a-4352-b034-ca328d881c2a",
-        "left": {
-          "kind": "text",
-          "text": "la profesión"
-        },
-        "right": {
-          "kind": "text",
-          "text": "profession, job"
-        }
-      },
-      {
-        "id": "39abe89c-f63b-4199-9ddd-9909bbdc37cc",
-        "left": {
-          "kind": "text",
-          "text": "la promiscuidad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "promiscuity"
-        }
-      },
-      {
-        "id": "6e1cb5ea-8f48-4626-97ad-870afd60d790",
-        "left": {
-          "kind": "text",
-          "text": "quedarse soltero/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to remain single"
-        }
-      },
-      {
-        "id": "ca9fba6b-4037-489e-81be-8e3c842ee3e5",
-        "left": {
-          "kind": "text",
-          "text": "recién casado/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "recently married"
-        }
-      },
-      {
-        "id": "8b1ea21f-1bb5-41a5-a7b6-c6b65f62bdd8",
-        "left": {
-          "kind": "text",
-          "text": "reconocido"
-        },
-        "right": {
-          "kind": "text",
-          "text": "recognised"
-        }
-      },
-      {
-        "id": "7096f780-95b9-4c89-ae66-e1e182255d16",
-        "left": {
-          "kind": "text",
-          "text": "la relación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "relationship"
-        }
-      },
-      {
-        "id": "0b770021-4760-4119-977c-5b6e8c18a864",
-        "left": {
-          "kind": "text",
-          "text": "el respeto"
-        },
-        "right": {
-          "kind": "text",
-          "text": "respect"
-        }
-      },
-      {
-        "id": "870f4452-acf0-4db8-8bee-71c0996e02ed",
-        "left": {
-          "kind": "text",
-          "text": "salir (salgo) del armario"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to come out of the closet"
-        }
-      },
-      {
-        "id": "feae7ba8-fac7-4795-a495-d2031c30c99a",
-        "left": {
-          "kind": "text",
-          "text": "sentirse (me siento) solo/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to feel lonely"
-        }
-      },
-      {
-        "id": "16620f3c-4f8c-4040-9bef-171a3de2dba1",
-        "left": {
-          "kind": "text",
-          "text": "la separación de bienes"
-        },
-        "right": {
-          "kind": "text",
-          "text": "separate property"
-        }
-      },
-      {
-        "id": "733abc7d-e1f4-443f-bd8d-087620620c70",
-        "left": {
-          "kind": "text",
-          "text": "el sistema público de pensión"
-        },
-        "right": {
-          "kind": "text",
-          "text": "public pensions system"
-        }
-      },
-      {
-        "id": "78951e0f-0d16-4acb-b8e0-3801b6d3fb15",
-        "left": {
-          "kind": "text",
-          "text": "el/la suegro/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "father-in-law/mother-in-law"
-        }
-      },
-      {
-        "id": "19a9c83a-a882-4bef-b2c2-46a24995697d",
-        "left": {
-          "kind": "text",
-          "text": "la tasa de natalidad/fecundidad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "birth/fertility rate"
-        }
-      },
-      {
-        "id": "52b6dff9-ae42-4fb7-ba4d-5482ed07b7d6",
-        "left": {
-          "kind": "text",
-          "text": "el temor"
-        },
-        "right": {
-          "kind": "text",
-          "text": "fear"
-        }
-      },
-      {
-        "id": "bb46676b-bde9-463e-ac8c-3ac1ce3b0358",
-        "left": {
-          "kind": "text",
-          "text": "la tendencia"
-        },
-        "right": {
-          "kind": "text",
-          "text": "tendency"
-        }
-      },
-      {
-        "id": "94782f84-23ae-4757-a4bc-84b5506b991a",
-        "left": {
-          "kind": "text",
-          "text": "tener (tengo) celos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to feel jealous"
-        }
-      },
-      {
-        "id": "c7d9dece-5bff-4696-bf5c-1da26955476d",
-        "left": {
-          "kind": "text",
-          "text": "tener (tengo) familia"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to have a family"
-        }
-      },
-      {
-        "id": "ba2ebbf0-f499-48f5-ad3f-041f2a8ce9f4",
-        "left": {
-          "kind": "text",
-          "text": "tener (tengo) derecho a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to have the right to"
-        }
-      },
-      {
-        "id": "3fe7cfda-b313-4747-a489-cd04638ef854",
-        "left": {
-          "kind": "text",
-          "text": "el vestido de novia"
-        },
-        "right": {
-          "kind": "text",
-          "text": "wedding dress"
-        }
-      },
-      {
-        "id": "d5721b07-cd6a-45e6-bb48-7be5cf73f4f2",
-        "left": {
-          "kind": "text",
-          "text": "el vivir juntos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "living together"
-        }
-      },
-      {
-        "id": "b69c7b73-3455-40c7-9140-df78dd894a7d",
-        "left": {
-          "kind": "text",
-          "text": "la valentía"
-        },
-        "right": {
-          "kind": "text",
-          "text": "courage"
-        }
-      },
-      {
-        "id": "81922e62-b591-41cc-b67c-53c90fa3320d",
-        "left": {
-          "kind": "text",
-          "text": "el valor tradicional"
-        },
-        "right": {
-          "kind": "text",
-          "text": "traditional value"
-        }
-      },
-      {
-        "id": "c3a7f606-83c9-4013-bccf-be00ad018661",
-        "left": {
-          "kind": "text",
-          "text": "el vello"
-        },
-        "right": {
-          "kind": "text",
-          "text": "body hair"
-        }
-      },
-      {
-        "id": "873a6950-785a-4096-9617-492af18f52b2",
-        "left": {
-          "kind": "text",
-          "text": "vivir y dejar vivir"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to live and let live"
-        }
-      },
-      {
-        "id": "225a2bd0-2ab7-40b0-9f3e-3762de743c6c",
-        "left": {
-          "kind": "text",
-          "text": "el yerno"
-        },
-        "right": {
-          "kind": "text",
-          "text": "son-in-law"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish A Level Unidad 1 - Los cambios en la estructura familiar: 1.2 ¿Vivir juntos o casarse?",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "actualmente"
+    },
+    "right": {
+     "kind": "text",
+     "text": "nowadays"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la adopción"
+    },
+    "right": {
+     "kind": "text",
+     "text": "adoption"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "afeitarse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to shave (oneself)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el alcalde"
+    },
+    "right": {
+     "kind": "text",
+     "text": "mayor"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el anillo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "ring"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "anunciar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to announce"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "apoyar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to support, back"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la aprobación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "approval"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "atestiguar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to confirm"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el ayuntamiento"
+    },
+    "right": {
+     "kind": "text",
+     "text": "town hall"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "una barrera milenaria"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a thousand-year-old barrier"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la boda"
+    },
+    "right": {
+     "kind": "text",
+     "text": "wedding"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "casar a alguien"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to marry someone"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "casarse de penalti"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be a shotgun wedding"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Chueca"
+    },
+    "right": {
+     "kind": "text",
+     "text": "gay-friendly district in Madrid"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la cohabitación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "cohabitation"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "comprometerse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to become engaged to"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el compromiso"
+    },
+    "right": {
+     "kind": "text",
+     "text": "engagement"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el conflicto"
+    },
+    "right": {
+     "kind": "text",
+     "text": "conflict"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "congeniar con alguien"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to understand (each other) well"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "conocer(se) (me conozco)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to meet"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el consejero"
+    },
+    "right": {
+     "kind": "text",
+     "text": "counsellor"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "contra natura"
+    },
+    "right": {
+     "kind": "text",
+     "text": "against nature"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "crecer (crezco)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to increase"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la creencia religiosa"
+    },
+    "right": {
+     "kind": "text",
+     "text": "religious belief"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el/la cuñado/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "brother-in-law/daughter-in law"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el cura"
+    },
+    "right": {
+     "kind": "text",
+     "text": "priest"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el cursillo matrimonial"
+    },
+    "right": {
+     "kind": "text",
+     "text": "short course in preparation for marriage"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la dama de honor"
+    },
+    "right": {
+     "kind": "text",
+     "text": "bridesmaid"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "depilarse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to remove hair, to pluck, to wax"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "los derechos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "rights"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "descender (desciendo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to go down/ decline"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "desear hijos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to want a family"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la desigualdad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "inequality"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el día de la boda"
+    },
+    "right": {
+     "kind": "text",
+     "text": "wedding day"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la discusión"
+    },
+    "right": {
+     "kind": "text",
+     "text": "argument"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "dispararse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to shoot up"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el divorcio"
+    },
+    "right": {
+     "kind": "text",
+     "text": "divorce"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "durar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to last (for)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "duradero"
+    },
+    "right": {
+     "kind": "text",
+     "text": "long-lasting"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "emigrar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to emigrate"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "enamorarse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to fall in love"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "encariñarse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to grow fond of"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "entenderse (entiendo) bien/mal"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to get on well /badly"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "envejecer (envejezco)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to age, get old"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la estabilidad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "stability"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la esterilidad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "sterility"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la esposa"
+    },
+    "right": {
+     "kind": "text",
+     "text": "wife"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "estar (estoy) enamorado de"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be in love with"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "estar (estoy) por los suelos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be extremely low"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la etapa"
+    },
+    "right": {
+     "kind": "text",
+     "text": "stage, phase"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la falta (de)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "lack (of)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la familia política"
+    },
+    "right": {
+     "kind": "text",
+     "text": "the in-laws"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la fecundación in vitro"
+    },
+    "right": {
+     "kind": "text",
+     "text": "IVF"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la fecundidad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "fertility"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "formar una familia"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to start a family"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "los gemelos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "twins"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la generación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "generation"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la herencia"
+    },
+    "right": {
+     "kind": "text",
+     "text": "inheritance"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el/la hermanastro/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "stepbrother/stepdaughter"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "heterosexual"
+    },
+    "right": {
+     "kind": "text",
+     "text": "heterosexual"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el/la hijastro/hijastra"
+    },
+    "right": {
+     "kind": "text",
+     "text": "stepson/stepdaughter"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el/la hijo/a único/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "only child"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "incrementarse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to increase"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la intimidad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "intimacy"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el juez de paz"
+    },
+    "right": {
+     "kind": "text",
+     "text": "justice of the peace (JP)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el juzgado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "magistrate’s court"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la labor"
+    },
+    "right": {
+     "kind": "text",
+     "text": "work"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la legislación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "legislation"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la lesbiana"
+    },
+    "right": {
+     "kind": "text",
+     "text": "lesbian"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la ley misma"
+    },
+    "right": {
+     "kind": "text",
+     "text": "the law itself"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "llevar conviviendo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to have been living together for"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "llevarse (me llevo) muy bien/mal con"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to get on well/badly with"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "matrimonial"
+    },
+    "right": {
+     "kind": "text",
+     "text": "marital, matrimonial"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el matrimonio civil"
+    },
+    "right": {
+     "kind": "text",
+     "text": "civil marriage"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el matrimonio del mismo sexo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "same-sex marriage"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el matrimonio religioso"
+    },
+    "right": {
+     "kind": "text",
+     "text": "religious marriage"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "los mellizos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "non-identical twin"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la mentalidad obsoleta"
+    },
+    "right": {
+     "kind": "text",
+     "text": "obsolete mentality"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el miembro"
+    },
+    "right": {
+     "kind": "text",
+     "text": "member"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la militancia"
+    },
+    "right": {
+     "kind": "text",
+     "text": "solidarity"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "morir (muero)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to die (off)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "nacer (nazco)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be born"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la natalidad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "birth rate"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el noviazgo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "engagement period"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la nuera"
+    },
+    "right": {
+     "kind": "text",
+     "text": "daughter-in-law"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la nupcialidad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "marriage rate (in statistics)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la orientación sexual"
+    },
+    "right": {
+     "kind": "text",
+     "text": "sexual orientation"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el padrino"
+    },
+    "right": {
+     "kind": "text",
+     "text": "best man, godfather"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la pareja de hecho"
+    },
+    "right": {
+     "kind": "text",
+     "text": "domestic partnership"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la pensión alimenticia"
+    },
+    "right": {
+     "kind": "text",
+     "text": "child support"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la petición de mano"
+    },
+    "right": {
+     "kind": "text",
+     "text": "marriage proposal"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(en) picado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "plummeting"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la población"
+    },
+    "right": {
+     "kind": "text",
+     "text": "population"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "por desgracia"
+    },
+    "right": {
+     "kind": "text",
+     "text": "unfortunately"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la profesión"
+    },
+    "right": {
+     "kind": "text",
+     "text": "profession, job"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la promiscuidad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "promiscuity"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "quedarse soltero/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to remain single"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "recién casado/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "recently married"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "reconocido"
+    },
+    "right": {
+     "kind": "text",
+     "text": "recognised"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la relación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "relationship"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el respeto"
+    },
+    "right": {
+     "kind": "text",
+     "text": "respect"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "salir (salgo) del armario"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to come out of the closet"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sentirse (me siento) solo/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to feel lonely"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la separación de bienes"
+    },
+    "right": {
+     "kind": "text",
+     "text": "separate property"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el sistema público de pensión"
+    },
+    "right": {
+     "kind": "text",
+     "text": "public pensions system"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el/la suegro/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "father-in-law/mother-in-law"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la tasa de natalidad/fecundidad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "birth/fertility rate"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el temor"
+    },
+    "right": {
+     "kind": "text",
+     "text": "fear"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la tendencia"
+    },
+    "right": {
+     "kind": "text",
+     "text": "tendency"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tener (tengo) celos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to feel jealous"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tener (tengo) familia"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to have a family"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tener (tengo) derecho a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to have the right to"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el vestido de novia"
+    },
+    "right": {
+     "kind": "text",
+     "text": "wedding dress"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el vivir juntos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "living together"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la valentía"
+    },
+    "right": {
+     "kind": "text",
+     "text": "courage"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el valor tradicional"
+    },
+    "right": {
+     "kind": "text",
+     "text": "traditional value"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el vello"
+    },
+    "right": {
+     "kind": "text",
+     "text": "body hair"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "vivir y dejar vivir"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to live and let live"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el yerno"
+    },
+    "right": {
+     "kind": "text",
+     "text": "son-in-law"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

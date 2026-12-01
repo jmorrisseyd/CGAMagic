@@ -1,83 +1,74 @@
 {
-  "set": {
-    "id": "dedd2397-63da-4bc9-bd6f-86f38f247054",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 7 Module 5: ¿Con qué frecuencia? (How often?)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "217c1cab-8cae-4191-9ed4-72874b848949",
-        "left": {
-          "kind": "text",
-          "text": "todos los días"
-        },
-        "right": {
-          "kind": "text",
-          "text": "every day"
-        }
-      },
-      {
-        "id": "d8b0e645-981f-4fb4-8e04-9e68966c015b",
-        "left": {
-          "kind": "text",
-          "text": "los lunes"
-        },
-        "right": {
-          "kind": "text",
-          "text": "on Mondays"
-        }
-      },
-      {
-        "id": "bb2f4f15-2157-4f4b-a063-e271c49ac967",
-        "left": {
-          "kind": "text",
-          "text": "una vez por semana"
-        },
-        "right": {
-          "kind": "text",
-          "text": "once a week"
-        }
-      },
-      {
-        "id": "85b19a0c-4055-49c1-8c16-ba7c432129c6",
-        "left": {
-          "kind": "text",
-          "text": "dos veces a la semana"
-        },
-        "right": {
-          "kind": "text",
-          "text": "twice a week"
-        }
-      },
-      {
-        "id": "6a2bd7f7-7e95-4808-b572-64721c852724",
-        "left": {
-          "kind": "text",
-          "text": "los fines de semana"
-        },
-        "right": {
-          "kind": "text",
-          "text": "at weekends"
-        }
-      },
-      {
-        "id": "f0ccf961-d194-41a5-b1b6-3562098cbd2c",
-        "left": {
-          "kind": "text",
-          "text": "nunca"
-        },
-        "right": {
-          "kind": "text",
-          "text": "never"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 7 Module 5: ¿Con qué frecuencia? (How often?)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "todos los días"
+    },
+    "right": {
+     "kind": "text",
+     "text": "every day"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "los lunes"
+    },
+    "right": {
+     "kind": "text",
+     "text": "on Mondays"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "una vez por semana"
+    },
+    "right": {
+     "kind": "text",
+     "text": "once a week"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "dos veces a la semana"
+    },
+    "right": {
+     "kind": "text",
+     "text": "twice a week"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "los fines de semana"
+    },
+    "right": {
+     "kind": "text",
+     "text": "at weekends"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "nunca"
+    },
+    "right": {
+     "kind": "text",
+     "text": "never"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

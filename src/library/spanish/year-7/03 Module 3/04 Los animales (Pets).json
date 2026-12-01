@@ -1,193 +1,174 @@
 {
-  "set": {
-    "id": "083610c7-790b-4f98-8b0e-c12b13013a27",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 7 Module 3: Los animales (Pets)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "3508a8a0-c7c2-4a39-979d-730c68bd38ac",
-        "left": {
-          "kind": "text",
-          "text": "¿Tienes animales?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Do you have any pets?"
-        }
-      },
-      {
-        "id": "6c4b8814-cb8f-494e-8f75-5b3ae5a1e76e",
-        "left": {
-          "kind": "text",
-          "text": "Tengo ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I have ..."
-        }
-      },
-      {
-        "id": "2057e941-a05d-4c03-99aa-b752bb1e2f58",
-        "left": {
-          "kind": "text",
-          "text": "un caballo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a horse"
-        }
-      },
-      {
-        "id": "f8a0661f-c412-4509-b3b6-eb1d78313224",
-        "left": {
-          "kind": "text",
-          "text": "una cobaya"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a guinea pig"
-        }
-      },
-      {
-        "id": "97bf2f03-cca4-47fe-95fd-f145c71f598f",
-        "left": {
-          "kind": "text",
-          "text": "un conejo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a rabbit"
-        }
-      },
-      {
-        "id": "6e257d0d-521d-4f02-babd-77176acad97c",
-        "left": {
-          "kind": "text",
-          "text": "un gato"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a cat"
-        }
-      },
-      {
-        "id": "f9f80b2f-c66e-4d23-b0fb-0b8f79a28325",
-        "left": {
-          "kind": "text",
-          "text": "un hámster"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a hamster"
-        }
-      },
-      {
-        "id": "76b2b62a-f837-42e1-8929-b2fa434a1f0d",
-        "left": {
-          "kind": "text",
-          "text": "un pájaro"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a bird"
-        }
-      },
-      {
-        "id": "f9d1c25e-befa-4191-aa11-847bf2eb8012",
-        "left": {
-          "kind": "text",
-          "text": "un perro"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a dog"
-        }
-      },
-      {
-        "id": "9c69e007-8471-4919-9d46-d1ccc715d99c",
-        "left": {
-          "kind": "text",
-          "text": "un pez"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a fish"
-        }
-      },
-      {
-        "id": "7d00b37b-5aed-4795-a3d1-f0e5d5adc9cd",
-        "left": {
-          "kind": "text",
-          "text": "un ratón"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a mouse"
-        }
-      },
-      {
-        "id": "479be0d8-1c0c-4caf-90f9-49dae4009352",
-        "left": {
-          "kind": "text",
-          "text": "una serpiente"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a snake"
-        }
-      },
-      {
-        "id": "eedf1203-3710-4bb7-af9f-b04eae3f0f89",
-        "left": {
-          "kind": "text",
-          "text": "una tortuga"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a tortoise"
-        }
-      },
-      {
-        "id": "3bff208b-b27c-488d-8948-386ac6cfda36",
-        "left": {
-          "kind": "text",
-          "text": "dos conejos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "two rabbits"
-        }
-      },
-      {
-        "id": "01bb0af6-6413-4a1c-b5f0-6876eac0c230",
-        "left": {
-          "kind": "text",
-          "text": "tres peces"
-        },
-        "right": {
-          "kind": "text",
-          "text": "three fish"
-        }
-      },
-      {
-        "id": "e3d1053f-10b6-44aa-95f2-c89f1c68b9ad",
-        "left": {
-          "kind": "text",
-          "text": "No tengo animales."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I don't have any pets."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 7 Module 3: Los animales (Pets)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Tienes animales?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Do you have any pets?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Tengo ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I have ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un caballo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a horse"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "una cobaya"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a guinea pig"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un conejo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a rabbit"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un gato"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a cat"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un hámster"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a hamster"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un pájaro"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a bird"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un perro"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a dog"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un pez"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a fish"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un ratón"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a mouse"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "una serpiente"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a snake"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "una tortuga"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a tortoise"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "dos conejos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "two rabbits"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tres peces"
+    },
+    "right": {
+     "kind": "text",
+     "text": "three fish"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "No tengo animales."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I don't have any pets."
+    }
+   }
+  ]
+ },
+ "media": {}
 }

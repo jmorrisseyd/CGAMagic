@@ -1,1271 +1,1154 @@
 {
-  "set": {
-    "id": "c4cb0037-19cc-4c97-8f15-a062b9b31cd9",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish A Level Unidad 8 - Los desafíos de la inmigración y de la integración en España: 8.3 Inmigrantes. ¿Por qué tratarlos así?",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "95f4479d-cea5-4533-9955-cd691b5b9d96",
-        "left": {
-          "kind": "text",
-          "text": "el abismo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "chasm"
-        }
-      },
-      {
-        "id": "ac42e47f-4186-4eee-9ae9-43d7732497d5",
-        "left": {
-          "kind": "text",
-          "text": "el abuso"
-        },
-        "right": {
-          "kind": "text",
-          "text": "abuse"
-        }
-      },
-      {
-        "id": "9aa2b5cc-46d9-49c1-b60e-98f124a013fb",
-        "left": {
-          "kind": "text",
-          "text": "el acoso sexual"
-        },
-        "right": {
-          "kind": "text",
-          "text": "sexual harassment"
-        }
-      },
-      {
-        "id": "eb59f094-140c-453e-a2bc-1a953db15afb",
-        "left": {
-          "kind": "text",
-          "text": "el acto de caridad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "good deed"
-        }
-      },
-      {
-        "id": "639c10d9-7e8e-4c3f-960b-4d7528342a77",
-        "left": {
-          "kind": "text",
-          "text": "adoptar medidas"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to take steps"
-        }
-      },
-      {
-        "id": "cfd7bf83-bbc7-4f96-b134-455492676b44",
-        "left": {
-          "kind": "text",
-          "text": "afrontar la burocracia"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to deal with red tape"
-        }
-      },
-      {
-        "id": "de4e96bc-95d1-410e-b213-6eacf1274e75",
-        "left": {
-          "kind": "text",
-          "text": "agilizar los trámites"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to speed up the red tape"
-        }
-      },
-      {
-        "id": "20cc182a-b83f-4b26-9a3b-d388479d132c",
-        "left": {
-          "kind": "text",
-          "text": "agravar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to exacerbate"
-        }
-      },
-      {
-        "id": "61994a8e-a30e-416a-9dcc-b72d09129a86",
-        "left": {
-          "kind": "text",
-          "text": "la alambrada"
-        },
-        "right": {
-          "kind": "text",
-          "text": "wire fence"
-        }
-      },
-      {
-        "id": "7b0ba65d-60de-4a8b-8359-2b97ee1bd648",
-        "left": {
-          "kind": "text",
-          "text": "alegrarse de"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be pleased about"
-        }
-      },
-      {
-        "id": "efa96e64-25ac-42ae-85ac-e43fe7dba5e1",
-        "left": {
-          "kind": "text",
-          "text": "la amenaza"
-        },
-        "right": {
-          "kind": "text",
-          "text": "threat"
-        }
-      },
-      {
-        "id": "256ad5e2-c9c3-4b66-bc49-a278e7f387c9",
-        "left": {
-          "kind": "text",
-          "text": "aportar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to bring in"
-        }
-      },
-      {
-        "id": "870967cf-402b-4d3f-a715-3e590bc3b239",
-        "left": {
-          "kind": "text",
-          "text": "añorar su país"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to miss one’s country"
-        }
-      },
-      {
-        "id": "1c342972-9f02-4b2e-bd24-d6bdeadbedd0",
-        "left": {
-          "kind": "text",
-          "text": "arraigado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "rooted"
-        }
-      },
-      {
-        "id": "ea1ebe37-b9b3-43ac-a1ed-c110af40822b",
-        "left": {
-          "kind": "text",
-          "text": "la asociación sin ánimo de lucro"
-        },
-        "right": {
-          "kind": "text",
-          "text": "charity"
-        }
-      },
-      {
-        "id": "2d41f8be-30e6-47d6-ad7f-8825e836f7d5",
-        "left": {
-          "kind": "text",
-          "text": "el ayuno"
-        },
-        "right": {
-          "kind": "text",
-          "text": "fast"
-        }
-      },
-      {
-        "id": "6cf7c161-338a-4fba-a369-68e7f7bafc71",
-        "left": {
-          "kind": "text",
-          "text": "la barrera"
-        },
-        "right": {
-          "kind": "text",
-          "text": "barrier"
-        }
-      },
-      {
-        "id": "40afdcb2-692b-4526-9853-f201faccb10b",
-        "left": {
-          "kind": "text",
-          "text": "la cámara de vigilancia"
-        },
-        "right": {
-          "kind": "text",
-          "text": "surveillance camera"
-        }
-      },
-      {
-        "id": "501d5263-14fd-4cf2-80ae-32cc802b77ca",
-        "left": {
-          "kind": "text",
-          "text": "el centro de acogida"
-        },
-        "right": {
-          "kind": "text",
-          "text": "shelter"
-        }
-      },
-      {
-        "id": "a1a45bbd-e666-45cb-ad31-1d09a3cfb949",
-        "left": {
-          "kind": "text",
-          "text": "compensar el esfuerzo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to compensate the effort"
-        }
-      },
-      {
-        "id": "38325d4a-9bda-451f-9a63-94feb57dd940",
-        "left": {
-          "kind": "text",
-          "text": "concertar matrimonios (concierto)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to arrange marriages"
-        }
-      },
-      {
-        "id": "fd99f5f3-648a-46c3-8d96-8459659a362a",
-        "left": {
-          "kind": "text",
-          "text": "las condiciones precarias"
-        },
-        "right": {
-          "kind": "text",
-          "text": "unstable conditions"
-        }
-      },
-      {
-        "id": "e3595615-d07c-44e6-89df-40f31f6e4e73",
-        "left": {
-          "kind": "text",
-          "text": "el convenio bilateral"
-        },
-        "right": {
-          "kind": "text",
-          "text": "two-way agreement"
-        }
-      },
-      {
-        "id": "25926c57-5247-4027-adcf-9ca76accbe0f",
-        "left": {
-          "kind": "text",
-          "text": "la convivencia pacífica"
-        },
-        "right": {
-          "kind": "text",
-          "text": "peaceful co-existence"
-        }
-      },
-      {
-        "id": "5090797d-10c5-4b6a-b134-ca3f86db51aa",
-        "left": {
-          "kind": "text",
-          "text": "correr el riesgo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to run the risk"
-        }
-      },
-      {
-        "id": "2cce5197-1101-4ac0-ac8e-647c76cf4581",
-        "left": {
-          "kind": "text",
-          "text": "la crisis"
-        },
-        "right": {
-          "kind": "text",
-          "text": "recession"
-        }
-      },
-      {
-        "id": "f40c4273-2389-4fa1-b749-672c126dbcb9",
-        "left": {
-          "kind": "text",
-          "text": "cuidar ancianos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to look after the elderly"
-        }
-      },
-      {
-        "id": "cf465178-d34b-4ad4-8837-bdf0b769899e",
-        "left": {
-          "kind": "text",
-          "text": "cumplir unos mínimos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to meet the minimum expectations"
-        }
-      },
-      {
-        "id": "26c54cd1-e22d-46be-b19b-46b2523de1a4",
-        "left": {
-          "kind": "text",
-          "text": "darse por vencido (me doy)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to give up"
-        }
-      },
-      {
-        "id": "2119dbfb-2c3b-4e06-88bc-9bd8b5b76f81",
-        "left": {
-          "kind": "text",
-          "text": "la decepción"
-        },
-        "right": {
-          "kind": "text",
-          "text": "disappointment"
-        }
-      },
-      {
-        "id": "527708c8-8e71-4c3d-896d-8b094d88cfb2",
-        "left": {
-          "kind": "text",
-          "text": "la delincuencia"
-        },
-        "right": {
-          "kind": "text",
-          "text": "crime"
-        }
-      },
-      {
-        "id": "a1bfef15-bb36-4a00-927e-b62a76e5eb44",
-        "left": {
-          "kind": "text",
-          "text": "el derecho de culto"
-        },
-        "right": {
-          "kind": "text",
-          "text": "right of worship"
-        }
-      },
-      {
-        "id": "635aa066-9bdb-477a-b680-ab076934269a",
-        "left": {
-          "kind": "text",
-          "text": "desalentar (desaliento)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to discourage"
-        }
-      },
-      {
-        "id": "d6cc32aa-6a8b-443c-a0bd-cf93af03e4e6",
-        "left": {
-          "kind": "text",
-          "text": "desechar prejuicios"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to reject prejudices"
-        }
-      },
-      {
-        "id": "fa0e64dc-eaf0-421c-ba8c-bde21bc8e8f4",
-        "left": {
-          "kind": "text",
-          "text": "desenvolverse (me desenvuelvo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to manage, to cope"
-        }
-      },
-      {
-        "id": "b4100544-f82b-483c-87ac-472cc4842cdc",
-        "left": {
-          "kind": "text",
-          "text": "desmentir (desmiento)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to prove to be untruthful"
-        }
-      },
-      {
-        "id": "c4705320-778e-4949-8ea7-4629a3404298",
-        "left": {
-          "kind": "text",
-          "text": "despotricar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to rant and rave"
-        }
-      },
-      {
-        "id": "e691a878-9261-4538-9aa2-78c2815194b4",
-        "left": {
-          "kind": "text",
-          "text": "el despliegue policial"
-        },
-        "right": {
-          "kind": "text",
-          "text": "police deployment"
-        }
-      },
-      {
-        "id": "b0e3c0a0-fada-4e63-91c6-05e6cb4f2312",
-        "left": {
-          "kind": "text",
-          "text": "detener (detengo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to stop"
-        }
-      },
-      {
-        "id": "49b2dbd3-a883-4d87-bf60-60d71c80a01a",
-        "left": {
-          "kind": "text",
-          "text": "el día libre/de descanso"
-        },
-        "right": {
-          "kind": "text",
-          "text": "day off"
-        }
-      },
-      {
-        "id": "565c2cb4-0157-49e3-83cb-fe280bfcb8c0",
-        "left": {
-          "kind": "text",
-          "text": "la economía sumergida"
-        },
-        "right": {
-          "kind": "text",
-          "text": "underground economy"
-        }
-      },
-      {
-        "id": "b03c6d59-bde2-4550-a74b-d7e27c84aa44",
-        "left": {
-          "kind": "text",
-          "text": "educar en valores"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to instil values"
-        }
-      },
-      {
-        "id": "836950ce-f5d5-4712-8720-d9e05b0691f4",
-        "left": {
-          "kind": "text",
-          "text": "la empleada doméstica/del hogar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "housemaid"
-        }
-      },
-      {
-        "id": "10cd0d3a-32d8-4592-8ebc-2cbce566f92b",
-        "left": {
-          "kind": "text",
-          "text": "emprender"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to start up"
-        }
-      },
-      {
-        "id": "5156343a-2ae5-4013-8a48-dbdd261ccb69",
-        "left": {
-          "kind": "text",
-          "text": "el enriquecimiento"
-        },
-        "right": {
-          "kind": "text",
-          "text": "enrichment, prosperity"
-        }
-      },
-      {
-        "id": "5b3e3d1f-0b22-43f2-bbc4-1c33922f57d5",
-        "left": {
-          "kind": "text",
-          "text": "estar en condición de legalidad (estoy)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be legal"
-        }
-      },
-      {
-        "id": "5de404d1-1478-49ac-b12b-09cb736a1215",
-        "left": {
-          "kind": "text",
-          "text": "fabricar mentiras"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to make up lies"
-        }
-      },
-      {
-        "id": "1961ce22-2d60-4f36-9201-08b7c9dd38d6",
-        "left": {
-          "kind": "text",
-          "text": "el favoritismo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "favouritism"
-        }
-      },
-      {
-        "id": "62870aa2-59fa-4ba7-84f1-c96552ab2e54",
-        "left": {
-          "kind": "text",
-          "text": "fomentar la cohesión"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to encourage unity"
-        }
-      },
-      {
-        "id": "67666600-0052-40b0-8faf-6fcc0f8e975b",
-        "left": {
-          "kind": "text",
-          "text": "la frontera"
-        },
-        "right": {
-          "kind": "text",
-          "text": "border"
-        }
-      },
-      {
-        "id": "2e3b7eed-961f-448e-8f60-9e79f6864cda",
-        "left": {
-          "kind": "text",
-          "text": "ganarse el sustento"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to earn a living"
-        }
-      },
-      {
-        "id": "cfe7016e-779f-4ccd-ac66-261b15acb543",
-        "left": {
-          "kind": "text",
-          "text": "hacer una piña (hago)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to stick together"
-        }
-      },
-      {
-        "id": "bd34863e-9859-4d1e-8434-2e8a3555e60f",
-        "left": {
-          "kind": "text",
-          "text": "la inestabilidad económica"
-        },
-        "right": {
-          "kind": "text",
-          "text": "economic instability"
-        }
-      },
-      {
-        "id": "01c26c81-4ce0-4521-9fa2-61beb8ec4381",
-        "left": {
-          "kind": "text",
-          "text": "la inmigración irregular"
-        },
-        "right": {
-          "kind": "text",
-          "text": "undocumented immigration"
-        }
-      },
-      {
-        "id": "6fc33b42-485f-4eff-8038-56edc232bcd4",
-        "left": {
-          "kind": "text",
-          "text": "la inseguridad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "insecurity"
-        }
-      },
-      {
-        "id": "79850e9a-20a3-4221-96b5-51998974e22b",
-        "left": {
-          "kind": "text",
-          "text": "la interna"
-        },
-        "right": {
-          "kind": "text",
-          "text": "live-in maid"
-        }
-      },
-      {
-        "id": "1623b68e-b9dc-421c-a85f-ee74b0b04fae",
-        "left": {
-          "kind": "text",
-          "text": "invadir"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to invade"
-        }
-      },
-      {
-        "id": "4e8f9110-5ebd-4306-937e-86ff17dfdee8",
-        "left": {
-          "kind": "text",
-          "text": "la jornada laboral"
-        },
-        "right": {
-          "kind": "text",
-          "text": "working day"
-        }
-      },
-      {
-        "id": "7cb65c2f-fb0d-4116-ad3a-2ac3d512de8c",
-        "left": {
-          "kind": "text",
-          "text": "la jubilación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "retirement"
-        }
-      },
-      {
-        "id": "152c64d5-8ba1-4d67-ab93-cac40533fb6f",
-        "left": {
-          "kind": "text",
-          "text": "lapidar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to stone"
-        }
-      },
-      {
-        "id": "a98c82a7-fde9-4137-93e7-df34e0aa5dae",
-        "left": {
-          "kind": "text",
-          "text": "levantar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to build"
-        }
-      },
-      {
-        "id": "204f16eb-23cf-4a23-81c2-c703da2f45a3",
-        "left": {
-          "kind": "text",
-          "text": "lidiar a diario"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to struggle every day"
-        }
-      },
-      {
-        "id": "122ba0c9-bd23-4a4c-9b5e-22dda4a1e463",
-        "left": {
-          "kind": "text",
-          "text": "el lujo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "luxury"
-        }
-      },
-      {
-        "id": "5bdae036-bb3f-4df4-9abd-4d2a1754f8b6",
-        "left": {
-          "kind": "text",
-          "text": "llevar la cabeza cubierta"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to cover one’s head"
-        }
-      },
-      {
-        "id": "d8d87208-5f2f-4cce-9eff-70f652299451",
-        "left": {
-          "kind": "text",
-          "text": "el malestar social"
-        },
-        "right": {
-          "kind": "text",
-          "text": "social discomfort"
-        }
-      },
-      {
-        "id": "23fb473e-7831-4757-92b6-6091376faa80",
-        "left": {
-          "kind": "text",
-          "text": "la manifestación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "demonstration"
-        }
-      },
-      {
-        "id": "f28e28c1-6b97-458e-adaa-1c97d184a835",
-        "left": {
-          "kind": "text",
-          "text": "la mano de obra barata"
-        },
-        "right": {
-          "kind": "text",
-          "text": "cheap workforce"
-        }
-      },
-      {
-        "id": "f1c8c4e0-757d-4e43-b0f8-ef435245e6ac",
-        "left": {
-          "kind": "text",
-          "text": "la mezquita"
-        },
-        "right": {
-          "kind": "text",
-          "text": "mosque"
-        }
-      },
-      {
-        "id": "77ec11d1-f078-49f7-ba82-80878301d756",
-        "left": {
-          "kind": "text",
-          "text": "‘mi tierra’"
-        },
-        "right": {
-          "kind": "text",
-          "text": "hometown/origins"
-        }
-      },
-      {
-        "id": "cf094ba3-6d2b-4ab6-97f1-a7bbdecf1fd5",
-        "left": {
-          "kind": "text",
-          "text": "el motivo de orgullo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "reason to be proud"
-        }
-      },
-      {
-        "id": "eec6a9f6-c490-4854-9379-cea27bace2f6",
-        "left": {
-          "kind": "text",
-          "text": "los necesitados"
-        },
-        "right": {
-          "kind": "text",
-          "text": "people in need"
-        }
-      },
-      {
-        "id": "d911b03e-b6d8-4676-a356-0391eebbe639",
-        "left": {
-          "kind": "text",
-          "text": "negarse a (me niego)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to oppose oneself to, to refuse to"
-        }
-      },
-      {
-        "id": "5e4f9cae-11be-46f7-a695-0c2e39aab299",
-        "left": {
-          "kind": "text",
-          "text": "no atreverse a delatar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "not to dare to disclose"
-        }
-      },
-      {
-        "id": "3dd3adb6-205a-4760-aab3-c4ec78aa8241",
-        "left": {
-          "kind": "text",
-          "text": "ocuparse de su familia"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to take care of one’s family"
-        }
-      },
-      {
-        "id": "d4aa8834-fffa-4a87-8a56-376101acfc1b",
-        "left": {
-          "kind": "text",
-          "text": "la oleada"
-        },
-        "right": {
-          "kind": "text",
-          "text": "wave"
-        }
-      },
-      {
-        "id": "91399fa6-a1a4-4576-ad72-a069dcd4f8ba",
-        "left": {
-          "kind": "text",
-          "text": "padecer persecución (padezco)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to suffer from persecution"
-        }
-      },
-      {
-        "id": "7bb718e8-c6ad-44e9-a790-a5c5653e15af",
-        "left": {
-          "kind": "text",
-          "text": "pedir dinero prestado (pido)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to ask to borrow money"
-        }
-      },
-      {
-        "id": "6a2f1e05-9210-470a-ab0c-2af510283bd4",
-        "left": {
-          "kind": "text",
-          "text": "la política de austeridad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "austerity policy"
-        }
-      },
-      {
-        "id": "e07a0248-fd96-4e3c-952f-a064492b0692",
-        "left": {
-          "kind": "text",
-          "text": "ponerse en la piel del otro (me pongo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to put yourself in somebody else’s shoes"
-        }
-      },
-      {
-        "id": "f4fee9ed-82a1-443b-bc5b-0e7479d4a199",
-        "left": {
-          "kind": "text",
-          "text": "preservar tu dignidad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to keep your self-respect"
-        }
-      },
-      {
-        "id": "51d01710-87b5-4e1e-b67a-e62cffc60d63",
-        "left": {
-          "kind": "text",
-          "text": "la presión policial"
-        },
-        "right": {
-          "kind": "text",
-          "text": "police pressure"
-        }
-      },
-      {
-        "id": "3829cdd3-d1f3-4874-b2c8-ab76c335d60f",
-        "left": {
-          "kind": "text",
-          "text": "los quehaceres"
-        },
-        "right": {
-          "kind": "text",
-          "text": "chores"
-        }
-      },
-      {
-        "id": "5f0dc945-2279-4765-b950-9a4a70a0d901",
-        "left": {
-          "kind": "text",
-          "text": "el recién llegado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "just-arrived"
-        }
-      },
-      {
-        "id": "bbca5cfb-c9f5-4375-96e8-ac3a29270d56",
-        "left": {
-          "kind": "text",
-          "text": "el/la refugiado/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "refugee"
-        }
-      },
-      {
-        "id": "94cd7c11-5c6a-43c2-9093-819da9e4681f",
-        "left": {
-          "kind": "text",
-          "text": "reivindicar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to claim"
-        }
-      },
-      {
-        "id": "537e2c55-269f-4850-b0f5-97868947609c",
-        "left": {
-          "kind": "text",
-          "text": "la remesa"
-        },
-        "right": {
-          "kind": "text",
-          "text": "remittance"
-        }
-      },
-      {
-        "id": "238ea9f9-afd6-4ac7-9f65-7ab6940db1af",
-        "left": {
-          "kind": "text",
-          "text": "la rendición"
-        },
-        "right": {
-          "kind": "text",
-          "text": "surrender"
-        }
-      },
-      {
-        "id": "9c27c5c9-8f4d-442d-8511-fcc7f1783a7a",
-        "left": {
-          "kind": "text",
-          "text": "retener (retengo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to retain"
-        }
-      },
-      {
-        "id": "3c09644c-41b8-437b-821c-91db60b7728c",
-        "left": {
-          "kind": "text",
-          "text": "la situación irregular"
-        },
-        "right": {
-          "kind": "text",
-          "text": "illegal situation"
-        }
-      },
-      {
-        "id": "437c52a4-3e29-4829-be69-b1c27a7d066a",
-        "left": {
-          "kind": "text",
-          "text": "sacrificar demasiado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to sacrifice too much"
-        }
-      },
-      {
-        "id": "5ea0b1cd-fba3-4623-860f-e14b5f52a510",
-        "left": {
-          "kind": "text",
-          "text": "sembrar el odio (siembro)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to spread hate"
-        }
-      },
-      {
-        "id": "2035c050-37e7-4c37-8256-5a35917a3cba",
-        "left": {
-          "kind": "text",
-          "text": "la sensibilidad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "sensibility"
-        }
-      },
-      {
-        "id": "7b6245ed-fb48-4bb2-b099-6ee072abc9b8",
-        "left": {
-          "kind": "text",
-          "text": "sentirse a gusto (me siento)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to feel at ease"
-        }
-      },
-      {
-        "id": "8416b14c-9928-42c4-baa3-2115bcf18a29",
-        "left": {
-          "kind": "text",
-          "text": "sentirse explotado (me siento)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to feel exploited"
-        }
-      },
-      {
-        "id": "7a0f5478-ac3f-4a8d-ab45-2d1d1a7ce296",
-        "left": {
-          "kind": "text",
-          "text": "sentirse marginado (me siento)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to feel marginalised"
-        }
-      },
-      {
-        "id": "63b455ea-4de0-4c49-bfdc-f667020b09d0",
-        "left": {
-          "kind": "text",
-          "text": "ser ciudadano de segunda (soy)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be a second-class citizen"
-        }
-      },
-      {
-        "id": "224283d9-378e-40ed-a2cd-566c0e3e759b",
-        "left": {
-          "kind": "text",
-          "text": "ser descendiente de (soy)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be descendant of"
-        }
-      },
-      {
-        "id": "c509cc43-11e8-4110-a2a8-894db304375d",
-        "left": {
-          "kind": "text",
-          "text": "ser un estorbo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be a hindrance"
-        }
-      },
-      {
-        "id": "d0068799-d9db-4811-b28e-f17c170445bf",
-        "left": {
-          "kind": "text",
-          "text": "el suelo español"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Spanish soil"
-        }
-      },
-      {
-        "id": "4ecf56fb-e6a9-4698-a0ef-6efea231d667",
-        "left": {
-          "kind": "text",
-          "text": "superarse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to improve oneself"
-        }
-      },
-      {
-        "id": "691ba9cc-c778-4a96-b761-835015d9ba57",
-        "left": {
-          "kind": "text",
-          "text": "la tarjeta de residencia"
-        },
-        "right": {
-          "kind": "text",
-          "text": "residence permit"
-        }
-      },
-      {
-        "id": "f5cc7846-bc20-403b-89f7-d0dc7a7cee97",
-        "left": {
-          "kind": "text",
-          "text": "la tasa/índice de criminalidad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "crime rate"
-        }
-      },
-      {
-        "id": "76bf0b05-aef1-42aa-98fb-88d99a31d46a",
-        "left": {
-          "kind": "text",
-          "text": "tener miedo de (tengo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to fear"
-        }
-      },
-      {
-        "id": "399eaff2-c5ce-4d9f-aa6c-884a6d6d89db",
-        "left": {
-          "kind": "text",
-          "text": "tener quejas (tengo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to have complaints"
-        }
-      },
-      {
-        "id": "30a25464-9c13-4e9a-9507-2a546ccf75bd",
-        "left": {
-          "kind": "text",
-          "text": "el testimonio"
-        },
-        "right": {
-          "kind": "text",
-          "text": "account"
-        }
-      },
-      {
-        "id": "2f0dfab0-837f-48e8-acca-c6c6a527a222",
-        "left": {
-          "kind": "text",
-          "text": "tomar otro rumbo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to change direction"
-        }
-      },
-      {
-        "id": "d803cfd3-b516-468d-b74f-224442953386",
-        "left": {
-          "kind": "text",
-          "text": "tomarse algo con tranquilidad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "take something easy"
-        }
-      },
-      {
-        "id": "c25b0ad7-869a-47cb-86dc-8b666956a5a6",
-        "left": {
-          "kind": "text",
-          "text": "trabajar a destajo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to work extremely hard"
-        }
-      },
-      {
-        "id": "6ed4db06-3761-4776-aeb0-ff9cc0115014",
-        "left": {
-          "kind": "text",
-          "text": "el traficante"
-        },
-        "right": {
-          "kind": "text",
-          "text": "trafficker"
-        }
-      },
-      {
-        "id": "844c886f-e862-47ac-958d-6c2cb7ecab7d",
-        "left": {
-          "kind": "text",
-          "text": "la valla"
-        },
-        "right": {
-          "kind": "text",
-          "text": "fence"
-        }
-      },
-      {
-        "id": "61e12c53-a03b-445e-99e4-7f1e0a2407b7",
-        "left": {
-          "kind": "text",
-          "text": "vencer (venzo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to overcome"
-        }
-      },
-      {
-        "id": "d1af0687-b42c-42a4-8c07-edb26e81ee5b",
-        "left": {
-          "kind": "text",
-          "text": "el velo islámico"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Islamic veil"
-        }
-      },
-      {
-        "id": "3df1c631-bc82-4782-9f82-1c88cc90ba2c",
-        "left": {
-          "kind": "text",
-          "text": "la vestimenta"
-        },
-        "right": {
-          "kind": "text",
-          "text": "clothing"
-        }
-      },
-      {
-        "id": "50a031f4-bed3-453e-95f3-b297d46f14f6",
-        "left": {
-          "kind": "text",
-          "text": "la visión estereotipada"
-        },
-        "right": {
-          "kind": "text",
-          "text": "stereotyped outlook"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish A Level Unidad 8 - Los desafíos de la inmigración y de la integración en España: 8.3 Inmigrantes. ¿Por qué tratarlos así?",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "el abismo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "chasm"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el abuso"
+    },
+    "right": {
+     "kind": "text",
+     "text": "abuse"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el acoso sexual"
+    },
+    "right": {
+     "kind": "text",
+     "text": "sexual harassment"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el acto de caridad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "good deed"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "adoptar medidas"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to take steps"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "afrontar la burocracia"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to deal with red tape"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "agilizar los trámites"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to speed up the red tape"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "agravar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to exacerbate"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la alambrada"
+    },
+    "right": {
+     "kind": "text",
+     "text": "wire fence"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "alegrarse de"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be pleased about"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la amenaza"
+    },
+    "right": {
+     "kind": "text",
+     "text": "threat"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "aportar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to bring in"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "añorar su país"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to miss one’s country"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "arraigado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "rooted"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la asociación sin ánimo de lucro"
+    },
+    "right": {
+     "kind": "text",
+     "text": "charity"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el ayuno"
+    },
+    "right": {
+     "kind": "text",
+     "text": "fast"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la barrera"
+    },
+    "right": {
+     "kind": "text",
+     "text": "barrier"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la cámara de vigilancia"
+    },
+    "right": {
+     "kind": "text",
+     "text": "surveillance camera"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el centro de acogida"
+    },
+    "right": {
+     "kind": "text",
+     "text": "shelter"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "compensar el esfuerzo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to compensate the effort"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "concertar matrimonios (concierto)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to arrange marriages"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "las condiciones precarias"
+    },
+    "right": {
+     "kind": "text",
+     "text": "unstable conditions"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el convenio bilateral"
+    },
+    "right": {
+     "kind": "text",
+     "text": "two-way agreement"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la convivencia pacífica"
+    },
+    "right": {
+     "kind": "text",
+     "text": "peaceful co-existence"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "correr el riesgo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to run the risk"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la crisis"
+    },
+    "right": {
+     "kind": "text",
+     "text": "recession"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "cuidar ancianos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to look after the elderly"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "cumplir unos mínimos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to meet the minimum expectations"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "darse por vencido (me doy)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to give up"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la decepción"
+    },
+    "right": {
+     "kind": "text",
+     "text": "disappointment"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la delincuencia"
+    },
+    "right": {
+     "kind": "text",
+     "text": "crime"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el derecho de culto"
+    },
+    "right": {
+     "kind": "text",
+     "text": "right of worship"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "desalentar (desaliento)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to discourage"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "desechar prejuicios"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to reject prejudices"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "desenvolverse (me desenvuelvo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to manage, to cope"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "desmentir (desmiento)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to prove to be untruthful"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "despotricar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to rant and rave"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el despliegue policial"
+    },
+    "right": {
+     "kind": "text",
+     "text": "police deployment"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "detener (detengo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to stop"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el día libre/de descanso"
+    },
+    "right": {
+     "kind": "text",
+     "text": "day off"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la economía sumergida"
+    },
+    "right": {
+     "kind": "text",
+     "text": "underground economy"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "educar en valores"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to instil values"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la empleada doméstica/del hogar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "housemaid"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "emprender"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to start up"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el enriquecimiento"
+    },
+    "right": {
+     "kind": "text",
+     "text": "enrichment, prosperity"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "estar en condición de legalidad (estoy)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be legal"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "fabricar mentiras"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to make up lies"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el favoritismo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "favouritism"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "fomentar la cohesión"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to encourage unity"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la frontera"
+    },
+    "right": {
+     "kind": "text",
+     "text": "border"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ganarse el sustento"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to earn a living"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hacer una piña (hago)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to stick together"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la inestabilidad económica"
+    },
+    "right": {
+     "kind": "text",
+     "text": "economic instability"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la inmigración irregular"
+    },
+    "right": {
+     "kind": "text",
+     "text": "undocumented immigration"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la inseguridad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "insecurity"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la interna"
+    },
+    "right": {
+     "kind": "text",
+     "text": "live-in maid"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "invadir"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to invade"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la jornada laboral"
+    },
+    "right": {
+     "kind": "text",
+     "text": "working day"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la jubilación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "retirement"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "lapidar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to stone"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "levantar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to build"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "lidiar a diario"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to struggle every day"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el lujo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "luxury"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "llevar la cabeza cubierta"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to cover one’s head"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el malestar social"
+    },
+    "right": {
+     "kind": "text",
+     "text": "social discomfort"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la manifestación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "demonstration"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la mano de obra barata"
+    },
+    "right": {
+     "kind": "text",
+     "text": "cheap workforce"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la mezquita"
+    },
+    "right": {
+     "kind": "text",
+     "text": "mosque"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "‘mi tierra’"
+    },
+    "right": {
+     "kind": "text",
+     "text": "hometown/origins"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el motivo de orgullo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "reason to be proud"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "los necesitados"
+    },
+    "right": {
+     "kind": "text",
+     "text": "people in need"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "negarse a (me niego)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to oppose oneself to, to refuse to"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "no atreverse a delatar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "not to dare to disclose"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ocuparse de su familia"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to take care of one’s family"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la oleada"
+    },
+    "right": {
+     "kind": "text",
+     "text": "wave"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "padecer persecución (padezco)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to suffer from persecution"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "pedir dinero prestado (pido)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to ask to borrow money"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la política de austeridad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "austerity policy"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ponerse en la piel del otro (me pongo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to put yourself in somebody else’s shoes"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "preservar tu dignidad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to keep your self-respect"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la presión policial"
+    },
+    "right": {
+     "kind": "text",
+     "text": "police pressure"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "los quehaceres"
+    },
+    "right": {
+     "kind": "text",
+     "text": "chores"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el recién llegado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "just-arrived"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el/la refugiado/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "refugee"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "reivindicar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to claim"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la remesa"
+    },
+    "right": {
+     "kind": "text",
+     "text": "remittance"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la rendición"
+    },
+    "right": {
+     "kind": "text",
+     "text": "surrender"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "retener (retengo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to retain"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la situación irregular"
+    },
+    "right": {
+     "kind": "text",
+     "text": "illegal situation"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sacrificar demasiado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to sacrifice too much"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sembrar el odio (siembro)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to spread hate"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la sensibilidad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "sensibility"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sentirse a gusto (me siento)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to feel at ease"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sentirse explotado (me siento)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to feel exploited"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sentirse marginado (me siento)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to feel marginalised"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ser ciudadano de segunda (soy)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be a second-class citizen"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ser descendiente de (soy)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be descendant of"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ser un estorbo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be a hindrance"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el suelo español"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Spanish soil"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "superarse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to improve oneself"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la tarjeta de residencia"
+    },
+    "right": {
+     "kind": "text",
+     "text": "residence permit"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la tasa/índice de criminalidad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "crime rate"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tener miedo de (tengo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to fear"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tener quejas (tengo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to have complaints"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el testimonio"
+    },
+    "right": {
+     "kind": "text",
+     "text": "account"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tomar otro rumbo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to change direction"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tomarse algo con tranquilidad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "take something easy"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "trabajar a destajo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to work extremely hard"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el traficante"
+    },
+    "right": {
+     "kind": "text",
+     "text": "trafficker"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la valla"
+    },
+    "right": {
+     "kind": "text",
+     "text": "fence"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "vencer (venzo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to overcome"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el velo islámico"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Islamic veil"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la vestimenta"
+    },
+    "right": {
+     "kind": "text",
+     "text": "clothing"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la visión estereotipada"
+    },
+    "right": {
+     "kind": "text",
+     "text": "stereotyped outlook"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

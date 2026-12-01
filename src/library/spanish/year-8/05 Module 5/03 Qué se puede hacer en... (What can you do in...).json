@@ -1,182 +1,164 @@
 {
-  "set": {
-    "id": "cb625b98-5fa8-4687-8408-9f20b0685bf6",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 8 Module 5: ¿Qué se puede hacer en...? (What can you do in...?)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "3d890308-95e8-4b20-90af-9d8d01899aa2",
-        "left": {
-          "kind": "text",
-          "text": "Se puede(n)..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "You can..."
-        }
-      },
-      {
-        "id": "6ef6a3ca-16d1-4399-82f2-d1224e2fd91c",
-        "left": {
-          "kind": "text",
-          "text": "hacer actividades náuticas"
-        },
-        "right": {
-          "kind": "text",
-          "text": "do water sports"
-        }
-      },
-      {
-        "id": "e04c9da1-5242-4c42-9ba3-a44c7e9bf2cd",
-        "left": {
-          "kind": "text",
-          "text": "hacer artes marciales"
-        },
-        "right": {
-          "kind": "text",
-          "text": "do martial arts"
-        }
-      },
-      {
-        "id": "0dd31e6b-c0e2-432f-b05b-02aabf63d649",
-        "left": {
-          "kind": "text",
-          "text": "hacer senderismo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go hiking"
-        }
-      },
-      {
-        "id": "5254bb62-b6eb-433b-9936-52130343567b",
-        "left": {
-          "kind": "text",
-          "text": "ir a la bolera"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go bowling"
-        }
-      },
-      {
-        "id": "6b2d1a4a-b591-4a74-852d-696a659cddb0",
-        "left": {
-          "kind": "text",
-          "text": "ir al cine"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go to the cinema"
-        }
-      },
-      {
-        "id": "96cf9b7e-83b4-4bf7-bcb8-9fc5aa4c26c2",
-        "left": {
-          "kind": "text",
-          "text": "ir de compras"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go shopping"
-        }
-      },
-      {
-        "id": "b7eae4a7-4b9e-4ee3-9f82-4fda2151b85b",
-        "left": {
-          "kind": "text",
-          "text": "ir de paseo en bicicleta"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go on a bike ride"
-        }
-      },
-      {
-        "id": "98d8eb4d-2069-4aa0-93cf-922d754f4dbd",
-        "left": {
-          "kind": "text",
-          "text": "ir a la playa"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go to the beach"
-        }
-      },
-      {
-        "id": "328bef6e-9eaf-4862-ad0e-d708a93542e3",
-        "left": {
-          "kind": "text",
-          "text": "ir al restaurante"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go to the restaurant"
-        }
-      },
-      {
-        "id": "8c41bf55-eb16-4bcb-b4c9-ba153fcf796b",
-        "left": {
-          "kind": "text",
-          "text": "jugar al golf"
-        },
-        "right": {
-          "kind": "text",
-          "text": "play golf"
-        }
-      },
-      {
-        "id": "90089d02-abe8-45f9-b83b-3542bca55e8c",
-        "left": {
-          "kind": "text",
-          "text": "jugar al voleibol"
-        },
-        "right": {
-          "kind": "text",
-          "text": "play volleyball"
-        }
-      },
-      {
-        "id": "f0698f74-ea76-4997-911c-7b25cc3f239b",
-        "left": {
-          "kind": "text",
-          "text": "jugar al tenis"
-        },
-        "right": {
-          "kind": "text",
-          "text": "play tennis"
-        }
-      },
-      {
-        "id": "343c1b26-9c08-4fdc-bb51-046dc69d13d3",
-        "left": {
-          "kind": "text",
-          "text": "ver la catedral"
-        },
-        "right": {
-          "kind": "text",
-          "text": "see the cathedral"
-        }
-      },
-      {
-        "id": "d227b3c7-5a5f-4ffc-aa8f-8ebe324d78cf",
-        "left": {
-          "kind": "text",
-          "text": "visitar un castillo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "visit a castle"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 8 Module 5: ¿Qué se puede hacer en...? (What can you do in...?)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "Se puede(n)..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "You can..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hacer actividades náuticas"
+    },
+    "right": {
+     "kind": "text",
+     "text": "do water sports"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hacer artes marciales"
+    },
+    "right": {
+     "kind": "text",
+     "text": "do martial arts"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hacer senderismo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go hiking"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ir a la bolera"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go bowling"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ir al cine"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go to the cinema"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ir de compras"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go shopping"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ir de paseo en bicicleta"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go on a bike ride"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ir a la playa"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go to the beach"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ir al restaurante"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go to the restaurant"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "jugar al golf"
+    },
+    "right": {
+     "kind": "text",
+     "text": "play golf"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "jugar al voleibol"
+    },
+    "right": {
+     "kind": "text",
+     "text": "play volleyball"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "jugar al tenis"
+    },
+    "right": {
+     "kind": "text",
+     "text": "play tennis"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ver la catedral"
+    },
+    "right": {
+     "kind": "text",
+     "text": "see the cathedral"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "visitar un castillo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "visit a castle"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

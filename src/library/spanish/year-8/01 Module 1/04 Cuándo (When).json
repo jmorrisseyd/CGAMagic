@@ -1,105 +1,94 @@
 {
-  "set": {
-    "id": "3d51fffb-7452-4009-92e1-e0a65c02530f",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 8 Module 1: ¿Cuándo? (When?)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "8533bd22-dd06-4fc5-ac06-472798df07b0",
-        "left": {
-          "kind": "text",
-          "text": "luego"
-        },
-        "right": {
-          "kind": "text",
-          "text": "then"
-        }
-      },
-      {
-        "id": "e0a3ea90-c778-44d3-921f-3927ca132186",
-        "left": {
-          "kind": "text",
-          "text": "más tarde"
-        },
-        "right": {
-          "kind": "text",
-          "text": "later"
-        }
-      },
-      {
-        "id": "3b3ce867-7f5a-4b7f-a6b1-a7a4d7ec6de7",
-        "left": {
-          "kind": "text",
-          "text": "después"
-        },
-        "right": {
-          "kind": "text",
-          "text": "afterwards"
-        }
-      },
-      {
-        "id": "12cd128a-7f41-4e95-8c91-f6fdbcf42245",
-        "left": {
-          "kind": "text",
-          "text": "el primer día"
-        },
-        "right": {
-          "kind": "text",
-          "text": "(on) the first day"
-        }
-      },
-      {
-        "id": "3838ea57-3a97-47a6-abc6-3cdcd7823c3a",
-        "left": {
-          "kind": "text",
-          "text": "el último día"
-        },
-        "right": {
-          "kind": "text",
-          "text": "(on) the last day"
-        }
-      },
-      {
-        "id": "89fc966f-d232-4dda-9576-c29b5e506c11",
-        "left": {
-          "kind": "text",
-          "text": "otro día"
-        },
-        "right": {
-          "kind": "text",
-          "text": "another day"
-        }
-      },
-      {
-        "id": "dcef1c12-e06a-400a-a382-2431be562902",
-        "left": {
-          "kind": "text",
-          "text": "por la mañana"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in the morning"
-        }
-      },
-      {
-        "id": "01dd07a4-a0d5-40f0-bf1e-4f052e50ec91",
-        "left": {
-          "kind": "text",
-          "text": "por la tarde"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in the afternoon"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 8 Module 1: ¿Cuándo? (When?)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "luego"
+    },
+    "right": {
+     "kind": "text",
+     "text": "then"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "más tarde"
+    },
+    "right": {
+     "kind": "text",
+     "text": "later"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "después"
+    },
+    "right": {
+     "kind": "text",
+     "text": "afterwards"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el primer día"
+    },
+    "right": {
+     "kind": "text",
+     "text": "(on) the first day"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el último día"
+    },
+    "right": {
+     "kind": "text",
+     "text": "(on) the last day"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "otro día"
+    },
+    "right": {
+     "kind": "text",
+     "text": "another day"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "por la mañana"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in the morning"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "por la tarde"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in the afternoon"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

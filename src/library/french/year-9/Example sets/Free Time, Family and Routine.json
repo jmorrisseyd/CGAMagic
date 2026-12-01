@@ -1,215 +1,194 @@
 {
-  "set": {
-    "id": "c48b0993-1acb-45bb-a3fe-c79305f29ece",
-    "kind": "match",
-    "template": "text-match",
-    "title": "French Year 9: Free Time, Family & Routine",
-    "leftLabel": "French",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "8f411ff8-ac36-4929-9b83-2a6d6b475535",
-        "left": {
-          "kind": "text",
-          "text": "je vais à l'école"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I go to school"
-        }
-      },
-      {
-        "id": "7bb69c23-fdca-4f43-9c17-d8ff547a8747",
-        "left": {
-          "kind": "text",
-          "text": "je joue au football"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I play football"
-        }
-      },
-      {
-        "id": "5caca238-4a05-434f-b826-776116de4f88",
-        "left": {
-          "kind": "text",
-          "text": "je regarde la télé"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I watch TV"
-        }
-      },
-      {
-        "id": "91b77e93-e5a0-4acf-9666-b37e68319731",
-        "left": {
-          "kind": "text",
-          "text": "je me lève à sept heures"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I get up at seven o'clock"
-        }
-      },
-      {
-        "id": "f65023c3-c18d-48aa-b212-043b034f9a28",
-        "left": {
-          "kind": "text",
-          "text": "mon frère"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my brother"
-        }
-      },
-      {
-        "id": "09854fbf-9558-449c-afd8-726111e1fe01",
-        "left": {
-          "kind": "text",
-          "text": "ma sœur"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my sister"
-        }
-      },
-      {
-        "id": "52f61e7b-0ec5-4c5c-8769-dc845c660563",
-        "left": {
-          "kind": "text",
-          "text": "ma mère"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my mother"
-        }
-      },
-      {
-        "id": "b8c52566-89d5-458d-a0c6-937845ba305f",
-        "left": {
-          "kind": "text",
-          "text": "mon père"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my father"
-        }
-      },
-      {
-        "id": "b01e6760-9e2d-4534-b0a4-a0eea268e154",
-        "left": {
-          "kind": "text",
-          "text": "j'aime"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I like"
-        }
-      },
-      {
-        "id": "f4701f8a-4f98-41a1-81f9-1d517cb20b32",
-        "left": {
-          "kind": "text",
-          "text": "je n'aime pas"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I don't like"
-        }
-      },
-      {
-        "id": "668ea9f5-43f1-4d88-990d-6c4140b1131e",
-        "left": {
-          "kind": "text",
-          "text": "le samedi"
-        },
-        "right": {
-          "kind": "text",
-          "text": "on Saturdays"
-        }
-      },
-      {
-        "id": "41a3f192-ff58-42fd-9dd7-cb3208e5c766",
-        "left": {
-          "kind": "text",
-          "text": "le matin"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in the morning"
-        }
-      },
-      {
-        "id": "ac28fb29-ca04-45cb-8eae-02ad039e927b",
-        "left": {
-          "kind": "text",
-          "text": "le soir"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in the evening"
-        }
-      },
-      {
-        "id": "4c381781-cbc3-42b9-aa85-af03c73a00f1",
-        "left": {
-          "kind": "text",
-          "text": "je fais mes devoirs"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I do my homework"
-        }
-      },
-      {
-        "id": "acd9d88d-e9b0-4669-abd7-b8647d16719d",
-        "left": {
-          "kind": "text",
-          "text": "j'écoute de la musique"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I listen to music"
-        }
-      },
-      {
-        "id": "ee05b0ca-9547-418a-b873-d865e5127cac",
-        "left": {
-          "kind": "text",
-          "text": "je sors avec mes amis"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I go out with my friends"
-        }
-      },
-      {
-        "id": "1cb36fcd-602d-4024-a593-14b932dc2898",
-        "left": {
-          "kind": "text",
-          "text": "d'habitude"
-        },
-        "right": {
-          "kind": "text",
-          "text": "usually"
-        }
-      },
-      {
-        "id": "799acc8f-1257-4621-a597-2a2e9a1c8274",
-        "left": {
-          "kind": "text",
-          "text": "souvent"
-        },
-        "right": {
-          "kind": "text",
-          "text": "often"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "French Year 9: Free Time, Family & Routine",
+  "leftLabel": "French",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "je vais à l'école"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I go to school"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "je joue au football"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I play football"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "je regarde la télé"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I watch TV"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "je me lève à sept heures"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I get up at seven o'clock"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mon frère"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my brother"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ma sœur"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my sister"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ma mère"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my mother"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mon père"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my father"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "j'aime"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I like"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "je n'aime pas"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I don't like"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "le samedi"
+    },
+    "right": {
+     "kind": "text",
+     "text": "on Saturdays"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "le matin"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in the morning"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "le soir"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in the evening"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "je fais mes devoirs"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I do my homework"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "j'écoute de la musique"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I listen to music"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "je sors avec mes amis"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I go out with my friends"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "d'habitude"
+    },
+    "right": {
+     "kind": "text",
+     "text": "usually"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "souvent"
+    },
+    "right": {
+     "kind": "text",
+     "text": "often"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

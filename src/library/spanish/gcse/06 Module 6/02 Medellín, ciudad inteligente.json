@@ -1,347 +1,314 @@
 {
-  "set": {
-    "id": "3d30f4c4-fa39-4e90-96c5-fb2dd66d78c0",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish GCSE Module 6: Medellín, ciudad inteligente",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "22e0ef0b-787d-4ead-ab6d-9872bfb3f51a",
-        "left": {
-          "kind": "text",
-          "text": "¿Has visitado ...?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Have you visited ...?"
-        }
-      },
-      {
-        "id": "981e8e52-d962-4167-b6e9-70819a58510b",
-        "left": {
-          "kind": "text",
-          "text": "(Ya) He/Has/Hemos ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I/You/We have (already)..."
-        }
-      },
-      {
-        "id": "7ec27ab2-319d-4922-8a03-cdbde4e5cc42",
-        "left": {
-          "kind": "text",
-          "text": "También he/has/hemos ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I/You/We have also ..."
-        }
-      },
-      {
-        "id": "90daef9d-7522-4ccf-a86d-41e487604131",
-        "left": {
-          "kind": "text",
-          "text": "Todavía no he/has/hemos ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I/You/We haven't ... yet."
-        }
-      },
-      {
-        "id": "4b645e50-d642-489a-b319-3fbe9c3fc336",
-        "left": {
-          "kind": "text",
-          "text": "alquilado / probado..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "rented / tried ..."
-        }
-      },
-      {
-        "id": "94f67dcd-632e-41e4-8f1a-293bad465d57",
-        "left": {
-          "kind": "text",
-          "text": "bebido / comido ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "drunk / eaten ..."
-        }
-      },
-      {
-        "id": "aa81699c-86d1-4254-8b94-12be2e161ee2",
-        "left": {
-          "kind": "text",
-          "text": "ido (al museo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "been (to the museum)"
-        }
-      },
-      {
-        "id": "56b04660-d4f8-4998-8b70-6c92f0aa43e2",
-        "left": {
-          "kind": "text",
-          "text": "subido / visto ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "gone up / seen ..."
-        }
-      },
-      {
-        "id": "3b77545d-b072-4e13-92d0-4993379828c8",
-        "left": {
-          "kind": "text",
-          "text": "descubierto ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "discovered ..."
-        }
-      },
-      {
-        "id": "e25c2520-8a91-4f38-9b8f-ed6c34e69198",
-        "left": {
-          "kind": "text",
-          "text": "viajado (en metro)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "travelled (by underground)"
-        }
-      },
-      {
-        "id": "1aedd1c9-fd77-4591-9ebb-9dc76c0ce3eb",
-        "left": {
-          "kind": "text",
-          "text": "visitado (el parque famoso)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "visited (the famous park)"
-        }
-      },
-      {
-        "id": "1cd9c0ae-da58-4cf4-a3bc-46f539b36e13",
-        "left": {
-          "kind": "text",
-          "text": "¿Dónde está el centro comercial más cercano?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Where is the nearest shopping centre?"
-        }
-      },
-      {
-        "id": "ddceb3b6-90df-4a17-893f-ebfcdf269df6",
-        "left": {
-          "kind": "text",
-          "text": "Está ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It is ..."
-        }
-      },
-      {
-        "id": "1a43d6bb-8ce3-460f-a073-3cc7b2508727",
-        "left": {
-          "kind": "text",
-          "text": "al lado de ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "next to ..."
-        }
-      },
-      {
-        "id": "4b757089-1d36-4812-b615-d5113f28ba2d",
-        "left": {
-          "kind": "text",
-          "text": "delante de / detrás de ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "in front of / behind ..."
-        }
-      },
-      {
-        "id": "6a19ae61-ca64-4092-86ca-ecb74211a2b3",
-        "left": {
-          "kind": "text",
-          "text": "cerca de / lejos de ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "close to / far from ..."
-        }
-      },
-      {
-        "id": "c65517d6-3442-4ec2-a428-81ba1a117bcf",
-        "left": {
-          "kind": "text",
-          "text": "la estación (de metro)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "the (underground) station"
-        }
-      },
-      {
-        "id": "05dcd75b-b515-423b-a7c5-49d4f34156d2",
-        "left": {
-          "kind": "text",
-          "text": "el banco"
-        },
-        "right": {
-          "kind": "text",
-          "text": "the bank"
-        }
-      },
-      {
-        "id": "3f45e294-0c7c-4497-bfc1-01e8d7807f55",
-        "left": {
-          "kind": "text",
-          "text": "Mira el plano."
-        },
-        "right": {
-          "kind": "text",
-          "text": "Look at the map."
-        }
-      },
-      {
-        "id": "a4a2874d-deb4-40e1-b60b-7881bf805dbf",
-        "left": {
-          "kind": "text",
-          "text": "Pasa / Cruza ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "Go past / Cross ..."
-        }
-      },
-      {
-        "id": "911da591-82a6-4e46-b007-390a1640e34e",
-        "left": {
-          "kind": "text",
-          "text": "el puente / la plaza."
-        },
-        "right": {
-          "kind": "text",
-          "text": "the bridge/square"
-        }
-      },
-      {
-        "id": "1d0eb640-dfb0-4bdb-986e-7b4a33e3293f",
-        "left": {
-          "kind": "text",
-          "text": "Toma la primera/segunda/tercera calle ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "Take the first/second/third street ..."
-        }
-      },
-      {
-        "id": "eac52419-9ab8-49d4-95c1-f00fcc08edb0",
-        "left": {
-          "kind": "text",
-          "text": "a la derecha/izquierda"
-        },
-        "right": {
-          "kind": "text",
-          "text": "on the right/left"
-        }
-      },
-      {
-        "id": "9a07cda6-ed2d-49a3-b776-4536782b39fa",
-        "left": {
-          "kind": "text",
-          "text": "Está a la derecha/izquierda."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It is on the right/left."
-        }
-      },
-      {
-        "id": "1d949569-5804-4464-b049-2fc278e3e2ff",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué hacemos mañana?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What are we doing tomorrow?"
-        }
-      },
-      {
-        "id": "0d09073b-cedb-46ed-b433-8772614f8497",
-        "left": {
-          "kind": "text",
-          "text": "Me encantaría / Quiero ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I would love to / I want to ..."
-        }
-      },
-      {
-        "id": "06a98b6a-bbe1-441c-b716-93e75d439a96",
-        "left": {
-          "kind": "text",
-          "text": "Podemos ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "We could ..."
-        }
-      },
-      {
-        "id": "dc7776a1-693f-4f94-844f-c51fcf208a9d",
-        "left": {
-          "kind": "text",
-          "text": "Voy/Vamos a ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I am / We are going to ..."
-        }
-      },
-      {
-        "id": "31c850dd-e8a3-4da9-bfae-d8a220918910",
-        "left": {
-          "kind": "text",
-          "text": "ir de excursion / en autobús"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go on an outing / by bus"
-        }
-      },
-      {
-        "id": "609ddfa5-442f-4805-9026-a610533577cc",
-        "left": {
-          "kind": "text",
-          "text": "tomar el metro"
-        },
-        "right": {
-          "kind": "text",
-          "text": "take the underground"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish GCSE Module 6: Medellín, ciudad inteligente",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Has visitado ...?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Have you visited ...?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "(Ya) He/Has/Hemos ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I/You/We have (already)..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "También he/has/hemos ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I/You/We have also ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Todavía no he/has/hemos ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I/You/We haven't ... yet."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "alquilado / probado..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "rented / tried ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "bebido / comido ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "drunk / eaten ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ido (al museo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "been (to the museum)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "subido / visto ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "gone up / seen ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "descubierto ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "discovered ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "viajado (en metro)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "travelled (by underground)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "visitado (el parque famoso)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "visited (the famous park)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Dónde está el centro comercial más cercano?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Where is the nearest shopping centre?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Está ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It is ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "al lado de ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "next to ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "delante de / detrás de ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "in front of / behind ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "cerca de / lejos de ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "close to / far from ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la estación (de metro)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "the (underground) station"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el banco"
+    },
+    "right": {
+     "kind": "text",
+     "text": "the bank"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Mira el plano."
+    },
+    "right": {
+     "kind": "text",
+     "text": "Look at the map."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Pasa / Cruza ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "Go past / Cross ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el puente / la plaza."
+    },
+    "right": {
+     "kind": "text",
+     "text": "the bridge/square"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Toma la primera/segunda/tercera calle ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "Take the first/second/third street ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "a la derecha/izquierda"
+    },
+    "right": {
+     "kind": "text",
+     "text": "on the right/left"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Está a la derecha/izquierda."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It is on the right/left."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué hacemos mañana?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What are we doing tomorrow?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Me encantaría / Quiero ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I would love to / I want to ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Podemos ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "We could ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Voy/Vamos a ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I am / We are going to ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ir de excursion / en autobús"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go on an outing / by bus"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tomar el metro"
+    },
+    "right": {
+     "kind": "text",
+     "text": "take the underground"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

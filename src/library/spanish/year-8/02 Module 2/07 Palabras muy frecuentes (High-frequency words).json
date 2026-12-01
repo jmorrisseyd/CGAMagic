@@ -1,149 +1,134 @@
 {
-  "set": {
-    "id": "29a7b0cd-37d4-4ddd-ab4a-8ec59d21b7ee",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 8 Module 2: Palabras muy frecuentes (High-frequency words)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "63271e21-3a06-4d58-b0df-9a548641eb44",
-        "left": {
-          "kind": "text",
-          "text": "así que"
-        },
-        "right": {
-          "kind": "text",
-          "text": "so (that)"
-        }
-      },
-      {
-        "id": "6dce90ca-0677-4a82-b2bd-b07cac7d8956",
-        "left": {
-          "kind": "text",
-          "text": "más... que..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "more... than..."
-        }
-      },
-      {
-        "id": "d2150939-709a-4eae-90fc-cccb6fad7447",
-        "left": {
-          "kind": "text",
-          "text": "mi/mis"
-        },
-        "right": {
-          "kind": "text",
-          "text": "my"
-        }
-      },
-      {
-        "id": "9f1b0de0-d0d7-4bd2-9007-895613fed7f3",
-        "left": {
-          "kind": "text",
-          "text": "su/sus"
-        },
-        "right": {
-          "kind": "text",
-          "text": "his/her"
-        }
-      },
-      {
-        "id": "06772335-5d6c-4177-90bd-8dcdf404e2d0",
-        "left": {
-          "kind": "text",
-          "text": "normalmente"
-        },
-        "right": {
-          "kind": "text",
-          "text": "normally"
-        }
-      },
-      {
-        "id": "6899bcfb-00db-42e9-a71d-28ac73e8f9a5",
-        "left": {
-          "kind": "text",
-          "text": "no"
-        },
-        "right": {
-          "kind": "text",
-          "text": "no/not"
-        }
-      },
-      {
-        "id": "7ea9b2ee-9f4d-49b0-a751-42d4745cd0d1",
-        "left": {
-          "kind": "text",
-          "text": "nunca"
-        },
-        "right": {
-          "kind": "text",
-          "text": "never"
-        }
-      },
-      {
-        "id": "a2087e6f-cae3-4f5d-8ec7-5fe2eafde769",
-        "left": {
-          "kind": "text",
-          "text": "o"
-        },
-        "right": {
-          "kind": "text",
-          "text": "or"
-        }
-      },
-      {
-        "id": "6ba49c68-151a-4a3f-8b50-8d205fd33a5f",
-        "left": {
-          "kind": "text",
-          "text": "además"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in addition, furthermore"
-        }
-      },
-      {
-        "id": "85264de2-79b6-4eb6-ba13-77f21bb70c7d",
-        "left": {
-          "kind": "text",
-          "text": "porque"
-        },
-        "right": {
-          "kind": "text",
-          "text": "because"
-        }
-      },
-      {
-        "id": "7b101a45-7219-4576-ae9d-ef880382b45d",
-        "left": {
-          "kind": "text",
-          "text": "también"
-        },
-        "right": {
-          "kind": "text",
-          "text": "also, too"
-        }
-      },
-      {
-        "id": "eb40a462-e1e7-4747-a5f7-837453c794ce",
-        "left": {
-          "kind": "text",
-          "text": "y"
-        },
-        "right": {
-          "kind": "text",
-          "text": "and"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 8 Module 2: Palabras muy frecuentes (High-frequency words)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "así que"
+    },
+    "right": {
+     "kind": "text",
+     "text": "so (that)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "más... que..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "more... than..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mi/mis"
+    },
+    "right": {
+     "kind": "text",
+     "text": "my"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "su/sus"
+    },
+    "right": {
+     "kind": "text",
+     "text": "his/her"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "normalmente"
+    },
+    "right": {
+     "kind": "text",
+     "text": "normally"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "no"
+    },
+    "right": {
+     "kind": "text",
+     "text": "no/not"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "nunca"
+    },
+    "right": {
+     "kind": "text",
+     "text": "never"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "o"
+    },
+    "right": {
+     "kind": "text",
+     "text": "or"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "además"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in addition, furthermore"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "porque"
+    },
+    "right": {
+     "kind": "text",
+     "text": "because"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "también"
+    },
+    "right": {
+     "kind": "text",
+     "text": "also, too"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "y"
+    },
+    "right": {
+     "kind": "text",
+     "text": "and"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

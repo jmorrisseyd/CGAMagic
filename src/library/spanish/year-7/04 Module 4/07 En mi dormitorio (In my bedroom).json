@@ -1,149 +1,134 @@
 {
-  "set": {
-    "id": "37f4b73b-aaa2-425d-8189-e12d9a8ad1fd",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 7 Module 4: En mi dormitorio (In my bedroom)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "6bcbd9c2-fbf6-4c2a-9f11-3228a7cbeeb3",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué haces en tu dormitorio?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What do you do in your bedroom?"
-        }
-      },
-      {
-        "id": "c79c3ac3-e6b2-474c-8677-bbcdc62b3d21",
-        "left": {
-          "kind": "text",
-          "text": "Mando mensajes."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I send text messages."
-        }
-      },
-      {
-        "id": "03d98c72-a3ab-46c0-a8e2-627428e79043",
-        "left": {
-          "kind": "text",
-          "text": "Escucho música."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I listen to music."
-        }
-      },
-      {
-        "id": "465c4f70-7a6d-4a5e-8e7f-caa910822c4b",
-        "left": {
-          "kind": "text",
-          "text": "Bebo Coca-Cola."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I drink Coca-Cola."
-        }
-      },
-      {
-        "id": "954664dd-ce66-4619-9e44-62d84de401d2",
-        "left": {
-          "kind": "text",
-          "text": "Duermo mucho."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I sleep a lot."
-        }
-      },
-      {
-        "id": "f6716a4d-fb96-4e1f-93e4-d9621ed173a5",
-        "left": {
-          "kind": "text",
-          "text": "Veo la televisión."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I watch television."
-        }
-      },
-      {
-        "id": "a294f357-5540-4c11-9936-f9450ab16941",
-        "left": {
-          "kind": "text",
-          "text": "Juego con el ordenador."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I play on the computer."
-        }
-      },
-      {
-        "id": "7cfb221d-13bb-4eaf-885f-28fc94117d5f",
-        "left": {
-          "kind": "text",
-          "text": "Estudio a veces."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I study sometimes."
-        }
-      },
-      {
-        "id": "9e1baab4-b51a-4372-90ec-844827884052",
-        "left": {
-          "kind": "text",
-          "text": "Hablo por teléfono."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I talk on the phone."
-        }
-      },
-      {
-        "id": "dfd5350c-6157-4d56-a4d8-611d8334fef0",
-        "left": {
-          "kind": "text",
-          "text": "Leo libros."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I read books."
-        }
-      },
-      {
-        "id": "d9beb3b4-d700-4e37-861b-71834ce0e863",
-        "left": {
-          "kind": "text",
-          "text": "Como bocadillos."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I eat sandwiches."
-        }
-      },
-      {
-        "id": "cf950fda-2629-4fcc-a5cf-3e3001058a05",
-        "left": {
-          "kind": "text",
-          "text": "Navego por internet."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I surf the net."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 7 Module 4: En mi dormitorio (In my bedroom)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué haces en tu dormitorio?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What do you do in your bedroom?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Mando mensajes."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I send text messages."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Escucho música."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I listen to music."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Bebo Coca-Cola."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I drink Coca-Cola."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Duermo mucho."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I sleep a lot."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Veo la televisión."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I watch television."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Juego con el ordenador."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I play on the computer."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Estudio a veces."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I study sometimes."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Hablo por teléfono."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I talk on the phone."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Leo libros."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I read books."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Como bocadillos."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I eat sandwiches."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Navego por internet."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I surf the net."
+    }
+   }
+  ]
+ },
+ "media": {}
 }

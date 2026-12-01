@@ -1,281 +1,254 @@
 {
-  "set": {
-    "id": "2b5289eb-eeaa-4f20-a46b-65cf7fdf3fd0",
-    "kind": "match",
-    "template": "text-match",
-    "title": "French Year 7 Module 1: Les nombres 1–31 (Numbers 1–31)",
-    "leftLabel": "French",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "64fe6243-204f-4ff3-89b8-31ac63a03c23",
-        "left": {
-          "kind": "text",
-          "text": "un"
-        },
-        "right": {
-          "kind": "text",
-          "text": "1"
-        }
-      },
-      {
-        "id": "ec345120-3b32-4eb2-afed-ea2fcda95f23",
-        "left": {
-          "kind": "text",
-          "text": "deux"
-        },
-        "right": {
-          "kind": "text",
-          "text": "2"
-        }
-      },
-      {
-        "id": "aa335f00-7d2a-4dbe-ac69-3804d2555943",
-        "left": {
-          "kind": "text",
-          "text": "trois"
-        },
-        "right": {
-          "kind": "text",
-          "text": "3"
-        }
-      },
-      {
-        "id": "c7b3dbd4-9abf-4667-9f48-69685afe75ee",
-        "left": {
-          "kind": "text",
-          "text": "quatre"
-        },
-        "right": {
-          "kind": "text",
-          "text": "4"
-        }
-      },
-      {
-        "id": "05701114-c62a-419b-96c8-aee6c328d484",
-        "left": {
-          "kind": "text",
-          "text": "cinq"
-        },
-        "right": {
-          "kind": "text",
-          "text": "5"
-        }
-      },
-      {
-        "id": "3f1b3bc2-53b6-4423-a7c8-666ece7bc396",
-        "left": {
-          "kind": "text",
-          "text": "six"
-        },
-        "right": {
-          "kind": "text",
-          "text": "6"
-        }
-      },
-      {
-        "id": "9c3ce12b-f656-4940-acad-e67146160b1f",
-        "left": {
-          "kind": "text",
-          "text": "sept"
-        },
-        "right": {
-          "kind": "text",
-          "text": "7"
-        }
-      },
-      {
-        "id": "e6ce2a9b-c63d-4e16-8a02-0d461507b96c",
-        "left": {
-          "kind": "text",
-          "text": "huit"
-        },
-        "right": {
-          "kind": "text",
-          "text": "8"
-        }
-      },
-      {
-        "id": "115e9c4c-9db9-4c4d-96ea-e112a1f74167",
-        "left": {
-          "kind": "text",
-          "text": "neuf"
-        },
-        "right": {
-          "kind": "text",
-          "text": "9"
-        }
-      },
-      {
-        "id": "2f9bf06d-38c5-4685-871a-086d4050ad85",
-        "left": {
-          "kind": "text",
-          "text": "dix"
-        },
-        "right": {
-          "kind": "text",
-          "text": "10"
-        }
-      },
-      {
-        "id": "32b45904-b8e3-4a58-abe6-3ba6cff88278",
-        "left": {
-          "kind": "text",
-          "text": "onze"
-        },
-        "right": {
-          "kind": "text",
-          "text": "11"
-        }
-      },
-      {
-        "id": "9891f0fd-92aa-4186-b824-1373c87bc006",
-        "left": {
-          "kind": "text",
-          "text": "douze"
-        },
-        "right": {
-          "kind": "text",
-          "text": "12"
-        }
-      },
-      {
-        "id": "15e22933-cdf7-48e5-a0fa-0b12bcf48387",
-        "left": {
-          "kind": "text",
-          "text": "treize"
-        },
-        "right": {
-          "kind": "text",
-          "text": "13"
-        }
-      },
-      {
-        "id": "98b1a59c-28c6-4e1c-9d35-be73fc57b36c",
-        "left": {
-          "kind": "text",
-          "text": "quatorze"
-        },
-        "right": {
-          "kind": "text",
-          "text": "14"
-        }
-      },
-      {
-        "id": "3d9cbb3d-e3e1-478a-9d09-55b1ed4584e1",
-        "left": {
-          "kind": "text",
-          "text": "quinze"
-        },
-        "right": {
-          "kind": "text",
-          "text": "15"
-        }
-      },
-      {
-        "id": "0aa2fb18-2dba-4e3c-afed-b354d2cd2afa",
-        "left": {
-          "kind": "text",
-          "text": "seize"
-        },
-        "right": {
-          "kind": "text",
-          "text": "16"
-        }
-      },
-      {
-        "id": "fa672cca-446e-4d92-8309-32c99a8ba839",
-        "left": {
-          "kind": "text",
-          "text": "dix-sept"
-        },
-        "right": {
-          "kind": "text",
-          "text": "17"
-        }
-      },
-      {
-        "id": "5bf55798-122d-4f9f-bcc5-522b5e33904f",
-        "left": {
-          "kind": "text",
-          "text": "dix-huit"
-        },
-        "right": {
-          "kind": "text",
-          "text": "18"
-        }
-      },
-      {
-        "id": "8228abc6-f8fc-4a57-b789-1b7273dc157a",
-        "left": {
-          "kind": "text",
-          "text": "dix-neuf"
-        },
-        "right": {
-          "kind": "text",
-          "text": "19"
-        }
-      },
-      {
-        "id": "bac90336-5ab8-4884-aad6-17a153610dc2",
-        "left": {
-          "kind": "text",
-          "text": "vingt"
-        },
-        "right": {
-          "kind": "text",
-          "text": "20"
-        }
-      },
-      {
-        "id": "9e7966ee-f210-4f3c-be07-419eef546d90",
-        "left": {
-          "kind": "text",
-          "text": "vingt et un"
-        },
-        "right": {
-          "kind": "text",
-          "text": "21"
-        }
-      },
-      {
-        "id": "2d23393e-520c-448e-b773-19ab3e459c2e",
-        "left": {
-          "kind": "text",
-          "text": "vingt-deux"
-        },
-        "right": {
-          "kind": "text",
-          "text": "22"
-        }
-      },
-      {
-        "id": "acb279dc-769d-4bfc-9311-2b6c2ec79095",
-        "left": {
-          "kind": "text",
-          "text": "trente"
-        },
-        "right": {
-          "kind": "text",
-          "text": "30"
-        }
-      },
-      {
-        "id": "716ab690-718e-459f-871c-de549ef10dd1",
-        "left": {
-          "kind": "text",
-          "text": "trente et un"
-        },
-        "right": {
-          "kind": "text",
-          "text": "31"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "French Year 7 Module 1: Les nombres 1–31 (Numbers 1–31)",
+  "leftLabel": "French",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "un"
+    },
+    "right": {
+     "kind": "text",
+     "text": "1"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "deux"
+    },
+    "right": {
+     "kind": "text",
+     "text": "2"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "trois"
+    },
+    "right": {
+     "kind": "text",
+     "text": "3"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "quatre"
+    },
+    "right": {
+     "kind": "text",
+     "text": "4"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "cinq"
+    },
+    "right": {
+     "kind": "text",
+     "text": "5"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "six"
+    },
+    "right": {
+     "kind": "text",
+     "text": "6"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sept"
+    },
+    "right": {
+     "kind": "text",
+     "text": "7"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "huit"
+    },
+    "right": {
+     "kind": "text",
+     "text": "8"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "neuf"
+    },
+    "right": {
+     "kind": "text",
+     "text": "9"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "dix"
+    },
+    "right": {
+     "kind": "text",
+     "text": "10"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "onze"
+    },
+    "right": {
+     "kind": "text",
+     "text": "11"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "douze"
+    },
+    "right": {
+     "kind": "text",
+     "text": "12"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "treize"
+    },
+    "right": {
+     "kind": "text",
+     "text": "13"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "quatorze"
+    },
+    "right": {
+     "kind": "text",
+     "text": "14"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "quinze"
+    },
+    "right": {
+     "kind": "text",
+     "text": "15"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "seize"
+    },
+    "right": {
+     "kind": "text",
+     "text": "16"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "dix-sept"
+    },
+    "right": {
+     "kind": "text",
+     "text": "17"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "dix-huit"
+    },
+    "right": {
+     "kind": "text",
+     "text": "18"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "dix-neuf"
+    },
+    "right": {
+     "kind": "text",
+     "text": "19"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "vingt"
+    },
+    "right": {
+     "kind": "text",
+     "text": "20"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "vingt et un"
+    },
+    "right": {
+     "kind": "text",
+     "text": "21"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "vingt-deux"
+    },
+    "right": {
+     "kind": "text",
+     "text": "22"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "trente"
+    },
+    "right": {
+     "kind": "text",
+     "text": "30"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "trente et un"
+    },
+    "right": {
+     "kind": "text",
+     "text": "31"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

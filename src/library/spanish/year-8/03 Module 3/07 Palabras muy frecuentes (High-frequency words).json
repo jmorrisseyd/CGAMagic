@@ -1,127 +1,114 @@
 {
-  "set": {
-    "id": "fb40b9c4-991a-4104-a9ec-18e153da97f3",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 8 Module 3: Palabras muy frecuentes (High-frequency words)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "1218973e-8cdd-4433-8aad-0c151687d179",
-        "left": {
-          "kind": "text",
-          "text": "a las..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "at... o'clock"
-        }
-      },
-      {
-        "id": "ff75ee95-b9a4-460c-a0ee-dba6ad13460c",
-        "left": {
-          "kind": "text",
-          "text": "bastante"
-        },
-        "right": {
-          "kind": "text",
-          "text": "quite"
-        }
-      },
-      {
-        "id": "e38047db-1f1a-490d-91cc-f8938d721bb5",
-        "left": {
-          "kind": "text",
-          "text": "día"
-        },
-        "right": {
-          "kind": "text",
-          "text": "day"
-        }
-      },
-      {
-        "id": "e1339470-f050-4a68-8f49-f3ceaf088b6f",
-        "left": {
-          "kind": "text",
-          "text": "favorito/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "favourite"
-        }
-      },
-      {
-        "id": "bf90785d-abfd-4185-84d9-3a35fdcb5e03",
-        "left": {
-          "kind": "text",
-          "text": "hora"
-        },
-        "right": {
-          "kind": "text",
-          "text": "time"
-        }
-      },
-      {
-        "id": "0d05a731-dcd0-43e8-958d-6293201e0bdf",
-        "left": {
-          "kind": "text",
-          "text": "lugar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "place"
-        }
-      },
-      {
-        "id": "1670e2d3-6411-4b9d-a110-d13b1a8db40d",
-        "left": {
-          "kind": "text",
-          "text": "para"
-        },
-        "right": {
-          "kind": "text",
-          "text": "for"
-        }
-      },
-      {
-        "id": "020232c0-ff65-4c06-939c-8a26685a75ff",
-        "left": {
-          "kind": "text",
-          "text": "por ejemplo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "for example"
-        }
-      },
-      {
-        "id": "858e8fdf-75a5-40af-897d-d1ca3d4e1afb",
-        "left": {
-          "kind": "text",
-          "text": "pasado/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "last"
-        }
-      },
-      {
-        "id": "744c2284-498f-4fdf-ab5c-e3ce736fa5e9",
-        "left": {
-          "kind": "text",
-          "text": "que viene"
-        },
-        "right": {
-          "kind": "text",
-          "text": "next"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 8 Module 3: Palabras muy frecuentes (High-frequency words)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "a las..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "at... o'clock"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "bastante"
+    },
+    "right": {
+     "kind": "text",
+     "text": "quite"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "día"
+    },
+    "right": {
+     "kind": "text",
+     "text": "day"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "favorito/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "favourite"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hora"
+    },
+    "right": {
+     "kind": "text",
+     "text": "time"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "lugar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "place"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "para"
+    },
+    "right": {
+     "kind": "text",
+     "text": "for"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "por ejemplo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "for example"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "pasado/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "last"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "que viene"
+    },
+    "right": {
+     "kind": "text",
+     "text": "next"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

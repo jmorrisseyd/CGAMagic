@@ -1,127 +1,114 @@
 {
-  "set": {
-    "id": "01a1fd99-f5a0-4464-bd2f-87dc58cc1e0e",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 9 Module 1: Palabras muy frecuentes (High-frequency words)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "b22b74ec-9243-4986-a0bc-386ef826a50e",
-        "left": {
-          "kind": "text",
-          "text": "así que"
-        },
-        "right": {
-          "kind": "text",
-          "text": "so, therefore"
-        }
-      },
-      {
-        "id": "448acfd2-fd95-4cdc-8c2c-86f3ac0732b5",
-        "left": {
-          "kind": "text",
-          "text": "casi"
-        },
-        "right": {
-          "kind": "text",
-          "text": "nearly, almost"
-        }
-      },
-      {
-        "id": "6200b655-ce47-4706-bc5d-3df0444e3460",
-        "left": {
-          "kind": "text",
-          "text": "primero"
-        },
-        "right": {
-          "kind": "text",
-          "text": "first"
-        }
-      },
-      {
-        "id": "fcf0aae6-22b1-4cd4-af82-cd9a80e08724",
-        "left": {
-          "kind": "text",
-          "text": "luego"
-        },
-        "right": {
-          "kind": "text",
-          "text": "then"
-        }
-      },
-      {
-        "id": "77600875-de73-4f96-8c0f-69d9e2a4225a",
-        "left": {
-          "kind": "text",
-          "text": "después"
-        },
-        "right": {
-          "kind": "text",
-          "text": "afterwards"
-        }
-      },
-      {
-        "id": "53204dd1-2539-41fd-936f-49fb5460a018",
-        "left": {
-          "kind": "text",
-          "text": "más tarde"
-        },
-        "right": {
-          "kind": "text",
-          "text": "later"
-        }
-      },
-      {
-        "id": "412baa56-83ed-4ad2-a5d1-ffd25b9e4709",
-        "left": {
-          "kind": "text",
-          "text": "o"
-        },
-        "right": {
-          "kind": "text",
-          "text": "or"
-        }
-      },
-      {
-        "id": "5ee8d27d-3ee8-4097-8fed-adaa3b581cb7",
-        "left": {
-          "kind": "text",
-          "text": "por supuesto"
-        },
-        "right": {
-          "kind": "text",
-          "text": "of course"
-        }
-      },
-      {
-        "id": "683e5e71-a2b5-4adf-acc2-0fbf177e1dfb",
-        "left": {
-          "kind": "text",
-          "text": "quizás"
-        },
-        "right": {
-          "kind": "text",
-          "text": "maybe"
-        }
-      },
-      {
-        "id": "ab0f6caa-edab-4a07-89de-6f131525a629",
-        "left": {
-          "kind": "text",
-          "text": "también"
-        },
-        "right": {
-          "kind": "text",
-          "text": "also"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 9 Module 1: Palabras muy frecuentes (High-frequency words)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "así que"
+    },
+    "right": {
+     "kind": "text",
+     "text": "so, therefore"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "casi"
+    },
+    "right": {
+     "kind": "text",
+     "text": "nearly, almost"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "primero"
+    },
+    "right": {
+     "kind": "text",
+     "text": "first"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "luego"
+    },
+    "right": {
+     "kind": "text",
+     "text": "then"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "después"
+    },
+    "right": {
+     "kind": "text",
+     "text": "afterwards"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "más tarde"
+    },
+    "right": {
+     "kind": "text",
+     "text": "later"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "o"
+    },
+    "right": {
+     "kind": "text",
+     "text": "or"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "por supuesto"
+    },
+    "right": {
+     "kind": "text",
+     "text": "of course"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "quizás"
+    },
+    "right": {
+     "kind": "text",
+     "text": "maybe"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "también"
+    },
+    "right": {
+     "kind": "text",
+     "text": "also"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

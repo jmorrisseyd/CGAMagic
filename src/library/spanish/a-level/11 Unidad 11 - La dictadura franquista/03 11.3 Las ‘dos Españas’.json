@@ -1,347 +1,314 @@
 {
-  "set": {
-    "id": "a15fe083-6569-4458-be00-43964f95a263",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish A Level Unidad 11 - La dictadura franquista: 11.3 Las ‘dos Españas’",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "f2e3b322-b87f-4a7b-bd84-a24f57095a59",
-        "left": {
-          "kind": "text",
-          "text": "el acatamiento"
-        },
-        "right": {
-          "kind": "text",
-          "text": "compliance"
-        }
-      },
-      {
-        "id": "bbf1216a-5128-462a-93ab-a0c5ae0c10d1",
-        "left": {
-          "kind": "text",
-          "text": "el acontecimiento"
-        },
-        "right": {
-          "kind": "text",
-          "text": "event"
-        }
-      },
-      {
-        "id": "ad05e08f-4065-4135-909e-3a8b0004207b",
-        "left": {
-          "kind": "text",
-          "text": "el alcance"
-        },
-        "right": {
-          "kind": "text",
-          "text": "extent"
-        }
-      },
-      {
-        "id": "ac55fb73-776d-4275-b032-e68e6f8552ee",
-        "left": {
-          "kind": "text",
-          "text": "el allegado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "relative"
-        }
-      },
-      {
-        "id": "97e904d6-f819-4a1c-94ca-55c18b18a6d6",
-        "left": {
-          "kind": "text",
-          "text": "el archivo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "file, archive"
-        }
-      },
-      {
-        "id": "9f7554f2-150f-491b-b490-2420aeec4350",
-        "left": {
-          "kind": "text",
-          "text": "avivar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to intensify"
-        }
-      },
-      {
-        "id": "41267a73-2c9b-4744-b296-c9bb252ad700",
-        "left": {
-          "kind": "text",
-          "text": "brindar la oportunidad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to offer the chance"
-        }
-      },
-      {
-        "id": "30591264-e96b-4586-b1d2-036d015b0ecd",
-        "left": {
-          "kind": "text",
-          "text": "castigar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to punish"
-        }
-      },
-      {
-        "id": "2d36403a-cdfa-447a-978b-6c6dde5bed1a",
-        "left": {
-          "kind": "text",
-          "text": "constatar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to confirm, prove"
-        }
-      },
-      {
-        "id": "2fc76f9c-20dc-4edb-b624-3e63564cfe77",
-        "left": {
-          "kind": "text",
-          "text": "la derrota"
-        },
-        "right": {
-          "kind": "text",
-          "text": "defeat"
-        }
-      },
-      {
-        "id": "1d5b0b12-b6a3-4145-aff5-85acb3656501",
-        "left": {
-          "kind": "text",
-          "text": "desmantelar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to dismantle"
-        }
-      },
-      {
-        "id": "5cecdb57-e9c1-4936-83eb-f59402422341",
-        "left": {
-          "kind": "text",
-          "text": "destapar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to uncover"
-        }
-      },
-      {
-        "id": "6c537c0c-500e-4274-acd9-db9bc0351d81",
-        "left": {
-          "kind": "text",
-          "text": "la detención"
-        },
-        "right": {
-          "kind": "text",
-          "text": "arrest"
-        }
-      },
-      {
-        "id": "e8d0a17b-c63b-443e-a46a-309268996a74",
-        "left": {
-          "kind": "text",
-          "text": "la deuda"
-        },
-        "right": {
-          "kind": "text",
-          "text": "debt"
-        }
-      },
-      {
-        "id": "eb7a4b1e-f7ac-45e6-9449-21daacee64fa",
-        "left": {
-          "kind": "text",
-          "text": "el/la docente"
-        },
-        "right": {
-          "kind": "text",
-          "text": "teacher"
-        }
-      },
-      {
-        "id": "aab003b6-db92-4866-a36b-632b3be6f683",
-        "left": {
-          "kind": "text",
-          "text": "doloroso"
-        },
-        "right": {
-          "kind": "text",
-          "text": "painful"
-        }
-      },
-      {
-        "id": "3cf35a0c-61c8-4de4-ac20-68ef0675e68a",
-        "left": {
-          "kind": "text",
-          "text": "funesto"
-        },
-        "right": {
-          "kind": "text",
-          "text": "disastrous"
-        }
-      },
-      {
-        "id": "8f024058-053b-40f2-bc09-64bf6ec3d65f",
-        "left": {
-          "kind": "text",
-          "text": "fusilar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to execute (firing squad)"
-        }
-      },
-      {
-        "id": "d9f3d134-0018-4428-8051-a6727ef0ede2",
-        "left": {
-          "kind": "text",
-          "text": "hacer balance (hago)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to weigh up"
-        }
-      },
-      {
-        "id": "e2d39a07-dfea-43d8-ba81-f9b7fbc1ce0a",
-        "left": {
-          "kind": "text",
-          "text": "hurgar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to search, rummage"
-        }
-      },
-      {
-        "id": "ec29868c-fe84-4952-aec2-1ffda899b1ac",
-        "left": {
-          "kind": "text",
-          "text": "ignorar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be unaware of"
-        }
-      },
-      {
-        "id": "3ae8cc43-7186-499f-9cba-2ac8183e9d8b",
-        "left": {
-          "kind": "text",
-          "text": "la maniobra"
-        },
-        "right": {
-          "kind": "text",
-          "text": "manoeuvre"
-        }
-      },
-      {
-        "id": "f6792e62-be63-4a6a-9c87-2664bdb72f0f",
-        "left": {
-          "kind": "text",
-          "text": "la materia prima"
-        },
-        "right": {
-          "kind": "text",
-          "text": "raw material"
-        }
-      },
-      {
-        "id": "31c0cf4d-938b-4183-b6e2-a7b01c27b3c7",
-        "left": {
-          "kind": "text",
-          "text": "pavoroso"
-        },
-        "right": {
-          "kind": "text",
-          "text": "frightening"
-        }
-      },
-      {
-        "id": "228f508f-4167-4316-b466-bd897aaf2ed7",
-        "left": {
-          "kind": "text",
-          "text": "por supuesto"
-        },
-        "right": {
-          "kind": "text",
-          "text": "of course"
-        }
-      },
-      {
-        "id": "73a3156f-2419-4454-b983-fd4d0e1fcca3",
-        "left": {
-          "kind": "text",
-          "text": "reclamar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to demand, call for"
-        }
-      },
-      {
-        "id": "df3ff4b0-4e09-42ef-a30e-d5f028dadeca",
-        "left": {
-          "kind": "text",
-          "text": "reivindicar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to claim responsibility for"
-        }
-      },
-      {
-        "id": "068842b4-84b9-46af-87bb-1614ddbbf660",
-        "left": {
-          "kind": "text",
-          "text": "la sede social"
-        },
-        "right": {
-          "kind": "text",
-          "text": "head office"
-        }
-      },
-      {
-        "id": "a378c62d-8910-4ac5-9b9f-bd2cf421ed1d",
-        "left": {
-          "kind": "text",
-          "text": "la trayectoria"
-        },
-        "right": {
-          "kind": "text",
-          "text": "career"
-        }
-      },
-      {
-        "id": "a6003c93-75e5-4114-bb5b-c587283522e0",
-        "left": {
-          "kind": "text",
-          "text": "vergonzoso"
-        },
-        "right": {
-          "kind": "text",
-          "text": "shameful"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish A Level Unidad 11 - La dictadura franquista: 11.3 Las ‘dos Españas’",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "el acatamiento"
+    },
+    "right": {
+     "kind": "text",
+     "text": "compliance"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el acontecimiento"
+    },
+    "right": {
+     "kind": "text",
+     "text": "event"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el alcance"
+    },
+    "right": {
+     "kind": "text",
+     "text": "extent"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el allegado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "relative"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el archivo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "file, archive"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "avivar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to intensify"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "brindar la oportunidad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to offer the chance"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "castigar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to punish"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "constatar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to confirm, prove"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la derrota"
+    },
+    "right": {
+     "kind": "text",
+     "text": "defeat"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "desmantelar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to dismantle"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "destapar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to uncover"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la detención"
+    },
+    "right": {
+     "kind": "text",
+     "text": "arrest"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la deuda"
+    },
+    "right": {
+     "kind": "text",
+     "text": "debt"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el/la docente"
+    },
+    "right": {
+     "kind": "text",
+     "text": "teacher"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "doloroso"
+    },
+    "right": {
+     "kind": "text",
+     "text": "painful"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "funesto"
+    },
+    "right": {
+     "kind": "text",
+     "text": "disastrous"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "fusilar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to execute (firing squad)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hacer balance (hago)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to weigh up"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hurgar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to search, rummage"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ignorar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be unaware of"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la maniobra"
+    },
+    "right": {
+     "kind": "text",
+     "text": "manoeuvre"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la materia prima"
+    },
+    "right": {
+     "kind": "text",
+     "text": "raw material"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "pavoroso"
+    },
+    "right": {
+     "kind": "text",
+     "text": "frightening"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "por supuesto"
+    },
+    "right": {
+     "kind": "text",
+     "text": "of course"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "reclamar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to demand, call for"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "reivindicar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to claim responsibility for"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la sede social"
+    },
+    "right": {
+     "kind": "text",
+     "text": "head office"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la trayectoria"
+    },
+    "right": {
+     "kind": "text",
+     "text": "career"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "vergonzoso"
+    },
+    "right": {
+     "kind": "text",
+     "text": "shameful"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

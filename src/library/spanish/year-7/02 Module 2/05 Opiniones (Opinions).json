@@ -1,215 +1,194 @@
 {
-  "set": {
-    "id": "3f59091d-996b-450d-89df-62286a280460",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 7 Module 2: Opiniones (Opinions)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "83bcd60c-7f9c-4713-b69f-c93a72d6be98",
-        "left": {
-          "kind": "text",
-          "text": "¿Te gusta el español?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Do you like Spanish?"
-        }
-      },
-      {
-        "id": "4f0af5ad-66c8-4dc7-bf58-30a681e20777",
-        "left": {
-          "kind": "text",
-          "text": "Me gusta el español."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I like Spanish."
-        }
-      },
-      {
-        "id": "93c57b4e-028d-4aa4-834a-07d91aa22ccf",
-        "left": {
-          "kind": "text",
-          "text": "Me gusta la geografía."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I like geography."
-        }
-      },
-      {
-        "id": "80bf1f7d-e235-44c7-a8d9-6841d1324a0a",
-        "left": {
-          "kind": "text",
-          "text": "Me gusta mucho la historia."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I really like history."
-        }
-      },
-      {
-        "id": "6e4e6155-418a-42e4-88ff-6d587f926121",
-        "left": {
-          "kind": "text",
-          "text": "No me gusta el inglés."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I don’t like English."
-        }
-      },
-      {
-        "id": "1e7da4d8-410c-41c3-b28e-9abbd3d12366",
-        "left": {
-          "kind": "text",
-          "text": "No me gusta nada la educación física."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I don’t like PE at all."
-        }
-      },
-      {
-        "id": "d849fbf7-34a9-487d-9637-e38d25d15251",
-        "left": {
-          "kind": "text",
-          "text": "¿Te gustan las ciencias?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Do you like science?"
-        }
-      },
-      {
-        "id": "4dd45392-3e5f-41d8-9a02-56f98bda9989",
-        "left": {
-          "kind": "text",
-          "text": "Me gustan las ciencias."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I like science."
-        }
-      },
-      {
-        "id": "f8b807b4-a4a8-479e-aa81-c45f06ebe673",
-        "left": {
-          "kind": "text",
-          "text": "bueno/buena"
-        },
-        "right": {
-          "kind": "text",
-          "text": "good"
-        }
-      },
-      {
-        "id": "18f2b813-1913-42bc-934e-2c80fd07f876",
-        "left": {
-          "kind": "text",
-          "text": "difícil"
-        },
-        "right": {
-          "kind": "text",
-          "text": "difficult"
-        }
-      },
-      {
-        "id": "43cab12d-aeb1-441a-aa72-dc2aeb408428",
-        "left": {
-          "kind": "text",
-          "text": "fácil"
-        },
-        "right": {
-          "kind": "text",
-          "text": "easy"
-        }
-      },
-      {
-        "id": "9761ace0-4839-4135-a459-3d85bb7332df",
-        "left": {
-          "kind": "text",
-          "text": "importante"
-        },
-        "right": {
-          "kind": "text",
-          "text": "important"
-        }
-      },
-      {
-        "id": "107b4e43-c49a-4d7d-b7df-eea47fd29a51",
-        "left": {
-          "kind": "text",
-          "text": "interesante"
-        },
-        "right": {
-          "kind": "text",
-          "text": "interesting"
-        }
-      },
-      {
-        "id": "de53b0a3-ec38-40b8-8c5d-1c63d62ac164",
-        "left": {
-          "kind": "text",
-          "text": "útil"
-        },
-        "right": {
-          "kind": "text",
-          "text": "useful"
-        }
-      },
-      {
-        "id": "a473e009-c756-4a61-9e78-9768a74feae9",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué te gusta?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What do you like?"
-        }
-      },
-      {
-        "id": "4e1863d9-d094-4866-8dc6-5995e0b49101",
-        "left": {
-          "kind": "text",
-          "text": "¿Por qué?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Why?"
-        }
-      },
-      {
-        "id": "ca010a0e-823a-4c14-80ed-1eb49f2bd2e3",
-        "left": {
-          "kind": "text",
-          "text": "Me gusta la informática porque es fácil."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I like ICT because it’s easy."
-        }
-      },
-      {
-        "id": "f43390c8-1bdf-4270-8459-df31858f0821",
-        "left": {
-          "kind": "text",
-          "text": "Me gustan las ciencias porque son útiles."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I like science because it’s useful."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 7 Module 2: Opiniones (Opinions)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Te gusta el español?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Do you like Spanish?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Me gusta el español."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I like Spanish."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Me gusta la geografía."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I like geography."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Me gusta mucho la historia."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I really like history."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "No me gusta el inglés."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I don’t like English."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "No me gusta nada la educación física."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I don’t like PE at all."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Te gustan las ciencias?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Do you like science?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Me gustan las ciencias."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I like science."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "bueno/buena"
+    },
+    "right": {
+     "kind": "text",
+     "text": "good"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "difícil"
+    },
+    "right": {
+     "kind": "text",
+     "text": "difficult"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "fácil"
+    },
+    "right": {
+     "kind": "text",
+     "text": "easy"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "importante"
+    },
+    "right": {
+     "kind": "text",
+     "text": "important"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "interesante"
+    },
+    "right": {
+     "kind": "text",
+     "text": "interesting"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "útil"
+    },
+    "right": {
+     "kind": "text",
+     "text": "useful"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué te gusta?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What do you like?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Por qué?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Why?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Me gusta la informática porque es fácil."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I like ICT because it’s easy."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Me gustan las ciencias porque son útiles."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I like science because it’s useful."
+    }
+   }
+  ]
+ },
+ "media": {}
 }

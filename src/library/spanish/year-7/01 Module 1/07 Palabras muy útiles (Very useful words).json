@@ -1,105 +1,94 @@
 {
-  "set": {
-    "id": "6cdd4184-540a-48a7-a85e-8c9aa02a327f",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 7 Module 1: Palabras muy útiles (Very useful words)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "2b040e4c-ada4-49e5-ab1d-73ae975497fa",
-        "left": {
-          "kind": "text",
-          "text": "sí"
-        },
-        "right": {
-          "kind": "text",
-          "text": "yes"
-        }
-      },
-      {
-        "id": "3ab28c3b-4530-460f-b1f6-002edf611dc4",
-        "left": {
-          "kind": "text",
-          "text": "no"
-        },
-        "right": {
-          "kind": "text",
-          "text": "no"
-        }
-      },
-      {
-        "id": "5f8fbb11-400a-4971-84a0-6902289cb6d2",
-        "left": {
-          "kind": "text",
-          "text": "y"
-        },
-        "right": {
-          "kind": "text",
-          "text": "and"
-        }
-      },
-      {
-        "id": "4267d40b-019e-4e5f-a00d-e251ecf7ab50",
-        "left": {
-          "kind": "text",
-          "text": "pero"
-        },
-        "right": {
-          "kind": "text",
-          "text": "but"
-        }
-      },
-      {
-        "id": "77652a92-cdc2-4ead-85eb-c204056df1ba",
-        "left": {
-          "kind": "text",
-          "text": "también"
-        },
-        "right": {
-          "kind": "text",
-          "text": "also"
-        }
-      },
-      {
-        "id": "60a5c714-234c-4c4b-9f2b-8fc3528d9294",
-        "left": {
-          "kind": "text",
-          "text": "tengo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I have"
-        }
-      },
-      {
-        "id": "5891688f-cf2f-42b9-8c63-7ccf85ee2629",
-        "left": {
-          "kind": "text",
-          "text": "necesito"
-        },
-        "right": {
-          "kind": "text",
-          "text": "I need"
-        }
-      },
-      {
-        "id": "79580c6b-ca2c-44ef-a627-b37a550a0df4",
-        "left": {
-          "kind": "text",
-          "text": "hay"
-        },
-        "right": {
-          "kind": "text",
-          "text": "there is/are"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 7 Module 1: Palabras muy útiles (Very useful words)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "sí"
+    },
+    "right": {
+     "kind": "text",
+     "text": "yes"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "no"
+    },
+    "right": {
+     "kind": "text",
+     "text": "no"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "y"
+    },
+    "right": {
+     "kind": "text",
+     "text": "and"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "pero"
+    },
+    "right": {
+     "kind": "text",
+     "text": "but"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "también"
+    },
+    "right": {
+     "kind": "text",
+     "text": "also"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tengo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I have"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "necesito"
+    },
+    "right": {
+     "kind": "text",
+     "text": "I need"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hay"
+    },
+    "right": {
+     "kind": "text",
+     "text": "there is/are"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

@@ -1,83 +1,74 @@
 {
-  "set": {
-    "id": "9df66c0e-0037-411a-af8d-e40d888f8fba",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 8 Module 3: ¿Y tú? ¿Qué opinas? (And you? What do you think?)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "7857b675-7ec2-42d6-8539-dd4381cd0580",
-        "left": {
-          "kind": "text",
-          "text": "Pues..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "Well..."
-        }
-      },
-      {
-        "id": "606eb8a5-baa2-4f48-aa8b-1c7a676f3654",
-        "left": {
-          "kind": "text",
-          "text": "Depende..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It depends..."
-        }
-      },
-      {
-        "id": "62bb1fdf-03c2-4ad2-a054-efe0020d947c",
-        "left": {
-          "kind": "text",
-          "text": "No sé..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I don't know..."
-        }
-      },
-      {
-        "id": "83a3e233-8fb4-4be3-bd97-ebc6b9393a18",
-        "left": {
-          "kind": "text",
-          "text": "Eh..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "Er..."
-        }
-      },
-      {
-        "id": "93daa1ff-6a40-4b9f-b407-cc9fb14bd3c2",
-        "left": {
-          "kind": "text",
-          "text": "A ver..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "Let's see..."
-        }
-      },
-      {
-        "id": "0268d1ed-2a0f-4565-86ca-9c77d8b700bb",
-        "left": {
-          "kind": "text",
-          "text": "Bueno/Vale..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "OK..."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 8 Module 3: ¿Y tú? ¿Qué opinas? (And you? What do you think?)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "Pues..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "Well..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Depende..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It depends..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "No sé..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I don't know..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Eh..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "Er..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "A ver..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "Let's see..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Bueno/Vale..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "OK..."
+    }
+   }
+  ]
+ },
+ "media": {}
 }

@@ -1,160 +1,144 @@
 {
-  "set": {
-    "id": "14f7a92c-38b0-4ae2-b97b-deb7985cfbdb",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish GCSE Module 1: El mundo hispanohablante",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "f998645b-4fb0-4a8f-8d65-8e59225ca85d",
-        "left": {
-          "kind": "text",
-          "text": "La personalidad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Personality"
-        }
-      },
-      {
-        "id": "44a049f1-e532-445e-bece-d1ddce333ee7",
-        "left": {
-          "kind": "text",
-          "text": "Mi nombre es / Me llamo ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "My name is / I am called ..."
-        }
-      },
-      {
-        "id": "b6c978e8-40d7-4858-9010-3d5fc62f6586",
-        "left": {
-          "kind": "text",
-          "text": "Soy / Es una persona ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I am / He/She is a ... person."
-        }
-      },
-      {
-        "id": "07ad989b-16d5-4210-bff9-67a4dcc732ae",
-        "left": {
-          "kind": "text",
-          "text": "Soy como ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I am like ..."
-        }
-      },
-      {
-        "id": "a7fc259c-f614-45ea-a237-e81d55c1e851",
-        "left": {
-          "kind": "text",
-          "text": "Soy / Es ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I am / He/She is ..."
-        }
-      },
-      {
-        "id": "ef8c4ba1-0665-49fb-b0ac-f0f98a42c4d5",
-        "left": {
-          "kind": "text",
-          "text": "bueno/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "good"
-        }
-      },
-      {
-        "id": "14fb5140-6aee-42fa-b4f7-0bdafe0c4b30",
-        "left": {
-          "kind": "text",
-          "text": "divertido/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "funny, amusing"
-        }
-      },
-      {
-        "id": "83e1c7aa-751c-41e2-9f55-64046879d13f",
-        "left": {
-          "kind": "text",
-          "text": "interesante / optimista"
-        },
-        "right": {
-          "kind": "text",
-          "text": "interesting / optimistic"
-        }
-      },
-      {
-        "id": "406c55d6-1906-4b63-b447-f1e7791c9490",
-        "left": {
-          "kind": "text",
-          "text": "positivo/a / práctico/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "positive / practical"
-        }
-      },
-      {
-        "id": "feb83857-775d-4f0f-998e-89b7d34bc206",
-        "left": {
-          "kind": "text",
-          "text": "responsable / social"
-        },
-        "right": {
-          "kind": "text",
-          "text": "responsible / social"
-        }
-      },
-      {
-        "id": "6ccc14d8-d2b8-4ae4-b2a1-9dba544a2d78",
-        "left": {
-          "kind": "text",
-          "text": "tímido/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "shy"
-        }
-      },
-      {
-        "id": "e9236d04-bdf6-4172-a5e0-206415c69944",
-        "left": {
-          "kind": "text",
-          "text": "trabajador/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "hard-working"
-        }
-      },
-      {
-        "id": "86a85b4b-6d13-4327-bb9b-4165083e058b",
-        "left": {
-          "kind": "text",
-          "text": "tranquilo/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "calm, tranquil, relaxed"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish GCSE Module 1: El mundo hispanohablante",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "La personalidad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Personality"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Mi nombre es / Me llamo ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "My name is / I am called ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Soy / Es una persona ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I am / He/She is a ... person."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Soy como ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I am like ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Soy / Es ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I am / He/She is ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "bueno/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "good"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "divertido/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "funny, amusing"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "interesante / optimista"
+    },
+    "right": {
+     "kind": "text",
+     "text": "interesting / optimistic"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "positivo/a / práctico/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "positive / practical"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "responsable / social"
+    },
+    "right": {
+     "kind": "text",
+     "text": "responsible / social"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tímido/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "shy"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "trabajador/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "hard-working"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tranquilo/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "calm, tranquil, relaxed"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

@@ -1,83 +1,74 @@
 {
-  "set": {
-    "id": "473c5266-eb16-47e5-b919-c78c2cfe7109",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 7 Module 4: En mi casa (In my house)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "bb56ccb7-7f3d-48fc-ac96-5538d497fc41",
-        "left": {
-          "kind": "text",
-          "text": "Comemos en el comedor."
-        },
-        "right": {
-          "kind": "text",
-          "text": "We eat in the dining room."
-        }
-      },
-      {
-        "id": "cd0f490c-0ae8-4aa3-9b1b-f4b2e7447618",
-        "left": {
-          "kind": "text",
-          "text": "Escuchamos música en el dormitorio."
-        },
-        "right": {
-          "kind": "text",
-          "text": "We listen to music in the bedroom."
-        }
-      },
-      {
-        "id": "bd956040-8742-45c8-b8e9-50f97045416c",
-        "left": {
-          "kind": "text",
-          "text": "Estudiamos."
-        },
-        "right": {
-          "kind": "text",
-          "text": "We study."
-        }
-      },
-      {
-        "id": "052590f7-0627-4620-98f5-1bb4aa4f6eb6",
-        "left": {
-          "kind": "text",
-          "text": "Hablamos con mamá en la cocina."
-        },
-        "right": {
-          "kind": "text",
-          "text": "We talk to mum in the kitchen."
-        }
-      },
-      {
-        "id": "7a4ac8cb-7cb6-4fcf-8af4-367d72d55454",
-        "left": {
-          "kind": "text",
-          "text": "Leemos libros en el jardín."
-        },
-        "right": {
-          "kind": "text",
-          "text": "We read books in the garden."
-        }
-      },
-      {
-        "id": "692e9d0b-087e-4835-96dc-f6272f9a6fe3",
-        "left": {
-          "kind": "text",
-          "text": "Vemos la televisión en el salón."
-        },
-        "right": {
-          "kind": "text",
-          "text": "We watch television in the living room."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 7 Module 4: En mi casa (In my house)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "Comemos en el comedor."
+    },
+    "right": {
+     "kind": "text",
+     "text": "We eat in the dining room."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Escuchamos música en el dormitorio."
+    },
+    "right": {
+     "kind": "text",
+     "text": "We listen to music in the bedroom."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Estudiamos."
+    },
+    "right": {
+     "kind": "text",
+     "text": "We study."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Hablamos con mamá en la cocina."
+    },
+    "right": {
+     "kind": "text",
+     "text": "We talk to mum in the kitchen."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Leemos libros en el jardín."
+    },
+    "right": {
+     "kind": "text",
+     "text": "We read books in the garden."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Vemos la televisión en el salón."
+    },
+    "right": {
+     "kind": "text",
+     "text": "We watch television in the living room."
+    }
+   }
+  ]
+ },
+ "media": {}
 }

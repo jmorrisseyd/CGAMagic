@@ -1,369 +1,334 @@
 {
-  "set": {
-    "id": "9432cac4-2896-485f-aa95-90b7edaa86e3",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 7 Module 1: Los números (Numbers)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "3b3b6655-2231-437c-afa4-e0a30ce37c7d",
-        "left": {
-          "kind": "text",
-          "text": "cero"
-        },
-        "right": {
-          "kind": "text",
-          "text": "0"
-        }
-      },
-      {
-        "id": "42724613-d0a3-4f56-a4e9-81a1aeef42ec",
-        "left": {
-          "kind": "text",
-          "text": "uno"
-        },
-        "right": {
-          "kind": "text",
-          "text": "1"
-        }
-      },
-      {
-        "id": "edafe710-fd53-4c02-b478-1285ab3a41f6",
-        "left": {
-          "kind": "text",
-          "text": "dos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "2"
-        }
-      },
-      {
-        "id": "0969dd8c-c79e-4d54-9c89-f17c1dca14d0",
-        "left": {
-          "kind": "text",
-          "text": "tres"
-        },
-        "right": {
-          "kind": "text",
-          "text": "3"
-        }
-      },
-      {
-        "id": "91fcd573-4911-4ced-9c23-c4850c2554b4",
-        "left": {
-          "kind": "text",
-          "text": "cuatro"
-        },
-        "right": {
-          "kind": "text",
-          "text": "4"
-        }
-      },
-      {
-        "id": "dd79ee93-4521-44ca-82df-9908569ecfc7",
-        "left": {
-          "kind": "text",
-          "text": "cinco"
-        },
-        "right": {
-          "kind": "text",
-          "text": "5"
-        }
-      },
-      {
-        "id": "bf53467b-72c5-49cf-8969-9a24422eed0d",
-        "left": {
-          "kind": "text",
-          "text": "seis"
-        },
-        "right": {
-          "kind": "text",
-          "text": "6"
-        }
-      },
-      {
-        "id": "d7524044-9642-478a-abb3-802bd9e8517e",
-        "left": {
-          "kind": "text",
-          "text": "siete"
-        },
-        "right": {
-          "kind": "text",
-          "text": "7"
-        }
-      },
-      {
-        "id": "2b0049fd-e1a5-4493-a9a8-a99509cf824c",
-        "left": {
-          "kind": "text",
-          "text": "ocho"
-        },
-        "right": {
-          "kind": "text",
-          "text": "8"
-        }
-      },
-      {
-        "id": "fcd2cc12-097b-4125-9037-f0ff39267993",
-        "left": {
-          "kind": "text",
-          "text": "nueve"
-        },
-        "right": {
-          "kind": "text",
-          "text": "9"
-        }
-      },
-      {
-        "id": "8abd91fe-9cf2-4eae-b340-6be05e8e9d23",
-        "left": {
-          "kind": "text",
-          "text": "diez"
-        },
-        "right": {
-          "kind": "text",
-          "text": "10"
-        }
-      },
-      {
-        "id": "1e979a07-9501-4ceb-98fe-eb03813753a2",
-        "left": {
-          "kind": "text",
-          "text": "once"
-        },
-        "right": {
-          "kind": "text",
-          "text": "11"
-        }
-      },
-      {
-        "id": "1b92960e-e940-47b4-ba6d-837057356401",
-        "left": {
-          "kind": "text",
-          "text": "doce"
-        },
-        "right": {
-          "kind": "text",
-          "text": "12"
-        }
-      },
-      {
-        "id": "26843100-7203-4660-9517-379bedb4b813",
-        "left": {
-          "kind": "text",
-          "text": "trece"
-        },
-        "right": {
-          "kind": "text",
-          "text": "13"
-        }
-      },
-      {
-        "id": "0d4042ae-1e31-4e19-aed4-2b2ee13e2733",
-        "left": {
-          "kind": "text",
-          "text": "catorce"
-        },
-        "right": {
-          "kind": "text",
-          "text": "14"
-        }
-      },
-      {
-        "id": "7e3c3125-c2b7-4d66-af15-b4d307e42528",
-        "left": {
-          "kind": "text",
-          "text": "quince"
-        },
-        "right": {
-          "kind": "text",
-          "text": "15"
-        }
-      },
-      {
-        "id": "2404eb4b-2a0a-478e-975f-a7866a67380a",
-        "left": {
-          "kind": "text",
-          "text": "dieciséis"
-        },
-        "right": {
-          "kind": "text",
-          "text": "16"
-        }
-      },
-      {
-        "id": "07e2ca56-a5fe-4786-950d-aa0fe280fabe",
-        "left": {
-          "kind": "text",
-          "text": "diecisiete"
-        },
-        "right": {
-          "kind": "text",
-          "text": "17"
-        }
-      },
-      {
-        "id": "a45285fe-7799-45cc-98a6-a85575074db9",
-        "left": {
-          "kind": "text",
-          "text": "dieciocho"
-        },
-        "right": {
-          "kind": "text",
-          "text": "18"
-        }
-      },
-      {
-        "id": "61d3561b-8dba-4d72-a21e-727a004b28f8",
-        "left": {
-          "kind": "text",
-          "text": "diecinueve"
-        },
-        "right": {
-          "kind": "text",
-          "text": "19"
-        }
-      },
-      {
-        "id": "61dcfacd-8711-4d9e-a78f-ed4cfdc88870",
-        "left": {
-          "kind": "text",
-          "text": "veinte"
-        },
-        "right": {
-          "kind": "text",
-          "text": "20"
-        }
-      },
-      {
-        "id": "7314f33b-7332-460c-b245-1825059a6a5a",
-        "left": {
-          "kind": "text",
-          "text": "veintiuno"
-        },
-        "right": {
-          "kind": "text",
-          "text": "21"
-        }
-      },
-      {
-        "id": "f997ed59-3d8f-4682-89ea-a723eb5a4283",
-        "left": {
-          "kind": "text",
-          "text": "veintidós"
-        },
-        "right": {
-          "kind": "text",
-          "text": "22"
-        }
-      },
-      {
-        "id": "3d0f9f97-fe13-473b-b031-6c4d5e5ccdbf",
-        "left": {
-          "kind": "text",
-          "text": "veintitrés"
-        },
-        "right": {
-          "kind": "text",
-          "text": "23"
-        }
-      },
-      {
-        "id": "ace6a5a4-4c5f-477d-9cc4-24505b941d67",
-        "left": {
-          "kind": "text",
-          "text": "veinticuatro"
-        },
-        "right": {
-          "kind": "text",
-          "text": "24"
-        }
-      },
-      {
-        "id": "3c9a36c6-5038-4058-9ada-b3202099e607",
-        "left": {
-          "kind": "text",
-          "text": "veinticinco"
-        },
-        "right": {
-          "kind": "text",
-          "text": "25"
-        }
-      },
-      {
-        "id": "ffb969b8-098c-432b-acee-a0381da07038",
-        "left": {
-          "kind": "text",
-          "text": "veintiséis"
-        },
-        "right": {
-          "kind": "text",
-          "text": "26"
-        }
-      },
-      {
-        "id": "d85288f9-7c18-4472-8e15-05a19c4352cb",
-        "left": {
-          "kind": "text",
-          "text": "veintisiete"
-        },
-        "right": {
-          "kind": "text",
-          "text": "27"
-        }
-      },
-      {
-        "id": "db469d4e-1143-42d4-8a34-de1f6c769029",
-        "left": {
-          "kind": "text",
-          "text": "veintiocho"
-        },
-        "right": {
-          "kind": "text",
-          "text": "28"
-        }
-      },
-      {
-        "id": "b2d59892-151a-4e3e-930c-8479b1ad65de",
-        "left": {
-          "kind": "text",
-          "text": "veintinueve"
-        },
-        "right": {
-          "kind": "text",
-          "text": "29"
-        }
-      },
-      {
-        "id": "2979ce49-4af5-4730-84b3-aae7558a146d",
-        "left": {
-          "kind": "text",
-          "text": "treinta"
-        },
-        "right": {
-          "kind": "text",
-          "text": "30"
-        }
-      },
-      {
-        "id": "e7bbbd82-4169-4afb-884c-30f6cb91de3f",
-        "left": {
-          "kind": "text",
-          "text": "treinta y uno"
-        },
-        "right": {
-          "kind": "text",
-          "text": "31"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 7 Module 1: Los números (Numbers)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "cero"
+    },
+    "right": {
+     "kind": "text",
+     "text": "0"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "uno"
+    },
+    "right": {
+     "kind": "text",
+     "text": "1"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "dos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "2"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tres"
+    },
+    "right": {
+     "kind": "text",
+     "text": "3"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "cuatro"
+    },
+    "right": {
+     "kind": "text",
+     "text": "4"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "cinco"
+    },
+    "right": {
+     "kind": "text",
+     "text": "5"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "seis"
+    },
+    "right": {
+     "kind": "text",
+     "text": "6"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "siete"
+    },
+    "right": {
+     "kind": "text",
+     "text": "7"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ocho"
+    },
+    "right": {
+     "kind": "text",
+     "text": "8"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "nueve"
+    },
+    "right": {
+     "kind": "text",
+     "text": "9"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "diez"
+    },
+    "right": {
+     "kind": "text",
+     "text": "10"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "once"
+    },
+    "right": {
+     "kind": "text",
+     "text": "11"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "doce"
+    },
+    "right": {
+     "kind": "text",
+     "text": "12"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "trece"
+    },
+    "right": {
+     "kind": "text",
+     "text": "13"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "catorce"
+    },
+    "right": {
+     "kind": "text",
+     "text": "14"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "quince"
+    },
+    "right": {
+     "kind": "text",
+     "text": "15"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "dieciséis"
+    },
+    "right": {
+     "kind": "text",
+     "text": "16"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "diecisiete"
+    },
+    "right": {
+     "kind": "text",
+     "text": "17"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "dieciocho"
+    },
+    "right": {
+     "kind": "text",
+     "text": "18"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "diecinueve"
+    },
+    "right": {
+     "kind": "text",
+     "text": "19"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "veinte"
+    },
+    "right": {
+     "kind": "text",
+     "text": "20"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "veintiuno"
+    },
+    "right": {
+     "kind": "text",
+     "text": "21"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "veintidós"
+    },
+    "right": {
+     "kind": "text",
+     "text": "22"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "veintitrés"
+    },
+    "right": {
+     "kind": "text",
+     "text": "23"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "veinticuatro"
+    },
+    "right": {
+     "kind": "text",
+     "text": "24"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "veinticinco"
+    },
+    "right": {
+     "kind": "text",
+     "text": "25"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "veintiséis"
+    },
+    "right": {
+     "kind": "text",
+     "text": "26"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "veintisiete"
+    },
+    "right": {
+     "kind": "text",
+     "text": "27"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "veintiocho"
+    },
+    "right": {
+     "kind": "text",
+     "text": "28"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "veintinueve"
+    },
+    "right": {
+     "kind": "text",
+     "text": "29"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "treinta"
+    },
+    "right": {
+     "kind": "text",
+     "text": "30"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "treinta y uno"
+    },
+    "right": {
+     "kind": "text",
+     "text": "31"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

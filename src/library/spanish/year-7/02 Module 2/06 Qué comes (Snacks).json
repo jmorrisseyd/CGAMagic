@@ -1,193 +1,174 @@
 {
-  "set": {
-    "id": "c9a3ccf8-77c3-40ff-a163-77a4ae344090",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 7 Module 2: ¿Qué comes? (Snacks)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "34861b62-160c-448a-8f4e-c014ead6e203",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué comes en el recreo?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What do you eat at lunch break?"
-        }
-      },
-      {
-        "id": "9ac8a70c-819f-4809-84b0-62269e261754",
-        "left": {
-          "kind": "text",
-          "text": "Como ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I eat ..."
-        }
-      },
-      {
-        "id": "40f3a7fe-1716-4770-bda1-c841aecff353",
-        "left": {
-          "kind": "text",
-          "text": "Come ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "He/She eats ..."
-        }
-      },
-      {
-        "id": "515d6ffa-3d65-4c73-89e0-9d98c9f212c1",
-        "left": {
-          "kind": "text",
-          "text": "un bocadillo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a sandwich"
-        }
-      },
-      {
-        "id": "dbc8f243-d993-4184-91ab-dc6ed858caa5",
-        "left": {
-          "kind": "text",
-          "text": "un plátano"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a banana"
-        }
-      },
-      {
-        "id": "90d39018-0da4-4bf1-9d06-467fe60b994c",
-        "left": {
-          "kind": "text",
-          "text": "una hamburguesa"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a hamburger"
-        }
-      },
-      {
-        "id": "ff7251ac-6e06-401b-b13f-12313c1c5e4d",
-        "left": {
-          "kind": "text",
-          "text": "una manzana"
-        },
-        "right": {
-          "kind": "text",
-          "text": "an apple"
-        }
-      },
-      {
-        "id": "4b78119a-d484-423b-af57-09a754363868",
-        "left": {
-          "kind": "text",
-          "text": "una pizza"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a pizza"
-        }
-      },
-      {
-        "id": "9904cb25-96cc-43eb-b387-3194c0b0aeae",
-        "left": {
-          "kind": "text",
-          "text": "unas patatas fritas"
-        },
-        "right": {
-          "kind": "text",
-          "text": "some crisps"
-        }
-      },
-      {
-        "id": "f210304b-1669-4e7b-bcc8-209e972643e3",
-        "left": {
-          "kind": "text",
-          "text": "¿Qué bebes?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "What do you drink?"
-        }
-      },
-      {
-        "id": "79736c0d-4d8f-40aa-b8f0-d07c56b83640",
-        "left": {
-          "kind": "text",
-          "text": "Bebo ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I drink ..."
-        }
-      },
-      {
-        "id": "351648ca-e95a-4403-bc2a-8e7403422b97",
-        "left": {
-          "kind": "text",
-          "text": "Bebe ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "He/She drinks ..."
-        }
-      },
-      {
-        "id": "ae7a3047-8e73-47ed-bde6-3d367f6d1008",
-        "left": {
-          "kind": "text",
-          "text": "agua mineral"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a mineral water"
-        }
-      },
-      {
-        "id": "21c6501a-30b5-4378-86d8-ed85c23a8dff",
-        "left": {
-          "kind": "text",
-          "text": "un zumo de naranja"
-        },
-        "right": {
-          "kind": "text",
-          "text": "an orange juice"
-        }
-      },
-      {
-        "id": "44b1f683-18fe-4790-bbb1-eb3d7e0a1594",
-        "left": {
-          "kind": "text",
-          "text": "una limonada"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a lemonade"
-        }
-      },
-      {
-        "id": "5d73811b-81b5-4973-bdb5-ad8e158d4620",
-        "left": {
-          "kind": "text",
-          "text": "una Coca-Cola"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a Coca-Cola"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 7 Module 2: ¿Qué comes? (Snacks)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué comes en el recreo?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What do you eat at lunch break?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Como ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I eat ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Come ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "He/She eats ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un bocadillo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a sandwich"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un plátano"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a banana"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "una hamburguesa"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a hamburger"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "una manzana"
+    },
+    "right": {
+     "kind": "text",
+     "text": "an apple"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "una pizza"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a pizza"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "unas patatas fritas"
+    },
+    "right": {
+     "kind": "text",
+     "text": "some crisps"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Qué bebes?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "What do you drink?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Bebo ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I drink ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Bebe ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "He/She drinks ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "agua mineral"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a mineral water"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un zumo de naranja"
+    },
+    "right": {
+     "kind": "text",
+     "text": "an orange juice"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "una limonada"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a lemonade"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "una Coca-Cola"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a Coca-Cola"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

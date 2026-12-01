@@ -1,127 +1,114 @@
 {
-  "set": {
-    "id": "287458a4-fef5-4691-aff9-7bde6b3fc8ff",
-    "kind": "match",
-    "template": "text-match",
-    "title": "French Year 7 Module 3: Les nombres 20–60 (Numbers 20–60)",
-    "leftLabel": "French",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "709edf82-fce0-4358-a7fb-7f0db6e054d2",
-        "left": {
-          "kind": "text",
-          "text": "vingt"
-        },
-        "right": {
-          "kind": "text",
-          "text": "20"
-        }
-      },
-      {
-        "id": "9be0946c-c272-4d9c-ac98-c7c69232b1e7",
-        "left": {
-          "kind": "text",
-          "text": "trente"
-        },
-        "right": {
-          "kind": "text",
-          "text": "30"
-        }
-      },
-      {
-        "id": "60e4f4de-863f-498d-a85d-d0a3d2b91bca",
-        "left": {
-          "kind": "text",
-          "text": "trente et un"
-        },
-        "right": {
-          "kind": "text",
-          "text": "31"
-        }
-      },
-      {
-        "id": "9148544a-e4e9-4f22-a040-e88f4344cf31",
-        "left": {
-          "kind": "text",
-          "text": "trente-deux"
-        },
-        "right": {
-          "kind": "text",
-          "text": "32"
-        }
-      },
-      {
-        "id": "a3f453a2-cb8a-4dae-ba94-7a300e5b8abd",
-        "left": {
-          "kind": "text",
-          "text": "trente-trois"
-        },
-        "right": {
-          "kind": "text",
-          "text": "33"
-        }
-      },
-      {
-        "id": "02af77d1-c421-4e24-b3ea-34f28d89f794",
-        "left": {
-          "kind": "text",
-          "text": "trente-quatre"
-        },
-        "right": {
-          "kind": "text",
-          "text": "34"
-        }
-      },
-      {
-        "id": "f402eb89-09d6-4569-8910-1cd361fc1e48",
-        "left": {
-          "kind": "text",
-          "text": "trente-cinq"
-        },
-        "right": {
-          "kind": "text",
-          "text": "35"
-        }
-      },
-      {
-        "id": "b0eff7b6-3564-4d94-851f-9e50fdb56566",
-        "left": {
-          "kind": "text",
-          "text": "quarante"
-        },
-        "right": {
-          "kind": "text",
-          "text": "40"
-        }
-      },
-      {
-        "id": "f6e256ec-abaf-4c24-9a39-eecfb1c3723f",
-        "left": {
-          "kind": "text",
-          "text": "cinquante"
-        },
-        "right": {
-          "kind": "text",
-          "text": "50"
-        }
-      },
-      {
-        "id": "07fcf7ad-c273-4a65-9c4e-990f8c50ce7f",
-        "left": {
-          "kind": "text",
-          "text": "soixante"
-        },
-        "right": {
-          "kind": "text",
-          "text": "60"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "French Year 7 Module 3: Les nombres 20–60 (Numbers 20–60)",
+  "leftLabel": "French",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "vingt"
+    },
+    "right": {
+     "kind": "text",
+     "text": "20"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "trente"
+    },
+    "right": {
+     "kind": "text",
+     "text": "30"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "trente et un"
+    },
+    "right": {
+     "kind": "text",
+     "text": "31"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "trente-deux"
+    },
+    "right": {
+     "kind": "text",
+     "text": "32"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "trente-trois"
+    },
+    "right": {
+     "kind": "text",
+     "text": "33"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "trente-quatre"
+    },
+    "right": {
+     "kind": "text",
+     "text": "34"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "trente-cinq"
+    },
+    "right": {
+     "kind": "text",
+     "text": "35"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "quarante"
+    },
+    "right": {
+     "kind": "text",
+     "text": "40"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "cinquante"
+    },
+    "right": {
+     "kind": "text",
+     "text": "50"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "soixante"
+    },
+    "right": {
+     "kind": "text",
+     "text": "60"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

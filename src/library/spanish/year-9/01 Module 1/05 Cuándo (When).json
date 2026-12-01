@@ -1,83 +1,74 @@
 {
-  "set": {
-    "id": "90244960-f5d5-4d29-92d7-cb1c68e1d258",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 9 Module 1: ¿Cuándo? (When?)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "b6aef17c-1456-4289-bcd3-0138454e4c27",
-        "left": {
-          "kind": "text",
-          "text": "después del insti"
-        },
-        "right": {
-          "kind": "text",
-          "text": "after school"
-        }
-      },
-      {
-        "id": "91f9d0b2-c826-41b4-b0d0-75b81ff3a087",
-        "left": {
-          "kind": "text",
-          "text": "este fin de semana"
-        },
-        "right": {
-          "kind": "text",
-          "text": "this weekend"
-        }
-      },
-      {
-        "id": "eae44832-c67c-4a24-8673-df0ae5218bda",
-        "left": {
-          "kind": "text",
-          "text": "los fines de semana"
-        },
-        "right": {
-          "kind": "text",
-          "text": "at weekends"
-        }
-      },
-      {
-        "id": "56ab7ee4-be14-46ef-903b-a90d4b452ac9",
-        "left": {
-          "kind": "text",
-          "text": "los lunes / martes"
-        },
-        "right": {
-          "kind": "text",
-          "text": "on Mondays / Tuesdays"
-        }
-      },
-      {
-        "id": "49873191-2c17-493f-bc7a-b99323c5a8ce",
-        "left": {
-          "kind": "text",
-          "text": "los jueves por la tarde"
-        },
-        "right": {
-          "kind": "text",
-          "text": "on Thursday afternoons"
-        }
-      },
-      {
-        "id": "2c3a45b2-c6f9-4993-a5cc-cba0a43fd4bc",
-        "left": {
-          "kind": "text",
-          "text": "mañana por la tarde"
-        },
-        "right": {
-          "kind": "text",
-          "text": "tomorrow afternoon"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 9 Module 1: ¿Cuándo? (When?)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "después del insti"
+    },
+    "right": {
+     "kind": "text",
+     "text": "after school"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "este fin de semana"
+    },
+    "right": {
+     "kind": "text",
+     "text": "this weekend"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "los fines de semana"
+    },
+    "right": {
+     "kind": "text",
+     "text": "at weekends"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "los lunes / martes"
+    },
+    "right": {
+     "kind": "text",
+     "text": "on Mondays / Tuesdays"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "los jueves por la tarde"
+    },
+    "right": {
+     "kind": "text",
+     "text": "on Thursday afternoons"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "mañana por la tarde"
+    },
+    "right": {
+     "kind": "text",
+     "text": "tomorrow afternoon"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

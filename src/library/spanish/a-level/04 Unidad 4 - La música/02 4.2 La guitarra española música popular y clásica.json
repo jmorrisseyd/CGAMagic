@@ -1,985 +1,894 @@
 {
-  "set": {
-    "id": "c027ae7c-1ca1-4bc0-911e-66fff384a4dd",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish A Level Unidad 4 - La música: 4.2 La guitarra española: música popular y clásica",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "7640c354-f50c-4ce1-9466-e9a14971efc2",
-        "left": {
-          "kind": "text",
-          "text": "el acompañamiento"
-        },
-        "right": {
-          "kind": "text",
-          "text": "accompaniment"
-        }
-      },
-      {
-        "id": "2530cfe3-3a0e-40e7-97ca-3111d4a31540",
-        "left": {
-          "kind": "text",
-          "text": "actuación"
-        },
-        "right": {
-          "kind": "text",
-          "text": "performance"
-        }
-      },
-      {
-        "id": "aafccb58-a12f-44f2-b92e-1e6071383a0e",
-        "left": {
-          "kind": "text",
-          "text": "actuar (actúo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to perform"
-        }
-      },
-      {
-        "id": "3b947b53-d0ae-4af6-aa46-27da32b6c67f",
-        "left": {
-          "kind": "text",
-          "text": "adquirir (adquiero)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to acquire"
-        }
-      },
-      {
-        "id": "a90c4229-b367-4132-b64e-2d3a710375dc",
-        "left": {
-          "kind": "text",
-          "text": "al aire libre"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in the open air"
-        }
-      },
-      {
-        "id": "49de6ab8-f4fa-4c25-a09e-eb41d2948ccc",
-        "left": {
-          "kind": "text",
-          "text": "el/la artista"
-        },
-        "right": {
-          "kind": "text",
-          "text": "artist"
-        }
-      },
-      {
-        "id": "58b6af15-541c-4585-98dc-5be991a3d1ea",
-        "left": {
-          "kind": "text",
-          "text": "atravesar (atravieso)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to cross, to go through"
-        }
-      },
-      {
-        "id": "ee9cd340-c5e2-4912-8dc2-4b145f7c2a1a",
-        "left": {
-          "kind": "text",
-          "text": "autenticidad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "authenticity"
-        }
-      },
-      {
-        "id": "ebfb21c3-c386-4534-9334-8230620fa51c",
-        "left": {
-          "kind": "text",
-          "text": "el/la bailarín/ina"
-        },
-        "right": {
-          "kind": "text",
-          "text": "dancer"
-        }
-      },
-      {
-        "id": "5ea3a3ce-7128-4a6b-9487-fd9d515fa123",
-        "left": {
-          "kind": "text",
-          "text": "los barrios bajos"
-        },
-        "right": {
-          "kind": "text",
-          "text": "poor districts of a town"
-        }
-      },
-      {
-        "id": "299427dd-6bc0-4f49-967e-b9758c0e8f3b",
-        "left": {
-          "kind": "text",
-          "text": "el/la cantaor/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "singer (flamenco)"
-        }
-      },
-      {
-        "id": "e9ab7ed2-f8d1-45ce-b1fd-8ad1db2d23ac",
-        "left": {
-          "kind": "text",
-          "text": "el cante jondo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "“deep” song (of flamenco music)"
-        }
-      },
-      {
-        "id": "58aee55f-c300-4e71-bf59-7be5922da9c9",
-        "left": {
-          "kind": "text",
-          "text": "el causante"
-        },
-        "right": {
-          "kind": "text",
-          "text": "cause, reason for"
-        }
-      },
-      {
-        "id": "0e7d201c-b591-4d9b-a7e5-ed55daa22839",
-        "left": {
-          "kind": "text",
-          "text": "celebrar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to celebrate"
-        }
-      },
-      {
-        "id": "834d40cb-eba8-46d4-a478-71628c74b33b",
-        "left": {
-          "kind": "text",
-          "text": "el chorro"
-        },
-        "right": {
-          "kind": "text",
-          "text": "gushing"
-        }
-      },
-      {
-        "id": "05484327-4cae-4881-90ba-89c8ff4436d9",
-        "left": {
-          "kind": "text",
-          "text": "ciego"
-        },
-        "right": {
-          "kind": "text",
-          "text": "blind"
-        }
-      },
-      {
-        "id": "fe9a19ec-9b25-40ae-98c3-4f083919e84e",
-        "left": {
-          "kind": "text",
-          "text": "el/la compositor/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "composer"
-        }
-      },
-      {
-        "id": "01a3840d-fead-4680-b868-3bdf22a9364c",
-        "left": {
-          "kind": "text",
-          "text": "correr mundo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to travel the world"
-        }
-      },
-      {
-        "id": "499b4bc8-2bf5-4558-8a33-1cb4d2455184",
-        "left": {
-          "kind": "text",
-          "text": "la costumbre"
-        },
-        "right": {
-          "kind": "text",
-          "text": "custom"
-        }
-      },
-      {
-        "id": "67586bcf-7f68-4e66-bad7-0e7ec36dd0f2",
-        "left": {
-          "kind": "text",
-          "text": "dar (doy) una vuelta al mundo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to go around the world"
-        }
-      },
-      {
-        "id": "0c312c41-ff16-4a04-a076-eb2c8076c58a",
-        "left": {
-          "kind": "text",
-          "text": "darse (me doy) cita"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to turn up"
-        }
-      },
-      {
-        "id": "dfd392ab-31e6-4abb-89fc-20d0d96c6c42",
-        "left": {
-          "kind": "text",
-          "text": "divertirse (me divierto)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to enjoy oneself"
-        }
-      },
-      {
-        "id": "1ced2057-6f1f-4b12-81db-4bf785c6ec2c",
-        "left": {
-          "kind": "text",
-          "text": "la droga"
-        },
-        "right": {
-          "kind": "text",
-          "text": "drugs"
-        }
-      },
-      {
-        "id": "46161c8f-ed7e-41e4-8691-01ecde894b22",
-        "left": {
-          "kind": "text",
-          "text": "drogarse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to take drugs"
-        }
-      },
-      {
-        "id": "704a663c-62b1-49b6-a0f2-b67ba79db98b",
-        "left": {
-          "kind": "text",
-          "text": "emborracharse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to get drunk"
-        }
-      },
-      {
-        "id": "4fa986bc-84de-49e0-b012-f57f80504ece",
-        "left": {
-          "kind": "text",
-          "text": "emocionar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to excite"
-        }
-      },
-      {
-        "id": "34d8962c-1678-4b6f-8821-4175f9f39f6e",
-        "left": {
-          "kind": "text",
-          "text": "empedernido"
-        },
-        "right": {
-          "kind": "text",
-          "text": "hardened, heavy (e.g. smoker)"
-        }
-      },
-      {
-        "id": "fbccd07b-3564-4afd-a1f9-ddec3fd3d0e8",
-        "left": {
-          "kind": "text",
-          "text": "encinta"
-        },
-        "right": {
-          "kind": "text",
-          "text": "pregnant"
-        }
-      },
-      {
-        "id": "9d3f4c96-7b2c-4fcc-8923-38e458b93434",
-        "left": {
-          "kind": "text",
-          "text": "el ensayo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "rehearsal"
-        }
-      },
-      {
-        "id": "8bba060f-f018-447e-823c-749ea9975483",
-        "left": {
-          "kind": "text",
-          "text": "la entrada"
-        },
-        "right": {
-          "kind": "text",
-          "text": "ticket"
-        }
-      },
-      {
-        "id": "c1f5d754-acf6-47ca-b1a4-fe7cc02dc000",
-        "left": {
-          "kind": "text",
-          "text": "la esfera"
-        },
-        "right": {
-          "kind": "text",
-          "text": "sphere"
-        }
-      },
-      {
-        "id": "9b47c5a8-556b-42ca-b666-4c5e8c3afc2a",
-        "left": {
-          "kind": "text",
-          "text": "espiritual"
-        },
-        "right": {
-          "kind": "text",
-          "text": "spiritual"
-        }
-      },
-      {
-        "id": "78a700e2-2f83-4396-9114-46f5f7ad2ddb",
-        "left": {
-          "kind": "text",
-          "text": "estar (estoy) abarrotado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be crowded"
-        }
-      },
-      {
-        "id": "c625f6b5-67d7-4614-9b89-a959caa14b3e",
-        "left": {
-          "kind": "text",
-          "text": "estar (estoy) agotado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to be sold out"
-        }
-      },
-      {
-        "id": "f456e4b8-39dd-4dd8-b42a-05f3514e4d79",
-        "left": {
-          "kind": "text",
-          "text": "el estilo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "style"
-        }
-      },
-      {
-        "id": "f98ea619-4cce-4e94-8593-35368f1ca3a4",
-        "left": {
-          "kind": "text",
-          "text": "extenderse (me extiendo)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to spread"
-        }
-      },
-      {
-        "id": "aedfb863-0c27-4f3b-baa8-d19e9d3abae8",
-        "left": {
-          "kind": "text",
-          "text": "el festejo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "festivity, celebration"
-        }
-      },
-      {
-        "id": "b478249f-31d3-48e5-a0d6-15517d78a1c7",
-        "left": {
-          "kind": "text",
-          "text": "la figura"
-        },
-        "right": {
-          "kind": "text",
-          "text": "persona, character"
-        }
-      },
-      {
-        "id": "56b64fd4-f7cb-4894-8a76-537a5da50e7f",
-        "left": {
-          "kind": "text",
-          "text": "fusionarse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to blend, merge"
-        }
-      },
-      {
-        "id": "f177d641-83f0-491a-94ba-c0dc8935479b",
-        "left": {
-          "kind": "text",
-          "text": "la garganta"
-        },
-        "right": {
-          "kind": "text",
-          "text": "throat"
-        }
-      },
-      {
-        "id": "aa6f8094-5a71-41b5-b1ca-0289dfdd49ce",
-        "left": {
-          "kind": "text",
-          "text": "el/la gitano/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "gypsy"
-        }
-      },
-      {
-        "id": "df30cd9c-2bd5-4e06-8c9d-72cc313c216e",
-        "left": {
-          "kind": "text",
-          "text": "el/la guitarrista"
-        },
-        "right": {
-          "kind": "text",
-          "text": "guitarist"
-        }
-      },
-      {
-        "id": "3b56a033-8751-46e8-8ce2-87d3b08e1a64",
-        "left": {
-          "kind": "text",
-          "text": "la imagen"
-        },
-        "right": {
-          "kind": "text",
-          "text": "image"
-        }
-      },
-      {
-        "id": "6a67b89b-d874-42c3-b2b6-702038b12fa5",
-        "left": {
-          "kind": "text",
-          "text": "imprescindible"
-        },
-        "right": {
-          "kind": "text",
-          "text": "essential"
-        }
-      },
-      {
-        "id": "71401d4d-8932-4222-b6ce-0913c974ab18",
-        "left": {
-          "kind": "text",
-          "text": "influyente"
-        },
-        "right": {
-          "kind": "text",
-          "text": "influential"
-        }
-      },
-      {
-        "id": "bb4f8bfe-c1b5-46ee-87ed-080cb30f63f7",
-        "left": {
-          "kind": "text",
-          "text": "innovador"
-        },
-        "right": {
-          "kind": "text",
-          "text": "innovative"
-        }
-      },
-      {
-        "id": "80386de2-898f-4cb0-b5d7-01fcc0057e09",
-        "left": {
-          "kind": "text",
-          "text": "inolvidable"
-        },
-        "right": {
-          "kind": "text",
-          "text": "unforgettable"
-        }
-      },
-      {
-        "id": "6dd43d78-660b-4b64-b1f1-24d12495bbf6",
-        "left": {
-          "kind": "text",
-          "text": "intentar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to try"
-        }
-      },
-      {
-        "id": "edb101c5-f3c0-4719-91d2-dc2838c010ab",
-        "left": {
-          "kind": "text",
-          "text": "legendario"
-        },
-        "right": {
-          "kind": "text",
-          "text": "legendary"
-        }
-      },
-      {
-        "id": "730cbdac-678a-449a-b80d-5d9aefcf0c23",
-        "left": {
-          "kind": "text",
-          "text": "llegar a ser"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to come to be"
-        }
-      },
-      {
-        "id": "bc36cfe0-6467-4e48-bb5e-7ff04ee18d5c",
-        "left": {
-          "kind": "text",
-          "text": "la luna de miel"
-        },
-        "right": {
-          "kind": "text",
-          "text": "honeymoon"
-        }
-      },
-      {
-        "id": "dd8355ad-47f1-4b2f-aec6-9cafa80a7824",
-        "left": {
-          "kind": "text",
-          "text": "el mantón"
-        },
-        "right": {
-          "kind": "text",
-          "text": "shawl"
-        }
-      },
-      {
-        "id": "f42d5b8b-f7a9-419d-b383-c505ddbf188d",
-        "left": {
-          "kind": "text",
-          "text": "la muestra"
-        },
-        "right": {
-          "kind": "text",
-          "text": "sign, evidence"
-        }
-      },
-      {
-        "id": "879481ca-92d9-4954-bbd4-54d162f55e47",
-        "left": {
-          "kind": "text",
-          "text": "la música folclórica"
-        },
-        "right": {
-          "kind": "text",
-          "text": "folk music"
-        }
-      },
-      {
-        "id": "b8153e0e-e95f-4399-bdf4-8655ee6c058c",
-        "left": {
-          "kind": "text",
-          "text": "negarse (me niego) a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to refuse to"
-        }
-      },
-      {
-        "id": "2e1f03b2-d867-4ef3-b2f5-b3f3c1aa163f",
-        "left": {
-          "kind": "text",
-          "text": "no tener (tengo) ni idea de..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "not to have the faintest idea about"
-        }
-      },
-      {
-        "id": "21e59162-a2b0-4e58-9783-42138a179ca3",
-        "left": {
-          "kind": "text",
-          "text": "el palacio"
-        },
-        "right": {
-          "kind": "text",
-          "text": "palace"
-        }
-      },
-      {
-        "id": "48751f40-fdd0-47b1-ba71-e620d602ce9c",
-        "left": {
-          "kind": "text",
-          "text": "la pareja"
-        },
-        "right": {
-          "kind": "text",
-          "text": "pair, partnership, couple"
-        }
-      },
-      {
-        "id": "233ca20e-9146-48b5-81dd-6ec34b8fc2f3",
-        "left": {
-          "kind": "text",
-          "text": "participar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to take part in"
-        }
-      },
-      {
-        "id": "ea51f3b9-75e0-4ae3-a560-97d057d60476",
-        "left": {
-          "kind": "text",
-          "text": "el paso"
-        },
-        "right": {
-          "kind": "text",
-          "text": "pace, step"
-        }
-      },
-      {
-        "id": "74b01339-a821-42a2-a170-d3476e087d3d",
-        "left": {
-          "kind": "text",
-          "text": "el patrimonio"
-        },
-        "right": {
-          "kind": "text",
-          "text": "(cultural) heritage"
-        }
-      },
-      {
-        "id": "9869423d-e31c-4c1a-8e07-8c85a10135bc",
-        "left": {
-          "kind": "text",
-          "text": "polémico"
-        },
-        "right": {
-          "kind": "text",
-          "text": "controversial"
-        }
-      },
-      {
-        "id": "8ea36944-4ac0-4a31-a23c-b504a757ffa6",
-        "left": {
-          "kind": "text",
-          "text": "por derecho propio"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in its own right"
-        }
-      },
-      {
-        "id": "fe0f9724-7c4e-4568-91ad-dad99da92b06",
-        "left": {
-          "kind": "text",
-          "text": "por encima de"
-        },
-        "right": {
-          "kind": "text",
-          "text": "above"
-        }
-      },
-      {
-        "id": "8bca9aca-ceb4-484e-9f2b-8a28528be4bd",
-        "left": {
-          "kind": "text",
-          "text": "propiciar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to give rise to, cause"
-        }
-      },
-      {
-        "id": "b1b2ae7c-5a20-4611-ac7c-1f06130a048f",
-        "left": {
-          "kind": "text",
-          "text": "el pulmón"
-        },
-        "right": {
-          "kind": "text",
-          "text": "lung"
-        }
-      },
-      {
-        "id": "2016d92f-8edb-4b81-81a7-111f1d862061",
-        "left": {
-          "kind": "text",
-          "text": "recorrer el mundo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to travel the world"
-        }
-      },
-      {
-        "id": "e09766c5-f4e5-4b85-becd-f444e601e4b5",
-        "left": {
-          "kind": "text",
-          "text": "el renombre"
-        },
-        "right": {
-          "kind": "text",
-          "text": "fame"
-        }
-      },
-      {
-        "id": "08863309-5d8b-4f4a-8a79-44dfebd02b75",
-        "left": {
-          "kind": "text",
-          "text": "respetar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to respect"
-        }
-      },
-      {
-        "id": "0dce90d1-3c25-4d25-9b59-6e0f22d8180c",
-        "left": {
-          "kind": "text",
-          "text": "rítmico"
-        },
-        "right": {
-          "kind": "text",
-          "text": "rhythmic"
-        }
-      },
-      {
-        "id": "23e9a63e-b2f0-4fcf-a390-721991aa7011",
-        "left": {
-          "kind": "text",
-          "text": "el ritmo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "rhythm"
-        }
-      },
-      {
-        "id": "9a2134dc-61ab-42ad-81d4-0b07ee427482",
-        "left": {
-          "kind": "text",
-          "text": "ruidoso"
-        },
-        "right": {
-          "kind": "text",
-          "text": "noisy"
-        }
-      },
-      {
-        "id": "9d87b52c-3a2b-4faa-bf22-e97be6ee5099",
-        "left": {
-          "kind": "text",
-          "text": "el sepelio"
-        },
-        "right": {
-          "kind": "text",
-          "text": "burial"
-        }
-      },
-      {
-        "id": "1d2bdba4-a86e-469b-bf3d-9ab69a656bc3",
-        "left": {
-          "kind": "text",
-          "text": "simbolizar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to symbolise"
-        }
-      },
-      {
-        "id": "cda6ed0c-2449-4388-bd03-4c63203b2cd5",
-        "left": {
-          "kind": "text",
-          "text": "sin lugar a dudas"
-        },
-        "right": {
-          "kind": "text",
-          "text": "unquestionably"
-        }
-      },
-      {
-        "id": "c53c045e-6bfe-413f-86be-f695b4b4c4e3",
-        "left": {
-          "kind": "text",
-          "text": "la sociedad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "society"
-        }
-      },
-      {
-        "id": "ff9b114d-05cf-4ba7-ad9e-ca9edd5c5e34",
-        "left": {
-          "kind": "text",
-          "text": "el sonido"
-        },
-        "right": {
-          "kind": "text",
-          "text": "sound"
-        }
-      },
-      {
-        "id": "20f59550-ff66-46c1-982e-012537848c28",
-        "left": {
-          "kind": "text",
-          "text": "el tablao"
-        },
-        "right": {
-          "kind": "text",
-          "text": "flamenco show"
-        }
-      },
-      {
-        "id": "4c7efdd4-3e98-492f-a91a-70d6ce884101",
-        "left": {
-          "kind": "text",
-          "text": "el/la toxicómano/a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "drug-addict"
-        }
-      },
-      {
-        "id": "bd5e13d7-c30a-42c1-a13e-467249d09572",
-        "left": {
-          "kind": "text",
-          "text": "el traje de corto"
-        },
-        "right": {
-          "kind": "text",
-          "text": "(man’s) flamenco costume"
-        }
-      },
-      {
-        "id": "84d9cda7-3302-44bd-81a7-e0bc6dfd75c6",
-        "left": {
-          "kind": "text",
-          "text": "el traje de flamenco"
-        },
-        "right": {
-          "kind": "text",
-          "text": "(woman’s) flamenco costume"
-        }
-      },
-      {
-        "id": "077fd098-6d46-487e-b5ec-f63a4ae5be33",
-        "left": {
-          "kind": "text",
-          "text": "variado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "varied"
-        }
-      },
-      {
-        "id": "d17dc899-8230-4564-9249-e8b32069702e",
-        "left": {
-          "kind": "text",
-          "text": "la vecindad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "neighbourhood"
-        }
-      },
-      {
-        "id": "4fa1ab19-8e13-46c2-a56e-adfb2e15e15c",
-        "left": {
-          "kind": "text",
-          "text": "la verbena"
-        },
-        "right": {
-          "kind": "text",
-          "text": "night festival"
-        }
-      },
-      {
-        "id": "e81b0108-9df7-4f69-8fe2-83d9941a6f9e",
-        "left": {
-          "kind": "text",
-          "text": "vestirse (me visto)"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to dress"
-        }
-      },
-      {
-        "id": "7f2bb2aa-e5cf-4946-8317-15f368a1da6b",
-        "left": {
-          "kind": "text",
-          "text": "vinculado a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "linked to"
-        }
-      },
-      {
-        "id": "ca38d883-507f-4e07-b4d0-7aa9e27917ee",
-        "left": {
-          "kind": "text",
-          "text": "vocear"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to shout, cheer"
-        }
-      },
-      {
-        "id": "7c08382f-d48d-4118-8f98-1b6d4e676690",
-        "left": {
-          "kind": "text",
-          "text": "el volante"
-        },
-        "right": {
-          "kind": "text",
-          "text": "frill"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish A Level Unidad 4 - La música: 4.2 La guitarra española: música popular y clásica",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "el acompañamiento"
+    },
+    "right": {
+     "kind": "text",
+     "text": "accompaniment"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "actuación"
+    },
+    "right": {
+     "kind": "text",
+     "text": "performance"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "actuar (actúo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to perform"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "adquirir (adquiero)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to acquire"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "al aire libre"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in the open air"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el/la artista"
+    },
+    "right": {
+     "kind": "text",
+     "text": "artist"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "atravesar (atravieso)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to cross, to go through"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "autenticidad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "authenticity"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el/la bailarín/ina"
+    },
+    "right": {
+     "kind": "text",
+     "text": "dancer"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "los barrios bajos"
+    },
+    "right": {
+     "kind": "text",
+     "text": "poor districts of a town"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el/la cantaor/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "singer (flamenco)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el cante jondo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "“deep” song (of flamenco music)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el causante"
+    },
+    "right": {
+     "kind": "text",
+     "text": "cause, reason for"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "celebrar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to celebrate"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el chorro"
+    },
+    "right": {
+     "kind": "text",
+     "text": "gushing"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ciego"
+    },
+    "right": {
+     "kind": "text",
+     "text": "blind"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el/la compositor/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "composer"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "correr mundo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to travel the world"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la costumbre"
+    },
+    "right": {
+     "kind": "text",
+     "text": "custom"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "dar (doy) una vuelta al mundo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to go around the world"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "darse (me doy) cita"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to turn up"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "divertirse (me divierto)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to enjoy oneself"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la droga"
+    },
+    "right": {
+     "kind": "text",
+     "text": "drugs"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "drogarse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to take drugs"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "emborracharse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to get drunk"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "emocionar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to excite"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "empedernido"
+    },
+    "right": {
+     "kind": "text",
+     "text": "hardened, heavy (e.g. smoker)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "encinta"
+    },
+    "right": {
+     "kind": "text",
+     "text": "pregnant"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el ensayo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "rehearsal"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la entrada"
+    },
+    "right": {
+     "kind": "text",
+     "text": "ticket"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la esfera"
+    },
+    "right": {
+     "kind": "text",
+     "text": "sphere"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "espiritual"
+    },
+    "right": {
+     "kind": "text",
+     "text": "spiritual"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "estar (estoy) abarrotado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be crowded"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "estar (estoy) agotado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to be sold out"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el estilo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "style"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "extenderse (me extiendo)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to spread"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el festejo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "festivity, celebration"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la figura"
+    },
+    "right": {
+     "kind": "text",
+     "text": "persona, character"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "fusionarse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to blend, merge"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la garganta"
+    },
+    "right": {
+     "kind": "text",
+     "text": "throat"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el/la gitano/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "gypsy"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el/la guitarrista"
+    },
+    "right": {
+     "kind": "text",
+     "text": "guitarist"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la imagen"
+    },
+    "right": {
+     "kind": "text",
+     "text": "image"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "imprescindible"
+    },
+    "right": {
+     "kind": "text",
+     "text": "essential"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "influyente"
+    },
+    "right": {
+     "kind": "text",
+     "text": "influential"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "innovador"
+    },
+    "right": {
+     "kind": "text",
+     "text": "innovative"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "inolvidable"
+    },
+    "right": {
+     "kind": "text",
+     "text": "unforgettable"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "intentar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to try"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "legendario"
+    },
+    "right": {
+     "kind": "text",
+     "text": "legendary"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "llegar a ser"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to come to be"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la luna de miel"
+    },
+    "right": {
+     "kind": "text",
+     "text": "honeymoon"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el mantón"
+    },
+    "right": {
+     "kind": "text",
+     "text": "shawl"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la muestra"
+    },
+    "right": {
+     "kind": "text",
+     "text": "sign, evidence"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la música folclórica"
+    },
+    "right": {
+     "kind": "text",
+     "text": "folk music"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "negarse (me niego) a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to refuse to"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "no tener (tengo) ni idea de..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "not to have the faintest idea about"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el palacio"
+    },
+    "right": {
+     "kind": "text",
+     "text": "palace"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la pareja"
+    },
+    "right": {
+     "kind": "text",
+     "text": "pair, partnership, couple"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "participar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to take part in"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el paso"
+    },
+    "right": {
+     "kind": "text",
+     "text": "pace, step"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el patrimonio"
+    },
+    "right": {
+     "kind": "text",
+     "text": "(cultural) heritage"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "polémico"
+    },
+    "right": {
+     "kind": "text",
+     "text": "controversial"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "por derecho propio"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in its own right"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "por encima de"
+    },
+    "right": {
+     "kind": "text",
+     "text": "above"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "propiciar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to give rise to, cause"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el pulmón"
+    },
+    "right": {
+     "kind": "text",
+     "text": "lung"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "recorrer el mundo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to travel the world"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el renombre"
+    },
+    "right": {
+     "kind": "text",
+     "text": "fame"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "respetar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to respect"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "rítmico"
+    },
+    "right": {
+     "kind": "text",
+     "text": "rhythmic"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el ritmo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "rhythm"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ruidoso"
+    },
+    "right": {
+     "kind": "text",
+     "text": "noisy"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el sepelio"
+    },
+    "right": {
+     "kind": "text",
+     "text": "burial"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "simbolizar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to symbolise"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "sin lugar a dudas"
+    },
+    "right": {
+     "kind": "text",
+     "text": "unquestionably"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la sociedad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "society"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el sonido"
+    },
+    "right": {
+     "kind": "text",
+     "text": "sound"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el tablao"
+    },
+    "right": {
+     "kind": "text",
+     "text": "flamenco show"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el/la toxicómano/a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "drug-addict"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el traje de corto"
+    },
+    "right": {
+     "kind": "text",
+     "text": "(man’s) flamenco costume"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el traje de flamenco"
+    },
+    "right": {
+     "kind": "text",
+     "text": "(woman’s) flamenco costume"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "variado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "varied"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la vecindad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "neighbourhood"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la verbena"
+    },
+    "right": {
+     "kind": "text",
+     "text": "night festival"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "vestirse (me visto)"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to dress"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "vinculado a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "linked to"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "vocear"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to shout, cheer"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el volante"
+    },
+    "right": {
+     "kind": "text",
+     "text": "frill"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

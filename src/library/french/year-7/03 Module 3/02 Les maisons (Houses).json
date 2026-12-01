@@ -1,83 +1,74 @@
 {
-  "set": {
-    "id": "f27e5daa-bdd0-452c-83a1-cf55e6b57dc9",
-    "kind": "match",
-    "template": "text-match",
-    "title": "French Year 7 Module 3: Les maisons (Houses)",
-    "leftLabel": "French",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "3d78cc8a-d253-45bb-87a4-67487a70e29e",
-        "left": {
-          "kind": "text",
-          "text": "J'habite dans ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I live in ..."
-        }
-      },
-      {
-        "id": "bccd680b-4ba4-4f4b-8188-c073ecf4b9d9",
-        "left": {
-          "kind": "text",
-          "text": "une maison jumelle"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a semi-detached house"
-        }
-      },
-      {
-        "id": "fa94a62f-b483-42fb-9d13-1c128d94654d",
-        "left": {
-          "kind": "text",
-          "text": "une grande maison"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a big house"
-        }
-      },
-      {
-        "id": "667b830b-0ea8-49a7-a14f-b7ea1d9553c0",
-        "left": {
-          "kind": "text",
-          "text": "une petite maison"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a small house"
-        }
-      },
-      {
-        "id": "2bf623df-80be-45a8-8ddc-571356d41382",
-        "left": {
-          "kind": "text",
-          "text": "un appartement"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a flat"
-        }
-      },
-      {
-        "id": "76764523-68f5-422e-ba95-432f81cd1927",
-        "left": {
-          "kind": "text",
-          "text": "une ferme"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a farm"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "French Year 7 Module 3: Les maisons (Houses)",
+  "leftLabel": "French",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "J'habite dans ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I live in ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "une maison jumelle"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a semi-detached house"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "une grande maison"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a big house"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "une petite maison"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a small house"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un appartement"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a flat"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "une ferme"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a farm"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

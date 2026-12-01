@@ -1,10 +1,9 @@
-import { useState } from "react";
+import { lazy, useState } from "react";
 import { Navigate, useParams } from "react-router-dom";
 import { toPlayable } from "../lib/compile";
 import { getSet } from "../storage/sets";
 import { isTextSide, type AnySet } from "../types";
 import { AgainstTheClock } from "./AgainstTheClock";
-import { DragMatch } from "./DragMatch";
 import { Flashcards } from "./Flashcards";
 import { Football } from "./Football";
 import { Hangman } from "./Hangman";
@@ -24,6 +23,10 @@ import { Comprehension, FindIt } from "../mixgap/FindItAndComprehension";
 import { Gaps } from "../mixgap/Gaps";
 import { NextWord, OneInThree, TextMix } from "../mixgap/Reconstruct";
 import { Tile } from "../mixgap/Tile";
+
+// Drag & Match is the only game that uses the drag-and-drop library, so it
+// and that library download only when the game is opened.
+const DragMatch = lazy(() => import("./DragMatch").then((m) => ({ default: m.DragMatch })));
 
 export function GamePage() {
   const { setId, gameId } = useParams<{ setId: string; gameId: string }>();

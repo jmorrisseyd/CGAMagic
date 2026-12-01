@@ -1,545 +1,494 @@
 {
-  "set": {
-    "id": "dc756ef5-6fe6-434a-85c9-1425fc9720d6",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish A Level Unidad 13 - Profundicemos en los temas 1 y 2: 13.3 ¿Volver a empezar?: el reto para el turismo español",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "01387c77-ddab-4551-aaa8-6a2cbd07856f",
-        "left": {
-          "kind": "text",
-          "text": "adquirir"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to acquire"
-        }
-      },
-      {
-        "id": "5dea1f5b-5877-4f69-8a48-a90be00d6028",
-        "left": {
-          "kind": "text",
-          "text": "año tras año"
-        },
-        "right": {
-          "kind": "text",
-          "text": "year after year"
-        }
-      },
-      {
-        "id": "a29d0a78-528f-41a7-8a77-382b8a17f7a9",
-        "left": {
-          "kind": "text",
-          "text": "apartarse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to distance oneself"
-        }
-      },
-      {
-        "id": "c254c2cf-ff72-4624-bbc2-a87a2eaf2a04",
-        "left": {
-          "kind": "text",
-          "text": "apostar (apuesto) por"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to opt for"
-        }
-      },
-      {
-        "id": "044fcad1-4ecd-409f-a133-b2e6cfab54ed",
-        "left": {
-          "kind": "text",
-          "text": "apuntar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to note"
-        }
-      },
-      {
-        "id": "0bbfdea4-9cd7-48b1-b600-b257fb16c011",
-        "left": {
-          "kind": "text",
-          "text": "a raíz de"
-        },
-        "right": {
-          "kind": "text",
-          "text": "as a result of"
-        }
-      },
-      {
-        "id": "b656bcaa-cf73-40ff-a70e-f28b198af4bd",
-        "left": {
-          "kind": "text",
-          "text": "la asignatura teórica"
-        },
-        "right": {
-          "kind": "text",
-          "text": "theoretical subject"
-        }
-      },
-      {
-        "id": "a6f3a810-fef6-4a55-a6a3-c317e28be8de",
-        "left": {
-          "kind": "text",
-          "text": "brindar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to offer"
-        }
-      },
-      {
-        "id": "969ac5ce-2a63-4992-bd23-b047c7e211ac",
-        "left": {
-          "kind": "text",
-          "text": "la cadena"
-        },
-        "right": {
-          "kind": "text",
-          "text": "chain"
-        }
-      },
-      {
-        "id": "e64c2458-a34c-4de6-9c65-5121739ffa58",
-        "left": {
-          "kind": "text",
-          "text": "la calidad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "quality"
-        }
-      },
-      {
-        "id": "81c1b836-ca92-4d6c-8729-8a4acded2fd0",
-        "left": {
-          "kind": "text",
-          "text": "el catedrático"
-        },
-        "right": {
-          "kind": "text",
-          "text": "professor"
-        }
-      },
-      {
-        "id": "38b0f429-d90d-4fd3-9dc9-1b615382a485",
-        "left": {
-          "kind": "text",
-          "text": "la contabilidad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "accountancy"
-        }
-      },
-      {
-        "id": "70a27a94-2472-49d5-aad4-83d52fce00d5",
-        "left": {
-          "kind": "text",
-          "text": "el contenido"
-        },
-        "right": {
-          "kind": "text",
-          "text": "content"
-        }
-      },
-      {
-        "id": "a99471d1-d1f3-42f3-a229-9a6896da7f3f",
-        "left": {
-          "kind": "text",
-          "text": "cursar estudios"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to take a course of study"
-        }
-      },
-      {
-        "id": "f328650e-b992-4c13-b427-77fadb4cbb68",
-        "left": {
-          "kind": "text",
-          "text": "el derecho laboral"
-        },
-        "right": {
-          "kind": "text",
-          "text": "labour law"
-        }
-      },
-      {
-        "id": "0b65d529-f75a-45c3-be20-fa075e907e36",
-        "left": {
-          "kind": "text",
-          "text": "el desafío"
-        },
-        "right": {
-          "kind": "text",
-          "text": "challenge"
-        }
-      },
-      {
-        "id": "1f3b9b28-5a7d-4113-a219-63e491a925f5",
-        "left": {
-          "kind": "text",
-          "text": "desatar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to unleash"
-        }
-      },
-      {
-        "id": "33ac3cab-750f-4b90-95a2-fdb0d960a8e4",
-        "left": {
-          "kind": "text",
-          "text": "el desvío"
-        },
-        "right": {
-          "kind": "text",
-          "text": "diversion"
-        }
-      },
-      {
-        "id": "d51f3e62-706b-4ceb-bd38-d910279de26a",
-        "left": {
-          "kind": "text",
-          "text": "echar en falta"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to miss"
-        }
-      },
-      {
-        "id": "09b0c15c-b7f2-442b-b3fb-7d63ebce539a",
-        "left": {
-          "kind": "text",
-          "text": "en cuanto a"
-        },
-        "right": {
-          "kind": "text",
-          "text": "with reference to"
-        }
-      },
-      {
-        "id": "8ae419d2-2d3f-4aa8-90c9-730ffaf9fb8f",
-        "left": {
-          "kind": "text",
-          "text": "enterarse de"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to discover"
-        }
-      },
-      {
-        "id": "84083f31-20b2-4bb5-ad3f-e7752ca14b8d",
-        "left": {
-          "kind": "text",
-          "text": "envejecido"
-        },
-        "right": {
-          "kind": "text",
-          "text": "aged"
-        }
-      },
-      {
-        "id": "9dc54ee5-c5f1-4912-bbd4-8fbf97932f47",
-        "left": {
-          "kind": "text",
-          "text": "espabilarse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to wake up"
-        }
-      },
-      {
-        "id": "3b542034-e7d7-4000-8dc4-98333d7e7865",
-        "left": {
-          "kind": "text",
-          "text": "fidelizar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to keep faithful"
-        }
-      },
-      {
-        "id": "760118a0-8804-4caf-a904-29c6cf559a10",
-        "left": {
-          "kind": "text",
-          "text": "fomentar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to promote"
-        }
-      },
-      {
-        "id": "df992bc8-c7f1-42de-b0d7-b82610c318f3",
-        "left": {
-          "kind": "text",
-          "text": "el gremio"
-        },
-        "right": {
-          "kind": "text",
-          "text": "sector"
-        }
-      },
-      {
-        "id": "3020644e-0f4c-4dbb-8715-80291f8d6fbe",
-        "left": {
-          "kind": "text",
-          "text": "la incertidumbre"
-        },
-        "right": {
-          "kind": "text",
-          "text": "uncertainty"
-        }
-      },
-      {
-        "id": "de813a8a-5707-470d-9ee9-38149398207f",
-        "left": {
-          "kind": "text",
-          "text": "incluso entonces"
-        },
-        "right": {
-          "kind": "text",
-          "text": "even then"
-        }
-      },
-      {
-        "id": "bfc4a822-84e0-463a-9745-8abd8916246e",
-        "left": {
-          "kind": "text",
-          "text": "la inestabilidad"
-        },
-        "right": {
-          "kind": "text",
-          "text": "instability"
-        }
-      },
-      {
-        "id": "fa0e2c91-dfeb-4df8-a0a0-b54a84991e7c",
-        "left": {
-          "kind": "text",
-          "text": "ingeniar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to devise"
-        }
-      },
-      {
-        "id": "b771db74-3c06-4667-bbb5-91b237e01571",
-        "left": {
-          "kind": "text",
-          "text": "ingresar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to collect (money)"
-        }
-      },
-      {
-        "id": "e054a940-d7b5-4459-b3ec-1ab1916d3443",
-        "left": {
-          "kind": "text",
-          "text": "lograr"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to achieve"
-        }
-      },
-      {
-        "id": "910f60ee-4dc5-416d-9f3a-49b08ce0dc77",
-        "left": {
-          "kind": "text",
-          "text": "molestarse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to bother, take the trouble"
-        }
-      },
-      {
-        "id": "e563dcb1-728a-4530-8b26-9c8a24e67448",
-        "left": {
-          "kind": "text",
-          "text": "ni hablar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "no chance"
-        }
-      },
-      {
-        "id": "afa3163a-c116-46c9-9c26-423ed80ddd14",
-        "left": {
-          "kind": "text",
-          "text": "obsoleto"
-        },
-        "right": {
-          "kind": "text",
-          "text": "obsolete"
-        }
-      },
-      {
-        "id": "89ed4659-6d7b-40aa-bc53-2b13c89b13f5",
-        "left": {
-          "kind": "text",
-          "text": "la oferta"
-        },
-        "right": {
-          "kind": "text",
-          "text": "supply"
-        }
-      },
-      {
-        "id": "5b82cc4d-67db-4c92-b608-d36fb64c0919",
-        "left": {
-          "kind": "text",
-          "text": "¡ojo!"
-        },
-        "right": {
-          "kind": "text",
-          "text": "careful!"
-        }
-      },
-      {
-        "id": "c2eab62f-bbbe-4c1f-b312-d2432670a45a",
-        "left": {
-          "kind": "text",
-          "text": "oxidado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "rusty"
-        }
-      },
-      {
-        "id": "f18e652a-4db4-4960-820f-6818e97aeec9",
-        "left": {
-          "kind": "text",
-          "text": "el precio ajustado"
-        },
-        "right": {
-          "kind": "text",
-          "text": "competitive price"
-        }
-      },
-      {
-        "id": "1ce225f5-3cd3-44af-bbd3-892359ba1f38",
-        "left": {
-          "kind": "text",
-          "text": "prestar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to lend"
-        }
-      },
-      {
-        "id": "84a9efc6-e22a-4910-9c30-264960723020",
-        "left": {
-          "kind": "text",
-          "text": "el prestigio"
-        },
-        "right": {
-          "kind": "text",
-          "text": "prestige, fame"
-        }
-      },
-      {
-        "id": "a81e1d95-1451-47f4-bab5-6f9c62947e22",
-        "left": {
-          "kind": "text",
-          "text": "la promoción"
-        },
-        "right": {
-          "kind": "text",
-          "text": "year group; special offer"
-        }
-      },
-      {
-        "id": "d55a6369-d49b-4d37-b0af-0d41cdd0c98e",
-        "left": {
-          "kind": "text",
-          "text": "proporcionar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to provide"
-        }
-      },
-      {
-        "id": "9acadee5-8141-45ae-b76d-6299cb43532b",
-        "left": {
-          "kind": "text",
-          "text": "puntero"
-        },
-        "right": {
-          "kind": "text",
-          "text": "leading"
-        }
-      },
-      {
-        "id": "79e9b17d-f2ee-47ab-8584-3b99c5faddf5",
-        "left": {
-          "kind": "text",
-          "text": "recuperar"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to recover, recoup"
-        }
-      },
-      {
-        "id": "411173e0-f06c-4249-bf19-4cbb72c18e3d",
-        "left": {
-          "kind": "text",
-          "text": "situarse"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to place oneself"
-        }
-      },
-      {
-        "id": "2616553d-8565-4870-a183-c09a62067d16",
-        "left": {
-          "kind": "text",
-          "text": "tanto...como"
-        },
-        "right": {
-          "kind": "text",
-          "text": "both...and"
-        }
-      },
-      {
-        "id": "6eedfc9c-072e-45eb-a744-9c05c57ae81b",
-        "left": {
-          "kind": "text",
-          "text": "la tarifa"
-        },
-        "right": {
-          "kind": "text",
-          "text": "rate, price"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish A Level Unidad 13 - Profundicemos en los temas 1 y 2: 13.3 ¿Volver a empezar?: el reto para el turismo español",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "adquirir"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to acquire"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "año tras año"
+    },
+    "right": {
+     "kind": "text",
+     "text": "year after year"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "apartarse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to distance oneself"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "apostar (apuesto) por"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to opt for"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "apuntar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to note"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "a raíz de"
+    },
+    "right": {
+     "kind": "text",
+     "text": "as a result of"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la asignatura teórica"
+    },
+    "right": {
+     "kind": "text",
+     "text": "theoretical subject"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "brindar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to offer"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la cadena"
+    },
+    "right": {
+     "kind": "text",
+     "text": "chain"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la calidad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "quality"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el catedrático"
+    },
+    "right": {
+     "kind": "text",
+     "text": "professor"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la contabilidad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "accountancy"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el contenido"
+    },
+    "right": {
+     "kind": "text",
+     "text": "content"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "cursar estudios"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to take a course of study"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el derecho laboral"
+    },
+    "right": {
+     "kind": "text",
+     "text": "labour law"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el desafío"
+    },
+    "right": {
+     "kind": "text",
+     "text": "challenge"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "desatar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to unleash"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el desvío"
+    },
+    "right": {
+     "kind": "text",
+     "text": "diversion"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "echar en falta"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to miss"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "en cuanto a"
+    },
+    "right": {
+     "kind": "text",
+     "text": "with reference to"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "enterarse de"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to discover"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "envejecido"
+    },
+    "right": {
+     "kind": "text",
+     "text": "aged"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "espabilarse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to wake up"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "fidelizar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to keep faithful"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "fomentar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to promote"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el gremio"
+    },
+    "right": {
+     "kind": "text",
+     "text": "sector"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la incertidumbre"
+    },
+    "right": {
+     "kind": "text",
+     "text": "uncertainty"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "incluso entonces"
+    },
+    "right": {
+     "kind": "text",
+     "text": "even then"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la inestabilidad"
+    },
+    "right": {
+     "kind": "text",
+     "text": "instability"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ingeniar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to devise"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ingresar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to collect (money)"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "lograr"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to achieve"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "molestarse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to bother, take the trouble"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ni hablar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "no chance"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "obsoleto"
+    },
+    "right": {
+     "kind": "text",
+     "text": "obsolete"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la oferta"
+    },
+    "right": {
+     "kind": "text",
+     "text": "supply"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "¡ojo!"
+    },
+    "right": {
+     "kind": "text",
+     "text": "careful!"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "oxidado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "rusty"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el precio ajustado"
+    },
+    "right": {
+     "kind": "text",
+     "text": "competitive price"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "prestar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to lend"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "el prestigio"
+    },
+    "right": {
+     "kind": "text",
+     "text": "prestige, fame"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la promoción"
+    },
+    "right": {
+     "kind": "text",
+     "text": "year group; special offer"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "proporcionar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to provide"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "puntero"
+    },
+    "right": {
+     "kind": "text",
+     "text": "leading"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "recuperar"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to recover, recoup"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "situarse"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to place oneself"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "tanto...como"
+    },
+    "right": {
+     "kind": "text",
+     "text": "both...and"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la tarifa"
+    },
+    "right": {
+     "kind": "text",
+     "text": "rate, price"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

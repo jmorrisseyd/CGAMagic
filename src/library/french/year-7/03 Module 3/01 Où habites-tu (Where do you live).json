@@ -1,204 +1,184 @@
 {
-  "set": {
-    "id": "bc274be1-5886-442f-83af-a0c0b7a56a86",
-    "kind": "match",
-    "template": "text-match",
-    "title": "French Year 7 Module 3: Où habites-tu? (Where do you live?)",
-    "leftLabel": "French",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "48dea4b5-57ce-4d4b-bf73-bc8cfccbd43a",
-        "left": {
-          "kind": "text",
-          "text": "habiter"
-        },
-        "right": {
-          "kind": "text",
-          "text": "to live"
-        }
-      },
-      {
-        "id": "a9d959e5-6df9-4e10-9d4d-0a3092b54487",
-        "left": {
-          "kind": "text",
-          "text": "J'habite à Bristol."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I live in Bristol."
-        }
-      },
-      {
-        "id": "5469827e-8397-4ae2-b2a9-6479960bb8ec",
-        "left": {
-          "kind": "text",
-          "text": "Il/Elle habite à Bradford."
-        },
-        "right": {
-          "kind": "text",
-          "text": "He/She lives in Bradford."
-        }
-      },
-      {
-        "id": "4c30c2ed-3e8b-434f-8086-f0571b3addd5",
-        "left": {
-          "kind": "text",
-          "text": "C'est ..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "It is ..."
-        }
-      },
-      {
-        "id": "7b3101c8-444a-404c-ae9f-2309ce0d63b5",
-        "left": {
-          "kind": "text",
-          "text": "un village"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a village"
-        }
-      },
-      {
-        "id": "62f471eb-0e5e-4f6d-9f1f-b43661288eda",
-        "left": {
-          "kind": "text",
-          "text": "une ville"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a town"
-        }
-      },
-      {
-        "id": "1a5c9d38-3253-4def-9c2f-37714b3bc4af",
-        "left": {
-          "kind": "text",
-          "text": "une grande ville"
-        },
-        "right": {
-          "kind": "text",
-          "text": "a city"
-        }
-      },
-      {
-        "id": "6d77d637-beac-4691-8351-26976329c646",
-        "left": {
-          "kind": "text",
-          "text": "la capitale"
-        },
-        "right": {
-          "kind": "text",
-          "text": "the capital"
-        }
-      },
-      {
-        "id": "1c3a0302-a1b9-4bc2-a6aa-d88d39fe9d06",
-        "left": {
-          "kind": "text",
-          "text": "à la campagne"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in the country"
-        }
-      },
-      {
-        "id": "8ab6e06e-2e84-4d6d-8791-38fac703bea0",
-        "left": {
-          "kind": "text",
-          "text": "à la montagne"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in the mountains"
-        }
-      },
-      {
-        "id": "dedbc2b1-a039-4a9f-9cfe-b52b244adf96",
-        "left": {
-          "kind": "text",
-          "text": "au bord de la mer"
-        },
-        "right": {
-          "kind": "text",
-          "text": "at the seaside"
-        }
-      },
-      {
-        "id": "bc8107ba-8799-4e43-91d3-a4278a28c4c8",
-        "left": {
-          "kind": "text",
-          "text": "en Afrique"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in Africa"
-        }
-      },
-      {
-        "id": "18d8c544-730f-4123-8971-0bf3b8b634f9",
-        "left": {
-          "kind": "text",
-          "text": "en Belgique"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in Belgium"
-        }
-      },
-      {
-        "id": "e5ccc757-9d61-4c82-899a-463062c3e9e7",
-        "left": {
-          "kind": "text",
-          "text": "au Canada"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in Canada"
-        }
-      },
-      {
-        "id": "3de2bdc4-f762-4193-b6af-7250250c25d6",
-        "left": {
-          "kind": "text",
-          "text": "en France"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in France"
-        }
-      },
-      {
-        "id": "997b28e6-3e46-4240-b60e-770b09c1a321",
-        "left": {
-          "kind": "text",
-          "text": "en Guadeloupe"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in Guadeloupe"
-        }
-      },
-      {
-        "id": "459df170-b160-47f4-bb1c-f98699faa9e0",
-        "left": {
-          "kind": "text",
-          "text": "en Tunisie"
-        },
-        "right": {
-          "kind": "text",
-          "text": "in Tunisia"
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "French Year 7 Module 3: Où habites-tu? (Where do you live?)",
+  "leftLabel": "French",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "habiter"
+    },
+    "right": {
+     "kind": "text",
+     "text": "to live"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "J'habite à Bristol."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I live in Bristol."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Il/Elle habite à Bradford."
+    },
+    "right": {
+     "kind": "text",
+     "text": "He/She lives in Bradford."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "C'est ..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "It is ..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "un village"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a village"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "une ville"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a town"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "une grande ville"
+    },
+    "right": {
+     "kind": "text",
+     "text": "a city"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "la capitale"
+    },
+    "right": {
+     "kind": "text",
+     "text": "the capital"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "à la campagne"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in the country"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "à la montagne"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in the mountains"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "au bord de la mer"
+    },
+    "right": {
+     "kind": "text",
+     "text": "at the seaside"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "en Afrique"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in Africa"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "en Belgique"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in Belgium"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "au Canada"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in Canada"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "en France"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in France"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "en Guadeloupe"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in Guadeloupe"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "en Tunisie"
+    },
+    "right": {
+     "kind": "text",
+     "text": "in Tunisia"
+    }
+   }
+  ]
+ },
+ "media": {}
 }

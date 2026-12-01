@@ -1,105 +1,94 @@
 {
-  "set": {
-    "id": "1de7a537-ea6f-4e41-93b7-d13e07d25523",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 7 Module 3: ¿Cómo es? (What's he/she/it like?)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "8b79b6ba-8b7e-49c0-8586-cf4256448710",
-        "left": {
-          "kind": "text",
-          "text": "bonito/bonita"
-        },
-        "right": {
-          "kind": "text",
-          "text": "cute, pretty"
-        }
-      },
-      {
-        "id": "a8565bb0-8b9e-4e61-afa6-4ed16dc11c77",
-        "left": {
-          "kind": "text",
-          "text": "feo/fea"
-        },
-        "right": {
-          "kind": "text",
-          "text": "ugly"
-        }
-      },
-      {
-        "id": "be917b1c-8104-44b6-a93f-1a0e7e5cf7e1",
-        "left": {
-          "kind": "text",
-          "text": "pequeño/pequeña"
-        },
-        "right": {
-          "kind": "text",
-          "text": "small"
-        }
-      },
-      {
-        "id": "d4d9e313-823d-40e2-9465-a0fad7b89f3e",
-        "left": {
-          "kind": "text",
-          "text": "grande"
-        },
-        "right": {
-          "kind": "text",
-          "text": "big"
-        }
-      },
-      {
-        "id": "30b52eb3-451c-4ce0-bc52-b4e63a1fe13b",
-        "left": {
-          "kind": "text",
-          "text": "El perro es pequeño."
-        },
-        "right": {
-          "kind": "text",
-          "text": "The dog is small."
-        }
-      },
-      {
-        "id": "2128e870-f728-44e8-bb11-66fa49538de8",
-        "left": {
-          "kind": "text",
-          "text": "La serpiente es bonita."
-        },
-        "right": {
-          "kind": "text",
-          "text": "The snake is pretty."
-        }
-      },
-      {
-        "id": "9d029fb2-cb67-4627-b4e5-c4475069b3fd",
-        "left": {
-          "kind": "text",
-          "text": "Los peces son grandes."
-        },
-        "right": {
-          "kind": "text",
-          "text": "The fish are big."
-        }
-      },
-      {
-        "id": "c325865c-74af-434e-8125-31065ef20c21",
-        "left": {
-          "kind": "text",
-          "text": "Las tortugas son feas."
-        },
-        "right": {
-          "kind": "text",
-          "text": "The tortoises are ugly."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 7 Module 3: ¿Cómo es? (What's he/she/it like?)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "bonito/bonita"
+    },
+    "right": {
+     "kind": "text",
+     "text": "cute, pretty"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "feo/fea"
+    },
+    "right": {
+     "kind": "text",
+     "text": "ugly"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "pequeño/pequeña"
+    },
+    "right": {
+     "kind": "text",
+     "text": "small"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "grande"
+    },
+    "right": {
+     "kind": "text",
+     "text": "big"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "El perro es pequeño."
+    },
+    "right": {
+     "kind": "text",
+     "text": "The dog is small."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "La serpiente es bonita."
+    },
+    "right": {
+     "kind": "text",
+     "text": "The snake is pretty."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Los peces son grandes."
+    },
+    "right": {
+     "kind": "text",
+     "text": "The fish are big."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Las tortugas son feas."
+    },
+    "right": {
+     "kind": "text",
+     "text": "The tortoises are ugly."
+    }
+   }
+  ]
+ },
+ "media": {}
 }

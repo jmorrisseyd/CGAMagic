@@ -1,138 +1,124 @@
 {
-  "set": {
-    "id": "fa88f52f-9bf3-4215-9182-aada528668f7",
-    "kind": "match",
-    "template": "text-match",
-    "title": "Spanish Year 8 Module 4: Lo siento, no puedo (I'm sorry, I can't)",
-    "leftLabel": "Spanish",
-    "rightLabel": "English",
-    "leftKind": "text",
-    "rightKind": "text",
-    "pairs": [
-      {
-        "id": "5fa0084b-8e1a-42b5-8740-869aea1fed40",
-        "left": {
-          "kind": "text",
-          "text": "¿Quieres salir?"
-        },
-        "right": {
-          "kind": "text",
-          "text": "Do you want to go out?"
-        }
-      },
-      {
-        "id": "068cf6fe-3406-412d-a41f-11f8d44536af",
-        "left": {
-          "kind": "text",
-          "text": "Tengo que..."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I have to..."
-        }
-      },
-      {
-        "id": "7e87696e-a393-46f9-9e55-1d6350db7477",
-        "left": {
-          "kind": "text",
-          "text": "cuidar a mi hermano"
-        },
-        "right": {
-          "kind": "text",
-          "text": "look after my brother"
-        }
-      },
-      {
-        "id": "34d8ef7a-f955-4742-aae1-dc7fcf6b0bbd",
-        "left": {
-          "kind": "text",
-          "text": "hacer los deberes"
-        },
-        "right": {
-          "kind": "text",
-          "text": "do my homework"
-        }
-      },
-      {
-        "id": "e624f5ab-a924-480d-9d37-ab59703c940f",
-        "left": {
-          "kind": "text",
-          "text": "lavarme el pelo"
-        },
-        "right": {
-          "kind": "text",
-          "text": "wash my hair"
-        }
-      },
-      {
-        "id": "03387044-e308-42d5-9032-eaa98f0291cb",
-        "left": {
-          "kind": "text",
-          "text": "ordenar mi dormitorio"
-        },
-        "right": {
-          "kind": "text",
-          "text": "tidy my room"
-        }
-      },
-      {
-        "id": "b31a116f-cb08-4f0e-871d-42ad51e5f610",
-        "left": {
-          "kind": "text",
-          "text": "pasear al perro"
-        },
-        "right": {
-          "kind": "text",
-          "text": "walk the dog"
-        }
-      },
-      {
-        "id": "19cd2c9c-0882-449f-ab92-00607aecf4f3",
-        "left": {
-          "kind": "text",
-          "text": "salir con mis padres"
-        },
-        "right": {
-          "kind": "text",
-          "text": "go out with my parents"
-        }
-      },
-      {
-        "id": "48ae6511-bd0b-47cd-bbb1-1856c6f22024",
-        "left": {
-          "kind": "text",
-          "text": "No quiero."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I don't want to."
-        }
-      },
-      {
-        "id": "365af75d-04b5-4e29-8ca6-b23eabfcf200",
-        "left": {
-          "kind": "text",
-          "text": "No tengo dinero."
-        },
-        "right": {
-          "kind": "text",
-          "text": "I don't have any money."
-        }
-      },
-      {
-        "id": "827b8bd6-22ca-43bf-a504-43a110c470c4",
-        "left": {
-          "kind": "text",
-          "text": "No puede salir."
-        },
-        "right": {
-          "kind": "text",
-          "text": "He/She can't go out."
-        }
-      }
-    ],
-    "createdAt": 0,
-    "updatedAt": 0
-  },
-  "media": {}
+ "set": {
+  "kind": "match",
+  "template": "text-match",
+  "title": "Spanish Year 8 Module 4: Lo siento, no puedo (I'm sorry, I can't)",
+  "leftLabel": "Spanish",
+  "rightLabel": "English",
+  "leftKind": "text",
+  "rightKind": "text",
+  "pairs": [
+   {
+    "left": {
+     "kind": "text",
+     "text": "¿Quieres salir?"
+    },
+    "right": {
+     "kind": "text",
+     "text": "Do you want to go out?"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "Tengo que..."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I have to..."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "cuidar a mi hermano"
+    },
+    "right": {
+     "kind": "text",
+     "text": "look after my brother"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "hacer los deberes"
+    },
+    "right": {
+     "kind": "text",
+     "text": "do my homework"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "lavarme el pelo"
+    },
+    "right": {
+     "kind": "text",
+     "text": "wash my hair"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "ordenar mi dormitorio"
+    },
+    "right": {
+     "kind": "text",
+     "text": "tidy my room"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "pasear al perro"
+    },
+    "right": {
+     "kind": "text",
+     "text": "walk the dog"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "salir con mis padres"
+    },
+    "right": {
+     "kind": "text",
+     "text": "go out with my parents"
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "No quiero."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I don't want to."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "No tengo dinero."
+    },
+    "right": {
+     "kind": "text",
+     "text": "I don't have any money."
+    }
+   },
+   {
+    "left": {
+     "kind": "text",
+     "text": "No puede salir."
+    },
+    "right": {
+     "kind": "text",
+     "text": "He/She can't go out."
+    }
+   }
+  ]
+ },
+ "media": {}
 }
